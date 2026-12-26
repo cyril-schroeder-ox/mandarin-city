@@ -1,6 +1,6 @@
 # Rénshēng (人生)
 
-A life game for learning to read Chinese. You start as a baby at home, go to school, then move to a city street of your own with a job, shops and a metro. Everyone speaks and writes Chinese; tap any word for pinyin and meaning. Each stage has its own words and games, and ends with a life event once seven in ten of its words have been read without help. It runs in the browser, works offline after the first visit and installs as an app.
+A life game for learning to read Chinese. You start as a baby at home, go to school, university and on a year of travel, then move to a city street of your own with a job, shops and a metro. Everyone speaks and writes Chinese; tap any word for pinyin and meaning. Each stage has its own words and games, and ends with a life event once 85% of its words have been read without help. It runs in the browser, works offline after the first visit and installs as an app.
 
 Live: https://cyril-schroeder-ox.github.io/mandarin-city/
 
@@ -8,6 +8,7 @@ It shares no data with Dú, apart from playing Dú's recorded clips when they ar
 
 - `src/js/10-life.js`: the stages of life with their word lists, progress, and the learning rounds the games share.
 - `src/js/11-baby.js`: the family home and its games. `12-kid.js`: the school lane. `13-school.js`: lessons and the exam. `14-more.js`: animals, clothes, sky, hobbies, buses, geography, science, music, time.
+- `src/js/15-grown.js`: shared parts of the later stages (word sentences, day plan, milestone, chats, notices, streets built from a list). `16-teen.js`, `17-student.js`, `18-travel.js`: their words, streets and games.
 - `src/js/03-world.js` to `08-home.js`: isometric drawing, walking, and the city street.
 - `src/js/09-recall.js`: the journal, and blocks, homework or mahjong, where journal words come back at growing intervals.
 - `src/js/00-content.js`: dishes, goods, messages, stations. Chinese is written with a space between words.

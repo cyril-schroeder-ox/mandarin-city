@@ -11,16 +11,16 @@ const groupOf=w=>Object.values(stage().words).find(g=>g.includes(w))||stageWords
 
 /* Day plan */
 const needOf=p=>{const w=p.g.flatMap(g=>stage().words[g]);return w.length?w.filter(learned).length/w.length:1};
-function grownReq(k){const S=stage(),H=S.home,p={eat:{at:'home',ask:H.eat},sleep:{at:'home',ask:H.sleep},homework:{at:'home',ask:H.work},mile:S.mile}[k]||{at:k,ask:S.place[k].ask};return {k,at:p.at,who:p.ask[0],zh:p.ask[1],en:p.ask[2]}}
+function grownReq(k){const S=stage(),H=S.home,p={eat:{at:'home',ask:H.eat},sleep:{at:'home',ask:H.sleep},homework:{at:'home',ask:H.work},mile:S.mile}[k]||{at:S.place[k].at||k,ask:S.place[k].ask};return {k,at:p.at,who:p.ask[0],zh:p.ask[1],en:p.ask[2]}}
 function grownNext(){const S=stage();if(prog().ready)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');
  if(!G.todo){G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3,k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('homework')}return grownReq(G.todo[0]||'sleep')}
 function grownGo(k){if(k=='home')return grownHome();if(k=='table')return mahjong();if(prog().ready&&k==stage().mile.at)return milestone();return visit(k)}
 let inPlay=false;   // the place's game is running, for the tests
 const visit=k=>scene(k,async()=>{const S=stage(),p=S.place[k],pool=p.g.flatMap(g=>S.words[g]),show=()=>{$('scene').classList.remove('close-up');art(...p.art)};show();if(p.hi)await tell(talk(...p.hi));
  await drill(pickWords(pool,p.n||5),w=>wordGame(w,groupOf(w)));show();if(p.play){inPlay=true;try{await any([].concat(p.play))()}finally{inPlay=false}show()}if(p.bye)await tell(talk(...p.bye));need('mood',10);spend(15);done(k)});
-const grownHome=()=>scene('home',async()=>{const S=stage(),H=S.home;art(...H.art);const a=await ask(talk(...H.hi),[[zh('吃饭','to eat'),'eat'],...(dueNow().length>=4?[[zh(...S.recall.zh),'work']]:[]),[zh('睡觉','to sleep'),'sleep']]);
- if(a=='sleep'){used('睡觉');art('night');await sleep();return}if(a=='work'){setTimeout(async()=>{await mahjong();done('homework')},0);return}
- const f=await ask(talk(H.eat[0],'你 想 吃 什么 ？','What would you like to eat?'),shuffle(H.meals).slice(0,3).map(m=>[zh(m[0],m[1]),m]));used(f[0]);await tell(`<div class="reveal"><span class="pic">${f[2]}</span><b>${zh(f[0],f[1])}</b></div>`);G.food=100;need('mood',6);done('eat')});
+const grownHome=async()=>{let then=null;await scene('home',async()=>{const S=stage(),H=S.home;art(...H.art);const a=await ask(talk(...H.hi),[[zh('吃饭','to eat'),'eat'],...(dueNow().length>=4?[[zh(...S.recall.zh),'work']]:[]),...(H.front?[[zh(...H.front),'front']]:[]),[zh('睡觉','to sleep'),'sleep']]);if(a=='front'){then=()=>visit('front');return}
+ if(a=='sleep'){used('睡觉');art('night');await sleep();return}if(a=='work'){then=async()=>{await mahjong();done('homework')};return}
+ const f=await ask(talk(H.eat[0],'你 想 吃 什么 ？','What would you like to eat?'),shuffle(H.meals).slice(0,3).map(m=>[zh(m[0],m[1]),m]));used(f[0]);await tell(`<div class="reveal"><span class="pic">${f[2]}</span><b>${zh(f[0],f[1])}</b></div>`);G.food=100;need('mood',6);done('eat')});if(then)await then()};
 /* Ten words of the stage, marked out of 100. */
 async function quiz(){const ws=shuffle(stageWords().filter(learned)).slice(0,10);let n=0;for(const w of ws){if(await wordGame(w,groupOf(w))){n++;used(w)}else miss(w);save()}return Math.round(n/ws.length*100)}
 const milestone=()=>scene('mile',async()=>{const M=stage().mile;art(...M.art);await tell(talk(...M.start),'Start');const s=await quiz(),ok=s>=80;art(...M.art);await tell(`<div class="paper exam"><h3>${zh(...M.title)}</h3><b>${s}</b><p>${zh(...(ok?M.pass:M.fail))}</p></div>`);spend(20);
@@ -51,7 +51,7 @@ const dark=(k,f)=>'#'+[1,3,5].map(i=>Math.min(255,parseInt(k.slice(i,i+2),16)*f|
 function house(c,b){const {x,w,h,k,sign,sc='#c8281f',e,roof:rf}=b;box(c,x,.7,x+w,4.6,0,h,dark(k,.9),k,dark(k,.78));const P=w*40;
  south(c,x,4.6,h,c=>{for(let r=0;r*32<h-58;r++)for(let i=0;i*44+34<P;i++){rr(c,9+i*44,34+r*32,28,20,1,'#fff');c.fillStyle='#8fc4d0';c.fillRect(12+i*44,37+r*32,10,14);c.fillRect(24+i*44,37+r*32,10,14)}rr(c,P/2-19,h-36,38,36,0,dark(sc,.7));c.fillStyle='#d3eaee';c.fillRect(P/2-16,h-33,15,33);c.fillRect(P/2+1,h-33,15,33);
   if(e){for(const q of [P*.17,P*.83]){rr(c,q-19,h-30,38,24,2,'#fff8e2');c.font='17px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillStyle='#000';c.fillText(e,q,h-17)}}
-  const n=sign.length*19+22;const y=b.awn?-16:6;rr(c,P/2-n/2,y,n,25,4,sc);txt(c,sign,P/2,y+13.5,18,'#fff')});
+  const n=sign.length*19+22;const y=b.awn?-16:rf?18:6;rr(c,P/2-n/2,y,n,25,4,sc);txt(c,sign,P/2,y+13.5,18,'#fff')});
  if(rf)roof(c,x,.7,x+w,4.6,h,32,rf,dark(k,.78),dark(rf,.8));else box(c,x+.3,1,x+w-.3,4.3,h,h+4,dark(k,.84),k,dark(k,.7));if(b.awn)for(let i=0;i<w*2;i++)poly(c,[iso(x+i/2,4.6,46),iso(x+i/2+.5,4.6,46),iso(x+i/2+.5,5.2,36),iso(x+i/2,5.2,36)],i%2?'#fff':sc)}
 function street(o){const {w:MW1,B,L=[],T=[],grass='#8fbf70',pave='#e2d3b6',road}=o,H=16,box0=[];
  const ground=c=>{poly(c,[iso(0,H),iso(MW1,H),iso(MW1,H,-26),iso(0,H,-26)],'#8a6f55');poly(c,[iso(MW1,H),iso(MW1,0),iso(MW1,0,-26),iso(MW1,H,-26)],'#6f5744');tile(c,0,0,MW1,H,grass);tile(c,0,4.6,MW1,8.6,pave);c.strokeStyle='rgba(110,90,65,.16)';c.lineWidth=1;for(let x=0;x<=MW1;x++){c.beginPath();c.moveTo(...iso(x,4.6));c.lineTo(...iso(x,8.6));c.stroke()}for(let y=5;y<8.6;y+=.5){c.beginPath();c.moveTo(...iso(0,y));c.lineTo(...iso(MW1,y));c.stroke()}

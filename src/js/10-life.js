@@ -2,7 +2,7 @@
    Each stage has its own world, words and games. When 85% of its words have been read without help, a life event leads to the next one.
    calm: time only moves with what you do, and look-ups cost nothing. */
 const stage=()=>STAGES[G.stage],calm=()=>!!stage().calm;
-const ORDER=['baby','kid','teen','student','job'];
+const ORDER=['baby','kid','teen','student','travel','job'];
 const PIC={妈妈:'👩',爸爸:'👨',爷爷:'👴',奶奶:'👵',宝宝:'👶',头:'👤',手:'✋',脚:'🦶',眼睛:'👁️',鼻子:'👃',嘴巴:'👄',耳朵:'👂',肚子:'🤰',水:'💧',牛奶:'🥛',米饭:'🍚',苹果:'🍎',香蕉:'🍌',鸡蛋:'🥚',面包:'🍞',
  床:'🛏️',桌子:'',椅子:'🪑',灯:'💡',门:'🚪',窗户:'🪟',电视:'📺',球:'⚽',书:'📖',花:'🌷',猫:'🐱',鞋:'👟',杯子:'☕',衣服:'👕',厨房:'🍳',厕所:'🚽',浴缸:'🛁',积木:'🧱',钱:'💰',笔:'🖊️',
  狗:'🐶',鸟:'🐦',鱼:'🐟',兔子:'🐰',马:'🐴',牛:'🐮',羊:'🐑',猪:'🐷',鸡:'🐔',熊猫:'🐼',老虎:'🐯',大象:'🐘',猴子:'🐵',铅笔:'✏️',本子:'📓',书包:'🎒',尺子:'📏',太阳:'☀️',月亮:'🌙',树:'🌳',车:'🚗',房子:'🏠',雨:'🌧️',山:'⛰️',
@@ -20,7 +20,7 @@ const stageWords=k=>Object.values(STAGES[k||G.stage].words||{}).flat();
 const learned=w=>{const s=G.sk[w];return !!s&&(s.ok>=(basic(w)?1:2)||s.lv>=2)};
 const GROW=.85;   // share of the words that ends a stage
 const prog=()=>{const w=stageWords(),n=w.filter(learned).length;return {n,all:w.length,part:clamp(n/(w.length*GROW),0,1),ready:n>=w.length*GROW}};
-const lifeLine=()=>`<div class="life">${ORDER.map((k,i)=>`<div class="${k==G.stage?'on':i<ORDER.indexOf(G.stage)?'was':''}"><b>${STAGES[k].pic}</b>${zh(...STAGES[k].name)}</div>`).join('')}</div>`;
+const lifeLine=()=>(setTimeout(()=>document.querySelector('.life .on')?.scrollIntoView({inline:'center',block:'nearest'}),0),`<div class="life">${ORDER.map((k,i)=>`<div class="${k==G.stage?'on':i<ORDER.indexOf(G.stage)?'was':''}"><b>${STAGES[k].pic}</b>${zh(...STAGES[k].name)}</div>`).join('')}</div>`);
 function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,100);G.t=480+(100-G.energy)*6.6}
 function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.zh].join();if(k==hudKey)return;hudKey=k;const say=r&&WHO[r.who];
  $('clock').innerHTML=`<b class="face">${stage().pic}</b><div class="grow">${zh(...stage().name)}<i role="img" aria-label="${p.n} of ${p.all} words"><u style="width:${p.part*100}%"></u></i></div>`;$('money').innerHTML='';

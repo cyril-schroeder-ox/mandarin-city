@@ -1,8 +1,8 @@
 /* ---------- stages of life ----------
-   Each stage has its own world, words and games. When seven in ten of its words have been read without help, a life event leads to the next one.
+   Each stage has its own world, words and games. When 85% of its words have been read without help, a life event leads to the next one.
    calm: time only moves with what you do, and look-ups cost nothing. */
 const stage=()=>STAGES[G.stage],calm=()=>!!stage().calm;
-const ORDER=['baby','kid','job'];
+const ORDER=['baby','kid','teen','student','travel','job'];
 const PIC={妈妈:'👩',爸爸:'👨',爷爷:'👴',奶奶:'👵',宝宝:'👶',头:'👤',手:'✋',脚:'🦶',眼睛:'👁️',鼻子:'👃',嘴巴:'👄',耳朵:'👂',肚子:'🤰',水:'💧',牛奶:'🥛',米饭:'🍚',苹果:'🍎',香蕉:'🍌',鸡蛋:'🥚',面包:'🍞',
  床:'🛏️',桌子:'',椅子:'🪑',灯:'💡',门:'🚪',窗户:'🪟',电视:'📺',球:'⚽',书:'📖',花:'🌷',猫:'🐱',鞋:'👟',杯子:'☕',衣服:'👕',厨房:'🍳',厕所:'🚽',浴缸:'🛁',积木:'🧱',钱:'💰',笔:'🖊️',
  狗:'🐶',鸟:'🐦',鱼:'🐟',兔子:'🐰',马:'🐴',牛:'🐮',羊:'🐑',猪:'🐷',鸡:'🐔',熊猫:'🐼',老虎:'🐯',大象:'🐘',猴子:'🐵',铅笔:'✏️',本子:'📓',书包:'🎒',尺子:'📏',太阳:'☀️',月亮:'🌙',树:'🌳',车:'🚗',房子:'🏠',雨:'🌧️',山:'⛰️',
@@ -20,7 +20,7 @@ const stageWords=k=>Object.values(STAGES[k||G.stage].words||{}).flat();
 const learned=w=>{const s=G.sk[w];return !!s&&(s.ok>=(basic(w)?1:2)||s.lv>=2)};
 const GROW=.85;   // share of the words that ends a stage
 const prog=()=>{const w=stageWords(),n=w.filter(learned).length;return {n,all:w.length,part:clamp(n/(w.length*GROW),0,1),ready:n>=w.length*GROW}};
-const lifeLine=()=>`<div class="life">${ORDER.map((k,i)=>`<div class="${k==G.stage?'on':i<ORDER.indexOf(G.stage)?'was':''}"><b>${STAGES[k].pic}</b>${zh(...STAGES[k].name)}</div>`).join('')}</div>`;
+const lifeLine=()=>(setTimeout(()=>document.querySelector('.life .on')?.scrollIntoView({inline:'center',block:'nearest'}),0),`<div class="life">${ORDER.map((k,i)=>`<div class="${k==G.stage?'on':i<ORDER.indexOf(G.stage)?'was':''}"><b>${STAGES[k].pic}</b>${zh(...STAGES[k].name)}</div>`).join('')}</div>`);
 function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,100);G.t=480+(100-G.energy)*6.6}
 function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.zh].join();if(k==hudKey)return;hudKey=k;const say=r&&WHO[r.who];
  $('clock').innerHTML=`<b class="face">${stage().pic}</b><div class="grow">${zh(...stage().name)}<i role="img" aria-label="${p.n} of ${p.all} words"><u style="width:${p.part*100}%"></u></i></div>`;$('money').innerHTML='';
@@ -66,10 +66,10 @@ async function sleep(){const ws=[...new Set(G.newd)].filter(w=>DICT[w]&&(G.sk[w]
 async function grow(k){const S=STAGES[k];G.age.push({k:G.stage,d:G.d-G.since+1});G.since=G.d;Object.assign(G,{stage:k,req:null,todo:null,fresh:0,newd:[],energy:100,food:70,mood:80,x:S.at[0],y:S.at[1]});if(S.start)S.start();enterStage();save();
  $('scene').classList.remove('close-up');art('grow');await tell(`<div class="reveal"><b>${zh('长大 了 ！','You have grown up!')}</b></div>${lifeLine()}<div class="line sm">${zh(...S.hello)}</div>`,'Go');setTimeout(()=>{plan();if(!calm())tick()},400)}
 function enterStage(){useMap(stage().map());bake();path=[];arrive=null;const q=iso(G.x,G.y,30);cam.x=q[0];cam.y=q[1];cam.free=0;cam.z=clamp(Math.min(VW,560)/340,1.1,1.7)*(MAP.zoom||1);hudKey='';$('bph').hidden=$('bbag').hidden=calm();$('money').innerHTML='';$('task').hidden=true;hud()}
-ARTS.grow=(c,W,H)=>{ARTS.out(c,W,H);c.fillStyle='#d9cdb8';c.fillRect(0,H-34,W,34);const L=[['baby',1.5],['kid',1.7],['me',2]],n=ORDER.indexOf(G.stage);L.forEach(([k,s],i)=>{c.save();c.globalAlpha=i<=n?1:.25;c.translate(W*(i+.8)/3.400,H-16);c.scale(s,s);person(c,0,0,LOOKS[k],{dir:1});c.restore()})};
+ARTS.grow=(c,W,H)=>{ARTS.out(c,W,H);c.fillStyle='#d9cdb8';c.fillRect(0,H-34,W,34);const n=ORDER.indexOf(G.stage);[n-1,n,n+1].forEach((q,i)=>{const S=STAGES[ORDER[q]];if(!S)return;c.save();c.globalAlpha=[.75,1,.22][i];c.translate(W*(i+.8)/3.400,H-16);const s=i==1?2.200:1.700;c.scale(s,s);person(c,0,0,LOOKS[S.look],{dir:1});c.restore()})};
 ARTS.wall=(c,W,H,x)=>{c.fillStyle='#f0dfc0';c.fillRect(0,0,W,H);c.fillStyle='rgba(200,150,90,.18)';for(let i=0;i*28<W;i+=2)c.fillRect(i*28,0,28,H);c.fillStyle='#b98552';c.fillRect(0,H-22,W,22);rr(c,18,20,74,60,4,'#fff');c.fillStyle='#9ed3df';c.fillRect(24,26,29,48);c.fillRect(57,26,29,48);if(x){c.font='54px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(x,W-62,H-54)}};
 ARTS.blocks=(c,W,H)=>{ARTS.wall(c,W,H);const K=['#e2574c','#f2b632','#4f86c6','#7dbb42','#b8478a','#f08a3c','#2f9e8f','#c98f55'];c.save();c.translate(W*.24,H-10);c.scale(2,2);person(c,0,0,LOOKS.baby,{dir:1});c.restore();const s=Math.min(24,(H-40)/8);for(let i=0;i<(G.block||0);i++){rr(c,W*.6+((i*7)%5-2)*2,H-12-(i+1)*s,s*2.300,s-1,3,K[i]);c.fillStyle='rgba(255,255,255,.3)';c.fillRect(W*.6+((i*7)%5-2)*2+4,H-9-(i+1)*s,s*1.900,3)}};
-ARTS.desk=(c,W,H)=>{ARTS.wall(c,W,H,'📚');c.save();c.translate(W*.5,H-52);c.scale(1.150,1.150);bust(c,0,0,1,LOOKS.kid);c.restore();c.fillStyle='#c98f55';c.fillRect(0,H-26,W,26);rr(c,W*.5-46,H-36,92,18,2,'#fffdf4');c.fillStyle='#c9d6e0';for(let i=0;i<3;i++)c.fillRect(W*.5-40,H-32+i*4,80,1)};
+ARTS.desk=(c,W,H)=>{ARTS.wall(c,W,H,'📚');c.save();c.translate(W*.5,H-52);c.scale(1.150,1.150);bust(c,0,0,1,myLook());c.restore();c.fillStyle='#c98f55';c.fillRect(0,H-26,W,26);rr(c,W*.5-46,H-36,92,18,2,'#fffdf4');c.fillStyle='#c9d6e0';for(let i=0;i<3;i++)c.fillRect(W*.5-40,H-32+i*4,80,1)};
 
 const STAGES={
  baby:{name:['宝宝','baby'],pic:'👶',look:'baby',calm:1,fresh:12,at:[4.5,8.7],map:()=>HOME,next:()=>babyNext(),enter:k=>babyGo(k),hello:['宝宝 ， 你好 ！','Hello, baby!'],recall:{zh:['玩 积木','to play with blocks'],at:'积木',art:'blocks',done:'太 好 了 ！',few:['mama','我们 先 玩 别的 吧 。',"Let's play something else first."]},

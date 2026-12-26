@@ -7,7 +7,7 @@ let src=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p));
 const js=fs.readdirSync(path.join(SRC,'js')).sort().map(f=>rd('js/'+f)).join('\n').replace(/\/\*[\s\S]*?\*\//g,'').replace(/^const BASE_KNOWN=.*$/m,'');
 const words=new Set((js.match(/\p{Script=Han}[\p{Script=Han} ]*/gu)||[]).flatMap(r=>r.split(' ')).filter(Boolean));
 for(const c in JSON.parse(rd('data/strokes.json')))words.add(c);   // characters to trace
-const DRAWN=new Set(['福','面馆福','面馆超市药店地铁站','地','号楼','公交站','和平街','禁止停车','请不要走草地']); // painted on walls, never tappable
+const DRAWN=new Set(['福','面馆福','面馆超市药店地铁站','号楼','公交站','和平街','禁止停车','请不要走草地']); // painted on walls, never tappable
 /* Words the reader's dictionary lacks, or whose first meaning there is not the one used here. */
 const GLOSS=JSON.parse(rd('data/gloss.json'));
 if(process.argv.includes('--dict')){

@@ -53,4 +53,4 @@ async function pe1(w){ANS=w;const o=shuffle([w,...three(w,STAGES.kid.words.move)
 async function exam(){art('class','teacher','考试');await tell(talk('teacher','考试 开始 了 ， 加油 ！','The exam begins, good luck!'),'Start');const W=STAGES.kid.words,ws=shuffle(stageWords().filter(learned)).slice(0,10);let n=0;
  for(const w of ws){const g=Object.values(W).find(g=>g.includes(w)),b=(ANS=w,POSE[w])?await ask(big(w),tiles(shuffle([w,...three(w,W.move)]),pose),{cls:'pics poses'}).then(a=>mark(a==w,w)):await wordTest(w,g);if(b){n++;used(w)}else miss(w);save()}
  const s=Math.round(n/ws.length*100);await tell(`<div class="paper exam"><h3>${zh('考试','exam')}</h3><b>${s}</b><p>${zh(s>=80?'太 好 了 ！ 你 毕业 了 ！':'没关系 ， 明天 再 来 ！',s>=80?'Great! You have graduated!':'Never mind, come again tomorrow!')}</p></div>`);
- spend(20);if(s>=80)await grow('job');else{G.req=null;setTimeout(plan,500)}}
+ spend(20);if(s>=80)await grow('teen');else{G.req=null;setTimeout(plan,500)}}

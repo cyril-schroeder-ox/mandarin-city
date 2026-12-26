@@ -1025,7 +1025,7 @@
 ],
 "会": [
 "huì",
-"can; to know how to"
+"can; will"
 ],
 "拿": [
 "ná",
@@ -1654,5 +1654,529 @@
 "十二": [
 "shí èr",
 "twelve"
+],
+"一下": [
+"yī xià",
+"for a moment; briefly"
+],
+"一个人": [
+"yī gè rén",
+"alone; one person"
+],
+"一千": [
+"yī qiān",
+"one thousand"
+],
+"一百": [
+"yī bǎi",
+"one hundred"
+],
+"三十九": [
+"sān shí jiǔ",
+"thirty-nine"
+],
+"三十六": [
+"sān shí liù",
+"thirty-six"
+],
+"两千": [
+"liǎng qiān",
+"two thousand"
+],
+"两百": [
+"liǎng bǎi",
+"two hundred"
+],
+"中国人": [
+"zhōng guó rén",
+"Chinese person"
+],
+"二十": [
+"èr shí",
+"twenty"
+],
+"五十": [
+"wǔ shí",
+"fifty"
+],
+"五千": [
+"wǔ qiān",
+"five thousand"
+],
+"借书": [
+"jiè shū",
+"to borrow books"
+],
+"八十": [
+"bā shí",
+"eighty"
+],
+"六十": [
+"liù shí",
+"sixty"
+],
+"加冰": [
+"jiā bīng",
+"with ice"
+],
+"动作片": [
+"dòng zuò piàn",
+"action film"
+],
+"十一": [
+"shí yī",
+"eleven"
+],
+"去冰": [
+"qù bīng",
+"no ice"
+],
+"取件码": [
+"qǔ jiàn mǎ",
+"pick-up code"
+],
+"四川": [
+"sì chuān",
+"Sichuan (province known for spicy food)"
+],
+"大杯": [
+"dà bēi",
+"large (cup)"
+],
+"天天": [
+"tiān tiān",
+"every day"
+],
+"奶茶店": [
+"nǎi chá diàn",
+"milk tea shop"
+],
+"室友": [
+"shì yǒu",
+"roommate"
+],
+"小杯": [
+"xiǎo bēi",
+"small (cup)"
+],
+"少糖": [
+"shǎo táng",
+"less sugar"
+],
+"店员": [
+"diàn yuán",
+"shop assistant"
+],
+"快递员": [
+"kuài dì yuán",
+"courier"
+],
+"恐怖片": [
+"kǒng bù piàn",
+"horror film"
+],
+"成龙": [
+"chéng lóng",
+"Jackie Chan"
+],
+"打游戏": [
+"dǎ yóu xì",
+"to play (computer) games"
+],
+"摘下": [
+"zhāi xià",
+"to pick; to take off"
+],
+"星期几": [
+"xīng qī jǐ",
+"which day of the week"
+],
+"有点": [
+"yǒu diǎn",
+"a little; somewhat"
+],
+"李白": [
+"lǐ bái",
+"Li Bai (Tang dynasty poet)"
+],
+"柠檬": [
+"níng méng",
+"lemon"
+],
+"每天": [
+"měi tiān",
+"every day"
+],
+"每年": [
+"měi nián",
+"every year"
+],
+"洗衣房": [
+"xǐ yī fáng",
+"laundry room"
+],
+"浇水": [
+"jiāo shuǐ",
+"to water (plants)"
+],
+"爱情片": [
+"ài qíng piàn",
+"love film"
+],
+"牙疼": [
+"yá téng",
+"toothache"
+],
+"电影票": [
+"diàn yǐng piào",
+"cinema ticket"
+],
+"电话号码": [
+"diàn huà hào mǎ",
+"phone number"
+],
+"睡不着": [
+"shuì bù zháo",
+"cannot fall asleep"
+],
+"篮球场": [
+"lán qiú chǎng",
+"basketball court"
+],
+"素菜": [
+"sù cài",
+"vegetable dish"
+],
+"考上": [
+"kǎo shàng",
+"to pass the entrance exam for"
+],
+"花草": [
+"huā cǎo",
+"flowers and plants"
+],
+"茉莉花": [
+"mò lì huā",
+"jasmine flower"
+],
+"草莓": [
+"cǎo méi",
+"strawberry"
+],
+"还书": [
+"huán shū",
+"to return books"
+],
+"这个": [
+"zhè ge",
+"this"
+],
+"饭卡": [
+"fàn kǎ",
+"meal card"
+],
+"从": [
+"cóng",
+"from"
+],
+"件": [
+"jiàn",
+"(counts clothes, matters); item"
+],
+"们": [
+"men",
+"(makes a plural for people)"
+],
+"咸": [
+"xián",
+"salty"
+],
+"吵": [
+"chǎo",
+"noisy; to quarrel"
+],
+"只有": [
+"zhǐ yǒu",
+"only; only have"
+],
+"场": [
+"chǎng",
+"(counts matches, shows); field"
+],
+"大家": [
+"dà jiā",
+"everyone"
+],
+"子": [
+"zǐ",
+"child; small thing"
+],
+"打工": [
+"dǎ gōng",
+"to work a part-time job"
+],
+"啊": [
+"a",
+"(softens the sentence)"
+],
+"啦": [
+"la",
+"(like 了, friendlier)"
+],
+"度": [
+"dù",
+"degree"
+],
+"张": [
+"zhāng",
+"(counts flat things: paper, tickets, tables)"
+],
+"当": [
+"dāng",
+"to be (a profession); to act as"
+],
+"成": [
+"chéng",
+"to become; into"
+],
+"把": [
+"bǎ",
+"(puts the object before the verb)"
+],
+"投": [
+"tóu",
+"to throw; to shoot (a ball)"
+],
+"拍": [
+"pāi",
+"to take (a photo); to pat"
+],
+"收到": [
+"shōu dào",
+"to receive"
+],
+"教": [
+"jiāo",
+"to teach"
+],
+"教授": [
+"jiào shòu",
+"professor"
+],
+"教练": [
+"jiào liàn",
+"coach; trainer"
+],
+"数": [
+"shǔ",
+"to count"
+],
+"本": [
+"běn",
+"(counts books)"
+],
+"朵": [
+"duǒ",
+"(counts flowers)"
+],
+"杯": [
+"bēi",
+"cup; glass"
+],
+"楼上": [
+"lóu shàng",
+"upstairs"
+],
+"活动": [
+"huó dòng",
+"activity; event"
+],
+"漂亮": [
+"piào liang",
+"pretty; beautiful"
+],
+"爬": [
+"pá",
+"to climb; to crawl"
+],
+"生物": [
+"shēng wù",
+"biology; living things"
+],
+"白": [
+"bái",
+"white"
+],
+"死": [
+"sǐ",
+"to die"
+],
+"碗": [
+"wǎn",
+"bowl"
+],
+"祝": [
+"zhù",
+"to wish (somebody something)"
+],
+"笔记": [
+"bǐ jì",
+"notes"
+],
+"第": [
+"dì",
+"(makes first, second …)"
+],
+"篇": [
+"piān",
+"(counts essays, articles)"
+],
+"经济": [
+"jīng jì",
+"economics; economy"
+],
+"结束": [
+"jié shù",
+"to end; to finish"
+],
+"看起来": [
+"kàn qǐ lai",
+"to look (as if)"
+],
+"讲座": [
+"jiǎng zuò",
+"lecture; talk"
+],
+"讲": [
+"jiǎng",
+"to tell; to speak"
+],
+"论文": [
+"lùn wén",
+"thesis; paper"
+],
+"诗": [
+"shī",
+"poem; poetry"
+],
+"起来": [
+"qǐ lai",
+"up; to get up"
+],
+"跑步": [
+"pǎo bù",
+"to run; to jog"
+],
+"跟": [
+"gēn",
+"with; to follow"
+],
+"那": [
+"nà",
+"that; then"
+],
+"酸": [
+"suān",
+"sour"
+],
+"重": [
+"zhòng",
+"heavy"
+],
+"量": [
+"liáng",
+"to measure"
+],
+"错误": [
+"cuò wù",
+"mistake; wrong"
+],
+"面试": [
+"miàn shì",
+"job interview"
+],
+"高考": [
+"gāo kǎo",
+"university entrance exam"
+],
+"封": [
+"fēng",
+"(counts letters)"
+],
+"排": [
+"pái",
+"row; line"
+],
+"响": [
+"xiǎng",
+"to make a sound; to ring"
+],
+"架子": [
+"jià zi",
+"rack; shelf"
+],
+"珍珠": [
+"zhēn zhū",
+"pearl; tapioca pearl"
+],
+"快递": [
+"kuài dì",
+"parcel delivery; courier"
+],
+"包裹": [
+"bāo guǒ",
+"parcel"
+],
+"哪": [
+"nǎ",
+"which"
+],
+"付": [
+"fù",
+"to pay"
+],
+"怕": [
+"pà",
+"to be afraid"
+],
+"夸": [
+"kuā",
+"to praise"
+],
+"通知": [
+"tōng zhī",
+"notice; to inform"
+],
+"上网": [
+"shàng wǎng",
+"to go online"
+],
+"成绩": [
+"chéng jì",
+"marks; grades; result"
+],
+"过": [
+"guò",
+"(shows past experience); to pass"
+],
+"密码": [
+"mì mǎ",
+"password; code"
+],
+"消息": [
+"xiāo xi",
+"message; news"
+],
+"认识": [
+"rèn shi",
+"to know (a person, a word)"
+],
+"美丽": [
+"měi lì",
+"beautiful"
+],
+"打架": [
+"dǎ jià",
+"to fight"
 ]
 }

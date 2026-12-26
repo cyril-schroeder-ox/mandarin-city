@@ -1,0 +1,279 @@
+# fruit|水果|Fruit|🍎|吃喝
+苹果|🍎|apple|红的或者绿的，圆圆的，一年四季都有。|Red or green, round, there all year.
+香蕉|🍌|banana|黄色的，弯弯的，猴子最喜欢吃。|Yellow and curved, monkeys love it.
+橙子|🍊|orange|外面是橙色的，常常用来做果汁。|Orange outside, often made into juice.
+葡萄|🍇|grape|小小的，很多个长在一起，可以做酒。|Small, many grow together, wine is made of it.
+西瓜|🍉|watermelon|又大又圆，外面是绿的，里面是红的。|Big and round, green outside and red inside.
+草莓|🍓|strawberry|红色的，很小，外面有很多小种子。|Red and small, with many little seeds outside.
+桃子|🍑|peach|粉红色的，有一点毛，在中国代表长寿。|Pink and a little fuzzy, it stands for long life in China.
+梨|🍐|pear|黄色或者绿色，水很多，咳嗽的时候可以吃。|Yellow or green, juicy, eaten when you cough.
+菠萝|🍍|pineapple|外面有很多刺，头上有绿色的叶子。|Prickly outside with green leaves on its head.
+芒果|🥭|mango|黄色的，很甜，中间有一个大的核。|Yellow and sweet with a big stone in the middle.
+樱桃|🍒|cherry|又小又红，常常两个在一起。|Small and red, often two together.
+柠檬|🍋|lemon|黄色的，非常酸，可以放在茶里。|Yellow and very sour, you can put it in tea.
+椰子|🥥|coconut|长在海边很高的树上，里面有水可以喝。|Grows on tall trees by the sea, with water inside to drink.
+猕猴桃|🥝|kiwi|外面是棕色的，有毛，里面是绿的。|Brown and hairy outside, green inside.
+哈密瓜|🍈|Hami melon|新疆的水果，很大，非常甜。|A fruit from Xinjiang, big and very sweet.
+蓝莓|🫐|blueberry|蓝色的，非常小，对眼睛好。|Blue and tiny, good for the eyes.
+荔枝|🔴|lychee|皮是红的，肉是白的，杨贵妃最爱吃。|Red skin, white flesh, Yang Guifei loved it most.
+龙眼|🟤|longan|名字的意思是龙的眼睛，皮是棕色的。|The name means the eye of a dragon, the skin is brown.
+榴莲|🌵|durian|外面有很多刺，味道很大，酒店不让带。|Spiky and smelly, hotels do not allow it.
+火龙果|🐲|dragon fruit|皮是粉红色的，里面有很多黑色的小种子。|Pink skin, with many tiny black seeds inside.
+石榴|🔻|pomegranate|里面有很多红色的种子，代表很多孩子。|Full of red seeds, it stands for many children.
+柚子|🟡|pomelo|比橙子大很多，皮很厚，中秋节常常吃。|Much bigger than an orange with a thick skin, eaten at Mid-Autumn.
+橘子|🍊|tangerine|跟橙子很像，可是小一点，皮很容易剥。|Like an orange but smaller and easy to peel.
+柿子|🟠|persimmon|秋天的水果，橙色的，软软的，很甜。|An autumn fruit, orange, soft and sweet.
+李子|🟣|plum|紫色或者红色，又酸又甜。|Purple or red, sour and sweet.
+杏子|🟠|apricot|橙色的小水果，里面的核也可以吃。|A small orange fruit whose kernel can be eaten too.
+木瓜|🧡|papaya|热带水果，里面是橙色的，有很多黑色的种子。|A tropical fruit, orange inside with many black seeds.
+甘蔗|🎋|sugar cane|长长的，像竹子，糖是用它做的。|Long like bamboo, sugar is made from it.
+山楂|🔴|hawthorn|又小又红又酸，冰糖葫芦就是用它做的。|Small, red and sour, candied fruit sticks are made of it.
+杨梅|🔴|bayberry|夏天的水果，红得发黑，江南很多。|A summer fruit, dark red, common south of the Yangtze.
+枇杷|🟡|loquat|黄色的小水果，叶子可以做咳嗽药。|A small yellow fruit whose leaves make cough medicine.
+枣|🟤|jujube|红色的，可以煮汤，人们说一天吃三个不会老。|Red and good in soup, people say three a day keep you young.
+牛油果|🥑|avocado|绿色的，不甜，可以放在面包上。|Green and not sweet, good on bread.
+无花果|🟣|fig|名字里说没有花，软软的，里面有小种子。|Its name says it has no flowers, soft with tiny seeds.
+百香果|🟣|passion fruit|外面是紫色的，里面是黄色的，常常做饮料。|Purple outside, yellow inside, often made into drinks.
+
+# veg|蔬菜|Vegetables|🥬|吃喝
+白菜|🥬|Chinese cabbage|叶子又白又绿，北方人冬天常常吃。|White and green leaves, eaten a lot in the north in winter.
+西红柿|🍅|tomato|红色的，可以跟鸡蛋一起炒。|Red, you can fry it with eggs.
+黄瓜|🥒|cucumber|绿色的，长长的，水很多，可以生吃。|Green, long and watery, can be eaten raw.
+土豆|🥔|potato|长在地下，可以做薯条。|Grows underground, chips are made of it.
+胡萝卜|🥕|carrot|橙色的，兔子喜欢吃。|Orange, rabbits like it.
+茄子|🍆|aubergine|紫色的，拍照的时候中国人说这个词。|Purple, Chinese people say this word when taking photos.
+玉米|🌽|sweetcorn|黄色的，可以做爆米花。|Yellow, popcorn is made of it.
+辣椒|🌶️|chilli|红的或者绿的，四川人做菜一定要放。|Red or green, no Sichuan dish without it.
+青椒|🫑|green pepper|绿色的，不太辣，可以炒肉。|Green and not very hot, fried with meat.
+洋葱|🧅|onion|切的时候，眼睛会流泪。|When you cut it your eyes water.
+大蒜|🧄|garlic|白色的，吃了以后嘴里有味道。|White, it makes your breath smell.
+姜|🫚|ginger|黄色的，有点辣，可以做热茶。|Yellow and a bit hot, makes a warming tea.
+葱|🌱|spring onion|又长又绿，切成小块放在汤里。|Long and green, cut up small and put in soup.
+蘑菇|🍄|mushroom|像一把小伞，下雨以后长出来。|Like a small umbrella, it comes up after rain.
+西兰花|🥦|broccoli|绿色的，像一棵小树。|Green, like a little tree.
+花菜|🥦|cauliflower|白色的，看起来像一朵大花。|White, it looks like a big flower.
+菠菜|🥬|spinach|绿色的叶子，动画片里的水手吃了力气很大。|Green leaves, they make the cartoon sailor strong.
+生菜|🥬|lettuce|可以不煮，放在汉堡里。|Needs no cooking, goes into burgers.
+芹菜|🌿|celery|绿色的，长长的，常常用来做饺子。|Green and long, often used in dumplings.
+韭菜|🌱|garlic chives|像草一样，味道很大，可以跟鸡蛋一起炒。|Looks like grass, smells strong, fried with eggs.
+豆芽|🌱|bean sprouts|豆子放在水里几天就长出来了。|Beans kept in water for a few days grow into them.
+豆腐|⬜|tofu|白白的，软软的，是用豆子做的。|White and soft, made of beans.
+南瓜|🎃|pumpkin|又大又圆，橙色的，万圣节会用到。|Big, round and orange, used at Halloween.
+冬瓜|🟢|winter melon|很大，外面是绿的，名字里有一个季节。|Very big, green outside, with a season in its name.
+苦瓜|🥒|bitter melon|绿色的，味道很苦，夏天吃对身体好。|Green and bitter, good for you in summer.
+丝瓜|🥒|loofah|夏天可以做汤，老了可以用来洗碗。|Good in summer soups, and when old it washes dishes.
+藕|⚪|lotus root|长在水下，里面有很多洞。|Grows under water and is full of holes.
+红薯|🍠|sweet potato|冬天街上有人烤着卖，又热又甜。|Sold roasted on winter streets, hot and sweet.
+山药|🥖|Chinese yam|长长的，白色的，可以煮汤，对肚子好。|Long and white, good in soup and for the stomach.
+白萝卜|🤍|white radish|白色的，很大，冬天常常跟羊肉一起煮。|White and big, in winter often cooked with lamb.
+卷心菜|🥬|cabbage|圆圆的，叶子一层包着一层。|Round, one leaf wrapped around the next.
+豌豆|🫛|peas|绿色的，又小又圆，一排一排的。|Green, small and round, sitting in rows.
+花生|🥜|peanut|长在地下，外面有壳，可以做油。|Grows underground in a shell, oil is made of it.
+木耳|🖤|wood ear fungus|黑色的，长在木头上，看起来像耳朵。|Black, grows on wood and looks like an ear.
+竹笋|🎍|bamboo shoots|春天从地里长出来，长大以后是竹子。|Comes out of the ground in spring and grows into bamboo.
+香菜|🌿|coriander|有的人很爱吃，有的人觉得像肥皂。|Some people love it, some say it tastes like soap.
+
+# meat|肉和海鲜|Meat and seafood|🦐|吃喝
+牛肉|🥩|beef|兰州拉面里放的就是这种肉。|The meat in Lanzhou noodles.
+猪肉|🥓|pork|中国人吃得最多的肉。|The meat Chinese people eat most.
+羊肉|🍖|lamb|冬天吃火锅常常用这种肉，新疆人爱吃。|Often in winter hotpot, loved in Xinjiang.
+鸡肉|🍗|chicken|宫保鸡丁用的就是这种肉。|The meat in Kung Pao dishes.
+鸭肉|🦆|duck|北京最有名的菜用的是这种肉。|Beijing's most famous dish uses this meat.
+鸡翅|🍗|chicken wing|鸡会飞吗？不会，可是这个很好吃。|Can chickens fly? No, but this part is tasty.
+排骨|🍖|spare ribs|有肉也有骨头，可以做汤。|Meat and bone, good for soup.
+香肠|🌭|sausage|长长的，里面是肉，面包夹着吃。|Long with meat inside, eaten in bread.
+火腿|🍖|ham|用盐做的猪腿，可以放很久。|A salted leg of pork that keeps for long.
+培根|🥓|bacon|西方人早饭的时候跟鸡蛋一起吃。|Westerners eat it with eggs at breakfast.
+鸡蛋|🥚|egg|白色或者棕色，早饭常常吃一个。|White or brown, often eaten at breakfast.
+虾|🦐|shrimp|住在水里，煮了以后变红，背是弯的。|Lives in water, turns red when boiled, with a bent back.
+螃蟹|🦀|crab|有八条腿和两个大钳子，走路是横着走。|Eight legs and two big claws, it walks sideways.
+龙虾|🦞|lobster|很大，很贵，名字里有龙。|Big and expensive, with a dragon in its name.
+鱿鱼|🦑|squid|有很多脚，夜市上烤着吃。|Has many arms, grilled at night markets.
+章鱼|🐙|octopus|有八只脚，非常聪明。|Eight arms and very clever.
+三文鱼|🍣|salmon|肉是橙色的，日本菜里常常生吃。|Orange flesh, often eaten raw in Japanese food.
+带鱼|🐟|hairtail|长长的，银色的，像一条带子。|Long and silver like a ribbon.
+生蚝|🦪|oyster|有壳，海里来的，可以生吃，也可以烤。|From the sea, in a shell, eaten raw or grilled.
+扇贝|🐚|scallop|壳看起来像扇子，里面的肉是白的。|The shell looks like a fan, the flesh is white.
+海带|🌿|kelp|长在海里的菜，黑绿色的，可以做汤。|A dark green vegetable from the sea, good in soup.
+紫菜|🍙|laver seaweed|又黑又薄，可以包米饭，也可以做蛋花汤。|Black and thin, wraps rice or goes into egg soup.
+海参|🌊|sea cucumber|住在海底，黑黑的，很软，也很贵。|Lives on the sea floor, dark, soft and expensive.
+
+# drink|饮料|Drinks|🥤|吃喝
+水|💧|water|没有颜色，没有味道，每天都要喝。|No colour, no taste, you need it every day.
+开水|♨️|boiled water|中国人很爱喝，妈妈说对身体好。|The Chinese love it, mothers say it is healthy.
+矿泉水|💦|mineral water|装在瓶子里卖，两块钱一瓶。|Sold in bottles for two yuan.
+牛奶|🥛|milk|白色的，孩子早上喝，对骨头好。|White, children drink it in the morning, good for bones.
+酸奶|🥛|yoghurt|牛奶做的，有点酸，对肚子好。|Made of milk, a bit sour, good for the stomach.
+豆浆|🥛|soy milk|用豆子做的，早上跟油条一起喝。|Made of beans, drunk with fried dough in the morning.
+果汁|🧃|juice|用水果做的，又酸又甜。|Made of fruit, sour and sweet.
+橙汁|🍊|orange juice|黄色的，飞机上常常有人要这个。|Yellow, people often ask for it on planes.
+可乐|🥤|cola|黑色的，有很多气，很甜。|Black, fizzy and very sweet.
+雪碧|🍋|Sprite|没有颜色，有气，名字里有雪。|Colourless and fizzy with snow in its name.
+柠檬水|🍋|lemonade|夏天喝，酸酸的，里面有黄色的水果。|A sour summer drink with a yellow fruit in it.
+咖啡|☕|coffee|黑色的，有点苦，喝了就不困了。|Black and bitter, it wakes you up.
+拿铁|☕|latte|里面有很多牛奶的咖啡。|Coffee with a lot of milk.
+奶茶|🧋|milk tea|年轻人最爱喝，可以加珍珠。|Young people's favourite, you can add pearls.
+热巧克力|☕|hot chocolate|冬天喝，棕色的，甜甜的。|A sweet brown winter drink.
+啤酒|🍺|beer|黄色的，青岛的很有名。|Yellow, the one from Qingdao is famous.
+白酒|🍶|baijiu, grain spirit|看起来像水，可是很辣，过节的时候喝。|Looks like water but burns, drunk at festivals.
+红酒|🍷|red wine|用葡萄做的，法国的很有名。|Made of grapes, the French one is famous.
+黄酒|🍶|yellow rice wine|用米做的，绍兴的最有名，可以热着喝。|Made of rice, Shaoxing's is best known, can be drunk warm.
+香槟|🍾|champagne|开的时候有很大的声音，庆祝的时候喝。|Opens with a bang, drunk to celebrate.
+椰汁|🥥|coconut milk|白色的，海南的很有名。|White, the one from Hainan is famous.
+酸梅汤|🧉|sour plum drink|黑红色的，老北京人夏天喝，又酸又甜。|Dark red, old Beijingers drink it in summer, sweet and sour.
+凉茶|🧉|herbal tea|广东人喝的，用草药做的，有点苦。|Drunk in Guangdong, made of herbs and a little bitter.
+冰块|🧊|ice cube|又冷又硬，放在杯子里，过一会儿就没了。|Cold and hard, put it in a glass and soon it is gone.
+吸管|🥤|straw|喝珍珠奶茶的时候要用一根粗的。|You need a thick one for bubble tea.
+
+# tea|茶|Tea|🍵|吃喝
+绿茶|🍵|green tea|颜色很浅，杭州的最有名。|Pale in colour, Hangzhou's is best known.
+红茶|🫖|black tea|英国人喜欢加牛奶和糖。|The English like it with milk and sugar.
+乌龙茶|🍵|oolong tea|名字里有龙，福建和台湾的很有名。|Has a dragon in its name, famous from Fujian and Taiwan.
+普洱茶|🟤|Pu'er tea|云南的，越老越贵。|From Yunnan, the older the dearer.
+茉莉花茶|🌼|jasmine tea|里面有白色的小花，很香。|With little white flowers, very fragrant.
+菊花茶|🌼|chrysanthemum tea|用黄色的花做的，对眼睛好。|Made of yellow flowers, good for the eyes.
+龙井茶|🍃|Longjing tea|杭州西湖旁边的绿茶。|The green tea from beside West Lake in Hangzhou.
+铁观音|🍃|Tieguanyin tea|名字里有一位女神，是福建安溪的茶。|Named after a goddess, from Anxi in Fujian.
+茶叶|🍃|tea leaves|放在热水里，水就有颜色和味道了。|Put them in hot water and it gets colour and taste.
+茶壶|🫖|teapot|泡茶用的，有一个嘴，不会说话。|For making tea, it has a mouth but cannot speak.
+茶杯|🍵|teacup|很小，可以喝热的，常常没有把手。|Small, for hot drinks, often without a handle.
+茶馆|🏮|teahouse|老人在这里喝茶，听故事，聊天。|Old people drink tea, listen to stories and chat here.
+
+# spice|调料|Seasoning|🧂|吃喝
+盐|🧂|salt|白色的，很咸，每个菜都要放一点。|White and salty, a little goes into every dish.
+糖|🍬|sugar|白色的，很甜，吃太多牙会坏。|White and sweet, too much ruins your teeth.
+酱油|🍶|soy sauce|黑色的，咸的，用豆子做的。|Black and salty, made of beans.
+醋|🍶|vinegar|酸的，吃饺子的时候用，山西的很有名。|Sour, for dumplings, Shanxi's is famous.
+油|🫒|oil|炒菜以前先放这个。|This goes in first before frying.
+香油|🫗|sesame oil|用芝麻做的，非常香，放一点点就够了。|Made of sesame, so fragrant that a drop is enough.
+料酒|🍶|cooking wine|做鱼和肉的时候放一点，就不腥了。|A little with fish and meat takes the smell away.
+胡椒|⚫|pepper|黑色或者白色的粉，闻了会打喷嚏。|A black or white powder that makes you sneeze.
+花椒|🌶️|Sichuan pepper|四川菜里放的，吃了嘴巴会麻。|In Sichuan food, it makes your mouth numb.
+八角|⭐|star anise|看起来像一颗棕色的星星，煮肉的时候放。|Looks like a brown star, goes in when stewing meat.
+桂皮|🟫|cinnamon bark|棕色的树皮，甜甜的香味。|Brown bark with a sweet smell.
+番茄酱|🍅|ketchup|红色的，吃薯条的时候用。|Red, for your chips.
+辣椒酱|🌶️|chilli sauce|红色的，很辣，老干妈就是一种。|Red and hot, Lao Gan Ma is one.
+蜂蜜|🍯|honey|是蜜蜂做的，黄色的，很甜。|Made by bees, yellow and sweet.
+芝麻|⚪|sesame|非常小，黑的或者白的，烧饼上面有很多。|Tiny, black or white, a lot of it on flatbread.
+味精|🥄|MSG|白色的粉，让菜更鲜，有的人不喜欢。|A white powder for more taste, some people dislike it.
+黄油|🧈|butter|黄色的，牛奶做的，放在面包上。|Yellow, made of milk, goes on bread.
+果酱|🍓|jam|水果和糖一起煮，放在面包上吃。|Fruit boiled with sugar, eaten on bread.
+
+# staple|主食|Rice, noodles and bread|🍚|吃喝
+米饭|🍚|cooked rice|白色的，南方人每天都吃。|White, eaten every day in the south.
+面条|🍜|noodles|长长的，过生日的时候吃，代表长寿。|Long, eaten on birthdays for a long life.
+饺子|🥟|dumplings|像小耳朵，北方人过年的时候一起包。|Like little ears, northerners make them together at New Year.
+包子|🥯|steamed stuffed bun|圆圆的，白白的，里面有肉或者菜。|Round and white with meat or vegetables inside.
+馒头|⚪|steamed bun|白色的，里面什么都没有，北方人常吃。|White with nothing inside, common in the north.
+粥|🥣|rice porridge|米和很多水一起煮，生病的时候吃。|Rice boiled in lots of water, eaten when ill.
+馄饨|🥟|wonton|比饺子小，皮很薄，在汤里吃。|Smaller than dumplings with thin skins, eaten in soup.
+面包|🍞|bread|烤的，西方人早上吃。|Baked, Westerners eat it in the morning.
+米粉|🍜|rice noodles|用米做的面，桂林的很有名。|Noodles made of rice, Guilin's are famous.
+炒饭|🍳|fried rice|把昨天的米饭跟鸡蛋一起放在锅里。|Yesterday's rice goes into the pan with egg.
+炒面|🍝|fried noodles|没有汤，用油做的，里面有菜和肉。|No soup, made with oil, vegetables and meat.
+饼|🫓|flatbread|又圆又平，像一个盘子。|Round and flat like a plate.
+年糕|🍡|New Year rice cake|米做的，名字听起来像一年比一年高。|Made of rice, its name sounds like higher every year.
+粽子|🍙|zongzi, rice in leaves|用叶子包的米，端午节吃。|Rice wrapped in leaves, eaten at the Dragon Boat Festival.
+汤圆|🍡|sweet rice balls|圆圆的，甜甜的，元宵节吃。|Round and sweet, eaten at the Lantern Festival.
+寿司|🍣|sushi|日本菜，米饭上面有鱼。|Japanese food, fish on top of rice.
+比萨|🍕|pizza|意大利来的，圆的，切成八块。|From Italy, round and cut into eight.
+汉堡|🍔|hamburger|两块面包中间有肉和生菜。|Meat and lettuce between two pieces of bread.
+三明治|🥪|sandwich|面包中间放火腿和鸡蛋，方便带。|Ham and egg between bread, easy to take along.
+薯条|🍟|chips, fries|土豆做的，又长又黄，跟汉堡一起吃。|Made of potato, long and yellow, eaten with burgers.
+意大利面|🍝|spaghetti|用叉子吃，上面放番茄酱。|Eaten with a fork, with tomato sauce on top.
+
+# breakfast|早点|Breakfast|🥢|吃喝
+油条|🥖|fried dough stick|长长的，金色的，用油炸的，跟豆浆一起吃。|Long and golden, deep-fried, eaten with soy milk.
+煎饼|🌯|jianbing, savoury crepe|在街上做，有鸡蛋和葱，卷起来吃。|Made on the street with egg and spring onion, rolled up.
+豆腐脑|🥣|soft tofu pudding|非常软，北方人吃咸的，南方人吃甜的。|Very soft, salty in the north, sweet in the south.
+茶叶蛋|🥚|tea egg|放在茶和酱油里煮，便利店也有。|Boiled in tea and soy sauce, convenience stores have it too.
+小笼包|🥟|soup dumpling|上海的，很小，里面有热汤，小心烫！|From Shanghai, small with hot soup inside, careful!
+烧饼|🫓|sesame flatbread|烤的，圆圆的，上面有芝麻。|Baked and round with sesame on top.
+肠粉|🍥|rice noodle roll|广东的早饭，白色的，又软又滑。|A Guangdong breakfast, white, soft and slippery.
+热干面|🍜|hot dry noodles|武汉人的早饭，没有汤，有芝麻酱。|Wuhan's breakfast, no soup but sesame paste.@武汉
+生煎包|🥟|pan-fried bun|上海的，下面是脆的，里面有肉和汤。|From Shanghai, crispy below with meat and broth inside.
+咸菜|🥬|pickled vegetables|很咸，跟粥一起吃。|Very salty, eaten with porridge.
+麦片|🥣|cereal, oats|放在牛奶里，一分钟就好了。|Put it in milk and it is ready in a minute.
+煎蛋|🍳|fried egg|白色的，中间是黄的，在锅里做。|White with a yellow middle, made in a pan.
+
+# dish|名菜|Famous dishes|🍲|吃喝
+北京烤鸭|🦆|Peking duck|皮很脆，用薄饼包着吃，还要放葱和酱。|Crispy skin, wrapped in thin pancakes with spring onion and sauce.@北京
+涮羊肉|🍲|Beijing lamb hotpot|冬天在铜锅里煮，肉切得很薄，几秒钟就好。|Thin slices cooked in a copper pot in winter, done in seconds.@北京
+炸酱面|🍜|noodles with soybean paste|老北京的面，上面有黑色的酱和黄瓜。|Old Beijing noodles with dark sauce and cucumber.@北京
+麻婆豆腐|🌶️|mapo tofu|四川菜，又麻又辣，软软的，有一点肉末。|Sichuan, numbing and hot, soft with a little minced meat.@成都
+宫保鸡丁|🥜|Kung Pao chicken|四川菜，鸡肉切成小块，有花生和辣椒。|Sichuan, diced chicken with peanuts and chilli.@成都
+回锅肉|🥓|twice-cooked pork|四川菜，肉先煮，然后再炒一次。|Sichuan, the pork is boiled first, then fried.@成都
+担担面|🍜|dandan noodles|四川的面，以前有人挑着担子在街上卖。|Sichuan noodles once sold from a carrying pole.@成都
+夫妻肺片|🌶️|sliced beef in chilli oil|四川的冷菜，名字里有丈夫和妻子。|A cold Sichuan dish with husband and wife in its name.@成都
+水煮鱼|🐟|fish in hot chilli oil|名字里有水，其实有很多油和辣椒。|Water is in the name, but it is full of oil and chilli.@重庆
+重庆火锅|🍲|Chongqing hotpot|大家坐在一起，把菜放进红色的辣汤里。|Everyone sits together and puts food into a hot red soup.@重庆
+小面|🍜|Chongqing spicy noodles|重庆人早上吃的，又麻又辣，很便宜。|Eaten in the morning in Chongqing, numbing, hot and cheap.@重庆
+东坡肉|🍖|Dongpo pork|杭州菜，方方的，很软，名字来自一位诗人。|From Hangzhou, square and tender, named after a poet.@杭州
+西湖醋鱼|🐟|West Lake fish in vinegar|杭州菜，有点酸有点甜，用的是草鱼。|From Hangzhou, a bit sour and sweet, made with grass carp.@杭州
+龙井虾仁|🦐|shrimp with Longjing tea|杭州菜，白色的海鲜和绿色的茶叶一起炒。|From Hangzhou, white seafood fried with green tea leaves.@杭州
+叫花鸡|🐔|beggar's chicken|包在叶子和泥里烤，听说是穷人想出来的。|Baked in leaves and mud, said to be a poor man's idea.@杭州
+红烧肉|🍖|red-braised pork|用酱油和糖慢慢煮，红红的，很多家庭都会做。|Slowly cooked in soy sauce and sugar, many families make it.@上海
+大闸蟹|🦀|hairy crab|秋天吃最好，上海人喜欢放姜和醋。|Best in autumn, Shanghai people add ginger and vinegar.@上海
+白切鸡|🐔|white cut chicken|广东菜，只用水煮，吃的时候放姜和葱。|Cantonese, just boiled, eaten with ginger and spring onion.@广州
+叉烧|🍖|char siu, roast pork|广东的烤肉，红色的，有点甜。|Cantonese roast meat, red and a little sweet.@广州
+点心|🥟|dim sum|广东人早上喝茶的时候吃，一小盘一小盘的。|Eaten with morning tea in Guangdong, plate by little plate.@广州
+虾饺|🥟|shrimp dumpling|广东早茶里有，皮是透明的，里面是粉红的。|Part of Cantonese morning tea, see-through skin, pink inside.@广州
+烧鹅|🪿|roast goose|香港很有名，皮又红又脆。|Famous in Hong Kong, with red crispy skin.@香港
+云吞面|🍜|wonton noodles|香港的面，细细的，汤里还有虾。|Hong Kong noodles, thin, with shrimp in the soup.@香港
+蛋挞|🥧|egg tart|澳门的很有名，黄黄的，刚烤好的时候最香。|Macau's are famous, yellow and best straight from the oven.@澳门
+羊肉泡馍|🍲|lamb soup with bread|西安的，自己把饼掰成小块，放进汤里。|From Xi'an, you break the bread into the soup yourself.@西安
+肉夹馍|🥙|Xi'an meat bun|西安的汉堡，饼里面夹着肉。|Xi'an's hamburger, meat inside flatbread.@西安
+凉皮|🍜|cold skin noodles|西安的，夏天吃，凉的，又酸又辣。|From Xi'an, a cold, sour and spicy summer dish.@西安
+兰州拉面|🍜|Lanzhou beef noodles|用手拉的面，汤里有牛肉和香菜。|Pulled by hand, with beef and coriander in the soup.@兰州
+大盘鸡|🍗|big plate chicken|新疆菜，盘子很大，有鸡肉、土豆和很宽的面。|From Xinjiang, a huge plate of chicken, potato and wide noodles.@乌鲁木齐
+羊肉串|🍢|lamb skewers|新疆的，在火上烤，放很多孜然。|From Xinjiang, grilled over fire with lots of cumin.@乌鲁木齐
+手抓饭|🍚|Xinjiang pilaf|新疆菜，米饭里有羊肉和胡萝卜，以前用手吃。|From Xinjiang, rice with lamb and carrot, once eaten by hand.@乌鲁木齐
+糖醋里脊|🍖|sweet and sour pork|外面脆，里面软，又酸又甜，孩子都爱吃。|Crisp outside, tender inside, sweet and sour, children love it.@济南
+锅包肉|🍖|Harbin crispy pork|东北菜，大片的肉，炸得很脆，酸酸甜甜。|From the northeast, big crispy slices, sour and sweet.@哈尔滨
+地三鲜|🍆|potato, aubergine and pepper|东北菜，没有肉，有土豆、茄子和青椒。|From the northeast, no meat but potato, aubergine and pepper.@哈尔滨
+小鸡炖蘑菇|🍄|chicken stewed with mushrooms|东北菜，冬天吃，要在锅里炖很久。|A northeastern winter dish that stews for a long time.@沈阳
+过桥米线|🍜|crossing-the-bridge noodles|云南的，汤非常热，自己把肉和菜放进去。|From Yunnan, very hot soup, you add the meat and vegetables.@昆明
+桂林米粉|🍜|Guilin rice noodles|广西的，早上吃，有酸豆角和花生。|From Guangxi, eaten in the morning with pickled beans and peanuts.@桂林
+佛跳墙|🥘|Buddha jumps over the wall|福建菜，很贵，听说太香了，和尚也想吃。|From Fujian, expensive, so fragrant that even a monk wanted it.@厦门
+沙茶面|🍜|satay noodles|厦门的面，汤里有花生的味道。|Xiamen's noodles, the soup tastes of peanut.@厦门
+剁椒鱼头|🐟|fish head with chopped chilli|湖南菜，很大的头，上面都是红辣椒。|From Hunan, a big head covered in red chilli.@长沙
+臭豆腐|🟫|stinky tofu|闻起来很臭，吃起来很香，长沙的最有名。|It stinks but tastes great, Changsha's is best known.@长沙
+盐水鸭|🦆|Nanjing salted duck|南京人最爱吃，白白的，咸咸的，是冷的。|Nanjing's favourite, pale, salty and cold.@南京
+鸭血粉丝汤|🥣|duck blood and noodle soup|南京的小吃，汤里有很细的粉丝。|A Nanjing snack with very thin noodles in the soup.@南京
+狗不理包子|🥯|Goubuli buns|天津的包子，名字的意思是狗不想理。|Tianjin's buns, the name means the dog ignores them.@天津
+海南鸡饭|🍗|Hainan chicken rice|海南来的，新加坡也很有名，米饭是用鸡汤煮的。|From Hainan and famous in Singapore, rice cooked in chicken broth.@三亚
+酸菜鱼|🐟|fish with pickled greens|汤是黄色的，有点酸有点辣，里面有鱼片。|A yellow soup, sour and hot, with slices of fish.@重庆
+鱼香肉丝|🥢|fish-fragrant pork|名字里有鱼，其实里面没有鱼，只有猪肉。|Fish is in the name, but there is only pork in it.@成都
+糌粑|🥣|tsampa, roasted barley flour|西藏人每天吃，用手跟酥油茶一起捏。|Eaten daily in Tibet, kneaded by hand with butter tea.@拉萨
+烤全羊|🐑|whole roast lamb|内蒙古人请客的时候做，一只都放在火上。|Inner Mongolians make it for guests, the whole animal over a fire.@呼和浩特
+
+# snack|小吃|Snacks and sweets|🍡|吃喝
+冰糖葫芦|🍡|candied hawthorn stick|红红的，一串一串，外面有一层糖，冬天卖。|Red on a stick with a layer of sugar, sold in winter.
+爆米花|🍿|popcorn|看电影的时候吃，是玉米做的。|Eaten at the cinema, made of corn.
+瓜子|🌻|sunflower seeds|聊天的时候用牙打开，吃里面的。|People crack them with their teeth while chatting.
+饼干|🍪|biscuit|又脆又甜，小孩子喜欢，跟牛奶一起吃。|Crisp and sweet, children have them with milk.
+巧克力|🍫|chocolate|棕色的，情人节送给女朋友。|Brown, a Valentine's gift.
+冰淇淋|🍦|ice cream|又冷又甜，夏天要快点吃。|Cold and sweet, eat it fast in summer.
+蛋糕|🎂|cake|过生日的时候，上面有蜡烛。|On birthdays there are candles on it.
+月饼|🥮|mooncake|圆圆的，中秋节吃，里面有豆沙或者蛋黄。|Round, for Mid-Autumn, with bean paste or egg yolk inside.
+薯片|🥔|crisps|又薄又脆，是用土豆做的，在袋子里。|Thin and crisp, made of potato, in a bag.
+糖果|🍬|sweets, candy|五颜六色，很小，牙医不喜欢。|Colourful and small, dentists do not like it.
+棒棒糖|🍭|lollipop|圆圆的，下面有一根小棍子。|Round with a little stick below.
+棉花糖|☁️|candy floss|像白云一样，又轻又甜。|Like a white cloud, light and sweet.
+口香糖|🫧|chewing gum|可以一直吃，可是不能吞下去。|You can chew it forever but must not swallow it.
+果冻|🍮|jelly|软软的，会动，里面有水果。|Soft and wobbly with fruit inside.
+布丁|🍮|pudding|黄色的，软软的，用鸡蛋和牛奶做。|Yellow and soft, made of eggs and milk.
+绿豆糕|🟩|mung bean cake|绿色的，小小的，夏天吃，配茶很好。|Small and green, eaten in summer, good with tea.
+麻花|🥨|fried dough twist|两根面连在一起，用油炸，天津的很有名。|Two strands twisted and fried, Tianjin's is famous.
+驴打滚|🟤|rolled bean-flour cake|老北京的点心，名字里有一只动物在地上滚。|An old Beijing sweet, an animal rolls on the ground in its name.
+双皮奶|🥛|double-skin milk|广东的甜品，牛奶做的，上面有一层皮。|A Guangdong dessert of milk with a skin on top.
+麻团|🟡|sesame ball|圆圆的，用油炸，外面都是芝麻。|Round, fried and covered in sesame.
+关东煮|🍢|oden|便利店里有，热热的，在汤里，一串一串的。|In convenience stores, hot, on sticks in broth.
+烤冷面|🌯|grilled cold noodles|东北的小吃，名字里又冷又热。|A northeastern snack that is both cold and grilled in name.
+方便面|🍜|instant noodles|三分钟就好，坐火车的人常常吃。|Ready in three minutes, train travellers eat it a lot.
+辣条|🌶️|spicy gluten strips|红红的，很辣，学生最喜欢，很便宜。|Red and hot, cheap, pupils love it.
+核桃|🌰|walnut|壳很硬，里面看起来像大脑。|A hard shell, and inside it looks like a brain.
+栗子|🌰|chestnut|秋天街上有人炒，热热的，很甜。|Roasted on the street in autumn, hot and sweet.
+开心果|🥜|pistachio|绿色的，名字里很高兴。|Green, and happy in name.
+腰果|🥜|cashew|弯弯的，像月亮，可以炒虾。|Curved like the moon, good fried with shrimp.
+牛肉干|🥩|beef jerky|内蒙古的很有名，很硬，要吃很久。|Inner Mongolia's is famous, tough, takes long to eat.

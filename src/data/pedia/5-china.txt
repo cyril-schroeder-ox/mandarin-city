@@ -1,0 +1,225 @@
+# city|城市|Cities|🏙️|中国
+北京|🏯|Beijing|中国的首都，有长城和故宫，冬天很冷。|China's capital, with the Great Wall and the Forbidden City, cold in winter.@北京
+上海|🌃|Shanghai|中国人口最多的城市之一，在海边，晚上的外滩很漂亮。|One of China's most populous cities, by the sea, the Bund is lovely at night.@上海
+广州|🥟|Guangzhou|在南方，很热，人们喜欢喝早茶。|In the south, hot, people love morning tea.@广州
+深圳|🏢|Shenzhen|很年轻的城市，在香港旁边，很多科技公司。|A very young city next to Hong Kong with many tech companies.@深圳
+成都|🐼|Chengdu|四川的，有熊猫，菜很辣，生活很慢。|In Sichuan, with pandas, hot food and a slow life.@成都
+重庆|🌶️|Chongqing|山上的城市，地铁从楼里穿过去，火锅很辣。|A city on hills, the metro runs through a building, very hot hotpot.@重庆
+西安|🗿|Xi'an|古时候的长安，有兵马俑和老城墙。|The Chang'an of old, with the Terracotta Army and the old city wall.@西安
+杭州|🌉|Hangzhou|有西湖和绿茶，在上海旁边。|With West Lake and green tea, near Shanghai.@杭州
+苏州|🏡|Suzhou|有很多漂亮的花园，做丝绸也很有名。|Many beautiful gardens, famous for silk too.@苏州
+南京|🦆|Nanjing|名字的意思是南边的首都，人们爱吃鸭子。|The name means southern capital, people love duck.@南京
+武汉|🌸|Wuhan|长江从城市中间过，早饭吃热干面。|The Yangtze runs through the middle, hot dry noodles for breakfast.@武汉
+哈尔滨|⛄|Harbin|在最北边，冬天零下二十度，有冰雪节。|Far north, minus twenty in winter, with an ice festival.@哈尔滨
+沈阳|🏯|Shenyang|东北的大城市，也有一个小故宫。|A big northeastern city with a small imperial palace of its own.@沈阳
+大连|🌊|Dalian|东北的海边城市，夏天凉快，海鲜多。|A northeastern city by the sea, cool in summer, much seafood.@大连
+青岛|🍺|Qingdao|在海边，有德国老房子，啤酒很有名。|By the sea, with old German houses and famous beer.@青岛
+济南|⛲|Jinan|山东的，城里有很多泉水。|In Shandong, with many springs in the city.@济南
+天津|🎡|Tianjin|在北京旁边，坐高铁半个小时，有包子和麻花。|Next to Beijing, half an hour by fast train, with buns and fried twists.@天津
+厦门|🏝️|Xiamen|福建的海边城市，坐船可以去鼓浪屿。|A seaside city in Fujian, a ferry goes to Gulangyu.@厦门
+桂林|⛰️|Guilin|山和水最漂亮，二十块钱上画的就是那里附近。|The loveliest hills and river, the twenty-yuan note shows a view nearby.@桂林
+昆明|🌷|Kunming|云南的，一年都像春天。|In Yunnan, like spring all year.@昆明
+丽江|🏘️|Lijiang|云南的古城，旁边有雪山。|An old town in Yunnan with a snow mountain beside it.@丽江
+大理|🌙|Dali|云南的，有洱海，很多年轻人去那里休息。|In Yunnan by Erhai Lake, many young people go there to rest.@大理
+拉萨|🏔️|Lhasa|西藏的，非常高，有布达拉宫。|In Tibet, very high, with the Potala Palace.@拉萨
+乌鲁木齐|🍇|Urumqi|在最西边的新疆，水果很甜，羊肉很好吃。|In Xinjiang in the far west, sweet fruit and good lamb.@乌鲁木齐
+兰州|🍜|Lanzhou|黄河从这里过，最有名的是牛肉面。|The Yellow River passes, best known for beef noodles.@兰州
+呼和浩特|🐎|Hohhot|内蒙古的，附近有大草原，可以骑马。|In Inner Mongolia, near wide grassland for riding.@呼和浩特
+长沙|🌶️|Changsha|湖南的，人们爱吃辣，晚上很热闹。|In Hunan, people love hot food, lively at night.@长沙
+张家界|🌲|Zhangjiajie|很多高高的石头山，电影阿凡达里的山很像它。|Many tall stone pillars, the mountains in Avatar look like them.@张家界
+黄山|🌄|Huangshan|安徽的城市，有一座山跟它一样的名字，早上有云海。|A city in Anhui with a mountain of the same name and a sea of clouds.@黄山
+洛阳|🌺|Luoyang|河南的古城，春天看牡丹，还有龙门石窟。|An old city in Henan with peonies in spring and the Longmen Caves.@洛阳
+敦煌|🐫|Dunhuang|在沙漠里，古时候丝绸之路从这里过。|In the desert, the Silk Road once passed here.@敦煌
+三亚|🏖️|Sanya|在海南，冬天也可以游泳。|On Hainan, you can swim even in winter.@三亚
+香港|🌆|Hong Kong|很多高楼，说广东话，有自己的钱。|Many tall buildings, Cantonese is spoken, it has its own money.@香港
+澳门|🎰|Macau|很小，很多赌场，有葡萄牙老房子。|Tiny, many casinos and old Portuguese houses.@澳门
+台北|🧋|Taipei|有101大楼和很多夜市，珍珠奶茶很好喝。|With the 101 tower and many night markets, great bubble tea.@台北
+
+# sight|名胜|Landmarks|🏯|中国
+长城|🧱|the Great Wall|在山上，有两万多公里长，古时候保护北方。|On the mountains, over twenty thousand kilometres long, it guarded the north.@北京
+故宫|🏯|the Forbidden City|以前皇帝的家，在北京中间，墙是红的。|Once the emperor's home, in the middle of Beijing, with red walls.@北京
+天安门|🏛️|Tiananmen|北京中间的大门，前面有一个很大的广场。|The great gate in central Beijing with a huge square in front.@北京
+天坛|⛩️|the Temple of Heaven|皇帝来这里求好天气，房顶是圆的、蓝的。|Emperors prayed here for good weather, the roof is round and blue.@北京
+颐和园|🚣|the Summer Palace|夏天皇帝住的大花园，有湖，可以划船。|The great garden where emperors spent the summer, with a boating lake.@北京
+鸟巢|🏟️|the Bird's Nest stadium|2008年奥运会的体育场，名字里有鸟的家。|The 2008 Olympic stadium, with a bird's home in its name.@北京
+外滩|🌃|the Bund|上海的河边，晚上很亮，可以看到对面的高楼。|Shanghai's riverside, bright at night, facing the towers across.@上海
+东方明珠|🗼|the Oriental Pearl Tower|上海的高塔，上面有几个大圆球。|A tall tower in Shanghai with big round balls on it.@上海
+豫园|🏮|Yuyuan Garden|上海的老花园，旁边可以吃小笼包。|An old garden in Shanghai, with soup dumplings next door.@上海
+兵马俑|🗿|the Terracotta Army|几千个泥做的军人，站在秦始皇的墓旁边。|Thousands of clay soldiers by the First Emperor's tomb.@西安
+大雁塔|🛕|the Giant Wild Goose Pagoda|西安的老塔，玄奘把印度的书放在里面。|An old pagoda in Xi'an where Xuanzang kept books from India.@西安
+古城墙|🧱|the old city wall|西安的，很宽，可以在上面骑自行车。|In Xi'an, so wide that you can cycle on it.@西安
+西湖|🛶|West Lake|杭州最有名的地方，白蛇的故事就在这里。|Hangzhou's most famous place, home of the White Snake story.@杭州
+灵隐寺|🛕|Lingyin Temple|杭州山里的老寺庙，有很多石头佛像。|An old temple in the hills of Hangzhou with many stone Buddhas.@杭州
+拙政园|🪷|the Humble Administrator's Garden|苏州最大的老花园，有水、有桥、有荷花。|The biggest old garden in Suzhou, with water, bridges and lotus.@苏州
+中山陵|⛰️|Sun Yat-sen Mausoleum|孙中山的墓，在南京的山上，有三百九十二级台阶。|Sun Yat-sen's tomb on a hill in Nanjing, with 392 steps.@南京
+夫子庙|🏮|the Confucius Temple area|南京河边的老街，晚上有灯和小吃。|Nanjing's old riverside streets with lights and snacks at night.@南京
+黄鹤楼|🏯|the Yellow Crane Tower|武汉的高楼，在长江边，很多诗写过它。|A tower in Wuhan by the Yangtze, many poems speak of it.@武汉
+大熊猫基地|🐼|the Panda Base|成都的，早上去最好，它们在吃竹子。|In Chengdu, best in the morning when they eat bamboo.@成都
+都江堰|💦|the Dujiangyan waterworks|两千多年前做的水利工程，现在还在用。|Waterworks built over two thousand years ago and still in use.@成都
+宽窄巷子|🏘️|the Wide and Narrow Alleys|成都的老街，一条大，一条小，可以喝茶。|Old lanes in Chengdu, one wide, one narrow, good for tea.@成都
+乐山大佛|🗿|the Leshan Giant Buddha|在河边的山上，七十一米高，一只脚上可以站很多人。|Cut into a riverside cliff, 71 metres high, many people could stand on one foot.@成都
+洪崖洞|🏮|Hongya Cave|重庆河边的一排高楼，晚上灯很亮，像动画片。|A stack of buildings by the river in Chongqing, lit up like a cartoon at night.@重庆
+长江三峡|🚢|the Three Gorges|坐船看两边的高山，从重庆出发。|Seen by boat between high cliffs, starting from Chongqing.@重庆
+漓江|🛶|the Li River|桂林的河，坐竹船看两边的山。|Guilin's river, you see the hills from a bamboo raft.@桂林
+象鼻山|🐘|Elephant Trunk Hill|桂林的山，看起来像一只大动物在喝水。|A hill in Guilin that looks like a big animal drinking.@桂林
+石林|🪨|the Stone Forest|昆明旁边，很多高高的石头，像树一样。|Near Kunming, tall stones standing like trees.@昆明
+丽江古城|🏘️|Lijiang Old Town|云南的老城，小河从门口流过，没有车。|An old town in Yunnan, streams run past the doors, no cars.@丽江
+玉龙雪山|🏔️|Jade Dragon Snow Mountain|丽江旁边，山上一直是白的。|Near Lijiang, always white on top.@丽江
+洱海|🌅|Erhai Lake|大理的湖，名字里有耳朵的样子，可以骑车看。|Dali's lake, shaped like an ear, good to cycle round.@大理
+布达拉宫|🏰|the Potala Palace|在拉萨的山上，又白又红，要爬很多台阶。|On a hill in Lhasa, white and red, with many steps.@拉萨
+珠穆朗玛峰|🏔️|Mount Everest|世界上最高的山，在西藏和尼泊尔中间。|The highest mountain in the world, between Tibet and Nepal.@拉萨
+天池|🏞️|Heavenly Lake|新疆山上的湖，旁边有雪山，名字的意思是天上的水。|A mountain lake in Xinjiang by snowy peaks, its name means water in the sky.@乌鲁木齐
+莫高窟|🖼️|the Mogao Caves|敦煌的山洞，里面有一千多年前的画。|Caves in Dunhuang with paintings over a thousand years old.@敦煌
+月牙泉|🌙|Crescent Lake|敦煌沙漠里的一点水，样子像月亮。|A little water in the Dunhuang desert, shaped like the moon.@敦煌
+龙门石窟|🗿|the Longmen Caves|洛阳河边的山上，有十万个大大小小的佛像。|On cliffs by the river in Luoyang, some hundred thousand Buddhas big and small.@洛阳
+少林寺|🥋|the Shaolin Temple|和尚在这里练功夫，在河南的山里。|Monks train kung fu here, in the hills of Henan.@洛阳
+泰山|🌄|Mount Tai|山东的，人们晚上爬，早上看太阳出来。|In Shandong, people climb at night to see the sun rise.@济南
+趵突泉|⛲|Baotu Spring|济南最有名的泉水，水从地下跳出来。|Jinan's most famous spring, water jumps from the ground.@济南
+栈桥|🌊|Zhanqiao Pier|青岛海边的长桥，可以一直走到海里的小亭子。|A long pier in Qingdao that leads to a pavilion in the sea.@青岛
+鼓浪屿|🎹|Gulangyu|厦门旁边的小岛，没有汽车，有很多钢琴。|A small island by Xiamen without cars but with many pianos.@厦门
+冰雪大世界|🏰|the Ice and Snow World|哈尔滨冬天才有，房子都是冰做的，晚上很亮。|Only in winter in Harbin, buildings of ice, bright at night.@哈尔滨
+维多利亚港|🌆|Victoria Harbour|香港的海边，晚上坐船看两边的高楼。|Hong Kong's waterside, at night a boat shows the towers on both sides.@香港
+广州塔|🗼|the Canton Tower|很高很细，中间小，大家叫它小蛮腰。|Tall and slim with a narrow middle, people call it the slim waist.@广州
+大三巴|⛪|the Ruins of St Paul's|澳门的老教堂，现在只有前面的墙。|An old church in Macau with only its front wall left.@澳门
+日月潭|🏞️|Sun Moon Lake|台湾最有名的湖，一边像太阳，一边像月亮。|Taiwan's best known lake, one side like the sun, the other like the moon.@台北
+
+# region|地方和河|Regions and rivers|🗺️|中国
+长江|🏞️|the Yangtze|中国最长的河，从西边到上海。|China's longest river, from the west to Shanghai.
+黄河|🟡|the Yellow River|水是黄的，北方的大河，叫母亲河。|Its water is yellow, the great river of the north, called the mother river.
+四川|🌶️|Sichuan|人们爱吃辣，有熊猫，成都在这里。|People love hot food, pandas live here, and so does Chengdu.
+云南|🌷|Yunnan|在西南，有很多花、茶和少数民族。|In the southwest, with flowers, tea and many minority peoples.
+广东|🥟|Guangdong|在南方，人们说粤语，喜欢点心。|In the south, people speak Cantonese and love dim sum.
+西藏|🏔️|Tibet|非常高，很多寺庙，喝酥油茶。|Very high, many temples, butter tea.
+新疆|🍇|Xinjiang|在西北，最大的省级地区，哈密瓜很甜。|In the northwest, the largest region, sweet melons.
+内蒙古|🐎|Inner Mongolia|北方的大草原，喝奶茶，咸的！|The great northern grassland, milk tea here is salty!
+海南|🏝️|Hainan|最南边的大岛，冬天也很暖和。|The big island in the far south, warm even in winter.
+东北|⛄|the Northeast|冬天很长，有很多雪，人们说话很幽默。|Long winters, much snow, people talk with humour.
+江南|🛶|Jiangnan, south of the Yangtze|小桥，小船，老房子，常常下雨。|Little bridges, little boats, old houses, often rain.
+丝绸之路|🐫|the Silk Road|古时候骆驼从长安走到欧洲的路。|The way camels once walked from Chang'an to Europe.
+
+# food8|各地的味道|Regional cuisines|🥢|中国
+川菜|🌶️|Sichuan cuisine|又麻又辣，有麻婆豆腐和回锅肉。|Numbing and hot, with mapo tofu and twice-cooked pork.
+粤菜|🥟|Cantonese cuisine|不辣，很新鲜，有点心和烧鹅。|Not hot, very fresh, with dim sum and roast goose.
+湘菜|🔥|Hunan cuisine|湖南的，红辣椒比四川还多。|From Hunan, with even more red chilli than Sichuan.
+鲁菜|🥢|Shandong cuisine|山东的，北方的老味道，用很多葱和海鲜。|From Shandong, the old taste of the north, with spring onion and seafood.
+淮扬菜|🍲|Huaiyang cuisine|扬州附近的，不辣，刀工很好，有一点甜。|From around Yangzhou, mild, finely cut, a little sweet.
+东北菜|🍄|Northeastern cuisine|盘子很大，有锅包肉和炖菜。|Huge plates, crispy pork and stews.
+清真菜|🥩|halal cuisine|没有猪肉，常常有牛肉和羊肉。|No pork, but often beef and lamb.
+素菜|🥗|vegetarian food|没有肉，寺庙里常常吃这个。|No meat, often eaten in temples.
+
+# festival|节日|Festivals|🏮|中国
+春节|🧨|Spring Festival, Chinese New Year|最重要的节日，在一月或者二月，大家都回家。|The most important one, in January or February, everyone goes home.
+除夕|🌃|New Year's Eve (lunar)|过年前一天晚上，一家人吃饭，看电视，不睡觉。|The night before New Year, the family eats, watches TV and stays up.
+元宵节|🏮|Lantern Festival|新年第十五天，吃汤圆，猜灯谜。|The fifteenth day of the year, sweet rice balls and lantern riddles.
+清明节|🌿|Tomb Sweeping Day|四月，去看去世的家人，打扫墓地。|In April, you visit the family's graves and clean them.
+端午节|🚣|Dragon Boat Festival|夏天，吃粽子，看船比赛。|In summer, rice dumplings and boat races.
+七夕|💫|Qixi, Chinese Valentine's Day|七月七日，牛郎和织女一年见一次。|The seventh day of the seventh month, the cowherd and the weaver girl meet once a year.
+中秋节|🥮|Mid-Autumn Festival|八月十五，月亮最圆，吃月饼。|The fifteenth of the eighth lunar month, the fullest moon and mooncakes.
+重阳节|⛰️|Double Ninth Festival|九月九日，爬山，看望老人。|The ninth of the ninth month, climbing hills and visiting the old.
+国庆节|🎆|National Day|十月一日，放假七天，到处都是人。|October first, seven days off, crowds everywhere.
+劳动节|👷|Labour Day|五月一日，休息，不工作。|May first, rest and no work.
+儿童节|🎈|Children's Day|六月一日，孩子们很高兴。|June first, children are happy.
+圣诞节|🎄|Christmas|十二月二十五日，西方人的大节日，有树和礼物。|December 25th, the big Western one with a tree and presents.
+情人节|💝|Valentine's Day|二月十四日，花很贵。|February 14th, flowers are expensive.
+冬至|🥟|winter solstice|一年里白天最短，北方人吃饺子。|The shortest day of the year, northerners eat dumplings.
+双十一|🛒|Singles' Day sales|十一月，网上什么都打折。|In November, everything online is on sale.
+
+# culture|文化|Culture|🐉|中国
+龙|🐲|dragon|故事里的动物，会飞，以前代表皇帝。|An animal of stories, it flies and once stood for the emperor.
+凤凰|🦚|phoenix|故事里最美的鸟，代表皇后。|The loveliest bird of stories, it stands for the empress.
+灯笼|🏮|lantern|红色的，圆圆的，过年的时候挂在门口。|Red and round, hung by the door at New Year.
+鞭炮|🧨|firecrackers|红色的，一长串，声音很大，古人用它吓跑怪物。|Red, in long strings, loud, people once scared monsters away with it.
+红包|🧧|red envelope|过年的时候给孩子，里面有钱。|Given to children at New Year with money inside.
+对联|🟥|New Year couplet|红纸上写着字，贴在门的两边。|Red paper with writing on both sides of the door.
+中国结|🎀|Chinese knot|用红线做的，挂在家里，代表好运。|Made of red cord, hung at home for luck.
+扇子|🪭|folding fan|夏天用手拿着，自己给自己风。|Held in summer to make your own wind.
+毛笔|🖌️|writing brush|写书法用的，头是软软的毛。|For calligraphy, its tip is soft hair.
+丝绸|🧣|silk|很软很亮的布，从虫子那里来的。|Soft shiny cloth that comes from caterpillars.
+瓷器|🏺|porcelain|白色的碗和花瓶，景德镇的最有名，英文名字跟中国一样。|White bowls and vases, Jingdezhen's are best known, in English it shares China's name.
+玉|🟢|jade|绿色的石头，奶奶戴在手上。|A green stone Grandma wears on her wrist.
+印章|🟥|seal, chop|石头做的，上面有名字，盖一下就是红的。|Made of stone with your name, one press leaves a red mark.
+麻将|🀄|mahjong|四个人玩，有一百多张牌。|Four people play, with over a hundred tiles.
+熊猫外交|🐼|panda diplomacy|中国把黑白的动物借给别的国家。|China lends black and white animals to other countries.
+风水|🧭|feng shui|床和门放在哪里才有好运？问这个。|Where should the bed and door go for luck? It tells you.
+生肖|🐭|zodiac animals|十二种动物，每年一种。|Twelve animals, one for each year.
+舞狮|🦁|lion dance|两个人在一件衣服里，跳着庆祝新年。|Two people in one costume dance for the New Year.
+太极|☯️|taiji, yin and yang|一半黑，一半白，在一个圆里。|Half black, half white, in one circle.
+四合院|🏡|courtyard house|北京的老房子，四面有房间，中间有院子。|An old Beijing house, rooms on four sides and a yard in the middle.
+塔|🛕|pagoda, tower|很高，一层一层的，常常在寺庙里。|Tall, storey on storey, often in temples.
+功夫茶|🍵|kung fu tea|广东和福建人慢慢喝，杯子特别小。|Drunk slowly in Guangdong and Fujian from tiny cups.
+
+# invention|发明|Inventions|💡|中国
+纸|📄|paper|中国人两千年前发明的，写字用。|Invented in China two thousand years ago, for writing.
+印刷|📰|printing|有了它，一本书很快变成一千本。|With it one book quickly becomes a thousand.
+火药|🧨|gunpowder|本来想做药，结果会爆炸，现在做烟花。|They wanted a medicine and got an explosion, now it makes fireworks.
+指南针|🧭|compass|一直指着南北，船在海上不会迷路。|Always points north and south so ships do not get lost.
+算盘|🧮|abacus|以前没有计算器，用这个算钱。|Before calculators people did sums on this.
+移动支付|📱|mobile payment|买东西不用钱包，扫一下就好。|No wallet needed, just scan.
+
+# people|历史人物|People in history|👑|中国
+孔子|📜|Confucius|两千五百年前的老师，说学习要快乐。|A teacher of 2,500 years ago who said learning is a joy.
+老子|🐃|Laozi|写了道德经，听说骑着牛走了。|Wrote the Tao Te Ching and is said to have left riding an ox.
+秦始皇|👑|the First Emperor|中国第一个皇帝，兵马俑在他的墓旁边。|China's first emperor, the Terracotta Army is by his tomb.
+武则天|👸|Wu Zetian|中国唯一的女皇帝。|China's only reigning empress.
+李白|🍶|Li Bai|唐朝的诗人，喜欢喝酒，喜欢月亮。|A Tang poet who loved wine and the moon.
+杜甫|📜|Du Fu|唐朝的诗人，李白的朋友，写老百姓的苦。|A Tang poet, friend of Li Bai, who wrote of ordinary people's hardship.
+郑和|⛵|Zheng He|明朝的人，带着很大的船到了非洲。|A man of the Ming who took huge ships as far as Africa.
+玄奘|🐒|Xuanzang|唐朝的和尚，走路去印度拿书，西游记写的就是他。|A Tang monk who went to India for books, Journey to the West is about him.
+花木兰|⚔️|Mulan|女孩子，穿上男人的衣服，替爸爸去打仗。|A girl who dressed as a man and went to war for her father.
+成吉思汗|🐎|Genghis Khan|骑着马，从蒙古打到很远的西方。|On horseback he fought from Mongolia far into the west.
+孙中山|🎩|Sun Yat-sen|医生，1911年以后，中国没有皇帝了。|A doctor, after 1911 China had no more emperor.
+李小龙|🥋|Bruce Lee|功夫电影明星，说话之前先叫一声。|A kung fu film star famous for his cry.
+姚明|🏀|Yao Ming|两米二六，去美国打篮球。|2.26 metres tall, he played basketball in America.
+屠呦呦|🧪|Tu Youyou|找到了治疟疾的药，得了诺贝尔奖。|She found a medicine against malaria and won a Nobel Prize.
+
+# story|故事|Stories and legends|📖|中国
+孙悟空|🐒|the Monkey King|会七十二变，拿着一根金色的棍子。|Can change into seventy-two things and carries a golden staff.
+猪八戒|🐷|Zhu Bajie, the pig|西游记里又胖又懒，爱吃爱睡。|Fat and lazy in Journey to the West, loves food and sleep.
+嫦娥|🌙|Chang'e|吃了药，飞到月亮上，只有一只兔子陪她。|She took a potion, flew to the moon and has only a rabbit for company.
+后羿|🏹|Hou Yi|天上有十个太阳，他射下来九个。|There were ten suns in the sky, he shot down nine.
+白蛇传|🐍|the White Snake legend|一条蛇变成女孩，在西湖边爱上一个人。|A snake becomes a girl and falls in love by West Lake.
+梁祝|🦋|the Butterfly Lovers|两个人不能结婚，最后变成蝴蝶。|Two people cannot marry and in the end turn into butterflies.
+牛郎织女|💫|the Cowherd and the Weaver Girl|住在银河两边，每年七月七日才见面。|They live on two sides of the Milky Way and meet once a year.
+年兽|👹|the Nian monster|怕红色和大声音，所以过年放鞭炮。|It fears red and noise, so there are firecrackers at New Year.
+财神|🧧|the God of Wealth|过年的时候，大家都想见到他，因为他带来钱。|At New Year everyone wants to meet him because he brings money.
+观音|🪷|Guanyin, goddess of mercy|很多寺庙里有她，她帮助有困难的人。|Found in many temples, she helps people in trouble.
+西游记|📖|Journey to the West|一个和尚、一只猴子、一头猪一起去印度。|A monk, a monkey and a pig travel to India.
+红楼梦|📖|Dream of the Red Chamber|很长的小说，一个大家庭，还有不能在一起的爱。|A very long novel of a great family and a love that cannot be.
+三国演义|📖|Romance of the Three Kingdoms|三个国家打仗的小说，有很多聪明的人。|A novel of three kingdoms at war, full of clever men.
+
+# world|国家|Countries|🌍|世界
+中国|🇨🇳|China|有十四亿人，说中文。|1.4 billion people who speak Chinese.
+美国|🇺🇸|the USA|有纽约和好莱坞。|With New York and Hollywood.
+英国|🇬🇧|the United Kingdom|有国王，常常下雨，喜欢喝茶。|Has a king, much rain and a love of tea.
+法国|🇫🇷|France|有巴黎铁塔、面包和红酒。|With the tower in Paris, bread and red wine.
+德国|🇩🇪|Germany|啤酒、香肠和汽车都很有名。|Famous for beer, sausage and cars.
+意大利|🇮🇹|Italy|比萨和面条，国家像一只靴子。|Pizza and pasta, the country looks like a boot.
+西班牙|🇪🇸|Spain|晚上十点才吃晚饭，足球很厉害。|Dinner is at ten at night, and they are great at football.
+瑞士|🇨🇭|Switzerland|有雪山、手表和巧克力。|With snowy mountains, watches and chocolate.
+荷兰|🇳🇱|the Netherlands|很多自行车和郁金香。|Many bicycles and tulips.
+俄罗斯|🇷🇺|Russia|世界上最大的国家，很冷。|The biggest country in the world, cold.
+日本|🇯🇵|Japan|有寿司、樱花和富士山。|With sushi, cherry blossom and Mount Fuji.
+韩国|🇰🇷|South Korea|有泡菜，年轻人喜欢他们的音乐。|With kimchi, young people like its music.
+泰国|🇹🇭|Thailand|很热，有大象和漂亮的寺庙。|Hot, with elephants and beautiful temples.
+越南|🇻🇳|Vietnam|在中国南边，有米粉和很多摩托车。|South of China, with rice noodles and many motorbikes.
+新加坡|🇸🇬|Singapore|很小，非常干净，很多人会说中文。|Tiny, very clean, many people speak Chinese.
+印度|🇮🇳|India|人口最多，有咖喱和瑜伽。|The most people, with curry and yoga.
+墨西哥|🇲🇽|Mexico|有仙人掌、玉米饼和很大的帽子。|With cacti, tortillas and very big hats.
+巴西|🇧🇷|Brazil|足球很厉害，有很大的森林。|Great at football, with a huge forest.
+阿根廷|🇦🇷|Argentina|有牛肉、探戈和梅西。|With beef, tango and Messi.
+加拿大|🇨🇦|Canada|国旗上有一片红叶，冬天很冷。|A red leaf on its flag, cold in winter.
+澳大利亚|🇦🇺|Australia|有袋鼠和考拉，圣诞节是夏天。|With kangaroos and koalas, Christmas is in summer.
+埃及|🇪🇬|Egypt|有金字塔和沙漠。|With pyramids and desert.
+南非|🇿🇦|South Africa|在非洲最南边，可以看狮子。|In the far south of Africa, you can see lions.
+土耳其|🇹🇷|Turkey|在亚洲和欧洲中间，有热气球和烤肉。|Between Asia and Europe, with hot-air balloons and kebab.
+
+# lang|语言|Languages|🗣️|世界
+中文|🀄|Chinese|你现在正在学的语言。|The language you are learning now.
+普通话|🗣️|Mandarin|全中国的人都能听懂的话。|What people all over China understand.
+粤语|🗣️|Cantonese|香港和广东人说的话。|What people speak in Hong Kong and Guangdong.
+英语|🔤|English|很多国家都用，机场里都有。|Used in many countries and in every airport.
+西班牙语|💃|Spanish|墨西哥人说的语言。|The language Mexicans speak.
+日语|🎌|Japanese|里面也有一些汉字。|It has some Chinese characters too.
+汉字|🈶|Chinese character|方方的，一个一个的，像小画。|Square, one by one, like little pictures.
+拼音|🔤|pinyin|用字母写中文的声音。|Writes the sounds of Chinese with letters.
+声调|🎵|tone|普通话有四个，说错了，意思就变了。|Mandarin has four, get it wrong and the meaning changes.

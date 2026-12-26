@@ -19,9 +19,9 @@ const need=(k,v)=>{G[k]=clamp(G[k]+v,0,100)};
 function msg(who,z,e,x={}){G.msgs.push({who,zh:z,en:e,d:G.d,t:G.t|0,...x});if(G.msgs.length>60)G.msgs.shift();hud();const b=$('bph');b.classList.remove('buzz');void b.offsetWidth;b.classList.add('buzz')}
 
 /* A small panel over the street. */
-let sheetDone=null;
+let sheetDone=null,sheetUp=null;   // sheetUp: one level up inside the panel
 function sheet(html,cls=''){closeAll();$('sheet').className='on '+cls;$('sheet').innerHTML=`<button class="ic close" data-close aria-label="Close">${I.x}</button>${html}`;paused++;hist(1);return new Promise(r=>sheetDone=r)}
-function closeSheet(){if(!$('sheet').classList.contains('on'))return;$('sheet').className='';paused=Math.max(0,paused-1);const d=sheetDone;sheetDone=null;hud();save();d&&d()}
+function closeSheet(){if(!$('sheet').classList.contains('on'))return;$('sheet').className='';paused=Math.max(0,paused-1);const d=sheetDone;sheetDone=null;sheetUp=null;inBook=false;hud();save();d&&d()}
 function closeAll(){closeWord();closeSheet()}
 
 /* A place: a picture, someone speaking, and rows to choose from. Words can be looked up everywhere; only the round button chooses. */
@@ -38,12 +38,12 @@ const tell=(top,label='OK')=>ask(top,[],{bar:`<button class="btn red wide" data-
 function answer(k,v){const a=askRes;if(!a)return;askRes=null;closeWord();a[k](v)}
 $('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)b.classList.add('hit');if(b)answer('pick',+b.dataset.i);else if(e.target.closest('[data-next]'))answer('next')});
 $('leave').addEventListener('click',()=>answer('leave'));
-document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){pass(10);b.outerHTML=`<span class="ens">${esc(b.dataset.en)}${calm()?'':' <i class="cost">+10 min</i>'}</span>`;return}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){const free=calm()||inBook;if(!free)pass(10);b.outerHTML=`<span class="ens">${esc(b.dataset.en)}${free?'':' <i class="cost">+10 min</i>'}</span>`;return}
  if(e.target.closest('[data-close]')||e.target==$('dim'))closeAll()});
 
 /* Android back closes the word, then the panel, then leaves the place. */
 function hist(){try{if(!history.state?.g)history.pushState({g:1},'')}catch(e){}}
-addEventListener('popstate',()=>{if($('pop').classList.contains('on')){closeWord();hist();return}if($('sheet').classList.contains('on')){closeAll();if($('scene').classList.contains('on'))hist();return}
+addEventListener('popstate',()=>{if($('pop').classList.contains('on')){closeWord();hist();return}if($('sheet').classList.contains('on')){if(sheetUp){sheetUp();hist();return}closeAll();if($('scene').classList.contains('on'))hist();return}
  if($('scene').classList.contains('on')){if(!$('leave').hidden)$('leave').click();else hist()}});
 
 /* ---------- scene pictures ---------- */

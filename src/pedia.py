@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""Build data/pedia.json (the encyclopedia, common words and street texts) and data/dict2.json (their words) from data/pedia, data/common and data/texts.
+Needs jieba and pypinyin, CC-CEDICT (path in CEDICT) and mandarin-reader next to this repository. Prints a report of everything worth a second look."""
+import json,re,glob,os,sys,collections,unicodedata
+S=os.path.dirname(os.path.abspath(__file__))+'/';RD=S+'../../mandarin-reader/src/';CED=os.environ.get('CEDICT','/tmp/ced/cedict.txt')
+sys.path[:0]=['/tmp/ced/py'] if os.path.isdir('/tmp/ced/py') else []
+import warnings;warnings.filterwarnings('ignore')
+import jieba,jieba.posseg as pseg,pypinyin;jieba.setLogLevel(60)
+HAN=re.compile(r'[\u4e00-\u9fff]');han=lambda s:''.join(HAN.findall(s))
+# ---------- dictionaries: the game's own entries, the reader's list, CC-CEDICT ----------
+VOW={'a':'āáǎà','e':'ēéěè','i':'īíǐì','o':'ōóǒò','u':'ūúǔù','ü':'ǖǘǚǜ'}
+def mark(s):
+    s=s.replace('u:','ü').replace('v','ü');m=re.match(r'([A-Za-zü]+)([1-5])$',s)
+    if not m:return s
+    b,t=m[1],int(m[2])
+    if t==5 or not re.search('[aeiouüAEIOU]',b):return b
+    l=b.lower();i=l.find('a') if 'a' in l else l.find('e') if 'e' in l else l.find('ou') if 'ou' in l else max(l.rfind(v) for v in 'iouü')
+    return b[:i]+VOW[l[i]][t-1]+b[i+1:]
+CC=collections.defaultdict(list)
+for l in open(CED,encoding='utf-8'):
+    m=re.match(r'(\S+) (\S+) \[([^\]]+)\] /(.+)/',l)
+    if m and not l.startswith('#'):CC[m[2]].append((' '.join(map(mark,m[3].split())),m[4].split('/')))
+W=json.load(open(RD+'data/words.json'));RW={w[0]:w for w in W}
+GL=json.load(open(S+'data/gloss.json'));OLD=json.load(open(S+'data/dict.json'))['d'];FIX={}
+for l in open(S+'data/fix.txt',encoding='utf-8'):
+    if '|' in l:w,p,e=l.rstrip('\n').split('|');FIX[w]=[p,e]
+def tidy(L):
+    out=[]
+    for x in L:
+        x=re.sub(r'\([^()]*\)|\[[^\]]*\]','',x);x=re.sub(r'\bsth\b','something',x);x=re.sub(r'\bsb\b','somebody',x);x=re.sub(r',?\s*\betc\b\.?','',x);x=' '.join(x.split()).strip(' ,;')
+        if x and not HAN.search(x) and not re.match(r'(variant|surname|CL:|see |also |abbr|old variant|used in|erhua)',x,re.I) and x not in out:out.append(x)
+    return '; '.join(out[:3])
+EXPL=set(FIX);LEX=[l.strip() for l in open(S+'data/cuts.txt',encoding='utf-8') if l.strip()];NEVER={l[1:] for l in LEX if l[0]=='!'}
+def look(w,tok=0):
+    if tok and w in NEVER:return None
+    if w in FIX:return FIX[w]
+    if w in OLD:return OLD[w]
+    if w in GL:return GL[w]
+    if w in RW:
+        e=tidy(RW[w][1][0][1].split(';'))
+        if e:return [RW[w][1][0][0],e]
+    for p,d in sorted(CC.get(w,[]),key=lambda x:(x[0][0].isupper(),)):
+        e=tidy([y for x in d for y in x.split(';')])
+        if e:return [p,e]
+# ---------- reading the sources ----------
+def sets(p):
+    out=[]
+    for f in sorted(glob.glob(S+p)):
+        for l in open(f,encoding='utf-8'):
+            l=l.rstrip('\n')
+            if l.startswith('# '):out.append((l[2:].split('|'),[]))
+            elif '|' in l:out[-1][1].append(l.split('|'))
+    return out
+PED=sets('data/pedia/*.txt');COM=sets('data/common/[!p]*.txt');TXT=sets('data/texts/*.txt')
+names={i[0] for _,L in PED+COM for i in L}
+for w in RW:
+    if len(w)>1 and RW[w][2]:jieba.add_word(w,max(jieba.get_FREQ(w) or 0,200))
+for w in names|set(OLD)|set(GL)|set(FIX):
+    if len(w)>1 and w not in NEVER:jieba.add_word(w,3000)
+for w in NEVER:jieba.del_word(w)
+unk=collections.Counter()
+def split(t):
+    if look(t,1) or not HAN.search(t):return [t]
+    out=[];i=0
+    while i<len(t):
+        for n in range(min(5,len(t)-i),0,-1):
+            if look(t[i:i+n],1) or n==1:out.append(t[i:i+n]);i+=n;break
+    for x in out:
+        if HAN.search(x) and not look(x):unk[x]+=1
+    return out
+CUT={l.replace(' ',''):l for l in LEX if l[0]!='!'}
+used=set();force=[]
+def seg(s,w=None):
+    for a,b in CUT.items():
+        if a in s:s=s.replace(a,' '+b+' ')
+    T=[]
+    for p in s.split():
+        if p in CUT.values() or look(p,1):T.append(p);continue
+        T+=[y for x in jieba.lcut(p,HMM=False) for y in split(x)]
+    if w and w in s.replace(' ','') and w not in T:
+        j=''.join(T);i=j.find(w);force.append((w,s));T=[y for x in jieba.lcut(j[:i],HMM=False) for y in split(x)]+[w]+[y for x in jieba.lcut(j[i+len(w):],HMM=False) for y in split(x)]
+    for t in T:
+        if HAN.search(t):used.add(t)
+    return ' '.join(T)
+# ---------- the encyclopedia ----------
+STAGE={}
+for l in open(S+'data/shelves.txt',encoding='utf-8'):
+    if ':' in l:
+        k,v=l.strip().split(':');STAGE.update({x:k for x in v.split()})
+SETS=[]
+for h,L in PED:
+    k,zh,en,pic,sh=h;items=[]
+    for w,p,e,c,ce in L:
+        pl=''
+        if '@' in ce:ce,pl=ce.split('@')
+        used.add(w);w in OLD or FIX.setdefault(w,None);items.append([w,p,e,seg(c),ce]+([pl] if pl else []))
+        if w in FIX and not FIX[w]:
+            del FIX[w];b=look(w);py=b[0] if b else ' '.join(x[0] for x in pypinyin.pinyin(w));FIX[w]=[py,e];
+            if not b:unk['?'+w+' '+py]+=1
+    SETS.append(dict(k=k,zh=seg(zh),en=en,pic=pic,sh=sh,st=STAGE[k],items=items))
+# ---------- common words: own sentences, then sentences of the reader's texts ----------
+stage=set(json.load(open(S+'data/stagewords.json')))
+pool=[]
+for t in json.load(open(RD+'texts.json')):pool+=[(z.replace('\u200b',''),e) for z,e in t['s']]
+for z,e in re.findall(r"\['([^']*[\u4e00-\u9fff][^']*)','((?:[^'\\]|\\.)*)'",open(glob.glob(RD+'app/js/31*.js')[0]).read()):pool.append((z,e.replace("\\'","'")))
+sv=[w for l in open(RD+'data/survival.txt') if l[0]!='#' and ':' in l for w in l.split(':',1)[1].split()]
+rank={w:i for i,w in enumerate(RW)};want=[w for w in dict.fromkeys([w[0] for w in W if w[2] in (1,2,3,4)]+sv) if w not in names and w not in stage]
+by=collections.defaultdict(list)
+for z,e in pool:
+    n=len(han(z))
+    if 4<=n<=18 and not re.search('[“”]',z):
+        for w in set(jieba.lcut(z,HMM=False)):by[w].append((abs(n-9)+(3 if z[-1] not in '。！？' else 0),z,e))
+SKIP=set(open(S+'data/skip.txt',encoding='utf-8').read().split());POS={'v':'v','a':'a','d':'d','c':'d','p':'d','r':'d','q':'q','m':'q','t':'n','n':'n'}
+com=collections.defaultdict(list)
+for h,L in COM:com[h[0]]+=[list(i) for i in L]
+seen=collections.Counter();lack=[]
+for w in want:
+    if w in SKIP:continue
+    c=sorted(x for x in by.get(w,[]) if seen[x[1]]<2)
+    if not c or not look(w):lack.append(w);continue
+    seen[c[0][1]]+=1;f=next(iter(pseg.cut(w))).flag[0];g=look(w)[1];k='v' if g.startswith('to ') and f not in 'dcp' else 'a' if f=='a' else POS.get(f,'n')
+    com[k].append([w,c[0][1],c[0][2]])
+NAME=dict(v=('动词','Verbs','🏃','teen student job career'),a=('形容词','Adjectives','✨','teen student'),d=('小词','Little words','🔗','student travel'),q=('量词 和 数字','Measure words and numbers','🔢','kid'),n=('名词','Nouns','📦','teen student travel job career married'))
+for k,L in com.items():
+    L.sort(key=lambda i:rank.get(i[0],9e4));n=max(1,round(len(L)/26))
+    for j in range(n):
+        part=L[len(L)*j//n:len(L)*(j+1)//n];z,e,p,st=NAME[k];st=st.split();st=st[j*len(st)//n]
+        for i in part:used.add(i[0])
+        SETS.append(dict(k=k+str(j+1),zh=seg(z)+(f' {j+1}' if n>1 else ''),en=e+(f' {j+1}' if n>1 else ''),pic=p,sh='常用 词',st=st,items=[[w,'',look(w)[1] if look(w) else '?',seg(c,w),ce] for w,c,ce in part]))
+TEXTS=[dict(k='t_'+h[0],zh=seg(h[1]),en=h[2],pic=h[3],items=[[seg(i[0])]+i[1:] for i in L]) for h,L in TXT]
+OPP=[l.split() for l in open(S+'data/common/pairs.txt',encoding='utf-8') if l.strip()]
+for a,b in OPP:used|={a,b}
+D={w:look(w) for w in sorted(used)}
+for w in [w for w in D if not D[w]]:unk['!'+w]+=1
+json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump({w:v for w,v in D.items() if v and OLD.get(w)!=v},open(S+'data/dict2.json','w'),ensure_ascii=False,indent=0)
+CH={c[0]:c for c in json.load(open(RD+'data/chars.json'))};old=json.load(open(S+'data/dict.json'))['c']
+json.dump({c:[CH[c][1].split('/')[0],CH[c][2]] for c in sorted({c for w in D if len(w)>1 for c in w}) if c in CH and c not in old},open(S+'data/chars2.json','w'),ensure_ascii=False,indent=0)
+# ---------- report ----------
+plain=lambda p:''.join(c for c in unicodedata.normalize('NFD',p.lower()) if c!=' ')
+print('sets',len(SETS),'entries',sum(len(s['items']) for s in SETS),'texts',sum(len(t['items']) for t in TEXTS),'words',len(D),'no sentence',len(lack))
+if '-v' in sys.argv:
+    print('LACK',' '.join(lack));print('UNKNOWN',dict(unk));print('FORCED',force)
+    print('NEW GLOSSES',' | '.join(f'{w} {v[0]}: {v[1]}' for w,v in D.items() if v and w not in OLD and w not in names and w not in FIX))
+    new=[(i[0],look(i[0])[1]) for s in SETS if s['sh']=='常用 词' for i in s['items'] if look(i[0])];print('COMMON',' | '.join(f'{a}: {b}' for a,b in new))
+    # reading in context against the entry
+    odd=collections.defaultdict(set)
+    for z in [i[3] for s in SETS for i in s['items']]+[i[0] for t in TEXTS for i in t['items']]:
+        T=z.split();flat=''.join(T);py=[x[0] for x in pypinyin.pinyin(flat,errors=lambda x:list(x))];k=0
+        for t in T:
+            got=' '.join(py[k:k+len(t)]);k+=len(t)
+            if HAN.search(t) and look(t) and plain(got)!=plain(look(t)[0]):odd[(t,look(t)[0],got)].add(flat)
+    print('READINGS');[print(' ',*k,'|',next(iter(v)),len(v)) for k,v in sorted(odd.items())]
+    dif=[(w,D[w][0],[p for p,_ in CC[w]]) for w in D if D[w] and w in CC and plain(D[w][0]) not in [plain(p) for p,_ in CC[w]]];print('CEDICT DIFFERS',dif)

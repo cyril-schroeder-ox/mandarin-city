@@ -1,0 +1,101 @@
+# a
+正常|他的体温正常。|His temperature is normal.
+美丽|这是一个美丽的城市。|This is a beautiful city.
+低|桌子太低了。|The table is too low.
+满|杯子满了，别倒了。|The cup is full, stop pouring.
+差|这家店的服务很差。|The service in this shop is poor.
+困难|他遇到了一点困难。|He ran into some difficulty.
+正确|你的答案是正确的。|Your answer is correct.
+乱|他的房间很乱。|His room is a mess.
+正式|面试要穿正式的衣服。|Wear formal clothes to an interview.
+痛|我的头很痛。|My head hurts.
+破|这双袜子破了。|These socks have a hole.
+精彩|昨天的比赛很精彩。|Yesterday's match was brilliant.
+实在|不好意思，实在太贵了。|Sorry, it really is too expensive.
+普通|我只是一个普通人。|I am just an ordinary person.
+有效|这张票三天有效。|This ticket is valid for three days.
+准|这个钟不准。|This clock is not right.
+著名|他是一位著名的画家。|He is a famous painter.
+帅|他哥哥很帅。|His older brother is handsome.
+麻烦|这件事有点麻烦。|This is a bit of a hassle.
+复杂|这个问题太复杂了。|This problem is too complicated.
+优秀|她是一个优秀的学生。|She is an excellent student.
+轻松|周末的心情很轻松。|At the weekend I feel relaxed.
+厉害|你会说四种语言？真厉害！|You speak four languages? Amazing!
+激动|他激动得哭了。|He was so moved that he cried.
+实际|他的计划不太实际。|His plan is not very practical.
+可惜|你没来，真可惜！|What a pity you did not come!
+随便|别客气，随便坐。|Make yourself at home, sit anywhere.
+烦|别烦我，我在工作。|Do not bother me, I am working.
+相同|我们的名字相同。|We have the same name.
+积极|他上课很积极。|He is very active in class.
+仔细|请仔细看说明书。|Please read the instructions carefully.
+严格|我们的老师很严格。|Our teacher is strict.
+及时|你来得很及时！|You came just in time!
+专门|这是专门给孩子做的。|This is made specially for children.
+快速|坐地铁又快速又便宜。|The metro is quick and cheap.
+苦|这个药很苦。|This medicine is bitter.
+浪漫|在海边吃晚饭很浪漫。|Dinner by the sea is romantic.
+有趣|这本书很有趣。|This book is interesting.
+伤心|他的狗死了，他很伤心。|His dog died, he is heartbroken.
+自信|她说话很自信。|She speaks with confidence.
+理想|这里的天气很理想。|The weather here is ideal.
+流行|这首歌现在很流行。|This song is very popular now.
+丰富|这里的早饭很丰富。|Breakfast here offers a lot of choice.
+愉快|祝你旅行愉快！|Have a pleasant trip!
+准确|他的发音很准确。|His pronunciation is accurate.
+详细|请写下详细地址。|Please write down the full address.
+冷静|别怕，冷静一点。|Do not be afraid, stay calm.
+熟|肉还没熟，不能吃。|The meat is not done yet, do not eat it.
+友好|这里的人很友好。|People here are friendly.
+难受|我感冒了，很难受。|I have a cold and feel awful.
+细|这根面条很细。|This noodle is thin.
+厚|冬天要穿厚衣服。|In winter you need thick clothes.
+笨|我太笨了，又忘了！|How silly of me, I forgot again!
+凉|快吃，菜要凉了。|Eat up, the food is getting cold.
+粗|这棵树很粗。|This tree is thick.
+巧|真巧，你也在这儿！|What a coincidence, you are here too!
+好笑|这个故事很好笑。|This story is funny.
+不满|客人对服务很不满。|The guest is unhappy with the service.
+合格|这个产品不合格。|This product is not up to standard.
+客气|你太客气了！|You are too kind!
+常见|这是很常见的问题。|This is a very common problem.
+难忘|这是一次难忘的旅行。|It was an unforgettable trip.
+普遍|这种情况很普遍。|This is quite common.
+鲜|这个汤真鲜！|This soup is so tasty!
+热闹|过年的时候街上很热闹。|The streets are lively at New Year.
+懒|他很懒，不想起床。|He is lazy and does not want to get up.
+准时|请准时到机场。|Please be at the airport on time.
+得意|他得了一百分，很得意。|He got full marks and is pleased with himself.
+感人|这部电影很感人。|This film is moving.
+寒冷|北方的冬天很寒冷。|Winters in the north are bitterly cold.
+活泼|小女孩很活泼。|The little girl is lively.
+暖和|房间里很暖和。|It is warm in the room.
+少见|这种花很少见。|This flower is rare.
+细心|护士很细心。|The nurse is very attentive.
+流利|他的中文很流利。|His Chinese is fluent.
+难听|这首歌太难听了。|This song sounds awful.
+多样|这里的菜很多样。|The dishes here are varied.
+粗心|他太粗心了，忘了带票。|He is so careless, he forgot the tickets.
+渴|我渴了，想喝水。|I am thirsty, I want some water.
+晴|明天晴，不用带伞。|It will be sunny tomorrow, no umbrella needed.
+阴|今天天阴，可能会下雨。|It is overcast today, it may rain.
+不舒服|我肚子不舒服。|My stomach feels bad.
+浅|我喜欢浅颜色。|I like light colours.
+真正|他是我真正的朋友。|He is my true friend.
+辛苦|工作了一天，辛苦了！|You worked all day, thank you!
+宽|这条路很宽。|This road is wide.
+窄|巷子很窄，车开不进去。|The lane is narrow, cars cannot get in.
+滑|下雨了，路很滑。|It rained, the road is slippery.
+轻|这个箱子很轻。|This case is light.
+重|这个包太重了。|This bag is too heavy.
+硬|床太硬了，睡不好。|The bed is too hard to sleep well.
+软|这个面包很软。|This bread is soft.
+湿|衣服还是湿的。|The clothes are still wet.
+干|我的嘴很干。|My mouth is dry.
+空|冰箱是空的。|The fridge is empty.
+薄|这件衣服太薄了。|This is too thin to wear.
+深|水很深，别下去。|The water is deep, do not go in.
+臭|垃圾好臭！|The rubbish stinks!
+香|饭好香啊！|The food smells so good!
+吵|外面太吵了，关上窗户吧。|It is too noisy outside, close the window.

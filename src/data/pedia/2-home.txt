@@ -1,0 +1,212 @@
+# living|客厅|Living room|🛋️|家
+沙发|🛋️|sofa|软软的，可以坐三个人，看电视的时候用。|Soft, seats three, for watching television.
+茶几|☕|coffee table|很矮的桌子，在沙发前面。|A very low table in front of the sofa.
+电视|📺|television|晚上全家一起看，有很多节目。|The whole family watches it in the evening, it has many programmes.
+遥控器|🎛️|remote control|用它换节目，常常找不到。|You change channels with it, and it keeps getting lost.
+地毯|🟥|carpet|放在地上，走在上面很软。|Lies on the floor and is soft to walk on.
+窗帘|🪟|curtain|晚上关上，外面的人就看不见里面了。|Closed at night so that nobody can look in.
+花瓶|🏺|vase|里面放水和花。|Holds water and flowers.
+靠垫|🟨|cushion|软软的，放在背后，坐着很舒服。|Soft, behind your back, comfortable to sit with.
+相框|🖼️|picture frame|里面放全家的照片。|Holds the family photo.
+钟|🕰️|clock|挂在墙上，告诉你几点了。|Hangs on the wall and tells you the time.
+书架|📚|bookshelf|很多书一排一排地放在上面。|Many books stand on it in rows.
+椅子|🪑|chair|一个人坐，有四条腿，可是不会走。|For one person, it has four legs but cannot walk.
+灯|💡|lamp|天黑了，打开它。|When it gets dark you switch it on.
+门|🚪|door|回家的时候先打开它，出去要锁好。|You open it first when you come home, and lock it when you leave.
+钥匙|🔑|key|没有它，你进不了家门。|Without it you cannot get into your home.
+门铃|🔔|doorbell|客人来了，按一下，叮咚！|A guest presses it: ding-dong!
+拖鞋|🩴|slippers|在家里穿的，进门的时候换。|Worn at home, you change into them at the door.
+鞋柜|👟|shoe cabinet|在门口，里面都是鞋。|By the door, full of shoes.
+插座|🔌|socket|在墙上，手机没电的时候要找它。|On the wall, you look for it when your phone is empty.
+地板|🟫|floor|在你的脚下面，每个星期要拖一次。|Under your feet, mopped once a week.
+
+# bed|卧室|Bedroom|🛏️|家
+床|🛏️|bed|晚上躺在上面睡觉。|You lie on it at night to sleep.
+枕头|🛌|pillow|睡觉的时候放在头下面。|Under your head when you sleep.
+被子|🛌|quilt|冬天盖厚的，夏天盖薄的。|A thick one in winter, a thin one in summer.
+床单|⬜|bed sheet|铺在床上，每两个星期洗一次。|Spread over the bed, washed every two weeks.
+毯子|🟪|blanket|比被子薄，坐飞机的时候也可以要一条。|Thinner than a quilt, you can ask for one on a plane.
+衣柜|🚪|wardrobe|很高，里面挂着衣服。|Tall, with clothes hanging inside.
+衣架|🧥|clothes hanger|挂衣服用的。|For hanging up clothes.
+抽屉|🗄️|drawer|可以拉出来，里面放小东西。|You pull it out, small things go in.
+镜子|🪞|mirror|你看它，它里面有一个跟你一样的人。|You look at it and see someone just like you.
+闹钟|⏰|alarm clock|早上七点很大声，叫你起床。|Loud at seven in the morning to get you up.
+台灯|💡|desk lamp|放在桌子上，晚上看书的时候用。|On the table, for reading at night.
+床头柜|🛏️|bedside table|在床旁边，上面放水和手机。|Next to the bed, with water and the phone on it.
+睡衣|👘|pyjamas|睡觉的时候穿的。|Worn for sleeping.
+眼罩|😴|eye mask|太亮了睡不着，就戴这个。|Wear it when it is too bright to sleep.
+空调|❄️|air conditioner|夏天太热了，打开它，房间就凉快了。|In the summer heat it cools the room.
+蚊帐|🕸️|mosquito net|挂在床上面，虫子就进不来了。|Hangs over the bed so insects cannot get in.
+
+# kitchen|厨房|Kitchen|🍳|家
+锅|🍳|wok, pan|炒菜用的，下面是火。|For frying, with fire below.
+铲子|🍳|spatula|炒菜的时候，用它翻菜。|You turn the food with it when frying.
+刀|🔪|knife|切菜切肉用，小心手！|Cuts vegetables and meat, mind your fingers!
+菜板|🟫|chopping board|切菜的时候放在下面。|Goes underneath when you cut vegetables.
+碗|🥣|bowl|吃米饭、喝汤用的。|For rice and soup.
+盘子|🍽️|plate|平平的，圆圆的，上面放菜。|Flat and round, food goes on it.
+筷子|🥢|chopsticks|两根，中国人吃饭用的。|Two sticks that Chinese people eat with.
+勺子|🥄|spoon|喝汤的时候用。|You use it for soup.
+叉子|🍴|fork|吃意大利面、吃蛋糕的时候用。|For spaghetti and cake.
+杯子|🥛|cup, glass|喝水用的，容易打破。|For drinking water, breaks easily.
+冰箱|🧊|fridge|里面很冷，牛奶和菜放在里面不会坏。|Cold inside, keeps milk and vegetables fresh.
+微波炉|📦|microwave|两分钟就可以把饭菜热好。|Heats up a meal in two minutes.
+烤箱|🔥|oven|做面包和蛋糕用的，里面两百度。|For bread and cakes, two hundred degrees inside.
+电饭锅|🍚|rice cooker|放米和水，按一下，饭就好了。|Rice and water in, press a button, done.
+水壶|🫖|kettle|烧水用的，水开了会叫。|For boiling water, it sings when ready.
+洗碗机|🫧|dishwasher|吃完饭，它帮你洗碗。|After dinner it washes up for you.
+水龙头|🚰|tap|打开，水就出来了，用完要关好。|Turn it on and water comes, turn it off afterwards.
+水槽|🚰|sink|洗菜洗碗的地方。|Where you wash vegetables and dishes.
+围裙|👩‍🍳|apron|做饭的时候穿，衣服就不会脏。|Worn when cooking so your clothes stay clean.
+打火机|🔥|lighter|按一下就有火，不能带上飞机。|One press makes fire, not allowed on planes.
+保鲜膜|🎞️|cling film|透明的，很薄，盖在碗上面。|See-through and thin, covers a bowl.
+开瓶器|🍾|bottle opener|没有它，啤酒喝不到。|Without it, no beer.
+罐头|🥫|tin, canned food|里面的东西可以放两年，要用工具打开。|What is inside keeps for two years, you need a tool to open it.
+蒸笼|🥟|bamboo steamer|竹子做的，做包子的时候用，下面有热水。|Made of bamboo, for steaming buns over hot water.
+煤气|🔥|gas|做饭的火要用它，闻到味道马上开窗。|The cooking flame needs it, open the window if you smell it.
+抽油烟机|💨|extractor hood|炒菜的时候打开，厨房就没有烟。|Switch it on when frying and the kitchen has no smoke.
+
+# bath|浴室|Bathroom|🛁|家
+马桶|🚽|toilet bowl|坐在上面，用完了要冲水。|You sit on it, and flush afterwards.
+卫生纸|🧻|toilet paper|白白的，软软的，去公共厕所要自己带。|White and soft, bring your own to public toilets.
+洗手池|🚰|washbasin|在这里洗手、洗脸、刷牙。|Here you wash your hands and face and brush your teeth.
+淋浴|🚿|shower|站着洗澡，水从上面下来。|You wash standing up, the water comes from above.
+浴缸|🛁|bathtub|很大，可以躺在里面洗澡。|Big, you can lie in it to wash.
+毛巾|🧖|towel|洗完脸，用它擦干。|You dry your face with it after washing.
+牙刷|🪥|toothbrush|早上和晚上用，三个月换一个。|Used morning and evening, change it every three months.
+牙膏|🪥|toothpaste|白色的，放一点在牙刷上。|White, put a little on the brush.
+肥皂|🧼|soap|洗手的时候用，滑滑的，有泡泡。|For washing hands, slippery with bubbles.
+洗发水|🧴|shampoo|洗头发用的。|For washing your hair.
+沐浴露|🧴|shower gel|洗身体用的，香香的。|For washing your body, smells nice.
+梳子|💇|comb|早上用它把头发弄整齐。|In the morning it tidies your hair.
+吹风机|💨|hair dryer|洗完头发，用它吹干，声音很大。|Dries your hair after washing, and is loud.
+剃须刀|🪒|razor|男人早上用它，脸就干净了。|Men use it in the morning for a smooth face.
+纸巾|🤧|tissue|感冒的时候，用它擦鼻子。|You wipe your nose with it when you have a cold.
+垃圾桶|🗑️|rubbish bin|不要的东西扔在里面。|Things you do not want go in here.
+棉签|🩹|cotton bud|小小的，两头是白色的棉花。|Small, with white cotton at both ends.
+护手霜|🧴|hand cream|冬天手很干，涂一点。|In winter when your hands are dry you put some on.
+漱口水|🧴|mouthwash|在嘴里三十秒，然后吐出来，不能喝。|Thirty seconds in your mouth, then spit it out, do not drink.
+体重秤|⚖️|bathroom scales|站在上面，就知道自己多少公斤。|Stand on it and you know how many kilos you are.
+
+# clean|打扫|Cleaning|🧹|家
+扫把|🧹|broom|扫地用的，巫婆骑着它飞。|For sweeping, witches fly on it.
+拖把|🧹|mop|湿的，擦地用。|Wet, for wiping the floor.
+吸尘器|🌀|vacuum cleaner|用电的，声音很大，猫很怕它。|Electric and loud, cats fear it.
+抹布|🧽|cleaning cloth|擦桌子用的，用完要洗干净。|For wiping tables, wash it afterwards.
+海绵|🧽|sponge|黄色的，会吸很多水。|Yellow, it soaks up lots of water.
+洗洁精|🫧|washing-up liquid|洗碗的时候放一点，油就没了。|A little when washing up and the grease is gone.
+洗衣机|🫧|washing machine|把脏衣服放进去，一个小时就干净了。|Put dirty clothes in and they are clean in an hour.
+洗衣液|🧴|laundry liquid|洗衣服的时候倒一点。|Pour in a little when doing laundry.
+熨斗|👔|iron|很热，让衬衫变平。|Hot, makes shirts smooth.
+垃圾袋|🛍️|bin bag|放在垃圾桶里，满了就拿出去扔。|Goes in the bin and out when full.
+水桶|🪣|bucket|装水用的，有一个把手。|Holds water, has a handle.
+手套|🧤|gloves|洗碗的时候保护手，冬天也戴。|Protect your hands when washing up, worn in winter too.
+刷子|🪥|brush|有很多硬的毛，可以洗鞋。|With stiff bristles, good for washing shoes.
+消毒液|🧴|disinfectant|杀细菌用的，不能喝。|Kills germs, do not drink.
+灰尘|🌫️|dust|很久不打扫，桌子上就有很多。|If you do not clean for long, the table is full of it.
+
+# study|书房|Study|🖊️|家
+书|📖|book|一页一页地看，有的很厚。|Read page by page, some are very thick.
+书桌|📝|desk|坐在这里写作业、用电脑。|Here you do homework and use the computer.
+本子|📓|notebook|里面是空白的纸，可以写字。|Blank paper inside for writing.
+铅笔|✏️|pencil|写错了，可以擦掉。|If you make a mistake you can rub it out.
+圆珠笔|🖊️|ballpoint pen|蓝色或者黑色，填表的时候用，擦不掉。|Blue or black, for filling in forms, cannot be rubbed out.
+橡皮|⬜|rubber, eraser|写错了，用它擦。|You rub mistakes out with it.
+尺子|📏|ruler|量东西有多长，画直线。|Measures how long things are and draws straight lines.
+剪刀|✂️|scissors|剪纸剪头发用的。|For cutting paper and hair.
+胶水|🧴|glue|把两张纸粘在一起。|Sticks two sheets of paper together.
+胶带|🩹|sticky tape|透明的，长长的，包礼物的时候用。|See-through and long, for wrapping presents.
+订书机|📎|stapler|按一下，几张纸就在一起了。|One press and the sheets are together.
+回形针|📎|paper clip|一根弯弯的小铁丝，夹纸用。|A small bent wire that holds paper.
+日历|📅|calendar|告诉你今天是几月几号。|Tells you today's date.
+词典|📕|dictionary|不认识的词，在里面找。|You look up words you do not know in it.
+地球仪|🌐|globe|圆圆的，上面有所有的国家，可以转。|Round, with all countries on it, it turns.
+计算器|🧮|calculator|帮你算数，考试的时候不能用。|Does sums for you, not allowed in exams.
+打印机|🖨️|printer|把电脑里的文件变成纸上的。|Puts files from the computer on paper.
+信封|✉️|envelope|写好信放进去，外面写地址。|The letter goes in and the address on the outside.
+
+# electric|电器|Devices|🔌|家
+电脑|💻|computer|上网、写文件、玩游戏都用它。|For the internet, documents and games.
+手机|📱|mobile phone|现在大家每天看它好几个小时。|Everybody looks at it for hours a day.
+平板电脑|📱|tablet|比手机大，比电脑小，没有键盘。|Bigger than a phone, smaller than a computer, no keyboard.
+键盘|⌨️|keyboard|上面有字母，打字用的。|Has letters on it, for typing.
+鼠标|🖱️|computer mouse|名字里有一只动物，点一下就打开文件。|An animal in its name, one click opens a file.
+耳机|🎧|headphones|在地铁上听音乐，别人听不见。|Music on the metro that others cannot hear.
+音箱|🔊|loudspeaker|放音乐用的，声音可以很大。|Plays music and can be loud.
+充电器|🔌|charger|手机没电了，要用它。|You need it when your phone is empty.
+充电宝|🔋|power bank|出门带着，手机没电也不怕。|Take it along and an empty phone is no worry.
+电池|🔋|battery|遥控器不动了，换两个新的。|The remote is dead, put in two new ones.
+照相机|📷|camera|旅游的时候拍照用。|For taking photos when travelling.
+电风扇|🌀|electric fan|夏天转啊转，给你吹风。|Turns and turns in summer and blows air at you.
+暖气|♨️|heating|北方冬天家里有，很暖和。|Homes in the north have it in winter, very warm.
+手电筒|🔦|torch|停电的时候用，手机里也有一个。|Used in a power cut, your phone has one too.
+收音机|📻|radio|只有声音，没有画面，老人喜欢听。|Only sound, no picture, old people like it.
+路由器|📶|router|没有它，家里就没有网。|Without it there is no internet at home.
+开关|🎚️|switch|在墙上，按一下灯就亮。|On the wall, one press and the light is on.
+无人机|🛸|drone|会飞，没有人在里面，可以从天上拍照。|It flies with nobody inside and takes photos from the sky.
+
+# tools|工具|Tools|🧰|家
+锤子|🔨|hammer|钉钉子用的，小心手指。|For hitting nails, mind your fingers.
+钉子|📌|nail|小小的，尖尖的，铁的，挂画的时候用。|Small, pointed, of iron, for hanging pictures.
+螺丝刀|🪛|screwdriver|转一转，螺丝就紧了。|Turn it and the screw gets tight.
+螺丝|🔩|screw|小小的，铁的，要转着进去。|Small, of iron, goes in by turning.
+扳手|🔧|spanner|修水管和自行车用的。|For fixing pipes and bicycles.
+钳子|🗜️|pliers|像螃蟹的手，夹东西很紧。|Like a crab's hand, grips things tightly.
+锯子|🪚|saw|有很多牙，用来切木头。|Has many teeth, for cutting wood.
+梯子|🪜|ladder|要换高的灯泡，先爬上它。|To change a high bulb you climb this first.
+绳子|🪢|rope|长长的，可以把东西绑在一起。|Long, for tying things together.
+针|🪡|needle|很小很尖，衣服破了用它缝。|Small and sharp, for sewing torn clothes.
+线|🧵|thread|很细很长，跟针一起用。|Thin and long, used with a needle.
+锁|🔒|lock|没有钥匙就打不开。|Without the key it does not open.
+箱子|📦|box, case|搬家的时候，东西都放在里面。|When moving house everything goes in it.
+卷尺|📏|tape measure|可以拉得很长，买家具以前量一量。|Pulls out long, measure before buying furniture.
+灭火器|🧯|fire extinguisher|红色的，着火的时候用。|Red, for when there is a fire.
+铁锹|🪏|shovel|挖土用的，种树的时候需要。|For digging, you need it to plant a tree.
+
+# clothes|衣服|Clothes|👕|家
+T恤|👕|T-shirt|夏天穿，短袖，像一个字母。|Worn in summer, short sleeves, shaped like a letter.
+衬衫|👔|shirt|有扣子，上班的时候穿。|Has buttons, worn to work.
+毛衣|🧶|jumper, sweater|冬天穿，奶奶用毛线做的。|Worn in winter, Grandma knits it from wool.
+外套|🧥|jacket|出门的时候穿在最外面。|Worn on the outside when going out.
+大衣|🧥|coat|冬天穿，又长又厚。|Worn in winter, long and thick.
+羽绒服|🧥|down jacket|里面有鸭毛，很轻很暖和，哈尔滨人都有。|Filled with duck down, light and warm, everyone in Harbin has one.
+裤子|👖|trousers|两条腿穿在里面。|Both legs go in.
+牛仔裤|👖|jeans|蓝色的，全世界的年轻人都穿。|Blue, young people wear them all over the world.
+短裤|🩳|shorts|夏天穿，看得见膝盖。|Worn in summer, your knees show.
+裙子|👗|skirt, dress|女孩子夏天常常穿，会随着风动。|Girls often wear one in summer, it moves in the wind.
+西装|🤵|suit|结婚、面试的时候男人常穿。|Men wear it at weddings and interviews.
+领带|👔|tie|穿西装的时候戴在脖子上。|Worn round the neck with a suit.
+内衣|🩲|underwear|穿在最里面，每天要换。|Worn closest to the skin, changed every day.
+袜子|🧦|socks|穿鞋以前先穿这个，常常少一只。|Put on before the shoes, one is often missing.
+鞋|👟|shoes|穿在脚上，进门要脱。|Worn on your feet, taken off at the door.
+运动鞋|👟|trainers|跑步的时候穿，很舒服。|Comfortable, for running.
+高跟鞋|👠|high heels|穿了会高一点，可是走路很累。|They make you taller, but walking is tiring.
+靴子|👢|boots|下雨下雪的时候穿，很高。|Tall, worn in rain and snow.
+凉鞋|👡|sandals|夏天穿，看得见脚趾。|Worn in summer, your toes show.
+帽子|🧢|hat|戴在头上，太阳大的时候有用。|Worn on your head, useful in strong sun.
+围巾|🧣|scarf|冬天围在脖子上。|Worn round your neck in winter.
+泳衣|🩱|swimsuit|去海边和游泳池要带。|Take it to the beach and the pool.
+校服|🎒|school uniform|学生都穿一样的。|All pupils wear the same.
+旗袍|👘|qipao|中国女人的传统衣服，很漂亮，扣子在旁边。|A beautiful traditional dress for women with buttons at the side.
+汉服|👘|hanfu|古代的衣服，袖子很大，现在年轻人又喜欢穿了。|Clothes of old times with wide sleeves, young people like them again.
+口袋|👖|pocket|裤子上有，可以放手机和钱。|On trousers, holds your phone and money.
+扣子|🔘|button|小小的，圆圆的，衬衫上有一排。|Small and round, a shirt has a row of them.
+拉链|🤐|zip|往上拉，外套就关好了。|Pull it up and your jacket is closed.
+
+# carry|随身的东西|Things you carry|🎒|家
+钱包|👛|wallet|里面放钱和银行卡。|Holds money and bank cards.
+书包|🎒|school bag|学生背着去上学。|Pupils carry it to school on their back.
+行李箱|🧳|suitcase|有轮子，坐飞机的时候要托运。|Has wheels, checked in when you fly.
+雨伞|☂️|umbrella|下雨的时候打开。|You open it when it rains.
+眼镜|👓|glasses|看不清楚的人戴在眼睛前面。|Worn before the eyes by people who cannot see clearly.
+太阳镜|🕶️|sunglasses|夏天戴，看起来很酷。|Worn in summer, looks cool.
+手表|⌚|wristwatch|戴在手上，看时间。|Worn on your wrist to see the time.
+戒指|💍|ring|戴在手指上，结婚的时候给对方。|Worn on a finger, given at the wedding.
+项链|📿|necklace|戴在脖子上，很漂亮。|A pretty thing round your neck.
+耳环|👂|earrings|戴在耳朵上，一边一个。|Worn on the ears, one each side.
+口红|💄|lipstick|红色的，涂在嘴上。|Red, put on your lips.
+口罩|😷|face mask|戴在嘴和鼻子上，生病的时候别人就安全。|Over mouth and nose, protects others when you are ill.
+身份证|🪪|ID card|上面有你的名字和照片，中国人住酒店要用。|Has your name and photo, Chinese people need it at hotels.
+护照|🛂|passport|出国一定要带。|You must take it abroad.
+名片|📇|business card|第一次见面，用两只手给对方。|Given with both hands at a first meeting.
+湿巾|🧻|wet wipe|没有水的时候，用它擦手。|Wipes your hands when there is no water.

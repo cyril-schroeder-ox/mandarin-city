@@ -1,0 +1,148 @@
+# pets|家里的动物|Pets and farm animals|🐶|自然
+狗|🐶|dog|人的好朋友，会看家，看见你就摇尾巴。|Man's best friend, guards the house and wags its tail when it sees you.
+猫|🐱|cat|喜欢抓老鼠，一天睡十几个小时。|Likes catching mice and sleeps most of the day.
+兔子|🐰|rabbit|耳朵很长，跳着走，爱吃胡萝卜。|Long ears, hops, loves carrots.
+仓鼠|🐹|hamster|很小，把吃的放在嘴的两边。|Tiny, keeps food in its cheeks.
+金鱼|🐠|goldfish|红色的，住在鱼缸里，听说只记得七秒。|Red, lives in a bowl, said to remember only seven seconds.
+乌龟|🐢|tortoise|背上有一个硬硬的家，走得很慢，活得很久。|Has a hard house on its back, walks slowly, lives long.
+鸡|🐔|chicken|早上叫大家起床，会下蛋。|Wakes everyone in the morning and lays eggs.
+鸭子|🦆|duck|嘴是平的，会游泳，嘎嘎叫。|A flat beak, swims, goes quack.
+鹅|🪿|goose|白色的，脖子很长，生气的时候会追人。|White with a long neck, chases people when angry.
+猪|🐷|pig|胖胖的，爱吃爱睡，其实很聪明。|Fat, loves eating and sleeping, but is clever.
+牛|🐮|cow, ox|很大，吃草，我们常常喝它的奶。|Big, eats grass, we often drink its milk.
+羊|🐑|sheep, goat|身上的毛可以做衣服，咩咩叫。|Its wool makes clothes, it goes baa.
+马|🐴|horse|跑得很快，以前的人骑着它去远的地方。|Runs fast, people used to ride it to far places.
+驴|🫏|donkey|像马，可是耳朵长，个子小，有时候不听话。|Like a horse but with long ears, smaller, sometimes stubborn.
+鹦鹉|🦜|parrot|羽毛很漂亮，会学人说话。|Beautiful feathers, copies what people say.
+
+# wild|野生动物|Wild animals|🐼|自然
+熊猫|🐼|panda|黑白两色，住在四川，每天吃竹子。|Black and white, lives in Sichuan, eats bamboo every day.
+老虎|🐯|tiger|身上有黑色的条纹，头上有一个王字。|Black stripes, and the character for king on its forehead.
+狮子|🦁|lion|男的头上有很多毛，住在非洲，很多动物怕它。|The male has a mane, lives in Africa, many animals fear it.
+大象|🐘|elephant|鼻子最长，耳朵最大，云南也有。|Longest nose, biggest ears, lives in Yunnan too.
+猴子|🐵|monkey|会爬树，很聪明，峨眉山的会抢你的包。|Climbs trees, clever, on Mount Emei they snatch your bag.
+长颈鹿|🦒|giraffe|脖子最长，可以吃到很高的叶子。|The longest neck, reaches high leaves.
+斑马|🦓|zebra|像马，黑白条纹，路口的那种线也用它的名字。|Like a horse with black and white stripes, street crossings use its name.
+熊|🐻|bear|很大，冬天一直睡觉，喜欢蜂蜜。|Big, sleeps all winter, likes honey.
+北极熊|🐻‍❄️|polar bear|白色的，住在很冷的冰上。|White, lives on the cold ice.
+狼|🐺|wolf|像狗，晚上对着月亮叫。|Like a dog, howls at the moon.
+狐狸|🦊|fox|红棕色，尾巴很大，故事里很聪明。|Reddish with a big tail, clever in stories.
+鹿|🦌|deer|头上有角，像树枝，跑得很快。|Has horns like branches and runs fast.
+骆驼|🐫|camel|住在沙漠，背上有一个或者两个包，很久不喝水。|Lives in the desert with one or two humps, goes long without water.
+河马|🦛|hippo|很胖，嘴很大，白天在水里。|Fat with a huge mouth, spends the day in water.
+犀牛|🦏|rhinoceros|鼻子上有角，皮很厚。|A horn on its nose and thick skin.
+袋鼠|🦘|kangaroo|住在澳大利亚，会跳，妈妈的肚子上有一个口袋。|Lives in Australia, jumps, the mother has a pouch.
+考拉|🐨|koala|住在澳大利亚的树上，每天睡二十个小时。|Lives in Australian trees, sleeps twenty hours a day.
+鳄鱼|🐊|crocodile|牙很多，在水里等着，很危险。|Many teeth, waits in the water, very dangerous.
+蛇|🐍|snake|没有脚，长长的，有的有毒。|No feet, long, some are poisonous.
+青蛙|🐸|frog|绿色的，会跳，小时候是蝌蚪。|Green, jumps, is a tadpole when small.
+老鼠|🐭|mouse, rat|很小，怕猫，十二生肖的第一个。|Small, fears cats, first of the twelve zodiac animals.
+松鼠|🐿️|squirrel|尾巴很大，住在树上，爱吃核桃。|A big tail, lives in trees, loves walnuts.
+刺猬|🦔|hedgehog|身上都是刺，害怕的时候变成一个球。|Covered in spines, turns into a ball when scared.
+蝙蝠|🦇|bat|晚上飞，倒着睡觉，在中国代表福。|Flies at night, sleeps upside down, stands for luck in China.
+恐龙|🦕|dinosaur|很久以前的动物，现在只能在博物馆看见骨头。|An animal of long ago, now only bones in museums.
+金丝猴|🐒|golden monkey|中国的动物，毛是金色的，脸是蓝色的。|A Chinese animal with golden fur and a blue face.
+
+# birds|鸟和虫|Birds and insects|🦋|自然
+燕子|🐦|swallow|春天飞回来，把家做在房子下面。|Comes back in spring and builds its home under the roof.
+麻雀|🐦|sparrow|很小，棕色的，城市里到处都有。|Small and brown, everywhere in cities.
+鸽子|🕊️|pigeon, dove|白色的代表和平，以前会送信。|The white one stands for peace, it used to carry letters.
+乌鸦|🐦‍⬛|crow|黑色的，叫声不好听，可是很聪明。|Black with an ugly voice, but clever.
+喜鹊|🐦|magpie|黑白的，看见它，就有好事要来。|Black and white, seeing one means good news.
+孔雀|🦚|peacock|尾巴打开像一把很大的扇子，云南很多。|Its tail opens like a huge fan, common in Yunnan.
+老鹰|🦅|eagle|飞得很高，眼睛非常好。|Flies high and has excellent eyes.
+猫头鹰|🦉|owl|晚上不睡觉，眼睛又大又圆。|Awake at night, with big round eyes.
+企鹅|🐧|penguin|不会飞，会游泳，走路很可爱，住在南极。|Cannot fly but swims, walks cutely, lives in Antarctica.
+天鹅|🦢|swan|白色的，脖子长长的，有一个舞用它的名字。|White with a long neck, a ballet is named after it.
+丹顶鹤|🕊️|red-crowned crane|白色的，腿很长，头上有一点红，代表长寿。|White with long legs and a red spot on its head, stands for long life.
+蝴蝶|🦋|butterfly|小时候是虫子，长大以后很漂亮。|A caterpillar when small, beautiful when grown.
+蜜蜂|🐝|bee|黄黑色，在花上工作，做蜂蜜。|Yellow and black, works on flowers, makes honey.
+蚂蚁|🐜|ant|很小，力气大，总是排队走。|Tiny but strong, always walks in a line.
+蚊子|🦟|mosquito|夏天晚上咬你，很痒。|Bites you on summer nights and it itches.
+苍蝇|🪰|fly|喜欢停在吃的东西上，很脏。|Likes to sit on food, dirty.
+蜘蛛|🕷️|spider|有八条腿，会做网。|Has eight legs and makes webs.
+蜻蜓|🪰|dragonfly|有四个长翅膀，飞得低就要下雨。|Four long wings, when it flies low it will rain.
+蝉|🪲|cicada|夏天在树上一直叫。|Calls from the trees all summer.
+蚕|🐛|silkworm|白色的虫，吃桑叶，给我们丝绸。|A white caterpillar that eats mulberry leaves and gives us silk.
+蜗牛|🐌|snail|背着家走，非常非常慢。|Carries its house, very, very slow.
+瓢虫|🐞|ladybird|红色的，背上有黑点。|Red with black dots on its back.
+
+# sea|海洋|The sea|🐳|自然
+鱼|🐟|fish|住在水里，没有脚，会游泳。|Lives in water, no feet, swims.
+鲨鱼|🦈|shark|牙很多，海里最可怕的动物。|Many teeth, the scariest animal of the sea.
+鲸鱼|🐳|whale|世界上最大的动物，会喷水。|The biggest animal in the world, it spouts water.
+海豚|🐬|dolphin|很聪明，喜欢跟人玩，会跳出水面。|Clever, likes playing with people, leaps out of the water.
+海龟|🐢|sea turtle|在沙滩上生蛋，可以活一百年。|Lays eggs on the beach and can live a hundred years.
+水母|🪼|jellyfish|透明的，像一把伞，碰到会疼。|See-through like an umbrella, hurts if you touch it.
+海星|⭐|starfish|有五个角，住在海底。|Has five points and lives on the sea floor.
+海马|🐴|seahorse|头像马，爸爸生孩子。|A head like a horse, and the father has the babies.
+贝壳|🐚|seashell|在沙滩上可以找到，孩子喜欢收集。|Found on the beach, children like to collect them.
+珊瑚|🪸|coral|五颜六色，像海里的树，其实是动物。|Colourful like trees in the sea, but it is an animal.
+海浪|🌊|wave|风大的时候很高，人们可以在上面冲浪。|High in strong wind, people surf on it.
+岛|🏝️|island|四面都是水，海南就是一个。|Water on all sides, Hainan is one.
+灯塔|🗼|lighthouse|晚上给船看路。|Shows ships the way at night.
+沙滩|🏖️|beach|可以晒太阳，玩沙子。|You can sunbathe and play with sand.
+
+# flowers|花和树|Flowers and trees|🌸|自然
+牡丹|🌺|peony|又大又漂亮，洛阳的最有名，叫花王。|Big and beautiful, Luoyang's is best known, called the king of flowers.
+荷花|🪷|lotus|夏天开在水上，根可以吃。|Blooms on water in summer, its root can be eaten.
+梅花|🌸|plum blossom|冬天下雪的时候开，不怕冷。|Blooms in the snow, does not fear the cold.
+菊花|🌼|chrysanthemum|秋天开，可以做茶，扫墓的时候也用。|Blooms in autumn, makes tea and is taken to graves.
+玫瑰|🌹|rose|红色的，有刺，情人节很贵。|Red with thorns, expensive on Valentine's Day.
+向日葵|🌻|sunflower|黄色的，跟着太阳转。|Yellow, turns with the sun.
+樱花|🌸|cherry blossom|粉红色的，春天开，武汉大学的很有名。|Pink, blooms in spring, famous at Wuhan University.
+桃花|🌸|peach blossom|春天开，粉红色的，听说能带来爱情。|Pink, blooms in spring, said to bring love.
+兰花|🪻|orchid|很香，很安静，中国的老画里常有。|Fragrant and quiet, common in old Chinese paintings.
+茉莉花|🌼|jasmine|白色的小花，很香，有一首民歌唱它。|A small white fragrant flower with a folk song about it.
+郁金香|🌷|tulip|荷兰的花，像一个小杯子。|Holland's flower, like a little cup.
+桂花|🌼|osmanthus|秋天开，非常小，很远就能闻到。|Blooms in autumn, tiny, but you smell it from afar.
+蒲公英|🌾|dandelion|吹一下，种子就飞走了。|One puff and the seeds fly away.
+仙人掌|🌵|cactus|住在沙漠，都是刺，不用常常浇水。|Lives in the desert, all spines, needs little water.
+竹子|🎋|bamboo|绿色的，长得很快，熊猫的饭。|Green, grows fast, a panda's dinner.
+松树|🌲|pine tree|冬天也是绿的，叶子像针。|Green even in winter, with leaves like needles.
+柳树|🌳|willow|长在河边，枝条长长的，像头发。|Grows by the river, with long branches like hair.
+银杏|🍂|ginkgo|秋天叶子是金色的，像小扇子，是很老的树种。|Golden leaves like little fans in autumn, a very old kind of tree.
+枫叶|🍁|maple leaf|秋天变红，加拿大的国旗上也有。|Turns red in autumn, it is on Canada's flag too.
+草|🌿|grass|绿色的，长在地上，牛和羊吃。|Green, grows on the ground, cows and sheep eat it.
+树叶|🍃|tree leaf|春天是绿的，秋天变黄，掉下来。|Green in spring, turns yellow in autumn and falls.
+种子|🌱|seed|很小，放在土里，浇水就会长大。|Tiny, put it in soil, water it and it grows.
+
+# weather|天气|Weather|⛅|自然
+太阳|☀️|sun|白天在天上，又亮又热。|In the sky by day, bright and hot.
+云|☁️|cloud|白白的，在天上慢慢走。|White, moves slowly across the sky.
+雨|🌧️|rain|从天上下来的水，要带伞。|Water from the sky, take an umbrella.
+雪|❄️|snow|冬天下的，白色的，太多了车就开不动。|Falls in winter, white, with too much of it cars cannot move.
+风|🌬️|wind|看不见，可是能把帽子吹走。|You cannot see it, but it blows your hat away.
+闪电|⚡|lightning|下大雨的时候，天上突然很亮。|In heavy rain the sky is suddenly bright.
+雷|🌩️|thunder|下雨的时候很大的声音，小狗很怕。|A loud noise in the rain, puppies fear it.
+雾|🌫️|fog|早上白白的，看不清前面的路。|White in the morning, you cannot see the road ahead.
+彩虹|🌈|rainbow|下雨以后，天上有七种颜色。|After the rain, seven colours in the sky.
+冰|🧊|ice|水太冷了，就变成它，很滑。|What water becomes when too cold, slippery.
+台风|🌀|typhoon|夏天从海上来，风很大，学校会停课。|Comes from the sea in summer with strong wind, schools close.
+雾霾|😷|smog|空气很脏，出门要戴口罩。|The air is dirty, wear a mask outside.
+气温|🌡️|air temperature|今天最高三十度，最低二十度。|Today the high is thirty degrees and the low twenty.
+晴天|🌞|sunny day|天上没有云，可以晒衣服。|No clouds in the sky, you can dry clothes.
+阴天|🌥️|overcast day|天上都是云，没有太阳，也没下雨。|All clouds, no sun but no rain.
+雪人|⛄|snowman|冬天孩子做的，鼻子是胡萝卜，太阳出来就没了。|Made by children in winter, a carrot nose, gone when the sun comes.
+
+# land|山水和太空|Land and space|🏔️|自然
+山|⛰️|mountain|很高，爬上去可以看得很远。|High, from the top you can see far.
+河|🏞️|river|水一直往前走，最后到海里。|Its water always moves on and ends in the sea.
+湖|🏞️|lake|很多水，可是不走，中间可以划船。|A lot of water that does not move, you can row on it.
+海|🌊|sea|很大很大，水是咸的。|Very big, and the water is salty.
+沙漠|🏜️|desert|很热，都是沙子，没有水。|Hot, all sand, no water.
+草原|🌾|grassland|绿色的，很大很平，可以骑马，内蒙古有。|Green, wide and flat for riding, Inner Mongolia has it.
+森林|🌲|forest|有很多很多树，还有很多动物。|Very many trees, and many animals.
+瀑布|💦|waterfall|水从很高的地方掉下来，声音很大。|Water falls from high up with a loud noise.
+火山|🌋|volcano|会喷火的山，很危险。|A mountain that spits fire, dangerous.
+山洞|🕳️|cave|山里面黑黑的地方，可能有蝙蝠。|A dark place inside a mountain, maybe with bats.
+田|🌾|field|种米和菜的地方，农民在这里工作。|Where rice and vegetables grow, farmers work here.
+地震|🏚️|earthquake|房子和地都在动，快到桌子下面去！|The house and the ground move, get under a table!
+地球|🌍|the Earth|我们都住在上面，从远处看是蓝色的。|We all live on it, from afar it is blue.
+月亮|🌙|moon|晚上看得见，有时候圆，有时候弯。|Seen at night, sometimes round, sometimes curved.
+星星|⭐|star|晚上天上一闪一闪的，数不完。|They twinkle at night, too many to count.
+太空|🌌|outer space|在地球外面，没有空气，很黑。|Outside the Earth, no air, very dark.
+火箭|🚀|rocket|飞得最快，去月亮要坐它。|Flies fastest, takes you to the moon.
+卫星|🛰️|satellite|在天上围着地球转，手机导航要用。|Circles the Earth, your phone's navigation needs it.
+宇航员|👨‍🚀|astronaut|在太空工作的人，穿白色的大衣服。|Works in space in a big white suit.
+外星人|👽|alien|从别的星星来的，没有人真的见过。|From another star, nobody has really seen one.

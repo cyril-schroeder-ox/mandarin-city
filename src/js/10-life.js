@@ -36,7 +36,7 @@ function miss(w){if(!DICT[w])return;graded(w in G.sk?w:(met(w),w),false);G.sk[w]
 /* n words to practise: met but not yet learned first, then a few new ones, then those already read today. */
 function pickWords(pool,n){const cap=stage().fresh-(G.fresh||0);let news=0;const r=w=>{const s=G.sk[w];return s?.od==G.d?3:learned(w)?2:unmet(w)?1:.3};
  const L=pool.map(w=>[r(w)+Math.random()*.9,w]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),out=L.filter(w=>!unmet(w)||news++<cap).slice(0,n);for(const w of L)if(out.length<Math.min(n,3)&&!out.includes(w))out.push(w);return out}
-const picture=(w,c='pic')=>PIC[w]?`<span class="${c}">${PIC[w]}</span>`:'';
+const picture=(w,c='pic')=>PIC[w]||PICP[w]?`<span class="${c}">${PIC[w]||PICP[w]}</span>`:'';
 const card=w=>`<div class="reveal">${picture(w)}<b>${zh(w)}</b><div class="py">${pyHTML(DICT[w][0])} <button class="ic" data-act="say" data-w="${esc(w)}" aria-label="Listen">${I.spk}</button></div><p>${esc(DICT[w][1])}</p></div>`;
 async function intro(w){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1;await tell(card(w))}
 async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){const w=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,w);if(unmet(w)){await intro(w);again();continue}

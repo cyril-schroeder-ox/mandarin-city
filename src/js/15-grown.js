@@ -12,9 +12,9 @@ const groupOf=w=>Object.values(stage().words).find(g=>g.includes(w))||stageWords
 /* Day plan */
 const needOf=p=>{const w=p.g.flatMap(g=>stage().words[g]);return w.length?w.filter(learned).length/w.length:1};
 function grownReq(k){const S=stage(),H=S.home,p={eat:{at:'home',ask:H.eat},sleep:{at:'home',ask:H.sleep},homework:{at:'home',ask:H.work},mile:S.mile}[k]||{at:S.place[k].at||k,ask:S.place[k].ask};return {k,at:p.at,who:p.ask[0],zh:p.ask[1],en:p.ask[2]}}
-function grownNext(){const S=stage();if(prog().ready)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');
+function grownNext(){const S=stage();if(prog().ready&&!G.album)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');
  if(!G.todo){G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3,k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('homework')}return grownReq(G.todo[0]||'sleep')}
-function grownGo(k){if(k=='home')return grownHome();if(k=='table')return mahjong();if(prog().ready&&k==stage().mile.at)return milestone();return visit(k)}
+function grownGo(k){if(prog().ready&&!G.album&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();if(k=='home')return grownHome();if(k=='table')return mahjong();return visit(k)}
 let inPlay=false;   // the place's game is running, for the tests
 const visit=k=>scene(k,async()=>{const S=stage(),p=S.place[k],pool=p.g.flatMap(g=>S.words[g]),show=()=>{$('scene').classList.remove('close-up');art(...p.art)};show();if(p.hi)await tell(talk(...p.hi));
  await drill(pickWords(pool,p.n||5),w=>wordGame(w,groupOf(w)));show();if(p.play){inPlay=true;try{await any([].concat(p.play))()}finally{inPlay=false}show()}if(p.bye)await tell(talk(...p.bye));need('mood',10);spend(15);done(k)});
@@ -23,7 +23,7 @@ const grownHome=async()=>{let then=null;await scene('home',async()=>{const S=sta
  const f=await ask(talk(H.eat[0],'你 想 吃 什么 ？','What would you like to eat?'),shuffle(H.meals).slice(0,3).map(m=>[zh(m[0],m[1]),m]));used(f[0]);await tell(`<div class="reveal"><span class="pic">${f[2]}</span><b>${zh(f[0],f[1])}</b></div>`);G.food=100;need('mood',6);done('eat')});if(then)await then()};
 /* Ten words of the stage, marked out of 100. */
 async function quiz(){const ws=shuffle(stageWords().filter(learned)).slice(0,10);let n=0;for(const w of ws){if(await wordGame(w,groupOf(w))){n++;used(w)}else miss(w);save()}return Math.round(n/ws.length*100)}
-const milestone=()=>scene('mile',async()=>{const M=stage().mile;art(...M.art);await tell(talk(...M.start),'Start');const s=await quiz(),ok=s>=80;art(...M.art);await tell(`<div class="paper exam"><h3>${zh(...M.title)}</h3><b>${s}</b><p>${zh(...(ok?M.pass:M.fail))}</p></div>`);spend(20);
+const milestone=()=>scene('mile',async()=>{const M=stage().mile;if(M.end)return M.end();art(...M.art);await tell(talk(...M.start),'Start');const s=await quiz(),ok=s>=80;art(...M.art);await tell(`<div class="paper exam"><h3>${zh(...M.title)}</h3><b>${s}</b><p>${zh(...(ok?M.pass:M.fail))}</p></div>`);spend(20);
  if(ok){if(M.after)await M.after();await grow(ORDER[ORDER.indexOf(G.stage)+1])}else{G.req=null;setTimeout(plan,500)}});
 
 /* ---------- games used in several stages ---------- */
@@ -42,7 +42,7 @@ const signs=(L,n=4)=>async()=>{for(const [z,e,right,...wrong] of shuffle(L).slic
 const sing=S=>async()=>{const [name,en,...L]=any(S);for(const [l,le] of L){const W=l.split(' '),py=W.map((w,i)=>[pyHTML(DICT[w][0]),i]),mix=shuffle(py);let i=0,bad=0;while(i<W.length){ANS=mix.find(m=>m[0]==py[i][0]&&m[1]>=i);const a=await ask(`<div class="score1">${zh(name,en)}</div><div class="line notes">${W.map((w,j)=>`<span class="${j<i?'was':''}">${zh(w)}</span>`).join('')}</div>`,mix.map(m=>[m[0],m,'tile']),{cls:'by3 py4'});if(a[0]==py[i][0]){note(1+(i*2+W.length)%7);i++}else{bad++;note(1,true);miss(W[i]);await mark(false,W[i])}}if(!bad)used(l);await tell(`<div class="line">${zh(l,le)}</div><p class="hint">${esc(le)}</p>`)}};
 /* Order food: read what the friend wants, choose the dish that fits. Dishes: name, English, picture, price, meat, spicy. */
 const FARE=[['牛肉 面','beef noodles','🍜',18,1,0],['麻辣 豆腐','spicy tofu','🌶️',12,0,1],['西红柿 炒 鸡蛋','tomato and scrambled eggs','🍅',14,0,0],['鸡肉 饭','chicken with rice','🍛',20,1,0],['辣 子 鸡','spicy chicken','🍗',28,1,1],['白菜 豆腐 汤','cabbage and tofu soup','🥬',8,0,0],['饺子','dumplings','🥟',16,1,0],['蔬菜 包子','vegetable buns','🥯',4,0,0],['羊肉 汤','lamb soup','🍲',32,1,0],['酸 辣 土豆','hot and sour potatoes','🥔',10,0,1]];
-async function orderFood(){for(let i=0;i<3;i++){const kind=any([0,1,2,3]),T=[d=>!d[4],d=>!d[5],d=>d[3]<=10,d=>!d[4]&&!d[5]][kind],q=[['我 不 吃 肉 。',"I don't eat meat."],['我 不 能 吃 辣 的 。',"I can't eat spicy food."],['我 只 有 十 块 钱 。','I only have ten yuan.'],['我 不 吃 肉 ， 也 不 吃 辣 的 。',"I don't eat meat, or spicy food."]][kind],r=any(FARE.filter(T)),o=shuffle([r,...shuffle(FARE.filter(d=>!T(d))).slice(0,3)]);ANS=r;
+async function orderFood(){for(let i=0;i<3;i++){const kind=any([0,1,2,3]),T=[d=>!d[4],d=>!d[5],d=>d[3]<=10,d=>!d[4]&&!d[5]][kind],q=[['我 不 吃 肉 。',"I don't eat meat."],['我 不 能 吃 辣 的 。',"I can't eat spicy food."],['我 只有 十 块 钱 。','I only have ten yuan.'],['我 不 吃 肉 ， 也 不 吃 辣 的 。',"I don't eat meat, or spicy food."]][kind],r=any(FARE.filter(T)),o=shuffle([r,...shuffle(FARE.filter(d=>!T(d))).slice(0,3)]);ANS=r;
  const a=await ask(talk('friend',q[0]+' 吃 什么 好 ？',q[1]+' What should I have?'),o.map(d=>[`${zh(d[0],d[1])}<span class="pr">${d[3]} 元</span>`,d,'menu']),{cls:'paper'});if(a==r){used(q[0]);used(r[0])}else await tell(talk('friend',q[0],q[1])+`<div class="reveal"><span class="pic">${r[2]}</span><b>${zh(r[0],r[1])}</b></div>`)}}
 
 /* ---------- streets from a list of buildings ----------

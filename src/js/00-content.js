@@ -6,7 +6,7 @@ const DAYS=['星期天','星期一','星期二','星期三','星期四','星期�
 const NUM=['零','一','二','三','四','五','六'];
 const WX={晴:'sun',阴:'cloud',下雨:'rain',刮风:'wind'};
 /* What opens as more words are read without help. */
-const OPEN=[{k:'menu2',n:12,msg:'The noodle shop has a longer menu'},{k:'pharm',n:20,msg:'The 药店 is open'},{k:'line2',n:28,msg:'Metro line 2 is running'},{k:'menu3',n:45,msg:'More on the menu and the shelves'}];
+const OPEN=[{k:'menu2',n:12,msg:'The noodle shop has a longer menu'},{k:'pharm',n:20,msg:'The 药店 is open'},{k:'line2',n:28,msg:'Metro line 2 is running'},{k:'menu3',n:45,msg:'More on the menu and the shelves'},{k:'career',n:90,msg:'A company has read your CV'}];
 
 /* zh, price, picture, food, mood, kind (e eat, d drink), tier, spicy choice, English */
 const DISH=[['牛肉 面',22,'🍜',55,8,'e',1,1,'beef noodles'],['鸡蛋 面',16,'🍜',45,4,'e',1,1,'egg noodles'],['米饭',3,'🍚',20,0,'e',1,0,'rice'],['茶',5,'🍵',2,8,'d',1,0,'tea'],['水',2,'💧',1,2,'d',1,0,'water'],

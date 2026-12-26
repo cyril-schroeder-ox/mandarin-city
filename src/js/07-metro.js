@@ -6,8 +6,9 @@ function hops(a,b){const X='人民 广场',i=(l,s)=>LINE[l].indexOf(s);for(const
 const stName=s=>zh(s,STEN[s]);
 function lineMap(here){return `<div class="lmap">${(isOpen('line2')?[1,2]:[1]).map(l=>`<div class="ln l${l}"><b>${l} ${zh('号 线')}</b><ol>${LINE[l].map(s=>`<li class="${s=='人民 广场'?'x':''}">${stName(s)}</li>`).join('')}</ol></div>`).join('')}</div>`}
 const stops=()=>[...new Set([...LINE[1],...(isOpen('line2')?LINE[2]:[])])].filter(s=>s!=HOME_ST);
-const subway=()=>scene('metro',async()=>{art('metro',null,1);const g=await ask(`<div class="plate red">${zh('和平 街','Peace Street')}</div>`,[[zh('出口','exit'),0],[zh('买 票','to buy a ticket'),1],[zh('厕所','toilet'),2]]);
- if(g==2){pass(5);toast('You feel relieved');return}if(!g)return;used('买 票');await travel(HOME_ST)});
+const subway=async()=>{let to;await scene('metro',async()=>{to=await subway1()});if(to=='face')await interview()};
+async function subway1(){art('metro',null,1);const g=await ask(`<div class="plate red">${zh('和平 街','Peace Street')}</div>`,[[zh('出口','exit'),0],[zh('买 票','to buy a ticket'),1],[zh('厕所','toilet'),2],...(G.tasks.some(t=>t.k=='face')?[[zh('去 面试','to go to the interview'),3]]:[])]);if(g==3)return 'face';
+ if(g==2){pass(5);toast('You feel relieved');return}if(!g)return;used('买 票');await travel(HOME_ST)}
 async function travel(at){const to=await ask(`<h3>${zh('你 去 哪儿 ？','Where are you going?')}</h3>${lineMap()}`,[...(at==HOME_ST?[]:[HOME_ST]),...stops().filter(s=>s!=at)].map(s=>[`${stName(s)}${price(fare(at,s))}`,s])),f=fare(at,to);
  if(G.money<f){await broke();if(at!=HOME_ST){toast('You walk all the way home');pass(120);need('energy',-20)}return}G.money-=f;pass(3);let cur=at,line=lineOf(at)[0],start=at;
  for(;;){art('metro',null,line);const L=LINE[line],i=L.indexOf(cur),o=[];

@@ -2,7 +2,7 @@
    Each stage has its own world, words and games. When 85% of its words have been read without help, a life event leads to the next one.
    calm: time only moves with what you do, and look-ups cost nothing. */
 const stage=()=>STAGES[G.stage],calm=()=>!!stage().calm;
-const ORDER=['baby','kid','teen','student','travel','job'];
+const ORDER=['baby','kid','teen','student','travel','job','career','married','parent','retired','grandparent'];
 const PIC={妈妈:'👩',爸爸:'👨',爷爷:'👴',奶奶:'👵',宝宝:'👶',头:'👤',手:'✋',脚:'🦶',眼睛:'👁️',鼻子:'👃',嘴巴:'👄',耳朵:'👂',肚子:'🤰',水:'💧',牛奶:'🥛',米饭:'🍚',苹果:'🍎',香蕉:'🍌',鸡蛋:'🥚',面包:'🍞',
  床:'🛏️',桌子:'',椅子:'🪑',灯:'💡',门:'🚪',窗户:'🪟',电视:'📺',球:'⚽',书:'📖',花:'🌷',猫:'🐱',鞋:'👟',杯子:'☕',衣服:'👕',厨房:'🍳',厕所:'🚽',浴缸:'🛁',积木:'🧱',钱:'💰',笔:'🖊️',
  狗:'🐶',鸟:'🐦',鱼:'🐟',兔子:'🐰',马:'🐴',牛:'🐮',羊:'🐑',猪:'🐷',鸡:'🐔',熊猫:'🐼',老虎:'🐯',大象:'🐘',猴子:'🐵',铅笔:'✏️',本子:'📓',书包:'🎒',尺子:'📏',太阳:'☀️',月亮:'🌙',树:'🌳',车:'🚗',房子:'🏠',雨:'🌧️',山:'⛰️',
@@ -63,7 +63,7 @@ async function sleep(){const ws=[...new Set(G.newd)].filter(w=>DICT[w]&&(G.sk[w]
  G.newd=[];G.fresh=0;G.d++;G.energy=100;G.food=clamp(G.food,45,100);G.t=480;G.todo=null;G.req=null;save();setTimeout(plan,500)}
 
 /* ---------- growing up ---------- */
-async function grow(k){const S=STAGES[k];G.age.push({k:G.stage,d:G.d-G.since+1});G.since=G.d;Object.assign(G,{stage:k,req:null,todo:null,fresh:0,newd:[],energy:100,food:70,mood:80,x:S.at[0],y:S.at[1]});if(S.start)S.start();enterStage();save();
+async function grow(k){const S=STAGES[k];G.age.push({k:G.stage,d:G.d-G.since+1});G.since=G.d;Object.assign(G,{stage:k,tasks:[],wish:null,ill:null,wx:'晴',req:null,todo:null,fresh:0,newd:[],energy:100,food:70,mood:80,x:S.at[0],y:S.at[1]});if(S.start)S.start();enterStage();save();
  $('scene').classList.remove('close-up');art('grow');await tell(`<div class="reveal"><b>${zh('长大 了 ！','You have grown up!')}</b></div>${lifeLine()}<div class="line sm">${zh(...S.hello)}</div>`,'Go');setTimeout(()=>{plan();if(!calm())tick()},400)}
 function enterStage(){useMap(stage().map());bake();path=[];arrive=null;const q=iso(G.x,G.y,30);cam.x=q[0];cam.y=q[1];cam.free=0;cam.z=clamp(Math.min(VW,560)/340,1.1,1.7)*(MAP.zoom||1);hudKey='';$('bph').hidden=$('bbag').hidden=calm();$('money').innerHTML='';$('task').hidden=true;hud()}
 ARTS.grow=(c,W,H)=>{ARTS.out(c,W,H);c.fillStyle='#d9cdb8';c.fillRect(0,H-34,W,34);const n=ORDER.indexOf(G.stage);[n-1,n,n+1].forEach((q,i)=>{const S=STAGES[ORDER[q]];if(!S)return;c.save();c.globalAlpha=[.75,1,.22][i];c.translate(W*(i+.8)/3.400,H-16);const s=i==1?2.200:1.700;c.scale(s,s);person(c,0,0,LOOKS[S.look],{dir:1});c.restore()})};
@@ -77,4 +77,4 @@ const STAGES={
  kid:{name:['小学生','schoolchild'],pic:'🎒',look:'kid',calm:1,fresh:18,at:[4,6.4],map:()=>LANE,next:()=>kidNext(),enter:k=>kidGo(k),hello:['你 七 岁 了 ！ 今天 去 学校 上课 。','You are seven! Today you go to school.'],recall:{zh:['写 作业','to do homework'],at:'home',art:'desk',done:'写 完 了 ！',few:['mama','今天 没有 作业 。 去 玩 吧 ！','No homework today. Go and play!']},
   words:{num:['一','二','两','三','四','五','六','七','八','九','十'],colour:['红色','黄色','蓝色','绿色','黑色','白色'],animals:['马','熊猫','老虎','大象','猴子','狮子','长颈鹿','企鹅','蛇','熊'],where:['上面','下面','前面','后面','里面','旁边','左边','右边'],move:['站起来','坐下','举手','跑','跳','跳舞','唱歌'],school:['铅笔','本子','书包','尺子','剪刀','眼镜','钥匙','手机','电脑','箱子','房子'],snack:['糖','饼干','果汁','冰淇淋'],place:['学校','操场','小卖部','动物园','少年宫'],hobby:['踢足球','打篮球','打乒乓球','游泳','弹钢琴','下棋','骑自行车','放风筝','做手工','看书'],transport:['公交车','地铁','自行车','出租车','摩托车','高铁'],city:['医院','银行','图书馆','公园','超市','火车站','机场','电影院'],map:['东边','西边','南边','北边','中间','北京','上海','广州','成都','西安'],countries:['中国','美国','墨西哥','英国','法国','德国','日本','西班牙'],seasons:['春天','夏天','秋天','冬天','地球'],time:['早上','中午','下午','晚上','半'],family:['哥哥','姐姐','弟弟','妹妹','叔叔','阿姨']}},
  job:{name:['年轻人','young adult'],pic:'🏙️',look:'me',at:[10.4,11.4],map:()=>CITY,enter:k=>cityEnter(k),hello:['你 长大 了 。 这 是 你 的 新 家 。','You are grown up now. This is your new home.'],recall:{zh:['打 麻将','to play mahjong'],at:'table',art:'table',done:'胡 了 ！',few:['wang','你好 ！ 你 先 去 街 上 看看 吧 。','Hello! Go and look around the street first.']},
-  start(){Object.assign(G,{t:9*60,money:200,food:38,energy:90,mood:60,base:Object.values(G.sk).filter(s=>s.ok>0).length})}}};
+  start(){Object.assign(G,{t:9*60,money:200,food:38,energy:90,mood:60,base:0});G.base=skillN()}}};

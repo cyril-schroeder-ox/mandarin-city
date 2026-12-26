@@ -32,7 +32,7 @@ async function faint(){if(paused)return;G.energy=Math.max(G.energy,5);need('mood
  await scene('hall',async()=>{art('flat');await tell(`<p class="big">${zh('太 累 了 ！','Too tired!')}</p><p>A taxi took you home. −${c} ${zh('元')}</p>`);await night()})}
 
 /* ---------- story and messages ---------- */
-function tick(force){if(calm())return;const s=STORY[G.step];if(s&&s.when()&&(G.step==0||G.t>=(G.wait||0))){G.step++;G.wait=G.t+25;if(s.fx)s.fx();const t=s.task&&{...s.task,who:s.who,zh:s.zh,en:s.en,day:G.d};
+function tick(force){if(calm())return;if(isOpen('career')&&G.step>=STORY.length&&!G.offer){G.offer=1;G.tasks.push({k:'face',who:'chief',zh:'我们 看 了 你 的 简历 ， 请 坐 地铁 来 面试 。',en:'We have read your CV, please take the metro to an interview.'});msg('chief',G.tasks.at(-1).zh,G.tasks.at(-1).en);return}const s=STORY[G.step];if(s&&s.when()&&(G.step==0||G.t>=(G.wait||0))){G.step++;G.wait=G.t+25;if(s.fx)s.fx();const t=s.task&&{...s.task,who:s.who,zh:s.zh,en:s.en,day:G.d};
    if(t&&t.k=='meet'&&G.t>13.5*60){t.day=G.d+1;t.zh=t.zh.replace('今天','明天');t.en=t.en.replace('this afternoon','tomorrow afternoon')}if(t)G.tasks.push(t);msg(s.who,t?t.zh:s.zh,t?t.en:s.en);hud();return}
  if(G.step<4||paused&&!force)return;
  if(G.lastReq<G.d&&G.t>8*60&&G.t<17*60&&!G.tasks.some(t=>t.k=='buy')&&G.step>4){G.lastReq=G.d;const m=isOpen('menu3')?3:isOpen('menu2')?2:1,pool=Object.keys(SHELF).filter(s=>s!='家具').flatMap(s=>SHELF[s]).filter(i=>i[6]<=m),n=1+rnd(2)+(m>2),it=choose(pool,n,i=>i[0]),a=any(ASK),w=it.map(i=>i[0]).join(' 和 '),e=it.map(i=>i[7]).join(' and ');

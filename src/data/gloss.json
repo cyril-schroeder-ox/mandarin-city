@@ -1897,7 +1897,7 @@
 ],
 "只有": [
 "zhǐ yǒu",
-"only; only have"
+"only (have)"
 ],
 "场": [
 "chǎng",
@@ -2358,5 +2358,933 @@
 "地": [
 "dì",
 "ground; floor; earth"
+],
+"一万": [
+"yī wàn",
+"ten thousand"
+],
+"一月": [
+"yī yuè",
+"January"
+],
+"三千": [
+"sān qiān",
+"three thousand"
+],
+"五百": [
+"wǔ bǎi",
+"five hundred"
+],
+"会议室": [
+"huì yì shì",
+"meeting room"
+],
+"几月": [
+"jǐ yuè",
+"which month"
+],
+"十月": [
+"shí yuè",
+"October"
+],
+"取钱": [
+"qǔ qián",
+"to withdraw money"
+],
+"四月": [
+"sì yuè",
+"April"
+],
+"存钱": [
+"cún qián",
+"to save money; to deposit money"
+],
+"小王": [
+"Xiǎo Wáng",
+"Xiao Wang (a name)"
+],
+"小雨": [
+"Xiǎo Yǔ",
+"Xiaoyu (a name)"
+],
+"房": [
+"fáng",
+"house; room"
+],
+"朝北": [
+"cháo běi",
+"facing north"
+],
+"朝南": [
+"cháo nán",
+"facing south"
+],
+"沙拉": [
+"shā lā",
+"salad"
+],
+"牙科": [
+"yá kē",
+"dentist (department)"
+],
+"瑜伽": [
+"yú jiā",
+"yoga"
+],
+"白花": [
+"bái huā",
+"white flowers"
+],
+"相亲": [
+"xiāng qīn",
+"blind date (to find a partner)"
+],
+"眼科": [
+"yǎn kē",
+"eye department"
+],
+"租房": [
+"zū fáng",
+"to rent a home"
+],
+"节哀": [
+"jié āi",
+"my condolences"
+],
+"药房": [
+"yào fáng",
+"hospital pharmacy"
+],
+"转账": [
+"zhuǎn zhàng",
+"to transfer money"
+],
+"退卡": [
+"tuì kǎ",
+"to return the card"
+],
+"青团": [
+"qīng tuán",
+"green rice ball (eaten at Qingming)"
+],
+"久": [
+"jiǔ",
+"a long time"
+],
+"倒": [
+"dào",
+"upside down"
+],
+"句": [
+"jù",
+"(counts sentences)"
+],
+"存": [
+"cún",
+"to save; to deposit; to store"
+],
+"种": [
+"zhǒng",
+"kind; type"
+],
+"贵": [
+"guì",
+"expensive"
+],
+"话": [
+"huà",
+"words; speech"
+],
+"起": [
+"qǐ",
+"up; to rise"
+],
+"样": [
+"yàng",
+"kind; way"
+],
+"打印": [
+"dǎ yìn",
+"to print"
+],
+"平时": [
+"píng shí",
+"usually; on ordinary days"
+],
+"外科": [
+"wài kē",
+"surgery (department)"
+],
+"急诊": [
+"jí zhěn",
+"emergency department"
+],
+"家人": [
+"jiā rén",
+"family (members)"
+],
+"中介": [
+"zhōng jiè",
+"agent; agency"
+],
+"附件": [
+"fù jiàn",
+"attachment"
+],
+"向": [
+"xiàng",
+"to; towards"
+],
+"文件": [
+"wén jiàn",
+"document; file"
+],
+"一个": [
+"yī gè",
+"one; a"
+],
+"一九九四": [
+"yī jiǔ jiǔ sì",
+"1994"
+],
+"七十": [
+"qī shí",
+"seventy"
+],
+"三十五": [
+"sān shí wǔ",
+"thirty-five"
+],
+"乌龟": [
+"wū guī",
+"tortoise"
+],
+"五月": [
+"wǔ yuè",
+"May"
+],
+"井底之蛙": [
+"jǐng dǐ zhī wā",
+"a frog in a well; someone with a narrow view"
+],
+"付钱": [
+"fù qián",
+"to pay"
+],
+"优惠券": [
+"yōu huì quàn",
+"coupon"
+],
+"体检": [
+"tǐ jiǎn",
+"health check"
+],
+"倒茶": [
+"dào chá",
+"to pour tea"
+],
+"做家务": [
+"zuò jiā wù",
+"to do housework"
+],
+"停水": [
+"tíng shuǐ",
+"water supply cut off"
+],
+"儿童公园": [
+"ér tóng gōng yuán",
+"children's park"
+],
+"八月": [
+"bā yuè",
+"August"
+],
+"八百": [
+"bā bǎi",
+"eight hundred"
+],
+"公公": [
+"gōng gong",
+"husband's father"
+],
+"六十五": [
+"liù shí wǔ",
+"sixty-five"
+],
+"六百": [
+"liù bǎi",
+"six hundred"
+],
+"养鸟": [
+"yǎng niǎo",
+"to keep birds"
+],
+"包饺子": [
+"bāo jiǎo zi",
+"to make dumplings"
+],
+"十二月": [
+"shí èr yuè",
+"December"
+],
+"十八": [
+"shí bā",
+"eighteen"
+],
+"单行道": [
+"dān xíng dào",
+"one-way street"
+],
+"发芽": [
+"fā yá",
+"to sprout"
+],
+"古镇": [
+"gǔ zhèn",
+"old town"
+],
+"哈尔滨": [
+"hā ěr bīn",
+"Harbin"
+],
+"喝酒": [
+"hē jiǔ",
+"to drink alcohol"
+],
+"四十": [
+"sì shí",
+"forty"
+],
+"四百": [
+"sì bǎi",
+"four hundred"
+],
+"大蒜": [
+"dà suàn",
+"garlic"
+],
+"天气预报": [
+"tiān qì yù bào",
+"weather forecast"
+],
+"好汉": [
+"hǎo hàn",
+"true hero"
+],
+"婆婆": [
+"pó po",
+"husband's mother"
+],
+"安全带": [
+"ān quán dài",
+"seat belt"
+],
+"家长会": [
+"jiā zhǎng huì",
+"parents' evening"
+],
+"对牛弹琴": [
+"duì niú tán qín",
+"to play the lute to a cow; to waste words on someone"
+],
+"小米": [
+"xiǎo mǐ",
+"millet"
+],
+"小红帽": [
+"xiǎo hóng mào",
+"Little Red Riding Hood"
+],
+"尿布": [
+"niào bù",
+"nappy"
+],
+"屈原": [
+"qū yuán",
+"Qu Yuan, a poet"
+],
+"岳父家": [
+"yuè fù jiā",
+"the in-laws' home"
+],
+"市中心": [
+"shì zhōng xīn",
+"city centre"
+],
+"广场舞": [
+"guǎng chǎng wǔ",
+"dancing on the square"
+],
+"您好": [
+"nín hǎo",
+"hello (polite)"
+],
+"打太极拳": [
+"dǎ tài jí quán",
+"to do tai chi"
+],
+"换尿布": [
+"huàn niào bù",
+"to change a nappy"
+],
+"新婚": [
+"xīn hūn",
+"newly married"
+],
+"旅游团": [
+"lǚ yóu tuán",
+"tour group"
+],
+"旗子": [
+"qí zi",
+"flag"
+],
+"智能手机": [
+"zhì néng shǒu jī",
+"smartphone"
+],
+"橙色": [
+"chéng sè",
+"orange (colour)"
+],
+"毛线": [
+"máo xiàn",
+"knitting wool"
+],
+"洋葱": [
+"yáng cōng",
+"onion"
+],
+"洗碗": [
+"xǐ wǎn",
+"to wash the dishes"
+],
+"洗碗机": [
+"xǐ wǎn jī",
+"dishwasher"
+],
+"洗衣服": [
+"xǐ yī fu",
+"to do the laundry"
+],
+"漏水": [
+"lòu shuǐ",
+"to leak"
+],
+"烤箱": [
+"kǎo xiāng",
+"oven"
+],
+"照相馆": [
+"zhào xiàng guǎn",
+"photo studio"
+],
+"爸妈家": [
+"bà mā jiā",
+"Mum and Dad's home"
+],
+"狐假虎威": [
+"hú jiǎ hǔ wēi",
+"the fox borrows the tiger's might; to use someone's power to scare others"
+],
+"狐狸": [
+"hú li",
+"fox"
+],
+"生火": [
+"shēng huǒ",
+"to make a fire"
+],
+"生肖": [
+"shēng xiào",
+"zodiac animal"
+],
+"番茄炒蛋": [
+"fān qié chǎo dàn",
+"tomato and scrambled eggs"
+],
+"相册": [
+"xiàng cè",
+"photo album"
+],
+"秋千": [
+"qiū qiān",
+"swing"
+],
+"紫色": [
+"zǐ sè",
+"purple"
+],
+"纪念品": [
+"jì niàn pǐn",
+"souvenir"
+],
+"老年大学": [
+"lǎo nián dà xué",
+"university for seniors"
+],
+"聊聊天": [
+"liáo liáo tiān",
+"to have a chat"
+],
+"胡萝卜": [
+"hú luó bo",
+"carrot"
+],
+"腌黄瓜": [
+"yān huáng guā",
+"to pickle cucumbers"
+],
+"茶馆": [
+"chá guǎn",
+"teahouse"
+],
+"蒸鱼": [
+"zhēng yú",
+"to steam fish"
+],
+"试穿": [
+"shì chuān",
+"to try on"
+],
+"退货": [
+"tuì huò",
+"to return goods"
+],
+"金色": [
+"jīn sè",
+"gold (colour)"
+],
+"长长": [
+"cháng cháng",
+"long"
+],
+"防晒霜": [
+"fáng shài shuāng",
+"sunscreen"
+],
+"陌生人": [
+"mò shēng rén",
+"stranger"
+],
+"限速": [
+"xiàn sù",
+"speed limit"
+],
+"露营": [
+"lù yíng",
+"to go camping"
+],
+"马马虎虎": [
+"mǎ mǎ hū hū",
+"so-so; careless"
+],
+"魔法": [
+"mó fǎ",
+"magic"
+],
+"鸟食": [
+"niǎo shí",
+"bird food"
+],
+"下来": [
+"xià lái",
+"to come down"
+],
+"中秋节": [
+"zhōng qiū jié",
+"Mid-Autumn Festival"
+],
+"举": [
+"jǔ",
+"to raise"
+],
+"井": [
+"jǐng",
+"a well"
+],
+"亡羊补牢": [
+"wáng yáng bǔ láo",
+"to mend the pen after losing sheep; better late than never"
+],
+"主持人": [
+"zhǔ chí rén",
+"host; presenter"
+],
+"从前": [
+"cóng qián",
+"once upon a time; formerly"
+],
+"从来": [
+"cóng lái",
+"always; (with 没) never"
+],
+"份": [
+"fèn",
+"measure word for jobs, papers and portions"
+],
+"修": [
+"xiū",
+"to repair"
+],
+"元宵节": [
+"yuán xiāo jié",
+"Lantern Festival"
+],
+"克": [
+"kè",
+"gram"
+],
+"余额": [
+"yú é",
+"balance (money)"
+],
+"分": [
+"fēn",
+"points; minutes; to divide"
+],
+"划": [
+"huá",
+"to row"
+],
+"压岁钱": [
+"yā suì qián",
+"New Year's lucky money for children"
+],
+"变化": [
+"biàn huà",
+"change; to change"
+],
+"台风": [
+"tái fēng",
+"typhoon"
+],
+"叶子": [
+"yè zi",
+"leaf"
+],
+"后来": [
+"hòu lái",
+"later; afterwards"
+],
+"哄": [
+"hǒng",
+"to soothe (a child)"
+],
+"哈哈": [
+"hā hā",
+"haha"
+],
+"喂": [
+"wèi",
+"to feed; hello (on the phone)"
+],
+"大人": [
+"dà ren",
+"adult; grown-up"
+],
+"外公": [
+"wài gōng",
+"mother's father"
+],
+"外婆": [
+"wài pó",
+"mother's mother"
+],
+"婴儿": [
+"yīng ér",
+"baby; infant"
+],
+"回忆": [
+"huí yì",
+"memories; to recall"
+],
+"守株待兔": [
+"shǒu zhū dài tù",
+"to wait by a tree for a rabbit; to trust to luck"
+],
+"对不起": [
+"duì bu qǐ",
+"sorry"
+],
+"对联": [
+"duì lián",
+"New Year couplet on both sides of a door"
+],
+"尺寸": [
+"chǐ cun",
+"size"
+],
+"属": [
+"shǔ",
+"to be born in the year of"
+],
+"岳母": [
+"yuè mǔ",
+"wife's mother"
+],
+"岳父": [
+"yuè fù",
+"wife's father"
+],
+"已": [
+"yǐ",
+"already"
+],
+"干": [
+"gān",
+"dry"
+],
+"急": [
+"jí",
+"in a hurry; urgent"
+],
+"弯": [
+"wān",
+"bent"
+],
+"沙发": [
+"shā fā",
+"sofa"
+],
+"打针": [
+"dǎ zhēn",
+"to give or have an injection"
+],
+"折": [
+"zhé",
+"tenths of the price (in a sale)"
+],
+"拐杖": [
+"guǎi zhàng",
+"walking stick"
+],
+"拜年": [
+"bài nián",
+"to pay a New Year call"
+],
+"掉头": [
+"diào tóu",
+"to make a U-turn"
+],
+"搭": [
+"dā",
+"to put up (a tent)"
+],
+"斤": [
+"jīn",
+"half a kilo"
+],
+"根": [
+"gēn",
+"measure word for long thin things"
+],
+"汤圆": [
+"tāng yuán",
+"sweet rice-flour dumplings"
+],
+"清明节": [
+"qīng míng jié",
+"Tomb Sweeping Day"
+],
+"滑梯": [
+"huá tī",
+"slide"
+],
+"灯泡": [
+"dēng pào",
+"light bulb"
+],
+"灰": [
+"huī",
+"grey; ash"
+],
+"烟花": [
+"yān huā",
+"fireworks"
+],
+"煮": [
+"zhǔ",
+"to boil"
+],
+"爸": [
+"bà",
+"dad"
+],
+"班主任": [
+"bān zhǔ rèn",
+"class teacher"
+],
+"画蛇添足": [
+"huà shé tiān zú",
+"to draw a snake and add feet; to spoil by overdoing"
+],
+"着火": [
+"zháo huǒ",
+"to catch fire"
+],
+"空": [
+"kòng",
+"free time"
+],
+"系": [
+"jì",
+"to fasten"
+],
+"红包": [
+"hóng bāo",
+"red envelope with money"
+],
+"绿灯": [
+"lǜ dēng",
+"green light"
+],
+"编织": [
+"biān zhī",
+"to knit; to weave"
+],
+"缺": [
+"quē",
+"to lack"
+],
+"老": [
+"lǎo",
+"old"
+],
+"老朋友": [
+"lǎo péng you",
+"old friend"
+],
+"老家": [
+"lǎo jiā",
+"home town"
+],
+"膝盖": [
+"xī gài",
+"knee"
+],
+"蒸": [
+"zhēng",
+"to steam"
+],
+"蘑菇": [
+"mó gu",
+"mushroom"
+],
+"许": [
+"xǔ",
+"to make (a wish)"
+],
+"老人": [
+"lǎo rén",
+"old person"
+],
+"质量": [
+"zhì liàng",
+"quality"
+],
+"超速": [
+"chāo sù",
+"to drive over the speed limit"
+],
+"越": [
+"yuè",
+"(越来越) more and more"
+],
+"过节": [
+"guò jié",
+"to celebrate a festival"
+],
+"这么": [
+"zhè me",
+"so; this much"
+],
+"醋": [
+"cù",
+"vinegar"
+],
+"锻炼": [
+"duàn liàn",
+"to exercise"
+],
+"长寿": [
+"cháng shòu",
+"long life"
+],
+"非": [
+"fēi",
+"not"
+],
+"集合": [
+"jí hé",
+"to meet; to gather"
+],
+"青蛙": [
+"qīng wā",
+"frog"
+],
+"难": [
+"nán",
+"difficult"
+],
+"高速公路": [
+"gāo sù gōng lù",
+"motorway"
+],
+"龙": [
+"lóng",
+"dragon"
+],
+"龙舟": [
+"lóng zhōu",
+"dragon boat"
+],
+"加油站": [
+"jiā yóu zhàn",
+"petrol station"
+],
+"茄子": [
+"qié zi",
+"aubergine; eggplant"
+],
+"同事": [
+"tóng shì",
+"colleague"
+],
+"典礼": [
+"diǎn lǐ",
+"ceremony"
+],
+"只能": [
+"zhǐ néng",
+"can only"
+],
+"只想": [
+"zhǐ xiǎng",
+"only want to"
+],
+"长出": [
+"zhǎng chū",
+"to grow; to sprout"
+],
+"还给": [
+"huán gěi",
+"to give back to"
+],
+"倒下": [
+"dǎo xià",
+"to fall over"
+],
+"慢慢地": [
+"màn màn de",
+"slowly"
+],
+"快快地": [
+"kuài kuài de",
+"quickly"
+],
+"福": [
+"fú",
+"good fortune; happiness"
 ]
 }

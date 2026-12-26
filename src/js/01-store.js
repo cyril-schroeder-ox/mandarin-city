@@ -39,8 +39,8 @@ function metEx(s,en){if(quiet||!en||s.split(' ').filter(w=>DICT[w]).length<2)ret
 function met(w){if(quiet)return;const s=G.sk[w]=G.sk[w]||{n:0,ok:0,lk:0,f:Date.now(),lv:0,due:Date.now()+IVL[0]};if(!s.n++&&isNew(w))G.newd.push(w)}
 /* Credit for acting on a text correctly, for every word in it that was not looked up today. */
 function used(zh){for(const w of new Set(zh.split(' '))){if(!DICT[w])continue;const s=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0};if(s.lk!=G.d&&s.od!=G.d){s.ok++;s.od=G.d;if(!s.lv)setLv(s,1);else if(isDue(s))setLv(s,s.lv)}}checkOpen()}
-/* base: words already known when the street opened. */
-const skillN=()=>Math.max(0,Object.values(G.sk).filter(s=>s.ok>0).length-(G.base||0));
+/* Words read without help since the street opened; base: those of the opening day. */
+const skillN=()=>Math.max(0,Object.values(G.sk).filter(s=>s.ok>0&&(s.od==null||s.od>=G.since)).length-(G.base||0));
 const tier=()=>OPEN.filter(o=>skillN()>=o.n).length;
 const isOpen=k=>{const o=OPEN.find(o=>o.k==k);return !o||skillN()>=o.n};
 function checkOpen(){if(calm())return;for(const o of OPEN)if(skillN()>=o.n&&!(G.opened||[]).includes(o.k)){(G.opened=G.opened||[]).push(o.k);toast(o.msg)}}

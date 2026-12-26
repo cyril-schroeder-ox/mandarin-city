@@ -1,4 +1,4 @@
-const V='city-af0f67406b',CORE=["./","index.html","manifest.webmanifest","fonts/city.woff2","fonts/brush.woff2","any-192.png","any-512.png","icon-192.png","icon-512.png"];
+const V='city-85f9a34c38',CORE=["./","index.html","manifest.webmanifest","fonts/city.woff2","fonts/brush.woff2","any-192.png","any-512.png","icon-192.png","icon-512.png"];
 const fill=()=>caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'}))));
 self.addEventListener('install',e=>e.waitUntil(fill().then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('city-')&&x!=V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));

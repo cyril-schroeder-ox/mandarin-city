@@ -133,7 +133,7 @@ for a,b in OPP:used|={a,b}
 D={w:look(w) for w in sorted(used)}
 for w in [w for w in D if not D[w]]:unk['!'+w]+=1
 json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
-json.dump({w:v for w,v in D.items() if v and OLD.get(w)!=v},open(S+'data/dict2.json','w'),ensure_ascii=False,indent=0)
+json.dump({w:v for w,v in D.items() if v and (OLD.get(w)!=v or w not in GL and w not in RW)},open(S+'data/dict2.json','w'),ensure_ascii=False,indent=0)
 CH={c[0]:c for c in json.load(open(RD+'data/chars.json'))};old=json.load(open(S+'data/dict.json'))['c']
 json.dump({c:[CH[c][1].split('/')[0],CH[c][2]] for c in sorted({c for w in D if len(w)>1 for c in w}) if c in CH and c not in old},open(S+'data/chars2.json','w'),ensure_ascii=False,indent=0)
 # ---------- report ----------

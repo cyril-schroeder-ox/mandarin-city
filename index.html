@@ -680,7 +680,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  sheet(`<h2>Journal</h2>${lifeLine()}<div class="prog"><b>${calm()?prog().n:skillN()}</b> ${calm()?`of ${prog().all} words read without help`:'read without help'}${nx?`<i><u style="width:${(skillN()-pv)/(nx.n-pv)*100}%"></u></i><span class="mute">Something new opens at ${nx.n}</span>`:''}</div>
  <div class="row"><div>${zh(...stage().recall.zh)}<span class="pr">${due?due+' to recall':''}</span></div><button class="go" id="jgo" aria-label="Go">${I.go}</button></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version d8bf0b6</span></p>`,'tall');journalList();
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 632a912</span></p>`,'tall');journalList();
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
@@ -741,7 +741,7 @@ const myLook=()=>LOOKS[stage().look];
 const stageWords=k=>Object.values(STAGES[k||G.stage].words||{}).flat();
 /* Read without help on two days, or once when every character is a basic one. */
 const learned=w=>{const s=G.sk[w];return !!s&&(s.ok>=(basic(w)?1:2)||s.lv>=2)};
-const GROW=.7;   // share of the words that ends a stage
+const GROW=.85;   // share of the words that ends a stage
 const prog=()=>{const w=stageWords(),n=w.filter(learned).length;return {n,all:w.length,part:clamp(n/(w.length*GROW),0,1),ready:n>=w.length*GROW}};
 const lifeLine=()=>`<div class="life">${ORDER.map((k,i)=>`<div class="${k==G.stage?'on':i<ORDER.indexOf(G.stage)?'was':''}"><b>${STAGES[k].pic}</b>${zh(...STAGES[k].name)}</div>`).join('')}</div>`;
 function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,100);G.t=480+(100-G.energy)*6.6}

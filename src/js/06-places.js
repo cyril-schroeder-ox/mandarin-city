@@ -13,7 +13,7 @@ async function eat(k,hot){const it=ITEMS[k],d=DISH.find(d=>d[0]==k);if(it[3]=='t
 
 function closedSign(k){const [n,e,a,b]=PLACE[k],h=G.t/60;if(!isOpen(k))return sheet(`<div class="plate">${zh(n,e)}</div><p class="big">${zh('还 没有 开门','Not open yet')}</p>`);
  if(a!=null&&(h<a||h>=b))return sheet(`<div class="plate">${zh(n,e)}</div><p class="big">${zh('关门 了','Closed')}</p><p>${zh('营业 时间',"Opening hours")} ${a}:00–${hhmm(b*60)}</p>`);return null}
-function enter(k){if(closedSign(k))return;({b1:()=>block('b1'),b2:()=>block('b2'),b3:()=>block('b3'),noodle,shop:market,pharm:pharmacy,metro:subway,park})[k]()}
+function enter(k){if(closedSign(k))return;({b1:()=>block('b1'),b2:()=>block('b2'),b3:()=>block('b3'),noodle,shop:market,pharm:pharmacy,metro:subway,park,table:mahjong})[k]()}
 
 /* ---------- noodle shop ---------- */
 const menuNow=()=>{const m=isOpen('menu3')?3:isOpen('menu2')?2:1;return DISH.filter(d=>d[6]<=m)};

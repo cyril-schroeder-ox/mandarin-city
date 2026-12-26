@@ -21,7 +21,7 @@ const SHELF={'水果':[['苹果',4,'🍎','e',12,3,1,'apple'],['香蕉',3,'🍌'
 const ITEMS={};for(const s in SHELF)for(const i of SHELF[s])ITEMS[i[0]]=i;
 for(const d of DISH)if(!ITEMS[d[0]])ITEMS[d[0]]=[d[0],d[1],d[2],d[5],d[3],d[4],d[6],d[8]];
 
-const PLACE={b1:['1 号 楼','Building 1'],b2:['2 号 楼','Building 2'],b3:['3 号 楼','Building 3'],noodle:['面馆','Noodle shop',7,22],shop:['超市','Supermarket',8,22],pharm:['药店','Pharmacy',9,20],metro:['地铁站','Metro station',5,24.5],park:['和平 公园','Peace Park']};
+const PLACE={b1:['1 号 楼','Building 1'],b2:['2 号 楼','Building 2'],b3:['3 号 楼','Building 3'],noodle:['面馆','Noodle shop',7,22],shop:['超市','Supermarket',8,22],pharm:['药店','Pharmacy',9,20],metro:['地铁站','Metro station',5,24.5],park:['和平 公园','Peace Park'],table:['麻将','Mahjong']};
 const WHO={landlord:'房东',wang:'王 阿姨',li:'小李',boss:'面馆 老板',wx:'天气'};
 
 /* Delivery slips. a: address texts per building, n: notes with the right action. */

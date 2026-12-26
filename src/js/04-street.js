@@ -1,7 +1,7 @@
 /* ---------- walking, camera, time ---------- */
-const DOOR={b1:[4.5,5.8],noodle:[10.5,6.1],b2:[16.5,5.8],shop:[23.5,5.9],pharm:[30.1,5.8],b3:[35.5,5.8],metro:[10,11.6],park:[23.2,12.6]};
-const HIT=[['b1',2,.4,7,5,190],['noodle',7.5,0,13.5,5.9,92],['b2',14,.4,19,5,190],['shop',20,.6,27,5,70],['pharm',28,.6,32,5,62],['b3',33,.4,38,5,190],['metro',4,12.4,9.5,15,60]];
-const free=(x,y)=>{if(x<.4||x>MW-.4||y<5.2||y>MH-.4)return false;if(y>7&&y<10.6)return (x>9.2&&x<12.2)||(x>25.8&&x<28.6);if(x>4&&x<9.6&&y>12.2&&y<15.4)return false;if(x>18.6&&x<22&&y>14)return false;if(x>29.3&&x<32.7&&y>12.1&&y<13.4)return false;return true};
+const DOOR={b1:[4.5,5.8],noodle:[10.5,6.1],b2:[16.5,5.8],shop:[23.5,5.9],pharm:[30.1,5.8],b3:[35.5,5.8],metro:[10,11.6],park:[20.5,12.6],table:[24.2,13.5]};
+const HIT=[['b1',2,.4,7,5,190],['noodle',7.5,0,13.5,5.9,92],['b2',14,.4,19,5,190],['shop',20,.6,27,5,70],['pharm',28,.6,32,5,62],['b3',33,.4,38,5,190],['metro',4,12.4,9.5,15,60],['table',22.1,13.7,24.1,15.3,34]];
+const free=(x,y)=>{if(x<.4||x>MW-.4||y<5.2||y>MH-.4)return false;if(y>7&&y<10.6)return (x>9.2&&x<12.2)||(x>25.8&&x<28.6);if(x>4&&x<9.6&&y>12.2&&y<15.4)return false;if(x>18.6&&x<22&&y>14)return false;if(x>21.9&&x<24.1&&y>13.6&&y<15.4)return false;if(x>29.3&&x<32.7&&y>12.1&&y<13.4)return false;return true};
 let path=[],arrive=null,ph=0,mdir=1,mback=false,moving=false,cam={x:0,y:0,z:1.35,free:0},paused=0,VW=0,VH=0;
 function route(tx,ty){const N=2,k=(a,b)=>a*1000+b,s=[Math.round(G.x*N),Math.round(G.y*N)];let g=null,bd=1e9;
  for(let a=0;a<=MW*N;a++)for(let b=10;b<=MH*N;b++)if(free(a/N,b/N)){const d=(a/N-tx)**2+(b/N-ty)**2;if(d<bd){bd=d;g=[a,b]}}
@@ -9,7 +9,10 @@ function route(tx,ty){const N=2,k=(a,b)=>a*1000+b,s=[Math.round(G.x*N),Math.roun
  const D=new Map([[k(...s),0]]),P=new Map(),Q=[[0,...s]];
  while(Q.length){let m=0;for(let i=1;i<Q.length;i++)if(Q[i][0]<Q[m][0])m=i;const [,a,b]=Q.splice(m,1)[0];if(a==g[0]&&b==g[1])break;const d=D.get(k(a,b));
   for(let i=-1;i<2;i++)for(let j=-1;j<2;j++){if(!i&&!j)continue;const A=a+i,B=b+j;if(!free(A/N,B/N))continue;const e=d+Math.hypot(i,j);if(e<(D.get(k(A,B))??1e9)){D.set(k(A,B),e);P.set(k(A,B),[a,b]);Q.push([e+Math.hypot(A-g[0],B-g[1]),A,B])}}}
- const out=[];let q=g;while(q&&(q[0]!=s[0]||q[1]!=s[1])){out.unshift([q[0]/N,q[1]/N]);q=P.get(k(...q))}return out}
+ const out=[];let q=g;while(q&&(q[0]!=s[0]||q[1]!=s[1])){out.unshift([q[0]/N,q[1]/N]);q=P.get(k(...q))}return straight(out)}
+/* Skip waypoints that can be passed in a straight line, so people do not zigzag from tile to tile. */
+function clear(a,b){const n=Math.ceil(Math.hypot(b[0]-a[0],b[1]-a[1])*5);for(let i=0;i<=n;i++)if(!free(a[0]+(b[0]-a[0])*i/n,a[1]+(b[1]-a[1])*i/n))return false;return true}
+function straight(p){const out=[];let at=[G.x,G.y],i=0;while(i<p.length){let j=p.length-1;while(j>i&&!clear(at,p[j]))j--;out.push(at=p[j]);i=j+1}return out}
 function walkTo(k){const d=DOOR[k];cam.free=0;path=route(...d);path.push(d);arrive=()=>enter(k);if(Math.hypot(G.x-d[0],G.y-d[1])<.4){path=[];arrive=null;enter(k)}}
 const toW=(sx,sy)=>{const x=(sx-VW/2)/cam.z+cam.x,y=(sy-VH/2)/cam.z+cam.y;return [x,y]};
 const unIso=(x,y)=>[(x/32+y/16)/2,(y/16-x/32)/2];
@@ -34,7 +37,7 @@ const CARS=[{x:-6,y:8,v:-3.2,car:1,k:'#2f9e8f',taxi:1},{x:8,y:9.7,v:2.6,k:'#fff'
 function shade(){const h=G.t/60;const S=[[5,.55,'18,24,70'],[6.5,.22,'255,150,90'],[8,0,'255,200,140'],[16.5,0,'255,170,90'],[18.3,.24,'240,110,60'],[19.6,.46,'50,40,110'],[21,.56,'16,20,66'],[29,.56,'16,20,66']];let i=0;while(i<S.length-2&&h>S[i+1][0])i++;const a=S[i],b=S[i+1],f=clamp((h-a[0])/(b[0]-a[0]),0,1);const ca=a[2].split(',').map(Number),cb=b[2].split(',').map(Number);return [a[1]+(b[1]-a[1])*f,ca.map((v,j)=>v+(cb[j]-v)*f|0).join(',')]}
 let last=0,acc=0;
 function step(dt){ph+=dt;moving=false;
- if(!paused){if(path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy),s=(G.energy<15?2.3:3.9)*dt;if(d<=s){G.x=tx;G.y=ty;path.shift()}else{G.x+=dx/d*s;G.y+=dy/d*s;moving=true;const sx=dx-dy;if(Math.abs(sx)>.05)mdir=sx>0?1:-1;mback=dx+dy<-.2}if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}
+ if(!paused){if(path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy),s=(G.energy<15?2.3:3.9)*dt;if(d<=s){G.x=tx;G.y=ty;path.shift()}else{G.x+=dx/d*s;G.y+=dy/d*s;moving=true;const sx=(dx-dy)/d;if(Math.abs(sx)>.1)mdir=sx>0?1:-1;mback=(dx+dy)/d<-.3}if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}
   acc+=dt;while(acc>=1.2){acc-=1.2;pass(1,true)}}
  for(const n of NPC){n.x+=n.v*dt;n.ph+=dt*.6;if(n.x>39||n.x<1)n.v*=-1}for(const v of CARS){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
  const q=iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(q[1]-cam.y)*k}}

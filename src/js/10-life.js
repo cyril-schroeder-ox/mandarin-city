@@ -1,5 +1,5 @@
 /* ---------- stages of life ----------
-   Each stage has its own world, words and games. When four in five of its words have been read without help, a life event leads to the next one.
+   Each stage has its own world, words and games. When seven in ten of its words have been read without help, a life event leads to the next one.
    calm: time only moves with what you do, and look-ups cost nothing. */
 const stage=()=>STAGES[G.stage],calm=()=>!!stage().calm;
 const ORDER=['baby','kid','job'];
@@ -18,7 +18,8 @@ const myLook=()=>LOOKS[stage().look];
 const stageWords=k=>Object.values(STAGES[k||G.stage].words||{}).flat();
 /* Read without help on two days, or once when every character is a basic one. */
 const learned=w=>{const s=G.sk[w];return !!s&&(s.ok>=(basic(w)?1:2)||s.lv>=2)};
-const prog=()=>{const w=stageWords(),n=w.filter(learned).length;return {n,all:w.length,part:clamp(n/(w.length*.8),0,1),ready:n>=w.length*.8}};
+const GROW=.7;   // share of the words that ends a stage
+const prog=()=>{const w=stageWords(),n=w.filter(learned).length;return {n,all:w.length,part:clamp(n/(w.length*GROW),0,1),ready:n>=w.length*GROW}};
 const lifeLine=()=>`<div class="life">${ORDER.map((k,i)=>`<div class="${k==G.stage?'on':i<ORDER.indexOf(G.stage)?'was':''}"><b>${STAGES[k].pic}</b>${zh(...STAGES[k].name)}</div>`).join('')}</div>`;
 function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,100);G.t=480+(100-G.energy)*6.6}
 function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.zh].join();if(k==hudKey)return;hudKey=k;const say=r&&WHO[r.who];
@@ -34,7 +35,7 @@ const unmet=w=>!basic(w)&&!G.sk[w]?.in&&!G.sk[w]?.ok;
 function miss(w){if(!DICT[w])return;graded(w in G.sk?w:(met(w),w),false);G.sk[w].lk=G.d}
 /* n words to practise: met but not yet learned first, then a few new ones, then those already read today. */
 function pickWords(pool,n){const cap=stage().fresh-(G.fresh||0);let news=0;const r=w=>{const s=G.sk[w];return s?.od==G.d?3:learned(w)?2:unmet(w)?1:.3};
- return pool.map(w=>[r(w)+Math.random()*.9,w]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]).filter(w=>!unmet(w)||news++<cap).slice(0,n)}
+ const L=pool.map(w=>[r(w)+Math.random()*.9,w]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),out=L.filter(w=>!unmet(w)||news++<cap).slice(0,n);for(const w of L)if(out.length<Math.min(n,3)&&!out.includes(w))out.push(w);return out}
 const picture=(w,c='pic')=>PIC[w]?`<span class="${c}">${PIC[w]}</span>`:'';
 const card=w=>`<div class="reveal">${picture(w)}<b>${zh(w)}</b><div class="py">${pyHTML(DICT[w][0])} <button class="ic" data-act="say" data-w="${esc(w)}" aria-label="Listen">${I.spk}</button></div><p>${esc(DICT[w][1])}</p></div>`;
 async function intro(w){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1;await tell(card(w))}
@@ -71,9 +72,9 @@ ARTS.blocks=(c,W,H)=>{ARTS.wall(c,W,H);const K=['#e2574c','#f2b632','#4f86c6','#
 ARTS.desk=(c,W,H)=>{ARTS.wall(c,W,H,'📚');c.save();c.translate(W*.5,H-52);c.scale(1.150,1.150);bust(c,0,0,1,LOOKS.kid);c.restore();c.fillStyle='#c98f55';c.fillRect(0,H-26,W,26);rr(c,W*.5-46,H-36,92,18,2,'#fffdf4');c.fillStyle='#c9d6e0';for(let i=0;i<3;i++)c.fillRect(W*.5-40,H-32+i*4,80,1)};
 
 const STAGES={
- baby:{name:['宝宝','baby'],pic:'👶',look:'baby',calm:1,fresh:10,at:[4.5,8.7],map:()=>HOME,next:()=>babyNext(),enter:k=>babyGo(k),hello:['宝宝 ， 你好 ！','Hello, baby!'],recall:{zh:['玩 积木','to play with blocks'],at:'积木',art:'blocks',done:'太 好 了 ！',few:['mama','我们 先 玩 别的 吧 。',"Let's play something else first."]},
-  words:{people:['妈妈','爸爸','爷爷','奶奶','宝宝'],body:['头','手','脚','眼睛','鼻子','嘴巴','耳朵','肚子'],food:['水','牛奶','米饭','苹果','香蕉','鸡蛋','面包'],home:['桌子','椅子','灯','门','窗户','电视','球','书','花','猫','鞋','杯子','衣服','床','厨房','厕所','积木'],acts:['吃饭','喝','睡觉','走','坐','洗','哭','笑','饿','困','冷','热','疼','高兴','大','小']}},
- kid:{name:['小学生','schoolchild'],pic:'🎒',look:'kid',calm:1,fresh:14,at:[4,6.4],map:()=>LANE,next:()=>kidNext(),enter:k=>kidGo(k),hello:['你 七 岁 了 ！ 今天 去 学校 上课 。','You are seven! Today you go to school.'],recall:{zh:['写 作业','to do homework'],at:'home',art:'desk',done:'写 完 了 ！',few:['mama','今天 没有 作业 。 去 玩 吧 ！','No homework today. Go and play!']},
-  words:{num:['一','二','两','三','四','五','六','七','八','九','十'],colour:['红色','黄色','蓝色','绿色','黑色','白色'],animals:['狗','鸟','鱼','兔子','马','牛','羊','猪','鸡','熊猫','老虎','大象','猴子'],where:['上面','下面','前面','后面','里面','旁边','左边','右边'],move:['站起来','坐下','举手','跑','跳','跳舞','唱歌'],school:['铅笔','本子','书包','尺子','太阳','月亮','树','车','房子','雨','山'],snack:['糖','饼干','果汁','冰淇淋'],place:['学校','操场','小卖部','动物园']}},
+ baby:{name:['宝宝','baby'],pic:'👶',look:'baby',calm:1,fresh:12,at:[4.5,8.7],map:()=>HOME,next:()=>babyNext(),enter:k=>babyGo(k),hello:['宝宝 ， 你好 ！','Hello, baby!'],recall:{zh:['玩 积木','to play with blocks'],at:'积木',art:'blocks',done:'太 好 了 ！',few:['mama','我们 先 玩 别的 吧 。',"Let's play something else first."]},
+  words:{people:['妈妈','爸爸','爷爷','奶奶','宝宝'],body:['头','手','脚','眼睛','鼻子','嘴巴','耳朵','肚子'],food:['水','牛奶','米饭','苹果','香蕉','鸡蛋','面包'],home:['桌子','椅子','灯','门','窗户','电视','球','书','花','猫','鞋','杯子','衣服','床','厨房','厕所','积木','玩具'],animals:['狗','猫','鸟','鱼','鸡','鸭子','牛','羊','猪','兔子'],vehicles:['汽车','火车','飞机','船'],sky:['太阳','月亮','星星','云','雨','雪','树','山'],clothes:['帽子','裤子','袜子','裙子','手套','外套'],acts:['吃饭','喝','睡觉','走','坐','洗','哭','笑','饿','困','冷','热','疼','高兴','大','小']}},
+ kid:{name:['小学生','schoolchild'],pic:'🎒',look:'kid',calm:1,fresh:18,at:[4,6.4],map:()=>LANE,next:()=>kidNext(),enter:k=>kidGo(k),hello:['你 七 岁 了 ！ 今天 去 学校 上课 。','You are seven! Today you go to school.'],recall:{zh:['写 作业','to do homework'],at:'home',art:'desk',done:'写 完 了 ！',few:['mama','今天 没有 作业 。 去 玩 吧 ！','No homework today. Go and play!']},
+  words:{num:['一','二','两','三','四','五','六','七','八','九','十'],colour:['红色','黄色','蓝色','绿色','黑色','白色'],animals:['马','熊猫','老虎','大象','猴子','狮子','长颈鹿','企鹅','蛇','熊'],where:['上面','下面','前面','后面','里面','旁边','左边','右边'],move:['站起来','坐下','举手','跑','跳','跳舞','唱歌'],school:['铅笔','本子','书包','尺子','剪刀','眼镜','钥匙','手机','电脑','箱子','房子'],snack:['糖','饼干','果汁','冰淇淋'],place:['学校','操场','小卖部','动物园','少年宫'],hobby:['踢足球','打篮球','打乒乓球','游泳','弹钢琴','下棋','骑自行车','放风筝','做手工','看书'],transport:['公交车','地铁','自行车','出租车','摩托车','高铁'],city:['医院','银行','图书馆','公园','超市','火车站','机场','电影院'],map:['东边','西边','南边','北边','中间','北京','上海','广州','成都','西安'],countries:['中国','美国','墨西哥','英国','法国','德国','日本','西班牙'],seasons:['春天','夏天','秋天','冬天','地球'],time:['早上','中午','下午','晚上','半'],family:['哥哥','姐姐','弟弟','妹妹','叔叔','阿姨']}},
  job:{name:['年轻人','young adult'],pic:'🏙️',look:'me',at:[10.4,11.4],map:()=>CITY,enter:k=>cityEnter(k),hello:['你 长大 了 。 这 是 你 的 新 家 。','You are grown up now. This is your new home.'],recall:{zh:['打 麻将','to play mahjong'],at:'table',art:'table',done:'胡 了 ！',few:['wang','你好 ！ 你 先 去 街 上 看看 吧 。','Hello! Go and look around the street first.']},
   start(){Object.assign(G,{t:9*60,money:200,food:38,energy:90,mood:60,base:Object.values(G.sk).filter(s=>s.ok>0).length})}}};

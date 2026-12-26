@@ -3,11 +3,11 @@ ARTS.class=(c,W,H,s)=>{c.fillStyle='#f3e3bf';c.fillRect(0,0,W,H);rr(c,W*.06,16,W
 const school=()=>scene('school',async()=>{art('class','teacher','');const due=G.req?.at=='school'?G.req.k:null;if(due=='exam'||prog().ready)return exam();
  const k=await ask(`<div class="plate">${zh('课表','timetable')}</div>${due?`<p class="mute">${zh(G.req.zh,G.req.en)}</p>`:''}`,Object.keys(LESSON).map(k=>[zh(LESSON[k][0],LESSON[k][1]),k]));art('class','teacher',LESSON[k][0]);
  if(due&&k!=due)miss(LESSON[due][0]);else if(due)used(LESSON[k][0]);
- await ({maths,art:paint,lang:writing,pe})[k]();G['n_'+k]=(G['n_'+k]||0)+1;need('mood',5);spend(15);await tell(talk('teacher','下课 了 ， 去 玩 吧 ！','Class is over, go and play!'));if(due==k)used('学校');done(k)});
+ await ({geo:geography,sci:science,music:piano,maths,art:paint,lang:writing,pe})[k]();G['n_'+k]=(G['n_'+k]||0)+1;need('mood',5);spend(15);await tell(talk('teacher','下课 了 ， 去 玩 吧 ！','Class is over, go and play!'));if(due==k)used('学校');done(k)});
 
 /* Maths: count, read numbers, add. */
-const COUNT=['狗','猫','鸟','兔子','羊','鸡','猴子','老虎','熊猫'],group=(n,w)=>`<span class="many n${n>6?3:n>3?2:1}">${`<i>${PIC[w]}</i>`.repeat(n)}</span>`;
-const maths=()=>drill(pickWords(STAGES.kid.words.num,7),async w=>{const n=w=='两'?2:numOf(w),t=w=='两'?0:rnd(3);
+const COUNT=['狗','猫','鸟','兔子','羊','鸡','鸭子','猴子','老虎','熊猫'],group=(n,w)=>`<span class="many n${n>6?3:n>3?2:1}">${`<i>${PIC[w]}</i>`.repeat(n)}</span>`;
+const maths=()=>Math.random()<.45&&STAGES.kid.words.time.some(w=>!learned(w))?drill(pickWords(STAGES.kid.words.time,5),timeTest):drill(pickWords(STAGES.kid.words.num,7),async w=>{const n=w=='两'?2:numOf(w),t=w=='两'?0:rnd(3);
  if(t==0||(w!='二'&&t==1&&n<10)){const m=n==2?2:n,a=any(COUNT),b=any(COUNT.filter(x=>x!=a)),alt=shuffle([1,2,3,4,5,6,7,8,9,10].filter(x=>x!=m&&Math.abs(x-m)<4))[0],f=(n,w)=>`${cnt(n)} 只 ${w}`,o=[[m,a],[alt,a],[m,b],[alt,b]],key=x=>x.join();if(w=='二')return numeral('二',2);
   ANS=o[0];if(Math.random()<.5){const r=await ask(big(f(m,a),`${m} × ${meaning(a)}`),tiles(shuffle(o),x=>group(...x)),{cls:'pics'});if(r==o[0])used(f(m,a));return mark(r==o[0],w,`<div class="line">${group(m,a)}</div>${big(f(m,a))}`)}
   const r=await ask(`<div class="line">${group(m,a)}</div>`,tiles(shuffle(o),x=>han(f(...x))),{cls:'pics words'});if(r==o[0])used(f(m,a));return mark(r==o[0],w,`<div class="line">${group(m,a)}</div>${big(f(m,a))}`)}

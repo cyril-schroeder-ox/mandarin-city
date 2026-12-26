@@ -24,7 +24,9 @@ const MIN=6e4,DAY=1440*MIN,IVL=[10*MIN,DAY,3*DAY,7*DAY,16*DAY,35*DAY,90*DAY];
 const item=k=>G.ex[k]||G.sk[k];
 const setLv=(s,l)=>{s.lv=clamp(l,0,IVL.length-1);s.due=Date.now()+IVL[s.lv]};
 const isDue=s=>(s.due||0)<=Date.now();
-const recallable=()=>[...Object.keys(G.sk).filter(w=>DICT[w]&&!basic(w)),...Object.keys(G.ex)];
+/* Expressions short enough to recall: one clause of up to six characters, no numbers. Longer sentences only stay in the journal. */
+const short=s=>/^[\p{Script=Han} ]+[。！？]?$/u.test(s)&&s.replace(/[^\p{Script=Han}]/gu,'').length<=6;
+const recallable=()=>[...Object.keys(G.sk).filter(w=>DICT[w]&&!basic(w)),...Object.keys(G.ex).filter(short)];
 const dueNow=()=>recallable().filter(k=>isDue(item(k)));
 function graded(k,right){const s=item(k);if(right){if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState!='visible')save()});

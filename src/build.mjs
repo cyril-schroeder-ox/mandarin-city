@@ -17,7 +17,7 @@ if(process.argv.includes('--dict')){
  fs.writeFileSync(path.join(SRC,'data/dict.json'),JSON.stringify({d:D,c:K},null,0).replace(/\],"/g,'],\n"')+'\n')}
 const {d:D,c:K}=JSON.parse(rd('data/dict.json'));const lack=[...words].filter(w=>!D[w]&&!DRAWN.has(w));if(lack.length){console.error('Run with --dict. Missing:',lack.join(' '));process.exit(1)}
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
-let html=src.replace('__DICT__',()=>lit(D)).replace('__CHARS__',()=>lit(K));html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
+let html=src.replace('__DICT__',()=>lit(D)).replace('__CHARS__',()=>lit(K)).replace('__STROKES__',()=>rd('data/strokes.json').trim());html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
 fs.mkdirSync(path.join(OUT,'dist','claude','fonts'),{recursive:true});fs.writeFileSync(path.join(OUT,'dist','claude','index.html'),html); // Claude artifact version
 const head=`<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#c8281f">\n<link rel="icon" href="any-192.png">\n<link rel="apple-touch-icon" href="icon-192.png">\n<meta name="mobile-web-app-capable" content="yes">\n`;
 /* Same update rules as the reader: check on open and on return; reload at once when just opened or hidden, otherwise on the next return. */
@@ -27,7 +27,7 @@ sw.addEventListener("controllerchange",()=>{if(!had)return;if(Date.now()-t0<2000
 fs.writeFileSync(path.join(OUT,'index.html'),html.replace('<title>',()=>head+'<title>').replace('</body>',()=>sw));
 for(const f of fs.readdirSync(path.join(SRC,'assets')))if(f.endsWith('.woff2')){fs.mkdirSync(path.join(OUT,'fonts'),{recursive:true});fs.copyFileSync(path.join(SRC,'assets',f),path.join(OUT,'fonts',f));fs.copyFileSync(path.join(SRC,'assets',f),path.join(OUT,'dist','claude','fonts',f))}else fs.copyFileSync(path.join(SRC,'assets',f),path.join(OUT,f));
 const ic=(n,s,p)=>({src:n,sizes:s,type:'image/png',purpose:p});
-fs.writeFileSync(path.join(OUT,'manifest.webmanifest'),JSON.stringify({id:'/mandarin-city/',name:'Jiē',short_name:'Jiē',start_url:'./',scope:'./',display:'standalone',orientation:'portrait',background_color:'#c8281f',theme_color:'#c8281f',icons:[ic('any-192.png','192x192','any'),ic('any-512.png','512x512','any'),ic('icon-192.png','192x192','maskable'),ic('icon-512.png','512x512','maskable')]}));
+fs.writeFileSync(path.join(OUT,'manifest.webmanifest'),JSON.stringify({id:'/mandarin-city/',name:'Rénshēng',short_name:'Rénshēng',start_url:'./',scope:'./',display:'standalone',orientation:'portrait',background_color:'#c8281f',theme_color:'#c8281f',icons:[ic('any-192.png','192x192','any'),ic('any-512.png','512x512','any'),ic('icon-192.png','192x192','maskable'),ic('icon-512.png','512x512','maskable')]}));
 const files=['index.html','manifest.webmanifest','fonts/city.woff2','fonts/brush.woff2','any-192.png','any-512.png','icon-192.png','icon-512.png'],h=crypto.createHash('sha1');for(const f of files)h.update(fs.readFileSync(path.join(OUT,f)));const V='city-'+h.digest('hex').slice(0,10);
 /* The reader deletes caches it does not know when it updates, so a file missing from the cache is fetched and stored again. */
 fs.writeFileSync(path.join(OUT,'sw.js'),`const V='${V}',CORE=${JSON.stringify(['./',...files])};

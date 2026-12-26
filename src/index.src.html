@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Jiē</title>
-<meta name="claude:search" content="A life simulation game for learning to read Chinese. The player walks around an isometric city street, orders from Chinese menus, shops, delivers takeaway and rides the metro by reading signs, and taps any word for pinyin and meaning.">
+<title>Rénshēng</title>
+<meta name="claude:search" content="A life simulation game for learning to read Chinese. The player starts as a baby at home, goes to school, then moves to a city street of their own, reading everything in Chinese and tapping any word for pinyin and meaning.">
 <style>
 @@include style.css
 </style></head><body>
-<div id="load"><span lang="zh-CN">街</span></div>
+<div id="load"><span lang="zh-CN">人生</span></div>
 <canvas id="world" aria-label="City street"></canvas>
 <div id="top"><div id="clock"></div><div id="money"></div><div id="needs"></div></div>
 <div id="task" hidden></div>
@@ -14,7 +14,7 @@
 <div id="scene"><canvas id="art" aria-hidden="true"></canvas><button id="leave" class="ic close" aria-label="Leave"></button><div id="body"></div></div>
 <div id="dim"></div><div id="sheet" role="dialog"></div><div id="pop" role="dialog"></div><div id="toasts" role="status"></div>
 <script>{
-const DICT=__DICT__,CHARS=__CHARS__;
+const DICT=__DICT__,CHARS=__CHARS__,STROKES=__STROKES__;
 @@include js/00-content.js
 @@include js/01-store.js
 @@include js/02-words.js
@@ -26,6 +26,10 @@ const DICT=__DICT__,CHARS=__CHARS__;
 @@include js/08-home.js
 @@include js/09-recall.js
 $('bbk').innerHTML=I.book;$('leave').innerHTML=I.x;
-@@include js/10-boot.js
+@@include js/10-life.js
+@@include js/11-baby.js
+@@include js/12-kid.js
+@@include js/13-school.js
+@@include js/20-boot.js
 }</script>
 </body></html>

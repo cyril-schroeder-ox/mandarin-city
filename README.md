@@ -1,12 +1,15 @@
-# Jiē (街)
+# Rénshēng (人生)
 
-A small life game for learning to read Chinese: one street, a flat, a noodle shop, a supermarket, a pharmacy and a metro, all labelled in Chinese. Tap any word for pinyin and meaning. It runs in the browser, works offline after the first visit and installs as an app.
+A life game for learning to read Chinese. You start as a baby at home, go to school, then move to a city street of your own with a job, shops and a metro. Everyone speaks and writes Chinese; tap any word for pinyin and meaning. Each stage has its own words and games, and ends with a life event once four in five of its words have been read without help. It runs in the browser, works offline after the first visit and installs as an app.
 
 Live: https://cyril-schroeder-ox.github.io/mandarin-city/
 
 It shares no data with Dú, apart from playing Dú's recorded clips when they are already on the device.
 
-- `src/js/09-recall.js`: the journal and the mahjong table, where journal words come back at growing intervals.
+- `src/js/10-life.js`: the stages of life with their word lists, progress, and the learning rounds the games share.
+- `src/js/11-baby.js`: the family home and its games. `12-kid.js`: the school lane. `13-school.js`: lessons and the exam.
+- `src/js/03-world.js` to `08-home.js`: isometric drawing, walking, and the city street.
+- `src/js/09-recall.js`: the journal, and blocks, homework or mahjong, where journal words come back at growing intervals.
 - `src/js/00-content.js`: dishes, goods, messages, stations. Chinese is written with a space between words.
 - `src/data/gloss.json`: words missing from Dú's dictionary, or used here in another sense.
 - `src/build.mjs`: builds the repository root (served by GitHub Pages) and `dist/claude/` (Claude artifact). Do not edit the built files by hand.
@@ -16,4 +19,4 @@ It shares no data with Dú, apart from playing Dú's recorded clips when they ar
       sh src/assets.sh            # after adding characters: fonts and icons
       npm install playwright && node tests/run.mjs
 
-Fonts: Noto Sans SC and Zhi Mang Xing (SIL Open Font License), subset. Meanings from CC-CEDICT (CC BY-SA 4.0), characters from Make Me a Hanzi.
+Fonts: Noto Sans SC and Zhi Mang Xing (SIL Open Font License), subset. Meanings from CC-CEDICT (CC BY-SA 4.0), characters from Make Me a Hanzi. Stroke data in `src/data/strokes.json` from hanzi-writer-data (Arphic Public License).

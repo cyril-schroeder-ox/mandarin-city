@@ -25,8 +25,8 @@ function closeSheet(){if(!$('sheet').classList.contains('on'))return;$('sheet').
 function closeAll(){closeWord();closeSheet()}
 
 /* A place: a picture, someone speaking, and rows to choose from. Words can be looked up everywhere; only the round button chooses. */
-const LEFT=Symbol('left');let askRes=null;
-async function scene(place,fn){closeAll();paused++;path=[];arrive=null;$('scene').className='on full';hist(1);$('body').innerHTML='';try{await fn()}catch(e){if(e!==LEFT)throw e}
+const LEFT=Symbol('left');let askRes=null,leftEarly=false;
+async function scene(place,fn){closeAll();paused++;path=[];arrive=null;$('scene').className='on full';hist(1);$('body').innerHTML='';try{await fn()}catch(e){if(e!==LEFT)throw e;leftEarly=true}
  $('scene').className='';askRes=null;paused=Math.max(0,paused-1);last=performance.now();closeWord();save();hud()}
 function art(place,who,extra){curArt=[place,who,extra];paintArt()}
 let curArt=null;
@@ -43,7 +43,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b
 
 /* Android back closes the word, then the panel, then leaves the place. */
 function hist(){try{if(!history.state?.g)history.pushState({g:1},'')}catch(e){}}
-addEventListener('popstate',()=>{if($('pop').classList.contains('on')){closeWord();hist();return}if($('sheet').classList.contains('on')){if(sheetUp){sheetUp();hist();return}closeAll();if($('scene').classList.contains('on'))hist();return}
+addEventListener('popstate',()=>{if($('pop').classList.contains('on')){cardUp();hist();return}if($('sheet').classList.contains('on')){if(sheetUp){sheetUp();hist();return}closeAll();if($('scene').classList.contains('on'))hist();return}
  if($('scene').classList.contains('on')){if(!$('leave').hidden)$('leave').click();else hist()}});
 
 /* ---------- scene pictures ---------- */

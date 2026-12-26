@@ -5,7 +5,7 @@ const tone=s=>{const n=s.normalize('NFD');return /\u0304/.test(n)?1:/\u0301/.tes
 const pyHTML=p=>p.split(/\s+/).map(s=>`<span class="t${tone(s)}">${esc(s)}</span>`).join(' ');
 const LOOK=5;
 function openWord(w){const d=DICT[w];if(!d)return;const k=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0};const again=k.lk&&k.lk!=G.d||k.lt;let cost=0;
- if(again&&k.lk!=G.d){cost=LOOK;pass(LOOK)}k.lk=G.d;k.lt=1;setLv(k,0);
+ if(again&&k.lk!=G.d&&!calm()){cost=LOOK;pass(LOOK)}k.lk=G.d;k.lt=1;setLv(k,0);
  if(isNew(w)&&!G.newd.includes(w))G.newd.push(w);save();
  const cs=[...w].length>1?[...w].filter(c=>CHARS[c]).map(c=>`<div class="chr"><b lang="zh-CN">${c}</b><span>${pyHTML(CHARS[c][0])}</span><i>${esc(CHARS[c][1])}</i></div>`).join(''):'';
  $('pop').innerHTML=`<div class="ph"><b lang="zh-CN">${esc(w)}</b><div><div class="py">${pyHTML(d[0])}</div><div>${esc(d[1])}</div></div><button class="ic" data-act="say" data-w="${esc(w)}" aria-label="Listen">${I.spk}</button></div>${cs}

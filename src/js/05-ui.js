@@ -3,14 +3,14 @@ const hhmm=t=>{t=((t%1440)+1440)%1440;return `${t/60|0}:${String(t%60|0).padStar
 const day=d=>DAYS[d%7];
 function toast(s){const t=document.createElement('div');t.className='toast';t.innerHTML=s;$('toasts').append(t);setTimeout(()=>t.remove(),3600)}
 let hudKey='';
-function hud(){const k=[G.d,G.t|0,G.money,G.food|0,G.energy|0,G.mood|0,G.wx,G.msgs.filter(m=>!m.read).length,G.tasks.map(t=>t.zh).join(),Object.keys(G.bag).length,G.wish&&G.wish.w,G.ill&&G.ill.i].join();if(k==hudKey)return;hudKey=k;
+function hud(){if(calm())return lifeHud();const k=[G.d,G.t|0,G.money,G.food|0,G.energy|0,G.mood|0,G.wx,G.msgs.filter(m=>!m.read).length,G.tasks.map(t=>t.zh).join(),Object.keys(G.bag).length,G.wish&&G.wish.w,G.ill&&G.ill.i].join();if(k==hudKey)return;hudKey=k;
  $('clock').innerHTML=`<b>${hhmm(G.t)}</b>${zh(day(G.d))}<span class="wxi">${I[WX[G.wx]]}</span>`;$('money').innerHTML=`<b>${G.money}</b>${zh('元')}`;
  $('needs').innerHTML=[['food',G.food,'Food'],['bolt',G.energy,'Energy'],['heart',G.mood,'Mood']].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0} of 100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join('');
  const un=G.msgs.filter(m=>!m.read).length;$('bph').innerHTML=I.phone+(un?`<em>${un}</em>`:'');$('bbag').innerHTML=I.bag+(Object.keys(G.bag).length?`<em class="q">${Object.values(G.bag).reduce((a,b)=>a+b,0)}</em>`:'');
  const th=[];if(G.ill)th.push(`<div>${zh('我 '+(ILL[G.ill.i][0]=='感冒'?'感冒 了':ILL[G.ill.i][0])+' 。',ILL[G.ill.i][1])}</div>`);for(const t of [...G.tasks].sort((a,b)=>(b.k=='send')-(a.k=='send')))th.push(`<div>${zh(t.zh,t.en)}</div>`);if(G.wish)th.push(`<div class="w">${zh(wishZh(),G.wish.en)}</div>`);$('task').innerHTML=th.join('');$('task').hidden=!th.length}
 const wishZh=()=>`我 想 ${G.wish.v} ${G.wish.w} 。`;
 /* Time passes and needs run down. */
-function pass(m,street){G.t+=m;const h=m/60;G.food=clamp(G.food-6.5*h,0,100);G.energy=clamp(G.energy-(G.food<=0?11:5)*h,0,100);G.mood=clamp(G.mood-(G.food<20||G.ill?4:1)*h,0,100);
+function pass(m,street){if(calm())return hud();G.t+=m;const h=m/60;G.food=clamp(G.food-6.5*h,0,100);G.energy=clamp(G.energy-(G.food<=0?11:5)*h,0,100);G.mood=clamp(G.mood-(G.food<20||G.ill?4:1)*h,0,100);
  if(street&&G.wx=='下雨'&&!G.bag['伞']){G.mood=clamp(G.mood-.12*m,0,100);G.wet=(G.wet||0)+m}
  if(G.job&&G.tasks.some(t=>t.k=='send'&&!t.late&&G.t>t.due)){for(const t of G.tasks)if(t.k=='send'&&G.t>t.due)t.late=true}
  for(const t of G.tasks.filter(t=>t.k=='meet'))if(G.d>t.day||G.t>t.at*60+90){G.tasks=G.tasks.filter(x=>x!=t);msg('li','你 今天 没 来 。 没关系 ， 下 次 见 ！','You did not come today. It is all right, see you next time!');G.mood=clamp(G.mood-8,0,100)}
@@ -33,12 +33,12 @@ let curArt=null;
 function talk(who,z,e){const n=who&&WHO[who];return `<div class="say">${n?`<small>${zh(n)}</small>`:''}<p>${zh(z,e)}</p>${e?`<button class="en" data-en="${esc(e)}">EN</button>`:''}</div>`}
 /* rows: [html, value]. Resolves with the value. */
 function ask(top,rows,{bar='',cls='',leave=true}={}){$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`<button class="tile" data-i="${i}">${r[0]}</button>`:r[2]=='head'?`<h3>${r[0]}</h3>`:`<div class="row ${r[2]||''}"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="Choose">${I.go}</button></div>`).join('')+`</div>`+bar;$('body').scrollTop=0;hud();
- return new Promise((res,rej)=>{askRes={pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
+ return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label='OK')=>ask(top,[],{bar:`<button class="btn red wide" data-next>${label}</button>`,leave:false});
 function answer(k,v){const a=askRes;if(!a)return;askRes=null;closeWord();a[k](v)}
-$('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)answer('pick',+b.dataset.i);else if(e.target.closest('[data-next]'))answer('next')});
+$('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)b.classList.add('hit');if(b)answer('pick',+b.dataset.i);else if(e.target.closest('[data-next]'))answer('next')});
 $('leave').addEventListener('click',()=>answer('leave'));
-document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){pass(10);b.outerHTML=`<span class="ens">${esc(b.dataset.en)} <i class="cost">+10 min</i></span>`;return}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){pass(10);b.outerHTML=`<span class="ens">${esc(b.dataset.en)}${calm()?'':' <i class="cost">+10 min</i>'}</span>`;return}
  if(e.target.closest('[data-close]')||e.target==$('dim'))closeAll()});
 
 /* Android back closes the word, then the panel, then leaves the place. */

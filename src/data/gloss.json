@@ -133,7 +133,7 @@
 ],
 "下": [
 "xià",
-"next; down; below"
+"down; next; to fall (rain, snow)"
 ],
 "个": [
 "gè",
@@ -281,7 +281,7 @@
 ],
 "打": [
 "dǎ",
-"to play (a game); to make (a phone call); to hit"
+"to hit; to play (a game); to beat"
 ],
 "打包": [
 "dǎ bāo",
@@ -340,8 +340,8 @@
 "milk"
 ],
 "王": [
-"Wáng",
-"Wang (a surname); king"
+"wáng",
+"king; Wang (a surname)"
 ],
 "电梯": [
 "diàn tī",
@@ -461,7 +461,7 @@
 ],
 "阿姨": [
 "ā yí",
-"auntie (polite for a woman of your mother's age)"
+"aunt (mother's sister); auntie"
 ],
 "阴": [
 "yīn",
@@ -485,7 +485,7 @@
 ],
 "骑": [
 "qí",
-"to ride (a bike)"
+"to ride"
 ],
 "刮风": [
 "guā fēng",
@@ -517,15 +517,15 @@
 ],
 "前": [
 "qián",
-"before; in front"
+"forward; front"
 ],
 "后": [
 "hòu",
-"after; behind"
+"back; after"
 ],
 "带": [
 "dài",
-"to take along; to bring"
+"to bring; to take along"
 ],
 "房东": [
 "fáng dōng",
@@ -537,7 +537,7 @@
 ],
 "米饭": [
 "mǐ fàn",
-"cooked rice"
+"rice (cooked)"
 ],
 "两": [
 "liǎng",
@@ -586,5 +586,1073 @@
 "胡": [
 "hú",
 "to win a hand of mahjong"
+],
+"积木": [
+"jī mù",
+"building blocks"
+],
+"小卖部": [
+"xiǎo mài bù",
+"corner shop; kiosk"
+],
+"站起来": [
+"zhàn qǐ lái",
+"to stand up"
+],
+"冰淇淋": [
+"bīng qí lín",
+"ice cream"
+],
+"画画": [
+"huà huà",
+"to draw; art class"
+],
+"语文": [
+"yǔ wén",
+"Chinese (school subject)"
+],
+"年轻人": [
+"nián qīng rén",
+"young person; young adult"
+],
+"木": [
+"mù",
+"wood; tree"
+],
+"只": [
+"zhī",
+"(measure word for animals)"
+],
+"块": [
+"kuài",
+"piece; (measure word for pieces)"
+],
+"瓶": [
+"píng",
+"bottle; bottle of"
+],
+"支": [
+"zhī",
+"(measure word for pens and pencils)"
+],
+"头": [
+"tóu",
+"head"
+],
+"手": [
+"shǒu",
+"hand"
+],
+"脚": [
+"jiǎo",
+"foot"
+],
+"嘴巴": [
+"zuǐ ba",
+"mouth"
+],
+"耳朵": [
+"ěr duo",
+"ear"
+],
+"肚子": [
+"dù zi",
+"tummy; belly"
+],
+"眼睛": [
+"yǎn jing",
+"eye"
+],
+"妈妈": [
+"mā ma",
+"mum"
+],
+"爸爸": [
+"bà ba",
+"dad"
+],
+"爷爷": [
+"yé ye",
+"grandpa (father's father)"
+],
+"奶奶": [
+"nǎi nai",
+"grandma (father's mother)"
+],
+"宝宝": [
+"bǎo bao",
+"baby"
+],
+"困": [
+"kùn",
+"sleepy"
+],
+"冷": [
+"lěng",
+"cold"
+],
+"热": [
+"rè",
+"hot"
+],
+"疼": [
+"téng",
+"to hurt; sore"
+],
+"洗": [
+"xǐ",
+"to wash"
+],
+"哭": [
+"kū",
+"to cry"
+],
+"笑": [
+"xiào",
+"to laugh; to smile"
+],
+"喝": [
+"hē",
+"to drink"
+],
+"吃": [
+"chī",
+"to eat"
+],
+"睡觉": [
+"shuì jiào",
+"to sleep"
+],
+"高兴": [
+"gāo xìng",
+"happy; glad"
+],
+"大": [
+"dà",
+"big"
+],
+"小": [
+"xiǎo",
+"small"
+],
+"狗": [
+"gǒu",
+"dog"
+],
+"鸟": [
+"niǎo",
+"bird"
+],
+"马": [
+"mǎ",
+"horse"
+],
+"牛": [
+"niú",
+"cow; ox"
+],
+"羊": [
+"yáng",
+"sheep; goat"
+],
+"猪": [
+"zhū",
+"pig"
+],
+"鸡": [
+"jī",
+"chicken"
+],
+"兔子": [
+"tù zi",
+"rabbit"
+],
+"猫": [
+"māo",
+"cat"
+],
+"鱼": [
+"yú",
+"fish"
+],
+"球": [
+"qiú",
+"ball"
+],
+"书": [
+"shū",
+"book"
+],
+"门": [
+"mén",
+"door; gate"
+],
+"灯": [
+"dēng",
+"lamp; light"
+],
+"床": [
+"chuáng",
+"bed"
+],
+"桌子": [
+"zhuō zi",
+"table; desk"
+],
+"杯子": [
+"bēi zi",
+"cup; glass"
+],
+"厕所": [
+"cè suǒ",
+"toilet"
+],
+"鞋": [
+"xié",
+"shoe"
+],
+"电视": [
+"diàn shì",
+"television"
+],
+"笔": [
+"bǐ",
+"pen; brush"
+],
+"红色": [
+"hóng sè",
+"red"
+],
+"蓝色": [
+"lán sè",
+"blue"
+],
+"黄色": [
+"huáng sè",
+"yellow"
+],
+"绿色": [
+"lǜ sè",
+"green"
+],
+"白色": [
+"bái sè",
+"white"
+],
+"黑色": [
+"hēi sè",
+"black"
+],
+"上面": [
+"shàng miàn",
+"on top; above"
+],
+"下面": [
+"xià miàn",
+"under; below"
+],
+"前面": [
+"qián miàn",
+"in front"
+],
+"后面": [
+"hòu miàn",
+"behind; the back"
+],
+"里面": [
+"lǐ miàn",
+"inside"
+],
+"旁边": [
+"páng biān",
+"next to; beside"
+],
+"跑": [
+"pǎo",
+"to run"
+],
+"跳": [
+"tiào",
+"to jump"
+],
+"举手": [
+"jǔ shǒu",
+"to raise your hand"
+],
+"跳舞": [
+"tiào wǔ",
+"to dance"
+],
+"唱歌": [
+"chàng gē",
+"to sing"
+],
+"本子": [
+"běn zi",
+"notebook"
+],
+"书包": [
+"shū bāo",
+"schoolbag"
+],
+"尺子": [
+"chǐ zi",
+"ruler (for measuring)"
+],
+"铅笔": [
+"qiān bǐ",
+"pencil"
+],
+"太阳": [
+"tài yang",
+"sun"
+],
+"车": [
+"chē",
+"car; vehicle"
+],
+"树": [
+"shù",
+"tree"
+],
+"房子": [
+"fáng zi",
+"house"
+],
+"箱子": [
+"xiāng zi",
+"box; suitcase"
+],
+"山": [
+"shān",
+"mountain; hill"
+],
+"雨": [
+"yǔ",
+"rain"
+],
+"糖": [
+"táng",
+"sweets; sugar"
+],
+"饼干": [
+"bǐng gān",
+"biscuit"
+],
+"操场": [
+"cāo chǎng",
+"playground; sports field"
+],
+"作业": [
+"zuò yè",
+"homework"
+],
+"考试": [
+"kǎo shì",
+"exam; to take an exam"
+],
+"上课": [
+"shàng kè",
+"to go to class"
+],
+"下课": [
+"xià kè",
+"class is over"
+],
+"体育": [
+"tǐ yù",
+"sports; PE"
+],
+"数学": [
+"shù xué",
+"maths"
+],
+"课": [
+"kè",
+"lesson; class"
+],
+"课表": [
+"kè biǎo",
+"timetable"
+],
+"捉迷藏": [
+"zhuō mí cáng",
+"hide and seek"
+],
+"小明": [
+"Xiǎo Míng",
+"Xiao Ming (a name)"
+],
+"得": [
+"de",
+"(links a verb to how it is done)"
+],
+"它": [
+"tā",
+"it"
+],
+"加": [
+"jiā",
+"plus; to add"
+],
+"几": [
+"jǐ",
+"how many; what number"
+],
+"岁": [
+"suì",
+"years old"
+],
+"长": [
+"cháng",
+"long"
+],
+"长大": [
+"zhǎng dà",
+"to grow up"
+],
+"加油": [
+"jiā yóu",
+"go for it! (cheering on)"
+],
+"动": [
+"dòng",
+"to move"
+],
+"毛": [
+"máo",
+"wool; hair; fur"
+],
+"会": [
+"huì",
+"can; to know how to"
+],
+"拿": [
+"ná",
+"to take; to hold"
+],
+"玩": [
+"wán",
+"to play"
+],
+"再": [
+"zài",
+"again"
+],
+"黑": [
+"hēi",
+"dark; black"
+],
+"浴缸": [
+"yù gāng",
+"bathtub"
+],
+"人生": [
+"rén shēng",
+"life"
+],
+"可以": [
+"kě yǐ",
+"can; may"
+],
+"腿": [
+"tuǐ",
+"leg"
+],
+"都": [
+"dōu",
+"all; both"
+],
+"完": [
+"wán",
+"to finish"
+],
+"水": [
+"shuǐ",
+"water"
+],
+"鸡蛋": [
+"jī dàn",
+"egg"
+],
+"日": [
+"rì",
+"sun; day"
+],
+"月": [
+"yuè",
+"moon; month"
+],
+"火": [
+"huǒ",
+"fire"
+],
+"口": [
+"kǒu",
+"mouth; opening"
+],
+"女": [
+"nǚ",
+"woman; female"
+],
+"中": [
+"zhōng",
+"middle"
+],
+"上": [
+"shàng",
+"up; on"
+],
+"看": [
+"kàn",
+"to look; to read; to watch"
+],
+"肉": [
+"ròu",
+"meat"
+],
+"草": [
+"cǎo",
+"grass"
+],
+"才": [
+"cái",
+"only then"
+],
+"说": [
+"shuō",
+"to say"
+],
+"写": [
+"xiě",
+"to write"
+],
+"晚安": [
+"wǎn ān",
+"good night"
+],
+"新": [
+"xīn",
+"new"
+],
+"也": [
+"yě",
+"also; too"
+],
+"做": [
+"zuò",
+"to make; to do"
+],
+"短": [
+"duǎn",
+"short"
+],
+"高": [
+"gāo",
+"high; tall"
+],
+"你们": [
+"nǐ men",
+"you (more than one person)"
+],
+"小学生": [
+"xiǎo xué shēng",
+"primary school pupil; schoolchild"
+],
+"走路": [
+"zǒu lù",
+"to walk"
+],
+"对": [
+"duì",
+"right; correct"
+],
+"开始": [
+"kāi shǐ",
+"to begin; to start"
+],
+"毕业": [
+"bì yè",
+"to graduate; to finish school"
+],
+"吃饭": [
+"chī fàn",
+"to eat; to have a meal"
+],
+"爱": [
+"ài",
+"to love; to like"
+],
+"长颈鹿": [
+"cháng jǐng lù",
+"giraffe"
+],
+"企鹅": [
+"qǐ é",
+"penguin"
+],
+"鸭子": [
+"yā zi",
+"duck"
+],
+"熊": [
+"xióng",
+"bear"
+],
+"蛇": [
+"shé",
+"snake"
+],
+"玩具": [
+"wán jù",
+"toy; toys"
+],
+"汽车": [
+"qì chē",
+"car"
+],
+"船": [
+"chuán",
+"boat; ship"
+],
+"星星": [
+"xīng xing",
+"star"
+],
+"云": [
+"yún",
+"cloud"
+],
+"帽子": [
+"mào zi",
+"hat; cap"
+],
+"手套": [
+"shǒu tào",
+"glove"
+],
+"穿": [
+"chuān",
+"to wear; to put on (clothes)"
+],
+"戴": [
+"dài",
+"to wear; to put on (hat, gloves, glasses)"
+],
+"外边": [
+"wài bian",
+"outside"
+],
+"叫": [
+"jiào",
+"to be called; to shout"
+],
+"汪汪": [
+"wāng wāng",
+"woof woof"
+],
+"喵喵": [
+"miāo miāo",
+"meow"
+],
+"咩咩": [
+"miē miē",
+"baa"
+],
+"哞哞": [
+"mōu mōu",
+"moo"
+],
+"嘎嘎": [
+"gā gā",
+"quack quack"
+],
+"哼哼": [
+"hēng hēng",
+"oink oink"
+],
+"叔叔": [
+"shū shu",
+"uncle (father's younger brother)"
+],
+"妹妹": [
+"mèi mei",
+"younger sister"
+],
+"比": [
+"bǐ",
+"than; compared with"
+],
+"踢足球": [
+"tī zú qiú",
+"to play football"
+],
+"打篮球": [
+"dǎ lán qiú",
+"to play basketball"
+],
+"打乒乓球": [
+"dǎ pīng pāng qiú",
+"to play table tennis"
+],
+"弹钢琴": [
+"tán gāng qín",
+"to play the piano"
+],
+"骑自行车": [
+"qí zì xíng chē",
+"to ride a bicycle"
+],
+"放风筝": [
+"fàng fēng zheng",
+"to fly a kite"
+],
+"做手工": [
+"zuò shǒu gōng",
+"to do crafts"
+],
+"下棋": [
+"xià qí",
+"to play chess"
+],
+"看书": [
+"kàn shū",
+"to read books"
+],
+"喜欢": [
+"xǐ huan",
+"to like"
+],
+"爱好": [
+"ài hào",
+"hobby; interest"
+],
+"少年宫": [
+"shào nián gōng",
+"children's club (after-school activity centre)"
+],
+"公交车": [
+"gōng jiāo chē",
+"bus"
+],
+"公交车站": [
+"gōng jiāo chē zhàn",
+"bus stop"
+],
+"自行车": [
+"zì xíng chē",
+"bicycle"
+],
+"摩托车": [
+"mó tuō chē",
+"motorbike"
+],
+"高铁": [
+"gāo tiě",
+"high-speed train"
+],
+"开": [
+"kāi",
+"to open; to drive; to bloom"
+],
+"北京": [
+"Běi jīng",
+"Beijing"
+],
+"上海": [
+"Shàng hǎi",
+"Shanghai"
+],
+"广州": [
+"Guǎng zhōu",
+"Guangzhou"
+],
+"成都": [
+"Chéng dū",
+"Chengdu"
+],
+"西安": [
+"Xī ān",
+"Xi'an"
+],
+"城市": [
+"chéng shì",
+"city"
+],
+"哪个": [
+"nǎ ge",
+"which"
+],
+"东边": [
+"dōng bian",
+"east; east side"
+],
+"西边": [
+"xī bian",
+"west; west side"
+],
+"南边": [
+"nán bian",
+"south; south side"
+],
+"北边": [
+"běi bian",
+"north; north side"
+],
+"中间": [
+"zhōng jiān",
+"middle; between"
+],
+"中国": [
+"Zhōng guó",
+"China"
+],
+"美国": [
+"Měi guó",
+"United States"
+],
+"墨西哥": [
+"Mò xī gē",
+"Mexico"
+],
+"英国": [
+"Yīng guó",
+"United Kingdom; Britain"
+],
+"法国": [
+"Fǎ guó",
+"France"
+],
+"德国": [
+"Dé guó",
+"Germany"
+],
+"日本": [
+"Rì běn",
+"Japan"
+],
+"西班牙": [
+"Xī bān yá",
+"Spain"
+],
+"春天": [
+"chūn tiān",
+"spring"
+],
+"地球": [
+"dì qiú",
+"the earth"
+],
+"科学": [
+"kē xué",
+"science"
+],
+"半": [
+"bàn",
+"half"
+],
+"早上": [
+"zǎo shang",
+"morning"
+],
+"中午": [
+"zhōng wǔ",
+"noon"
+],
+"现在": [
+"xiàn zài",
+"now"
+],
+"步": [
+"bù",
+"step"
+],
+"条": [
+"tiáo",
+"(measure word for long things)"
+],
+"低": [
+"dī",
+"low"
+],
+"她": [
+"tā",
+"she; her"
+],
+"他": [
+"tā",
+"he; him"
+],
+"小红": [
+"Xiǎo Hóng",
+"Xiao Hong (a name)"
+],
+"路": [
+"lù",
+"road; (bus) route"
+],
+"纸": [
+"zhǐ",
+"paper"
+],
+"剪": [
+"jiǎn",
+"to cut (with scissors)"
+],
+"土": [
+"tǔ",
+"soil; earth"
+],
+"浇": [
+"jiāo",
+"to water; to pour"
+],
+"然后": [
+"rán hòu",
+"then; after that"
+],
+"最后": [
+"zuì hòu",
+"finally; last"
+],
+"风筝": [
+"fēng zheng",
+"kite"
+],
+"菜": [
+"cài",
+"vegetable; dish"
+],
+"切": [
+"qiē",
+"to cut; to slice"
+],
+"炒": [
+"chǎo",
+"to stir-fry"
+],
+"河边": [
+"hé biān",
+"riverside"
+],
+"运动鞋": [
+"yùn dòng xié",
+"trainers; sports shoes"
+],
+"喝茶": [
+"hē chá",
+"to drink tea"
+],
+"烧": [
+"shāo",
+"to boil; to burn"
+],
+"太极拳": [
+"tài jí quán",
+"tai chi"
+],
+"烤": [
+"kǎo",
+"to bake; to roast"
+],
+"种花": [
+"zhòng huā",
+"to plant flowers"
+],
+"做蛋糕": [
+"zuò dàn gāo",
+"to bake a cake"
+],
+"做饭": [
+"zuò fàn",
+"to cook"
+],
+"踢": [
+"tī",
+"to kick"
+],
+"左": [
+"zuǒ",
+"left"
+],
+"右": [
+"yòu",
+"right"
+],
+"歌": [
+"gē",
+"song"
+],
+"眼镜": [
+"yǎn jìng",
+"glasses"
+],
+"照片": [
+"zhào piàn",
+"photo"
+],
+"冰": [
+"bīng",
+"ice"
+],
+"绿": [
+"lǜ",
+"green"
+],
+"黄": [
+"huáng",
+"yellow"
+],
+"红": [
+"hóng",
+"red"
+],
+"矮": [
+"ǎi",
+"short (not tall)"
+],
+"圆": [
+"yuán",
+"round"
+],
+"晒": [
+"shài",
+"to dry or bask in the sun"
+],
+"国家": [
+"guó jiā",
+"country"
+],
+"旅游": [
+"lǚ yóu",
+"to travel; tourism"
+],
+"写字": [
+"xiě zì",
+"to write (characters)"
+],
+"用": [
+"yòng",
+"to use; with"
+],
+"小时": [
+"xiǎo shí",
+"hour"
+],
+"季节": [
+"jì jié",
+"season"
+],
+"年": [
+"nián",
+"year"
+],
+"三十": [
+"sān shí",
+"thirty"
+],
+"十二": [
+"shí èr",
+"twelve"
 ]
 }

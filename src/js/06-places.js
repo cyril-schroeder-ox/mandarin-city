@@ -13,7 +13,8 @@ async function eat(k,hot){const it=ITEMS[k],d=DISH.find(d=>d[0]==k);if(it[3]=='t
 
 function closedSign(k){const [n,e,a,b]=PLACE[k],h=G.t/60;if(!isOpen(k))return sheet(`<div class="plate">${zh(n,e)}</div><p class="big">${zh('还 没有 开门','Not open yet')}</p>`);
  if(a!=null&&(h<a||h>=b))return sheet(`<div class="plate">${zh(n,e)}</div><p class="big">${zh('关门 了','Closed')}</p><p>${zh('营业 时间',"Opening hours")} ${a}:00–${hhmm(b*60)}</p>`);return null}
-function enter(k){if(closedSign(k))return;({b1:()=>block('b1'),b2:()=>block('b2'),b3:()=>block('b3'),noodle,shop:market,pharm:pharmacy,metro:subway,park,table:mahjong})[k]()}
+const enter=k=>stage().enter(k);
+function cityEnter(k){if(closedSign(k))return;({b1:()=>block('b1'),b2:()=>block('b2'),b3:()=>block('b3'),noodle,shop:market,pharm:pharmacy,metro:subway,park,table:mahjong})[k]()}
 
 /* ---------- noodle shop ---------- */
 const menuNow=()=>{const m=isOpen('menu3')?3:isOpen('menu2')?2:1;return DISH.filter(d=>d[6]<=m)};
@@ -76,4 +77,4 @@ async function door(b,f,n){art('door',null,n);
   t.need.forEach(bagTake);doneTask(t);G.money+=t.pay;need('mood',10);G.friends[t.who]=(G.friends[t.who]||0)+1;used(t.zh);return tell(talk(t.who,'太 好 了 ， 谢谢 你 ！ 这 是 给 你 的 钱 。','Great, thank you! Here is the money for you.')+`<p class="big">+${t.pay} ${zh('元')}</p>`)}
  art('door',any(['x1','x2','x3']),n);pass(10);need('mood',-2);await tell(talk('','你 找 谁 ？ 你 走 错 门 了 。','Who are you looking for? You have the wrong door.'))}
 
-const park=()=>scene('out',async()=>{art('out',null,'🌳');const a=await ask(`<div class="plate green">${zh('和平 公园','Peace Park')}</div>`,[[zh('坐 一会儿','to sit for a while'),0],[zh('走走','to take a walk'),1]]);pass(30);if(a){need('mood',9);need('energy',-3)}else{need('mood',6);need('energy',6)}used(a?'走走':'坐 一会儿');wishHit('公园');toast(a?'A walk around the pond':'A rest by the pond')});
+const park=()=>scene('out',async()=>{art('out',null,'🌳');const a=await ask(`<div class="plate green">${zh('和平 公园','Peace Park')}</div>`,[[zh('坐 一会儿','to sit for a while'),0],[zh('走走','to take a walk'),1],[zh('爱好','hobbies'),2]]);if(a==2)return parkHobby();pass(30);if(a){need('mood',9);need('energy',-3)}else{need('mood',6);need('energy',6)}used(a?'走走':'坐 一会儿');wishHit('公园');toast(a?'A walk around the pond':'A rest by the pond')});

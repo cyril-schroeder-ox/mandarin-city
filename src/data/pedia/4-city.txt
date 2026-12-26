@@ -1,0 +1,329 @@
+# places|城里的地方|Places in town|🏙️|城市
+银行|🏦|bank|存钱、取钱、换钱的地方。|Where you deposit, withdraw and change money.
+邮局|📮|post office|寄信和包裹的地方，颜色是绿的。|Where you send letters and parcels, its colour is green.
+医院|🏥|hospital|生病了去这里，有医生和护士。|You go there when ill, there are doctors and nurses.
+药店|💊|pharmacy|买感冒药的地方。|Where you buy cold medicine.
+超市|🛒|supermarket|很大，什么都卖，自己拿，最后付钱。|Big, sells everything, you take things yourself and pay at the end.
+便利店|🏪|convenience store|小小的，二十四小时都开门。|Small and open twenty-four hours.
+商场|🏬|shopping mall|很多层，有衣服、电影院和饭馆。|Many floors with clothes, a cinema and restaurants.
+菜市场|🥬|food market|早上最热闹，买新鲜的菜和鱼，可以讲价。|Busiest in the morning, fresh vegetables and fish, you can bargain.
+饭馆|🍽️|restaurant|不想做饭，就来这里吃。|If you do not want to cook you eat here.
+书店|📚|bookshop|卖小说、词典和地图。|Sells novels, dictionaries and maps.
+图书馆|📖|library|可以借小说回家看，要安静。|You can take novels home to read, be quiet.
+学校|🏫|school|孩子每天来这里上课。|Children come here every day for lessons.
+幼儿园|🧒|kindergarten|三岁到六岁的孩子去的地方。|For children from three to six.
+大学|🎓|university|十八岁以后，考上了才能去。|After eighteen, if you pass the exam.
+公园|🌳|park|早上老人在这里打太极拳。|Old people do tai chi here in the morning.
+动物园|🦁|zoo|可以看老虎、大象和猴子。|You can see tigers, elephants and monkeys.
+博物馆|🏛️|museum|看很老的东西，常常要预约。|For looking at very old things, often you must book.
+电影院|🎬|cinema|里面很黑，有很大的屏幕和爆米花。|Dark inside, with a big screen and popcorn.
+体育馆|🏟️|sports hall|打篮球、看比赛的地方。|For playing basketball and watching matches.
+游泳池|🏊|swimming pool|有很多水，要带泳衣和泳帽。|Lots of water, bring a swimsuit and cap.
+健身房|🏋️|gym|人们在这里跑步，可是哪里都没去。|People run here but get nowhere.
+理发店|💈|hairdresser's|头发太长了，去这里剪。|Go here when your hair is too long.
+洗衣店|🧺|laundry|帮你洗衣服，过两天来拿。|They wash your clothes, collect them two days later.
+酒店|🏨|hotel|旅游的时候住的地方，要给护照。|Where you stay when travelling, you show your passport.
+酒吧|🍸|bar|晚上去喝酒、听音乐的地方。|For drinks and music at night.
+派出所|👮|police station|东西丢了，去这里找警察。|If you lose something you find the police here.
+消防局|🚒|fire station|红色的车从这里出来，电话是119。|The red engines come from here, the number is 119.
+大使馆|🏛️|embassy|护照丢了，去自己国家的这个地方。|If you lose your passport, go to your own country's one.
+火车站|🚉|railway station|坐高铁去别的城市，先来这里。|To take a fast train to another city you come here first.
+机场|🛫|airport|坐飞机的地方，要早到两个小时。|Where you take a plane, be two hours early.
+地铁站|🚇|metro station|在地下，入口有大大的标志。|Underground, with a big sign at the entrance.
+公交车站|🚏|bus stop|站在路边等，看看几路车来了。|You wait by the road and see which number comes.
+停车场|🅿️|car park|很多车停在这里，按小时付钱。|Many cars stand here, you pay by the hour.
+加油站|⛽|petrol station|车没油了，来这里。|You come here when the car is out of petrol.
+广场|⛲|public square|城市中间很大很平的地方，晚上有人跳舞。|A big flat place in the centre where people dance in the evening.
+教堂|⛪|church|星期天有的人去这里唱歌、结婚也在这里。|Some people sing here on Sundays, and marry here.
+寺庙|🛕|temple|里面有和尚和很大的佛像。|With monks and big Buddha statues inside.
+小区|🏘️|residential compound|很多楼在一起，门口有保安。|Many blocks together with a guard at the gate.
+胡同|🏮|hutong, old Beijing lane|北京的老街，很窄，两边是老房子。|An old narrow street in Beijing with old houses on both sides.
+夜市|🍢|night market|晚上才开，有很多小吃，人很多。|Opens only at night, many snacks, crowded.
+
+# transport|交通|Transport|🚇|城市
+地铁|🚇|metro|在地下跑，不会堵车。|Runs underground, never in a traffic jam.
+公交车|🚌|bus|很大，停很多站，两块钱。|Big, makes many stops, two yuan.
+出租车|🚕|taxi|在路边招手，司机带你去，按公里付钱。|You wave by the road, the driver takes you, you pay by the kilometre.
+网约车|📱|ride ordered by app|用手机叫的车，先看车牌号。|A car you call by phone, check the number plate first.
+高铁|🚄|high-speed train|一个小时三百公里，从北京到上海四个多小时。|Three hundred kilometres an hour, Beijing to Shanghai in a bit over four hours.
+火车|🚂|train|很长，可以在上面睡一个晚上。|Long, you can sleep on it overnight.
+飞机|✈️|plane|在天上飞，去别的国家最快。|Flies in the sky, the fastest way to other countries.
+船|⛵|boat, ship|在水上走。|Travels on water.
+自行车|🚲|bicycle|两个轮子，用脚骑，不用油。|Two wheels, you pedal, no petrol.
+共享单车|🚲|shared bike|扫码就能骑，到了停在路边。|Scan a code to ride, leave it by the road when you arrive.
+电动车|🛵|electric scooter|送外卖的人都骑它，很安静，小心！|Every delivery rider has one, silent, watch out!
+摩托车|🏍️|motorbike|两个轮子，很快很吵，要戴头盔。|Two wheels, fast and loud, wear a helmet.
+汽车|🚗|car|四个轮子，会开车的人才能开。|Four wheels, only people who can drive may drive it.
+卡车|🚚|lorry, truck|很大，用来运东西。|Big, for carrying goods.
+救护车|🚑|ambulance|白色的，送病人去医院，电话120。|White, takes patients to hospital, call 120.
+警车|🚓|police car|上面有红蓝色的灯。|Has red and blue lights on top.
+消防车|🚒|fire engine|红色的，有水和很长的梯子。|Red, with water and a long ladder.
+直升机|🚁|helicopter|不用跑道，可以停在楼上。|Needs no runway, can land on a building.
+轮船|🚢|steamship, ferry|很大，去海上的岛要坐它。|Big, takes you to islands.
+缆车|🚠|cable car|不想爬山，坐它上去。|If you do not want to climb the mountain, ride up in it.
+三轮车|🛺|tricycle, pedicab|有三个轮子，游客在胡同里喜欢坐。|Three wheels, tourists like it in the old lanes.
+高速公路|🛣️|motorway|没有红绿灯，可以开得很快，要付钱。|No traffic lights, you drive fast and pay a toll.
+红绿灯|🚦|traffic lights|红的停，绿的走。|Red stop, green go.
+斑马线|🚸|zebra crossing|过马路要走的白线。|The white lines where you cross the road.
+桥|🌉|bridge|从河的这边走到那边。|Takes you from one side of the river to the other.
+隧道|🚇|tunnel|从山里面或者水下面过去的路。|A road through a mountain or under water.
+头盔|⛑️|helmet|骑摩托车的时候戴，保护头。|Worn on a motorbike, protects your head.
+
+# directions|方向和位置|Directions and positions|🧭|城市
+东|➡️|east|太阳从这边出来。|The sun rises on this side.
+西|⬅️|west|太阳从这边下去。|The sun sets on this side.
+南|⬇️|south|越往这边走，天气越热。|The further this way, the hotter it gets.
+北|⬆️|north|哈尔滨在中国的这边，很冷。|Harbin is on this side of China, very cold.
+左边|👈|left side|中国人开车，方向盘在车的这一边。|In China the steering wheel is on this side of the car.
+右边|👉|right side|在中国，车在路的这一边走。|In China cars drive on this side of the road.
+前面|⬆️|in front, ahead|眼睛看的方向。|The way your eyes look.
+后面|⬇️|behind|看不见，要转头。|You cannot see it without turning your head.
+上面|🔝|on top, above|天在我们的这个地方。|The sky is there for us.
+下面|⏬|below, under|地铁在马路的这个地方。|Where the metro is, seen from the road.
+里面|📥|inside|外面太冷，快进来！|It is cold outside, come in quickly! That is where it is warm.
+外面|📤|outside|不在家里，在街上。|Not at home but in the street.
+中间|🎯|middle|不在左边，也不在右边。|Neither on the left nor on the right.
+旁边|↔️|next to|很近，就在手边。|Very close, right at hand.
+对面|🔄|opposite|过了马路就到。|You are there once you cross the road.
+附近|📍|nearby|不远，走几分钟就到。|Not far, a few minutes on foot.
+角落|📐|corner of a room|两面墙在一起的地方。|Where two walls meet.
+路口|➕|crossroads|两条路在这里见面，有红绿灯。|Two roads meet here with traffic lights.
+直走|⬆️|to go straight on|不左转，也不右转。|Turn neither left nor right.
+左转|↩️|to turn left|方向盘往左。|The steering wheel goes left.
+右转|↪️|to turn right|方向盘往右。|The steering wheel goes right.
+掉头|⤴️|to turn round|走错了，要往回走。|You went wrong and must go back.
+
+# jobs|工作|Jobs|👩‍⚕️|城市
+医生|👩‍⚕️|doctor|在医院工作，给病人看病。|Works in a hospital and treats patients.
+护士|💉|nurse|在医院给你打针，照顾病人。|Gives you injections in hospital and looks after patients.
+老师|👩‍🏫|teacher|在学校上课，改作业。|Teaches at school and corrects homework.
+警察|👮|police officer|抓小偷，帮助迷路的人。|Catches thieves and helps people who are lost.
+消防员|👨‍🚒|firefighter|不怕火，开红色的车。|Not afraid of fire, drives a red engine.
+厨师|👨‍🍳|cook, chef|在饭馆做饭，戴白色的高帽子。|Cooks in a restaurant with a tall white hat.
+服务员|🤵|waiter|给你菜单，帮你点菜。|Gives you the menu and takes your order.
+司机|🚕|driver|每天开车，知道所有的路。|Drives every day and knows all the roads.
+快递员|📦|courier|把包裹送到你家门口。|Brings parcels to your door.
+售货员|🛍️|shop assistant|在商店卖东西，帮你找尺寸。|Sells things in a shop and finds your size.
+收银员|💵|cashier|在超市算钱的人，会问你要不要袋子。|Takes the money in the supermarket and asks if you want a bag.
+农民|👨‍🌾|farmer|种菜的人，天天在田里。|Grows vegetables, in the fields every day.
+工人|👷|worker|在工厂或者工地上班。|Works in a factory or on a building site.
+律师|⚖️|lawyer|懂法律，帮你写合同。|Knows the law and writes contracts for you.
+记者|🎤|reporter|问很多问题，写新闻。|Asks many questions and writes the news.
+演员|🎭|actor|在电影和电视里，有时候哭，有时候笑。|In films and on television, sometimes crying, sometimes laughing.
+歌手|🎤|singer|开演唱会，声音很好听。|Gives concerts and has a lovely voice.
+画家|🎨|painter|用颜色工作，作品挂在墙上。|Works with colours, the work hangs on walls.
+作家|✍️|writer|写小说和故事的人。|Writes novels and stories.
+科学家|🔬|scientist|每天做实验，发现新东西。|Does experiments every day and finds new things.
+程序员|💻|programmer|每天对着电脑，常常加班。|In front of a computer all day, often works overtime.
+工程师|📐|engineer|想怎么造桥、造机器。|Works out how to build bridges and machines.
+飞行员|👨‍✈️|pilot|开飞机的人。|Flies the plane.
+导游|🚩|tour guide|拿着小旗子，给游客讲故事。|Holds a little flag and tells tourists stories.
+翻译|🗣️|interpreter, translator|会两种语言，帮大家听懂。|Knows two languages and helps everyone understand.
+牙医|🦷|dentist|看牙的人，小孩子很怕。|Looks at teeth, small children are scared.
+保安|💂|security guard|站在小区门口，看谁进来。|Stands at the gate and sees who comes in.
+清洁工|🧹|cleaner|很早起床，让街上干干净净。|Gets up early and keeps the streets clean.
+房东|🏠|landlord|房子是他的，你每个月给他钱。|The flat is theirs, you pay them every month.
+理发师|💇|hairdresser|给你剪头发，喜欢问你要不要办卡。|Cuts your hair and likes to sell you a membership card.
+法官|👨‍⚖️|judge|在法院，最后说谁对谁错。|In court, says in the end who is right.
+军人|🪖|soldier|保护国家，穿绿色的衣服。|Protects the country, wears green.
+秘书|🗂️|secretary|帮老板安排时间，写邮件。|Arranges the boss's time and writes emails.
+会计|🧾|accountant|在公司算钱的人。|Does the sums in a company.
+主播|🤳|live streamer|对着手机说话卖东西，很多人看。|Talks into a phone and sells things, many people watch.
+
+# body|身体|The body|🧍|人
+头|🙂|head|在身体最上面，想问题用的。|At the top of the body, for thinking.
+头发|💇|hair|长在头上，长了要剪。|Grows on your head, cut it when long.
+脸|😊|face|早上要洗，上面有眼睛、鼻子和嘴。|Washed in the morning, with eyes, nose and mouth on it.
+眼睛|👁️|eye|两个，用来看东西。|Two of them, for seeing.
+眉毛|🤨|eyebrow|在眼睛上面，弯弯的。|Above the eyes, curved.
+鼻子|👃|nose|用来闻味道，感冒的时候会流水。|For smelling, runs when you have a cold.
+嘴巴|👄|mouth|吃饭、说话都用它。|For eating and talking.
+耳朵|👂|ear|用来听，左边一个，右边一个。|For hearing, one left, one right.
+牙齿|🦷|tooth|白白的，一天刷两次。|White, brushed twice a day.
+舌头|👅|tongue|在嘴里，知道是甜还是咸。|In your mouth, it knows sweet from salty.
+脖子|🧣|neck|在头和身体中间，长颈鹿的最长。|Between head and body, the giraffe's is longest.
+肩膀|🎒|shoulder|书包背在这里。|Your school bag hangs here.
+胳膊|💪|arm|从肩膀到手，护士常在这里打针。|From shoulder to hand, nurses often inject here.
+手|✋|hand|吃饭以前要洗，写字、拿东西都要用。|Washed before eating, needed for writing and holding things.
+手指|☝️|finger|一边有五个，可以用来数数。|Five on each side, good for counting.
+指甲|💅|fingernail|长了要剪，有的女孩涂红色。|Cut when long, some girls paint them red.
+背|🔙|back|自己看不见，累了会疼。|You cannot see it yourself, aches when tired.
+肚子|🤰|belly|饿的时候会叫。|Rumbles when you are hungry.
+腰|🩳|waist, lower back|裤子在这里，坐太久会疼。|Trousers sit here, aches from sitting too long.
+屁股|🪑|bottom|坐下的时候用的地方。|What you sit on.
+腿|🦵|leg|用来走路和跑步。|For walking and running.
+膝盖|🦵|knee|在腿的中间，可以弯。|In the middle of the leg, it bends.
+脚|🦶|foot|穿在鞋里，走一天很累。|Inside your shoe, tired after a day's walking.
+皮肤|🧴|skin|包着整个身体，夏天会晒黑。|Covers the whole body, tans in summer.
+骨头|🦴|bone|身体里硬硬的，喝牛奶对它好。|The hard parts of your body, milk is good for them.
+血|🩸|blood|红色的，受伤的时候会流出来。|Red, comes out when you are hurt.
+心脏|🫀|heart (organ)|在胸口左边，一直在跳。|Left in your chest, always beating.
+大脑|🧠|brain|在头里面，记单词用的。|Inside your head, for remembering words.
+胃|🍽️|stomach (organ)|吃的东西先到这里。|Food comes here first.
+眼泪|😢|tears|难过的时候从眼睛里流出来。|Come from your eyes when you are sad.
+
+# health|看病|Health|🤒|人
+感冒|🤧|a cold|流鼻涕，头疼，多喝水，休息几天。|A runny nose, a headache, drink a lot and rest for some days.
+发烧|🤒|to have a fever|身体很热，超过三十八度。|Your body is hot, over thirty-eight degrees.
+咳嗽|😷|to cough|嗓子不舒服，晚上睡不好。|Your throat is sore and you sleep badly.
+头疼|🤕|headache|喝了太多酒，第二天早上就这样。|What you have the morning after too much alcohol.
+肚子疼|😖|stomach ache|吃了坏的东西，要找厕所。|You ate something bad and need the toilet.
+牙疼|🦷|toothache|吃太多糖，要去看牙医。|Too much sugar, off to the dentist.
+过敏|🤧|allergy|有的人吃了花生就这样，很危险。|Some people have it with peanuts, dangerous.
+受伤|🩹|to be injured|踢足球的时候摔倒了，腿流血。|Fell while playing football, the leg is bleeding.
+药|💊|medicine|生病的时候吃，一天三次。|Taken when ill, three times a day.
+药片|💊|tablet, pill|小小的，圆圆的，跟水一起吃。|Small and round, taken with water.
+创可贴|🩹|plaster|手指切到了，贴一个。|Cut your finger? Stick one on.
+体温计|🌡️|thermometer|放在胳膊下面，看看多少度。|Under your arm to see how many degrees.
+打针|💉|to have an injection|护士做的，有一点疼，小孩会哭。|Done by the nurse, hurts a little, children cry.
+手术|🏥|operation|医生在医院做，病人睡着了。|Done by doctors in hospital while the patient sleeps.
+挂号|🎫|to register at a hospital|到医院的第一件事，拿一个号。|The first thing at a hospital: take a number.
+急诊|🚑|emergency department|半夜很严重的病，去这里。|For something serious in the middle of the night.
+中药|🌿|Chinese medicine|用草和树根煮的，很苦。|Boiled from herbs and roots, very bitter.
+针灸|📍|acupuncture|在身体上放很细的针，不太疼。|Very thin needles in your body, hardly hurts.
+按摩|💆|massage|背很累的时候，有人帮你按一按。|When your back is tired somebody presses it for you.
+拔罐|🏺|cupping|用热的杯子放在背上，会有红色的圆圈。|Hot cups on your back leave red circles.
+怀孕|🤰|to be pregnant|肚子里有一个小宝宝。|There is a little baby in the belly.
+近视|👓|short-sighted|远的东西看不清楚，要戴眼镜。|Cannot see far things clearly and needs glasses.
+
+# feel|感情|Feelings|😀|人
+高兴|😀|happy, glad|考试一百分，心情很好！|A hundred points in the exam, a great mood!
+难过|😢|sad|小狗死了，他一直哭。|The puppy died and he keeps crying.
+生气|😠|angry|你又迟到了！妈妈脸红了。|Late again! Mum's face is red.
+害怕|😨|afraid|晚上一个人在家，听到奇怪的声音。|Alone at home at night, and a strange noise.
+累|😩|tired|工作了十二个小时，想睡觉。|Worked twelve hours and wants to sleep.
+无聊|🥱|bored, boring|下雨天，没有事做，没有网。|A rainy day, nothing to do, no internet.
+紧张|😬|nervous|明天考试，手心都是汗。|Exam tomorrow, sweaty palms.
+惊讶|😲|surprised|什么？你们结婚了？我不知道！|What? You are married? I had no idea!
+害羞|😳|shy|看见喜欢的女孩，脸红了，不敢说话。|Sees the girl he likes, blushes and dares not speak.
+骄傲|😌|proud|我的女儿考上了大学！|My daughter got into university!
+着急|😰|anxious, in a hurry|火车五分钟以后就开，还在堵车！|The train leaves in five minutes and we are in a traffic jam!
+满意|😊|satisfied|酒店很干净，服务也好，给五颗星。|Clean hotel, good service, five stars.
+失望|😞|disappointed|等了一年的电影，一点也不好看。|Waited a year for the film, and it is no good.
+孤单|🧍|lonely|在一个新的城市，没有朋友。|In a new city without friends.
+后悔|🤦|to regret|那时候没学中文，现在真想学。|Did not learn Chinese then and now wishes he had.
+羡慕|🤩|to envy, admire|你可以在海边工作，真好！|You can work by the sea, how nice!
+感动|🥹|moved, touched|他送来一碗热汤，我快哭了。|He brought a bowl of hot soup and I nearly cried.
+放心|😌|to be at ease|到家了，给妈妈打个电话。|Home safely, give Mum a call so she can relax.
+想念|💭|to miss somebody|在国外，常常想起家里的菜。|Abroad, often thinking of the food at home.
+爱|❤️|love|爸爸妈妈给孩子的，不用钱买。|What parents give their children, money cannot buy it.
+
+# family|家人|Family|👨‍👩‍👧|人
+爸爸|👨|dad|家里的男人，妈妈的丈夫。|The man of the family, Mum's husband.
+妈妈|👩|mum|生你的人，常常问你吃了吗。|The one who gave birth to you and asks if you have eaten.
+哥哥|👦|older brother|比我大的男孩，我们的父母一样。|A boy older than me with the same parents.
+姐姐|👧|older sister|比我大的女孩，我们的父母一样。|A girl older than me with the same parents.
+弟弟|👶|younger brother|比我小的男孩，我们的父母一样。|A boy younger than me with the same parents.
+妹妹|👧|younger sister|比我小的女孩，我们的父母一样。|A girl younger than me with the same parents.
+爷爷|👴|father's father|爸爸的爸爸。|Dad's dad.
+奶奶|👵|father's mother|爸爸的妈妈。|Dad's mum.
+外公|👴|mother's father|妈妈的爸爸。|Mum's dad.
+外婆|👵|mother's mother|妈妈的妈妈。|Mum's mum.
+儿子|👦|son|他是你的孩子，是男的。|He is your child, a boy.
+女儿|👧|daughter|她是你的孩子，是女的。|She is your child, a girl.
+丈夫|🤵|husband|结了婚的男人，对他的妻子来说。|A married man, to his wife.
+妻子|👰|wife|结了婚的女人，对她的丈夫来说。|A married woman, to her husband.
+叔叔|👨|uncle|爸爸的弟弟，孩子也这样叫不认识的男人。|Dad's younger brother, children also call men they do not know this.
+阿姨|👩|aunt|妈妈的妹妹，孩子也这样叫不认识的女人。|Mum's younger sister, children also call women they do not know this.
+舅舅|👨|mother's brother|妈妈的哥哥或者弟弟。|Mum's brother.
+姑姑|👩|father's sister|爸爸的姐姐或者妹妹。|Dad's sister.
+双胞胎|👯|twins|两个孩子同一天出生，长得一样。|Two children born on the same day who look alike.
+邻居|🏘️|neighbour|住在你旁边的人，不是家人。|Lives next to you, not family.
+男朋友|💑|boyfriend|还没结婚，周末跟她约会的人。|Not married yet, the one she dates at weekends.
+女朋友|💑|girlfriend|还没结婚，周末跟他约会的人。|Not married yet, the one he dates at weekends.
+
+# sport|运动|Sports|⚽|人
+足球|⚽|football|用脚踢，不能用手，一队十一个人。|Played with your feet, no hands, eleven in a team.
+篮球|🏀|basketball|很大，橙色的，姚明打得很好。|Big and orange, Yao Ming plays it well.
+乒乓球|🏓|table tennis|中国人最厉害，球很小，在桌子上打。|The Chinese are best at it, a tiny ball on a table.
+羽毛球|🏸|badminton|球上有羽毛，公园里很多人打。|The ball has feathers, many play it in parks.
+网球|🎾|tennis|黄绿色的小球，中间有一个网。|A small yellow-green ball and a net in the middle.
+排球|🏐|volleyball|用手打，球不能掉在地上，中国女队很有名。|Hit by hand, must not touch the ground, China's women are famous.
+台球|🎱|billiards|用一根长棍子，把球打进洞里。|With a long stick you knock balls into holes.
+高尔夫球|⛳|golf|在很大的草地上，把小球打进洞里，很贵。|On a big lawn, a tiny ball into a hole, expensive.
+跑步|🏃|running|不用钱，穿上鞋就可以出门。|Costs nothing, put on your shoes and go.
+游泳|🏊|swimming|在水里做的运动，夏天最舒服。|A sport in water, best in summer.
+滑雪|⛷️|skiing|冬天在山上，从上面很快地下来。|In winter on a mountain, down fast from the top.
+滑冰|⛸️|ice skating|鞋下面有刀，在冰上走。|Blades under your shoes, moving on ice.
+骑马|🏇|horse riding|在草原上，坐在动物的背上。|On the grassland on an animal's back.
+爬山|🧗|mountain climbing|很累，可是上面的风景很美。|Tiring, but the view at the top is beautiful.
+瑜伽|🧘|yoga|安静的运动，印度来的，要慢慢呼吸。|A quiet exercise from India, breathe slowly.
+太极拳|🧘|tai chi|很慢的中国功夫，老人喜欢。|A very slow kung fu that old people like.
+功夫|🥋|kung fu|李小龙很厉害，少林寺也很有名。|Bruce Lee was great at it, the Shaolin temple is famous for it.
+拳击|🥊|boxing|两个人戴着大手套打。|Two people hit each other with big gloves.
+射箭|🏹|archery|用弓，看谁打中中间的红点。|With a bow, who hits the red spot in the middle?
+钓鱼|🎣|fishing|坐在河边等一天，可能什么也没有。|Sitting by the river all day, maybe for nothing.
+跳绳|🪢|skipping rope|孩子在学校做，看一分钟多少个。|Children do it at school, how many in a minute?
+马拉松|🏅|marathon|跑四十二公里，非常累。|Running forty-two kilometres, exhausting.
+奥运会|🏅|the Olympics|四年一次，北京办过两次。|Every four years, Beijing has hosted it twice.
+冠军|🏆|champion|比赛的第一名，得金牌。|First in the competition, gets the gold medal.
+
+# fun|爱好和音乐|Hobbies and music|🎵|人
+看书|📖|reading|在家里也可以去很远的地方，一页一页地。|You stay at home yet go far away, page by page.
+画画|🎨|painting|用笔和颜色，在纸上做一只猫。|With brush and colours you put a cat on paper.
+唱歌|🎤|singing|很多人去KTV做这个。|Many people do this at a karaoke bar.
+跳舞|💃|dancing|跟着音乐动身体，奶奶们在广场上做。|Moving to music, grandmas do it on the square.
+拍照|📸|taking photos|笑一笑，说茄子！|Smile and say cheese!
+下棋|♟️|playing chess|两个人坐着，想很久才动一下。|Two people sit and think long before each move.
+打麻将|🀄|playing mahjong|四个人坐在桌子旁边，很吵，有时候玩钱。|Four people round a table, noisy, sometimes for money.
+书法|🖌️|calligraphy|用毛笔写漂亮的字。|Writing beautiful characters with a brush.
+剪纸|✂️|paper cutting|用红纸和剪刀做窗户上的花。|Making window flowers with red paper and scissors.
+放风筝|🪁|flying a kite|春天，风大的时候，在公园里跑。|In spring when it is windy, running in the park.
+钢琴|🎹|piano|很大，有黑的和白的键。|Big, with black and white keys.
+吉他|🎸|guitar|有六根线，可以一边弹一边唱。|Six strings, you can play and sing at once.
+小提琴|🎻|violin|放在肩膀上拉，声音很高。|Held on the shoulder, a high sound.
+鼓|🥁|drum|打一下，声音很大，邻居不喜欢。|One hit and it is loud, neighbours do not like it.
+二胡|🎻|erhu, two-string fiddle|中国的，只有两根弦，声音像人在哭。|Chinese, only two strings, it sounds like weeping.
+古筝|🎶|guzheng, zither|中国的，放在桌子上弹，有二十一根弦。|Chinese, played on a table, twenty-one strings.
+笛子|🎶|bamboo flute|竹子做的，用嘴吹。|Made of bamboo, blown with the mouth.
+电影|🎬|film|两个小时，在很黑的地方看。|Two hours, watched in a dark place.
+京剧|🎭|Peking opera|演员的脸上画着红色、黑色，唱得很慢。|Actors with red and black painted faces sing slowly.
+动画片|📺|cartoon|孩子最爱看，里面的动物会说话。|Children love it, the animals in it can talk.
+电子游戏|🎮|video game|在电脑或者手机上玩，会忘了时间。|Played on a computer or phone, you forget the time.
+小说|📚|novel|很长的故事，看完要好几天。|A long story that takes days to finish.
+
+# time|时间|Time words|🕐|人
+早上|🌅|early morning|太阳刚出来，吃早饭的时候。|The sun has just risen, time for breakfast.
+上午|🕙|morning, before noon|从早饭以后到十二点。|From after breakfast till twelve.
+中午|🕛|noon|十二点，吃午饭的时候。|Twelve o'clock, time for lunch.
+下午|🕒|afternoon|吃完午饭以后，太阳下山以前。|After lunch and before sunset.
+晚上|🌆|evening|天黑了，一家人在一起吃饭。|It is dark and the family eats together.
+半夜|🌃|middle of the night|大家都睡了，外面没有人。|Everyone is asleep, nobody is outside.
+昨天|⏪|yesterday|今天的前一天。|The day before today.
+今天|📅|today|现在的这一天。|The day it is now.
+明天|⏩|tomorrow|睡一觉，起来就是。|Sleep once, and it is here.
+前天|⏮️|the day before yesterday|两天以前。|Two days ago.
+后天|⏭️|the day after tomorrow|再过两天。|In two days.
+周末|🎉|weekend|星期六和星期天，不上班。|Saturday and Sunday, no work.
+星期一|😩|Monday|周末过完了，又要上班了。|The weekend is over, back to work.
+去年|⏪|last year|十二个月以前的那一年。|The year before this one.
+明年|⏩|next year|今年过完就是。|It comes when this year is over.
+春天|🌸|spring|花开了，不冷也不热。|Flowers open, neither cold nor hot.
+夏天|☀️|summer|最热，可以游泳，吃西瓜。|Hottest, for swimming and watermelon.
+秋天|🍂|autumn|树叶黄了，天气很舒服，吃月饼。|Yellow leaves, pleasant weather, mooncakes.
+冬天|⛄|winter|最冷，北方会下雪。|Coldest, it snows in the north.
+小时|⌛|hour|六十分钟。|Sixty minutes.
+分钟|⏱️|minute|六十秒。|Sixty seconds.
+刚才|🕐|just now|几分钟以前。|A few minutes ago.
+马上|🏃|right away|别走，我一分钟就到！|Do not go, I will be there in a minute!
+以后|⏭️|later, afterwards|不是现在，还没到。|Not now, not yet.
+以前|⏮️|before, in the past|已经过去的时候。|A time already gone.
+
+# colours|颜色和形状|Colours and shapes|🎨|人
+红色|🟥|red|中国人结婚、过年都用，代表好运。|Used at Chinese weddings and New Year, stands for luck.
+黄色|🟨|yellow|香蕉的颜色，以前只有皇帝能穿。|The colour of bananas, once only for the emperor.
+蓝色|🟦|blue|天和海的颜色。|The colour of the sky and the sea.
+绿色|🟩|green|草和树叶的颜色，可以走了！|The colour of grass and leaves, and of go!
+白色|⬜|white|雪的颜色，中国的葬礼上穿。|The colour of snow, worn at Chinese funerals.
+黑色|⬛|black|晚上的颜色，中国人头发的颜色。|The colour of night and of Chinese people's hair.
+灰色|🩶|grey|老鼠和阴天的颜色。|The colour of mice and overcast days.
+粉色|🩷|pink|桃花的颜色，很多小女孩喜欢。|The colour of peach blossom, many little girls like it.
+紫色|🟪|purple|茄子和葡萄的颜色。|The colour of aubergines and grapes.
+棕色|🟫|brown|巧克力和咖啡的颜色。|The colour of chocolate and coffee.
+橙色|🟧|orange|胡萝卜和橙子的颜色。|The colour of carrots and oranges.
+金色|🏅|gold|第一名奖牌的颜色。|The colour of the winner's medal.
+银色|🥈|silver|第二名奖牌的颜色。|The colour of the runner-up's medal.
+圆形|🔵|circle|月饼和太阳的样子。|The shape of mooncakes and the sun.
+方形|🟦|square shape|四个边一样长，象棋盘上有很多。|Four equal sides, a chessboard has many.
+三角形|🔺|triangle|有三个边，粽子就是这个样子。|Three sides, the shape of rice dumplings in leaves.
+心形|❤️|heart shape|情人节的巧克力常常是这个样子。|Valentine's chocolates often have this shape.

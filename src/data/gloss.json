@@ -197,7 +197,7 @@
 ],
 "号": [
 "hào",
-"number (of a building, a line, a day)"
+"number; date"
 ],
 "和平": [
 "hé píng",
@@ -225,7 +225,7 @@
 ],
 "外卖": [
 "wài mài",
-"takeaway food; delivery"
+"takeaway; food delivery"
 ],
 "够": [
 "gòu",
@@ -369,7 +369,7 @@
 ],
 "米": [
 "mǐ",
-"rice (uncooked)"
+"metre; uncooked rice"
 ],
 "线": [
 "xiàn",
@@ -469,7 +469,7 @@
 ],
 "面": [
 "miàn",
-"noodles"
+"noodles; face; side"
 ],
 "饭": [
 "fàn",
@@ -621,7 +621,7 @@
 ],
 "只": [
 "zhī",
-"(measure word for animals)"
+"(counts animals and hands); read zhǐ: only"
 ],
 "块": [
 "kuài",
@@ -1005,7 +1005,7 @@
 ],
 "长": [
 "cháng",
-"long"
+"long; read zhǎng: to grow"
 ],
 "长大": [
 "zhǎng dà",
@@ -1089,7 +1089,7 @@
 ],
 "口": [
 "kǒu",
-"mouth; opening"
+"mouth; (counts family members)"
 ],
 "女": [
 "nǚ",
@@ -1325,7 +1325,7 @@
 ],
 "爱好": [
 "ài hào",
-"hobby; interest"
+"hobby"
 ],
 "少年宫": [
 "shào nián gōng",
@@ -1381,7 +1381,7 @@
 ],
 "哪个": [
 "nǎ ge",
-"which"
+"which one?"
 ],
 "东边": [
 "dōng bian",
@@ -1869,7 +1869,7 @@
 ],
 "这个": [
 "zhè ge",
-"this"
+"this; this one"
 ],
 "饭卡": [
 "fàn kǎ",
@@ -1933,7 +1933,7 @@
 ],
 "当": [
 "dāng",
-"to be (a profession); to act as"
+"to be (a profession); when"
 ],
 "成": [
 "chéng",
@@ -2109,7 +2109,7 @@
 ],
 "响": [
 "xiǎng",
-"to make a sound; to ring"
+"to ring; to sound"
 ],
 "架子": [
 "jià zi",
@@ -2357,7 +2357,7 @@
 ],
 "地": [
 "dì",
-"ground; floor; earth"
+"ground; floor; read de: (how something is done)"
 ],
 "一万": [
 "yī wàn",
@@ -2481,7 +2481,7 @@
 ],
 "存": [
 "cún",
-"to save; to deposit; to store"
+"to save; to deposit"
 ],
 "种": [
 "zhǒng",
@@ -2876,7 +2876,7 @@
 "to go camping"
 ],
 "马马虎虎": [
-"mǎ mǎ hū hū",
+"mǎ ma hū hū",
 "so-so; careless"
 ],
 "魔法": [
@@ -2921,7 +2921,7 @@
 ],
 "份": [
 "fèn",
-"measure word for jobs, papers and portions"
+"portion; (counts papers, jobs)"
 ],
 "修": [
 "xiū",
@@ -3037,7 +3037,7 @@
 ],
 "急": [
 "jí",
-"in a hurry; urgent"
+"urgent; in a hurry"
 ],
 "弯": [
 "wān",
@@ -3124,8 +3124,8 @@
 "to catch fire"
 ],
 "空": [
-"kòng",
-"free time"
+"kōng",
+"empty"
 ],
 "系": [
 "jì",
@@ -3285,6 +3285,106 @@
 ],
 "福": [
 "fú",
-"good fortune; happiness"
+"good fortune"
+],
+"别的": [
+"bié de",
+"other"
+],
+"班": [
+"bān",
+"class; shift"
+],
+"师傅": [
+"shī fu",
+"master (polite for drivers, repairmen)"
+],
+"押金": [
+"yā jīn",
+"deposit"
+],
+"行": [
+"xíng",
+"OK!; to go"
+],
+"聊": [
+"liáo",
+"to chat"
+],
+"敢": [
+"gǎn",
+"to dare"
+],
+"弹": [
+"tán",
+"to play (piano, guitar)"
+],
+"结婚": [
+"jié hūn",
+"to get married"
+],
+"味道": [
+"wèi dao",
+"taste; smell"
+],
+"改": [
+"gǎi",
+"to change; to correct"
+],
+"喊": [
+"hǎn",
+"to shout"
+],
+"丢": [
+"diū",
+"to lose; to throw"
+],
+"明白": [
+"míng bai",
+"to understand; clear"
+],
+"大巴": [
+"dà bā",
+"coach; big bus"
+],
+"不用": [
+"bù yòng",
+"no need to"
+],
+"可能": [
+"kě néng",
+"maybe; possible"
+],
+"滑": [
+"huá",
+"slippery"
+],
+"满": [
+"mǎn",
+"full"
+],
+"准备": [
+"zhǔn bèi",
+"to prepare"
+],
+"选择": [
+"xuǎn zé",
+"to choose; choice"
+],
+"网": [
+"wǎng",
+"net; Internet"
+],
+"没空": [
+"méi kòng",
+"to have no time"
+],
+"吃喝": [
+"chī hē",
+"food and drink"
+],
+"百科": [
+"bǎi kē",
+"encyclopedia"
 ]
 }

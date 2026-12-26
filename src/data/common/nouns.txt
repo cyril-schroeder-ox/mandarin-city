@@ -1,0 +1,289 @@
+# n
+情况|医生问了病人的情况。|The doctor asked how the patient was doing.
+结果|考试结果出来了。|The exam results are out.
+部|这部电影很长。|This film is long.
+部分|我只听懂了一部分。|I only understood part of it.
+方式|你喜欢什么付款方式？|What way of paying do you prefer?
+方面|他在这方面很有经验。|He has a lot of experience in this area.
+能力|他有能力做好这个工作。|He is able to do this job well.
+技术|这是新的技术。|This is new technology.
+信息|手机上有很多信息。|There is a lot of information on the phone.
+目标|我的目标是学好中文。|My goal is to learn Chinese well.
+任务|今天的任务完成了！|Today's task is done!
+人员|工作人员在哪里？|Where are the staff?
+生命|水是生命。|Water is life.
+法|他不懂法，要找律师。|He does not know the law and needs a lawyer.
+家庭|他有一个幸福的家庭。|He has a happy family.
+气|别生他的气。|Do not be angry with him.
+建议|谢谢你的建议。|Thanks for your advice.
+父亲|他父亲是律师。|His father is a lawyer.
+母亲|母亲做的饭最好吃。|Mother's cooking is the best.
+父母|我父母住在上海。|My parents live in Shanghai.
+社会|社会变化很快。|Society changes fast.
+项|这项工作很重要。|This piece of work is important.
+城|他每天进城上班。|He goes into town to work every day.
+责任|这不是你的责任。|This is not your responsibility.
+感|走在这里很有安全感。|You feel safe walking here.
+作用|这个药有什么作用？|What does this medicine do?
+意见|大家有什么意见？|What does everyone think?
+压力|他工作压力很大。|He is under a lot of pressure at work.
+身边|我一直在你身边。|I am always by your side.
+部门|你在哪个部门工作？|Which department do you work in?
+过程|学习是一个过程。|Learning is a process.
+经历|这是一次有意思的经历。|It was an interesting experience.
+兄弟|他们俩是兄弟。|The two of them are brothers.
+省|四川省在中国西南。|Sichuan province is in southwest China.
+夜|昨夜下了大雨。|It rained heavily last night.
+基本|这些是最基本的词。|These are the most basic words.
+条件|这家酒店的条件很好。|This hotel is well equipped.
+广告|电视上广告太多了。|There are too many adverts on television.
+资料|请带上你的资料。|Please bring your documents.
+关键|关键是要多练习。|The key is to practise a lot.
+样子|你还是老样子！|You have not changed at all!
+对方|电话里对方说了什么？|What did the other person say on the phone?
+爱情|这是一个爱情故事。|This is a love story.
+方向|你走错方向了。|You are going the wrong way.
+日子|今天是个好日子。|Today is a good day.
+内容|这本书的内容是什么？|What is this book about?
+感情|他们的感情很好。|They are very close.
+观众|观众都站起来了。|The whole audience stood up.
+目的|你来中国的目的是什么？|What is the purpose of your visit to China?
+科学|他对科学很感兴趣。|He is very interested in science.
+标准|你的发音很标准。|Your pronunciation is standard.
+职业|你的职业是什么？|What is your occupation?
+速度|开车要注意速度。|Watch your speed when driving.
+效果|这个药效果不错。|This medicine works well.
+重点|这一课的重点是什么？|What is the main point of this lesson?
+作品|这是他最有名的作品。|This is his best known work.
+室|请到三号室等。|Please wait in room three.
+动作|他的动作很慢。|His movements are slow.
+想法|你的想法很好。|Your idea is good.
+期|这本杂志出到第五期了。|This magazine is on its fifth issue.
+姑娘|那个姑娘是谁？|Who is that girl?
+国际|这是国际机场。|This is an international airport.
+世纪|现在是二十一世纪。|We are in the twenty-first century.
+货|货已经到了。|The goods have arrived.
+态度|服务员的态度很好。|The waiter's manner was very good.
+周围|酒店周围有很多饭馆。|There are many restaurants around the hotel.
+小组|我们小组有五个人。|There are five people in our group.
+队员|队员们都很努力。|The team members all work hard.
+交通|北京的交通很方便。|Getting around Beijing is convenient.
+儿童|儿童半价。|Children half price.
+距离|两个城市的距离不远。|The distance between the two cities is small.
+食物|冰箱里还有食物。|There is still food in the fridge.
+食品|食品在超市一楼。|Food is on the ground floor of the supermarket.
+信号|这里手机没有信号。|There is no phone signal here.
+兴趣|我对历史有兴趣。|I am interested in history.
+全球|这个消息传到了全球。|The news went around the globe.
+文章|这篇文章写得很好。|This article is well written.
+内心|他内心很高兴。|He is happy deep down.
+年龄|请写上姓名和年龄。|Please write your name and age.
+阳光|今天阳光很好。|The sunshine is lovely today.
+科技|科技让生活更方便。|Technology makes life easier.
+印象|你对北京的印象怎么样？|What is your impression of Beijing?
+号码|你的电话号码是多少？|What is your phone number?
+烟|这里不能抽烟。|You cannot smoke here.
+生意|老板的生意很好。|The owner's business is going well.
+基础|先学好基础。|Learn the basics well first.
+女士|这位女士，请坐。|Please sit down, madam.
+男士|男士洗手间在左边。|The gentlemen's toilet is on the left.
+奖|他得了一个大奖。|He won a big prize.
+视频|我们视频聊天吧！|Let us have a video chat!
+汤|这个汤有点咸。|This soup is a bit salty.
+收入|他的收入很高。|His income is high.
+知识|书里有很多知识。|There is a lot of knowledge in books.
+厂|他在汽车厂工作。|He works in a car factory.
+球队|这是我最喜欢的球队。|This is my favourite team.
+单位|你在哪个单位工作？|Which organisation do you work for?
+说法|我没听过这种说法。|I have never heard it put that way.
+公共|这是公共汽车站。|This is a public bus stop.
+学院|他在音乐学院学习。|He studies at the music college.
+费用|费用一共三百元。|The cost is three hundred yuan in total.
+道路|前面道路施工。|Road works ahead.
+角|一元等于十角。|One yuan is ten jiao.
+公路|这条公路很长。|This highway is long.
+信心|我对你有信心！|I have confidence in you!
+博士|她是文学博士。|She is a doctor of literature.
+村|他从小住在村里。|He grew up in a village.
+看法|我同意你的看法。|I agree with your view.
+好处|运动有很多好处。|Exercise has many benefits.
+坏处|抽烟只有坏处。|Smoking does nothing but harm.
+眼前|答案就在眼前。|The answer is right before your eyes.
+区别|这两个词有什么区别？|What is the difference between these two words?
+将来|你将来想做什么？|What do you want to do in the future?
+教师|他是一位中学教师。|He is a secondary school teacher.
+工厂|这个工厂做鞋。|This factory makes shoes.
+题|这道题太难了。|This question is too hard.
+顾客|店里顾客很多。|There are many customers in the shop.
+大赛|她参加了唱歌大赛。|She took part in a singing contest.
+作者|这本书的作者是谁？|Who is the author of this book?
+负责人|我想见一下负责人。|I would like to see the person in charge.
+数量|请选择数量。|Please choose the quantity.
+男性|男性请走这边。|Men this way, please.
+女性|这里女性比男性多。|There are more women than men here.
+图片|菜单上有图片。|The menu has pictures.
+早晨|早晨的空气很新鲜。|The morning air is fresh.
+卫生|注意卫生，饭前洗手。|Mind your hygiene, wash your hands before meals.
+做法|这个菜的做法很简单。|This dish is simple to make.
+各地|各地的菜都不一样。|The food is different in every place.
+课程|这个学期课程很多。|There are many courses this term.
+全身|他全身都湿了。|He was wet all over.
+人数|今天人数已满。|We are full for today.
+餐厅|餐厅在酒店二楼。|The restaurant is on the hotel's second floor.
+亚洲|中国在亚洲。|China is in Asia.
+欧洲|法国在欧洲。|France is in Europe.
+非洲|非洲有很多野生动物。|Africa has many wild animals.
+队长|谁是你们的队长？|Who is your captain?
+聚会|星期六有同学聚会。|There is a class reunion on Saturday.
+乘客|乘客请上车。|Passengers, please get on.
+广播|请听机场广播。|Please listen to the airport announcements.
+青年|两个青年帮了我。|Two young people helped me.
+温度|房间的温度正好。|The room temperature is just right.
+今后|今后请多关照。|I look forward to working with you.
+夜晚|夏天的夜晚很凉快。|Summer nights are cool.
+桶|桶里有水。|There is water in the bucket.
+街道|街道很干净。|The street is clean.
+午餐|午餐十二点开始。|Lunch starts at twelve.
+晚餐|今天的晚餐有鱼。|There is fish for dinner today.
+奖金|年底公司发奖金。|The company pays a bonus at the end of the year.
+少年|他是一个阳光少年。|He is a cheerful lad.
+民族|中国有五十六个民族。|China has fifty-six ethnic groups.
+商品|所有商品打八折。|Twenty per cent off all goods.
+末|月末我去北京。|I go to Beijing at the end of the month.
+友谊|我们的友谊很长久。|Our friendship has lasted long.
+友情|友情比钱重要。|Friendship matters more than money.
+大厅|我们在酒店大厅见。|Let us meet in the hotel lobby.
+植物|公园里有很多植物。|There are many plants in the park.
+日期|请写上今天的日期。|Please write today's date.
+脾气|他脾气不好。|He has a bad temper.
+会员|会员可以便宜一点。|Members pay a little less.
+烦恼|你有什么烦恼？|What is troubling you?
+特点|这个城市有什么特点？|What is special about this city?
+笑话|他讲了一个笑话。|He told a joke.
+球迷|球迷们高兴得跳起来。|The fans jumped for joy.
+海洋|我们要保护海洋。|We must protect the oceans.
+文字|这是很老的文字。|This is very old writing.
+电视剧|妈妈每天看电视剧。|Mum watches TV series every day.
+小伙子|这个小伙子很热情。|This young man is very friendly.
+汗|他跑得满头大汗。|He ran until he was dripping with sweat.
+环保|骑车上班很环保。|Cycling to work is good for the environment.
+读者|这位作家有很多读者。|This writer has many readers.
+多数|多数人选择坐地铁。|Most people choose the metro.
+少数|只有少数人知道。|Only a few people know.
+教学|这个老师的教学方法很好。|This teacher's teaching methods are good.
+首都|北京是中国的首都。|Beijing is the capital of China.
+日记|我每天写日记。|I keep a diary.
+江|江上有很多船。|There are many boats on the river.
+塑料|请不要用塑料袋。|Please do not use plastic bags.
+互联网|没有互联网怎么生活？|How could one live without the internet?
+例子|请举一个例子。|Please give an example.
+琴|她每天练琴两个小时。|She practises her instrument two hours a day.
+日常|这是日常生活用的词。|These are words for everyday life.
+东部|上海在中国东部。|Shanghai is in eastern China.
+西部|西部的山很高。|The mountains in the west are high.
+南部|广东在中国南部。|Guangdong is in southern China.
+北部|北部冬天下雪。|It snows in the north in winter.
+楼梯|电梯坏了，走楼梯吧。|The lift is broken, let us take the stairs.
+优点|他的优点是很耐心。|His strong point is patience.
+缺点|这个手机的缺点是太重。|The drawback of this phone is its weight.
+童年|他的童年很快乐。|He had a happy childhood.
+市区|机场离市区很远。|The airport is far from the city centre.
+月份|八月份最热。|August is the hottest month.
+旅馆|这家旅馆很便宜。|This guesthouse is cheap.
+爱心|她是一个有爱心的人。|She is a caring person.
+旅客|各位旅客请注意！|Attention, all passengers!
+价钱|价钱可以商量。|The price is negotiable.
+证件|请出示证件。|Please show your ID.
+底下|猫在床底下。|The cat is under the bed.
+美食|成都的美食太多了。|Chengdu has so much good food.
+顺序|请按顺序排队。|Please queue in order.
+院长|院长今天不在。|The director is not in today.
+大夫|大夫，我头疼。|Doctor, I have a headache.
+盒子|盒子里有什么？|What is in the box?
+学费|大学的学费很贵。|University fees are expensive.
+毕业生|今年有很多毕业生。|There are many graduates this year.
+歌声|我听到了孩子们的歌声。|I heard the children singing.
+老家|过年我要回老家。|I go back to my home town for New Year.
+中年|来了一位中年男人。|A middle-aged man came.
+性别|请填写姓名和性别。|Please fill in your name and sex.
+气候|昆明的气候很好。|Kunming has a good climate.
+分数|你的分数比我高。|Your score is higher than mine.
+鲜花|他送了她一束鲜花。|He gave her a bunch of fresh flowers.
+葡萄酒|法国的葡萄酒很有名。|French wine is famous.
+剧院|今晚我们去剧院。|Tonight we go to the theatre.
+课堂|课堂上请不要吃东西。|Please do not eat in class.
+研究生|他是历史系的研究生。|He is a postgraduate in the history department.
+树林|小路穿过树林。|The path goes through the woods.
+以内|三公里以内免费送。|Free delivery within three kilometres.
+目的地|我们到目的地了。|We have reached our destination.
+暑假|暑假有两个月。|The summer holiday lasts two months.
+寒假|寒假我们去滑雪。|In the winter holiday we go skiing.
+奖学金|她拿到了奖学金。|She got a scholarship.
+郊区|他们住在郊区。|They live in the suburbs.
+大自然|孩子应该多接触大自然。|Children should spend more time in nature.
+父子|父子俩长得很像。|Father and son look alike.
+父女|父女俩在公园散步。|Father and daughter are strolling in the park.
+母女|母女俩去逛街了。|Mother and daughter went shopping.
+母子|母子平安。|Mother and baby are both well.
+背包|背包里有水和面包。|There is water and bread in the backpack.
+农村|农村的空气很好。|The air in the countryside is good.
+老年|老年人免费。|Free for senior citizens.
+听众|听众朋友们，晚上好！|Good evening, listeners!
+假日|假日里人很多。|It is crowded on holidays.
+少量|放少量的盐。|Add a small amount of salt.
+高温|今天高温，少出门。|It is very hot today, stay in.
+低温|明天有低温，注意保暖。|Low temperatures tomorrow, keep warm.
+景色|这里的景色真美！|The scenery here is so beautiful!
+景点|这个景点要买票。|You need a ticket for this sight.
+景区|景区早上八点开门。|The scenic area opens at eight.
+美景|从山上可以看到美景。|From the mountain there is a lovely view.
+表格|请填表格。|Please fill in the form.
+零食|他买了很多零食。|He bought a lot of snacks.
+功课|孩子在做功课。|The child is doing homework.
+草地|我们坐在草地上吃午饭。|We have lunch sitting on the grass.
+硕士|她是硕士毕业。|She has a master's degree.
+时间表|这是火车的时间表。|This is the train timetable.
+网页|这个网页打不开。|This web page does not open.
+网址|请输入网址。|Please enter the web address.
+网友|他是我的网友。|He is a friend I met online.
+听力|我的中文听力不好。|My Chinese listening is not good.
+小吃|夜市有很多小吃。|There are many snacks at the night market.
+词语|今天学十个新词语。|Today we learn ten new words.
+语法|中文的语法不太难。|Chinese grammar is not too hard.
+口语|他的口语很好。|He speaks well.
+作文|老师让我们写一篇作文。|The teacher told us to write an essay.
+说明书|用以前先看说明书。|Read the instructions before use.
+皮鞋|他穿着一双黑皮鞋。|He is wearing black leather shoes.
+快餐|中午我常吃快餐。|I often have fast food at noon.
+中餐|你喜欢中餐还是西餐？|Do you prefer Chinese or Western food?
+大巴|去长城可以坐大巴。|You can take a coach to the Great Wall.
+年底|年底大家都很忙。|Everyone is busy at the end of the year.
+交警|路口有一个交警。|There is a traffic policeman at the junction.
+车位|这里没有车位了。|There are no parking spaces left here.
+零钱|你有零钱吗？|Do you have any change?
+零花钱|妈妈每周给我零花钱。|Mum gives me pocket money every week.
+零下|今天零下五度。|It is five below zero today.
+十字路口|到了十字路口右转。|Turn right at the crossroads.
+国籍|请写你的国籍。|Please write your nationality.
+汽水|天热，喝瓶汽水吧。|It is hot, have a fizzy drink.
+前年|他们前年结的婚。|They married the year before last.
+后年|后年我就毕业了。|I will graduate the year after next.
+节假日|节假日不休息。|Open on public holidays.
+笔试|笔试以后还有面试。|After the written test there is an interview.
+短信|我给你发了短信。|I sent you a text message.
+蔬菜|多吃蔬菜和水果。|Eat plenty of vegetables and fruit.
+收据|请给我一张收据。|Please give me a receipt.
+发票|老板，能开发票吗？|Can I have an official invoice?
+无线|这里有无线网吗？|Is there Wi-Fi here?
+网|网太慢了，打不开。|The internet is too slow, it does not open.
+宠物|宠物不能进餐厅。|Pets are not allowed in the restaurant.
+天空|天空很蓝。|The sky is blue.
+英文|菜单有英文的吗？|Is there an English menu?
+小姐|小姐，请问洗手间在哪里？|Excuse me, miss, where is the toilet?
+中国人|我的老师是中国人。|My teacher is Chinese.
+现金|对不起，我们不收现金。|Sorry, we do not take cash.
+押金|住酒店要付押金。|You pay a deposit at the hotel.
+密码|无线网的密码是什么？|What is the Wi-Fi password?
+二维码|请扫这个二维码。|Please scan this QR code.
+验证码|请输入手机验证码。|Please enter the code sent to your phone.
+账号|你有微信账号吗？|Do you have a WeChat account?

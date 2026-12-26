@@ -10,11 +10,11 @@
 <canvas id="world" aria-label="City street"></canvas>
 <div id="top"><div id="clock"></div><div id="money"></div><div id="needs"></div></div>
 <div id="task" hidden></div>
-<div id="dock"><button id="bbk" aria-label="Journal"></button><button id="bbag" aria-label="Bag"></button><button id="bph" aria-label="Phone"></button></div>
+<div id="dock"><button id="bpd" aria-label="Encyclopedia"></button><button id="bbk" aria-label="Journal"></button><button id="bbag" aria-label="Bag"></button><button id="bph" aria-label="Phone"></button></div>
 <div id="scene"><canvas id="art" aria-hidden="true"></canvas><button id="leave" class="ic close" aria-label="Leave"></button><div id="body"></div></div>
 <div id="dim"></div><div id="sheet" role="dialog"></div><div id="pop" role="dialog"></div><div id="toasts" role="status"></div>
 <script>{
-const DICT=__DICT__,CHARS=__CHARS__,STROKES=__STROKES__;
+const DICT=__DICT__,CHARS=__CHARS__,STROKES=__STROKES__,PEDIA=__PEDIA__,CMAP=__MAP__;
 @@include js/00-content.js
 @@include js/01-store.js
 @@include js/02-words.js
@@ -38,6 +38,7 @@ $('bbk').innerHTML=I.book;$('leave').innerHTML=I.x;
 @@include js/19-career.js
 @@include js/20-family.js
 @@include js/21-elder.js
-@@include js/22-boot.js
+@@include js/22-pedia.js
+@@include js/99-boot.js
 }</script>
 </body></html>

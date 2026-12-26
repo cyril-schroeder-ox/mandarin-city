@@ -1,0 +1,51 @@
+# q
+次|这个药一天吃三次。|Take this medicine three times a day.
+位|几位？我们三位。|How many are you? There are three of us.
+名|班里有三十名学生。|There are thirty pupils in the class.
+件|我买了一件衬衫。|I bought a shirt.
+场|昨天我们看了一场电影。|We saw a film yesterday.
+片|请给我一片面包。|Please give me a slice of bread.
+句|他一句话也没说。|He did not say a single word.
+份|我要一份炒饭。|I would like one portion of fried rice.
+双|我想买一双运动鞋。|I would like to buy a pair of trainers.
+段|这段路不好走。|This stretch of road is hard to walk.
+台|办公室里有五台电脑。|There are five computers in the office.
+辆|门口停着一辆车。|A car is parked at the door.
+些|我想买些水果。|I would like to buy some fruit.
+步|再走几步就到了。|A few more steps and we are there.
+秒|请等三十秒。|Please wait thirty seconds.
+节|今天有四节课。|There are four lessons today.
+遍|这本书我看了两遍。|I read this book twice.
+篇|他写了一篇文章。|He wrote an article.
+封|我收到一封信。|I received a letter.
+倍|这个比那个贵一倍。|This costs twice as much as that.
+幅|墙上挂着一幅画。|A picture hangs on the wall.
+页|请打开第十页。|Please open page ten.
+趟|我去一趟超市。|I am making a trip to the supermarket.
+棵|门口有两棵树。|There are two trees by the door.
+瓶|来两瓶啤酒！|Two bottles of beer, please!
+斤|苹果多少钱一斤？|How much is half a kilo of apples?
+公里|从这儿到机场二十公里。|It is twenty kilometres from here to the airport.
+千克|这个箱子十千克。|This case weighs ten kilograms.
+摄氏度|今天三十摄氏度。|It is thirty degrees Celsius today.
+顿|他请我吃了一顿饭。|He treated me to a meal.
+俩|我们俩是好朋友。|The two of us are good friends.
+些什么|你想吃些什么？|What would you like to eat?
+百|这双鞋三百块。|These shoes are three hundred yuan.
+千|这个手机两千块。|This phone is two thousand yuan.
+万|这辆车十万块。|This car is a hundred thousand yuan.
+零|现在十点零五分。|It is five past ten.
+第|他是第一个到的。|He was the first to arrive.
+把|外面下雨，带一把伞吧。|It is raining, take an umbrella.
+张|两张票，谢谢。|Two tickets, thank you.
+条|这条裤子太长了。|These trousers are too long.
+只|我家有一只猫。|We have a cat at home.
+本|桌子上有三本书。|There are three books on the table.
+杯|我要一杯咖啡。|I would like a cup of coffee.
+碗|来一碗牛肉面。|A bowl of beef noodles, please.
+块|我要一块蛋糕。|I would like a piece of cake.
+包|他买了一包饼干。|He bought a packet of biscuits.
+支|这支笔不能写了。|This pen no longer writes.
+座|山上有一座庙。|There is a temple on the mountain.
+家|这家饭馆很有名。|This restaurant is famous.
+口|我家有四口人。|There are four people in my family.

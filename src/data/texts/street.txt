@@ -1,0 +1,194 @@
+# street|路上|In the street|🚸
+小心地滑|slippery floor|Walk carefully|Skating here|Fresh paint
+请勿吸烟|no smoking|Do not smoke|Smoking area|Sells cigarettes
+此路不通|dead end|You cannot get through here|Short cut|Road to the station
+行人止步|no pedestrians|Do not walk any further|Crossing here|Footpath
+禁止入内|no entry|Stay out|Please come in|Exit
+小心台阶|mind the step|Watch your feet|Lift out of order|Stairs closed
+油漆未干|wet paint|Do not touch|Paint for sale|Dry cleaning
+当心触电|danger of electric shock|Keep away, electricity|Charge your phone here|Switch on the light
+注意安全|take care|Be careful here|Security office|Safe for children
+内有恶犬|beware of the dog|A dangerous dog inside|Dogs welcome|Pet shop
+请走人行道|please use the pavement|Walk on the pavement|Cross the road here|Cyclists only
+前方学校|school ahead|A school is coming up|School closed|School car park
+施工现场|building site|Construction going on|Bus stop|Playground
+请勿践踏草坪|keep off the grass|Do not walk on the grass|Picnic area|Grass for sale
+公共厕所向前50米|public toilet in 50 metres|Toilets are straight ahead|Toilets are closed|Toilets cost 50 cents
+非机动车道|lane for non-motor vehicles|For bicycles|For cars|For buses
+禁止鸣笛|no horn|Do not use your horn|Sound your horn|Quiet car for sale
+消防通道，禁止停车|fire lane, no parking|Never park here|Fire station|Park here at night
+临时停车|short stop only|Stop only briefly|Park all day|No stopping
+步行街|pedestrian street|No cars here|Walking not allowed|Taxi rank
+高空坠物|falling objects|Something may fall from above|Beautiful view|High prices
+水深危险|deep water, danger|Do not go in the water|Swimming lessons|Drinking water
+请勿投喂动物|do not feed the animals|Give the animals nothing|Feeding time|Animals sleep
+爱护花草|look after the plants|Do not pick the flowers|Flower shop|Love garden
+
+# door|门上|On doors|🚪
+推|push|Push the door|Pull the door|Closed
+拉|pull|Pull the door|Push the door|Open
+营业中|open for business|The shop is open|The shop is closed|Help wanted
+休息中|closed for a break|Come back later|Rest area|Open all day
+暂停营业|temporarily closed|Closed for now|Open again|On sale
+营业时间：早上十点到晚上十点|opening hours: 10 to 22|Open twelve hours a day|Closes at ten in the morning|Open twenty-four hours
+有人|occupied|Somebody is inside|Free to use|Out of order
+无人|vacant|Free to use|Occupied|Broken
+正在维修|under repair|You cannot use it now|Works perfectly|Workshop
+员工专用|staff only|Not for customers|Staff wanted|Customer toilet
+非工作人员请勿入内|staff only|Only staff may go in|Open to visitors|Information desk
+请随手关门|please close the door|Shut the door behind you|Leave the door open|Knock first
+请按门铃|please ring the bell|Ring the bell|The bell is broken|Push hard
+女洗手间|ladies|Toilet for women|Toilet for men|Laundry
+男洗手间|gentlemen|Toilet for men|Toilet for women|Barber
+紧急出口|emergency exit|Way out in an emergency|Hospital entrance|Express checkout
+安全出口|safety exit|The way out|The security office|Safe deposit
+店面转让|shop for transfer|The shop is being given up|Free delivery|Grand opening
+新店开业，全场八折|new shop, 20% off everything|Everything costs 20% less|Everything costs 80% less|Eight shops opened
+招聘服务员|waiter wanted|They are looking for staff|Ask the waiter|Self-service
+
+# menu|饭馆里|In a restaurant|🍜
+欢迎光临|welcome|They greet you|They close now|Please pay
+扫码点餐|scan the code to order|Order with your phone|Order at the bar|Take a photo
+自助餐，每位68元|buffet, 68 yuan each|Eat as much as you like for 68|One dish costs 68|68 seats
+今日特价|today's special price|Cheaper today|Sold out today|New chef today
+招牌菜|signature dish|What the place is known for|A dish with a sign|Vegetarian dish
+微辣、中辣、特辣|mild, medium, very hot|How spicy you want it|Small, medium, large|How well done you want it
+免费加饭|free extra rice|More rice costs nothing|No rice today|Rice costs extra
+本店不收现金|we take no cash|Pay by phone or card|Cash only|Free food
+请先付款，后取餐|pay first, then collect your food|Pay before you get your food|Eat first, pay later|Food is brought to you
+外带|takeaway|To take with you|To eat here|To heat up
+堂食|eating in|To eat here|To take away|School canteen
+本店已打烊|we are closed for today|They have closed|They are full|They have moved
+请勿自带酒水|do not bring your own drinks|Buy drinks here|Drinks are free|No alcohol sold
+谢绝外带食物|no outside food|Do not bring your own food|Food to take away|Free samples
+售完|sold out|None left|On sale|Just arrived
+买一送一|buy one, get one free|Two for the price of one|One per customer|Delivery included
+第二杯半价|second cup half price|The second drink costs half|Half a cup|Two sizes
+套餐含饮料|set meal includes a drink|The drink is included|Drinks cost extra|No drinks
+素食|vegetarian|No meat in it|With meat|Simple snack
+清真餐厅|halal restaurant|No pork here|Seafood only|Vegetarian only
+等位请取号|take a number to wait for a table|Take a number and wait|Phone to book|Sit anywhere
+最低消费一百元|minimum charge 100 yuan|You must spend at least 100|Costs at most 100|100 yuan off
+
+# metro|车站和机场|Stations and airports|🚇
+开往火车站方向|towards the railway station|The train goes towards the railway station|Comes from the station|Does not stop there
+末班车已过|the last train has gone|No more trains today|Next train in one minute|First train at six
+本站不停车|this train does not stop here|It will not stop|Get on here|Last stop
+先下后上|let people off first|Wait for others to get off|Get on first|Use the stairs
+请站在黄线后面|stand behind the yellow line|Stay back from the edge|Follow the yellow line|Yellow line is late
+请勿倚靠车门|do not lean on the doors|Keep off the doors|Open the door by hand|Doors open on the left
+老弱病残孕专座|priority seat|For old, ill or pregnant people|First class|Reserved for staff
+换乘二号线|change to line 2|You can change to line 2 here|Line 2 is closed|Take exit 2
+安检|security check|Your bag gets checked|Lost property|Ticket office
+票价三元|fare 3 yuan|A ticket costs 3 yuan|3 stops|3 minutes
+检票口|ticket gate|Show your ticket here|Buy your ticket here|Luggage here
+候车室|waiting room|Wait here for your train|Get on here|Baby room
+晚点30分钟|30 minutes late|The train is late|Leaves at half past|Stops for 30 minutes
+停止检票|gate closed|You are too late for this train|Tickets on sale|Boarding now
+值机柜台|check-in desk|Get your boarding pass here|Collect your bags here|Change money here
+行李提取|baggage claim|Collect your suitcase here|Hand in your suitcase here|Lost children
+国际出发|international departures|Flights to other countries|Flights within China|Arrivals
+登机口已改为B12|gate changed to B12|Go to gate B12|The flight leaves at 12|Gate B12 is closed
+航班取消|flight cancelled|It will not fly|It has landed|It is boarding
+正在登机|now boarding|Get on the plane now|Wait for news|Landed
+海关|customs|They check what you bring in|A harbour|A seafood restaurant
+外币兑换|currency exchange|Change money here|Foreign newspapers|Free internet
+充电处|charging point|Charge your phone here|Pay here|Petrol station
+饮水处|drinking water|Fill your bottle here|Swimming pool|Do not drink
+
+# shop|商店和标签|Shops and labels|🏷️
+清仓大甩卖|clearance sale|Very cheap now|New goods|Closed for cleaning
+打七折|30% off|You pay 70%|You pay 30%|7 yuan off
+满100减20|20 off when you spend 100|Spend 100, pay 80|Spend 20, get 100|Costs 120
+特价商品，不退不换|special offer, no returns|You cannot bring it back|You can swap it|Free exchange
+试衣间|fitting room|Try clothes on here|Clean clothes here|Staff room
+收银台|cash desk|Pay here|Ask here|Try here
+请保留小票|keep your receipt|Do not throw the receipt away|No receipts|Small tickets for sale
+袋子两毛一个|bags 20 cents each|A bag costs a little|Bags are free|No bags
+非卖品|not for sale|You cannot buy it|Special offer|Sold by weight
+保质期12个月|keeps for 12 months|Good for a year|Made in December|12 pieces
+生产日期见瓶盖|production date on the cap|Look at the cap for the date|Keep the cap|Open the bottle here
+开封后请冷藏|refrigerate after opening|Put it in the fridge once open|Freeze before opening|Drink it hot
+请放在儿童接触不到的地方|keep away from children|Children must not reach it|A toy for children|Good for children
+每日两次，每次一片|twice a day, one tablet|Two tablets a day in total|One tablet a day|Two tablets at once
+饭后服用|take after meals|Eat first, then take it|Take before eating|Take instead of food
+外用，不可内服|for external use only|Do not swallow|Drink with water|Chew well
+含花生|contains peanuts|Not for people with a peanut allergy|No nuts inside|Tastes of flowers
+无糖|sugar-free|No sugar in it|Extra sweet|With honey
+手洗，不可机洗|hand wash only|No washing machine|Machine wash|Dry clean only
+轻拿轻放|handle with care|It breaks easily|Very light|Take one
+此面朝上|this side up|Do not turn it over|Open here|Heavy
+纯棉|pure cotton|Made of cotton|Made of wool|Made in winter
+产地：中国|made in China|It was made in China|It is sold in China|It is about China
+
+# hotel|酒店和景点|Hotels and sights|🏨
+请勿打扰|do not disturb|Do not come in now|Please clean the room|Breakfast please
+请打扫房间|please clean the room|You want the room cleaned|You are asleep|You have left
+退房时间：中午12点|check-out at noon|Leave the room by twelve|Lunch at twelve|Rooms from twelve
+早餐七点到十点，二楼|breakfast 7 to 10, 2nd floor|Go to floor two in the morning|Breakfast in your room|Dinner on floor two
+客满|full|No rooms left|Rooms free|Guests wanted
+无线网密码：12345678|Wi-Fi password: 12345678|You can go online with this|The phone number|The room number
+房间内禁止吸烟，违者罚款500元|no smoking in the room, fine 500 yuan|Smoking costs you 500|Smoking room for 500|Cigarettes at 500
+售票处|ticket office|Buy tickets here|Show tickets here|Exit
+成人票60元，儿童半价|adults 60 yuan, children half|A child pays 30|A child pays 60|Children free
+身高1.2米以下儿童免票|children under 1.2 m free|Small children pay nothing|Everyone pays 1.2|Only for tall people
+凭身份证入园|entry with ID card|Bring your ID|No ID needed|Leave your ID at home
+周一闭馆|closed on Mondays|Come on another day|Open only Mondays|Free on Mondays
+禁止拍照|no photos|Do not take pictures|Photo spot|Camera shop
+请勿触摸|do not touch|Look, but do not touch|Please try it|Touch to open
+游客止步|no visitors beyond here|Go no further|Tourist entrance|Rest here
+语音导览|audio guide|Listen to explanations|Karaoke|Phone booth
+排队请从这里开始|queue starts here|Line up here|The queue is closed|Jump the queue
+下山路|way down the mountain|This way goes down|This way goes up|Closed path
+单程|one way|Only there, not back|There and back|One person
+往返|return|There and back|One way|Late return
+
+# phone|手机上|On your phone|📱
+登录|log in|Enter your account|Log out|Delete
+注册|sign up|Make a new account|Log in|Pay
+忘记密码？|forgotten your password?|Get a new password|Send a message|Change the language
+验证码已发送|code sent|Look for a message with a number|Wrong code|Payment made
+请输入手机号|enter your phone number|Type your number|Call this number|Phone off
+确认|confirm|Yes, do it|Cancel|Back
+取消|cancel|Do not do it|Confirm|Next
+下一步|next step|Go on|Go back|Finish
+返回|back|Go back|Go on|Buy
+加入购物车|add to basket|You want to buy it, not pay yet|Remove it|Pay now
+立即购买|buy now|Pay for it now|Look at reviews|Save for later
+付款成功|payment successful|You have paid|The payment failed|You get money back
+余额不足|not enough money|You cannot pay, top up first|Money received|Balance fine
+已发货|shipped|Your parcel is on its way|Your parcel is lost|Not yet paid
+派送中|out for delivery|It arrives today|It was returned|Order cancelled
+您的快递已到达，取件码3-2-1088|your parcel is here, pick-up code 3-2-1088|Collect it with this code|Pay 1088 yuan|Call 321088
+司机已到达上车地点|the driver has arrived|Your car is waiting|The driver cancelled|You have arrived
+距离您800米，约3分钟|800 metres away, about 3 minutes|The car comes in 3 minutes|You must walk 3 minutes|The ride costs 800
+订单已取消|order cancelled|Nothing will come|Order on its way|Order again
+网络连接失败|no network connection|You are offline|You are connected|Download finished
+电量不足|battery low|Charge your phone|Phone is full|Too loud
+允许使用您的位置？|allow use of your location?|The app wants to know where you are|The app wants photos|The app wants money
+正在下载|downloading|Wait, it is loading|Finished|Deleted
+更新已完成|update finished|The new version is there|Update failed|Restarting
+请扫描二维码|please scan the QR code|Point your camera at the code|Print the code|Type the code
+对方正在通话中|the line is busy|The other person is on the phone|Wrong number|Nobody at home
+
+# notice|通知|Notices|📋
+停电通知：明天上午九点到十二点|power cut tomorrow 9 to 12|No electricity tomorrow morning|No water tonight|A party at nine
+停水通知：今晚八点开始|water off from 8 tonight|Fill a bucket before eight|Swimming at eight|Power cut
+电梯维修，请走楼梯|lift under repair, use the stairs|Walk up|Take the lift|Stairs closed
+垃圾请分类|please sort your rubbish|Different bins for different rubbish|No rubbish here|Rubbish is collected on Friday
+可回收物|recyclables|Paper and bottles go here|Food goes here|Batteries go here
+厨余垃圾|food waste|Leftover food goes here|Bottles go here|Kitchen for sale
+寻狗启事|lost dog notice|Somebody lost a dog|A dog for sale|Dogs not allowed
+房屋出租，两室一厅|flat to let, two bedrooms and a living room|You can rent a flat|You can buy a flat|A hotel room
+非诚勿扰|serious enquiries only|Only contact if you mean it|Ring any time|Do not smoke
+请保持安静|please keep quiet|Do not talk loudly|Speak louder|Music school
+请把手机调成静音|set your phone to silent|No ringing please|Switch the sound on|Phones for sale
+节日期间照常营业|open as usual during the holiday|Open on the holiday|Closed on the holiday|Holiday prices
+今日有雨，请带伞|rain today, bring an umbrella|Take an umbrella|Umbrellas are free|Sunny day
+体检请空腹|come to the check-up with an empty stomach|Do not eat before|Eat well before|Bring lunch
+请出示健康证明|please show a health certificate|They want to see a document|They sell medicine|A gym
+活动报名截止日期：五月一日|sign-up closes on May 1st|Sign up before May|It starts in June|It is over
+挂号处|registration|First stop at the hospital|Pharmacy|Way out
+取药处|medicine pick-up|Collect your medicine here|See the doctor here|Pay taxes here
+儿科在三楼|children's department on floor 3|Take a sick child to floor 3|Three children|Toys on floor 3
+急诊24小时|emergency, 24 hours|Open day and night|Opens in 24 hours|Closed at night

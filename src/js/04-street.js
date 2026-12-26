@@ -20,7 +20,7 @@ function walkTo(k){const d=MAP.door[k];cam.free=0;path=route(...d);path.push(d);
 const toW=(sx,sy)=>{const x=(sx-VW/2)/cam.z+cam.x,y=(sy-VH/2)/cam.z+cam.y;return [x,y]};
 const unIso=(x,y)=>[(x/32+y/16)/2,(y/16-x/32)/2];
 const inP=(p,q)=>{let r=false;for(let i=0,j=q.length-1;i<q.length;j=i++)if((q[i][1]>p[1])!=(q[j][1]>p[1])&&p[0]<(q[j][0]-q[i][0])*(p[1]-q[i][1])/(q[j][1]-q[i][1])+q[i][0])r=!r;return r};
-function tapWorld(sx,sy){const p=toW(sx,sy);if(MAP.tap)return MAP.tap(p);
+function tapWorld(sx,sy){const p=toW(sx,sy);if(tapFind(p))return;if(MAP.tap)return MAP.tap(p);
  for(const s of MAP.signs){const q=iso(s[0]+(s[0]==12.6?.2:0),s[1]-.1);if(Math.abs(p[0]-q[0])<s[2].length*9&&p[1]<q[1]-34&&p[1]>q[1]-74){sign(s);return}}
  for(let i=MAP.hit.length-1;i>=0;i--){const [k,a,b,c,d,h]=MAP.hit[i];if(inP(p,[iso(a,d),iso(c,d),iso(c,b),iso(c,b,h),iso(a,b,h),iso(a,d,h)])){walkTo(k);return}}
  const [x,y]=unIso(...p);if(x<-1||y<-1||x>MW+1||y>MH+1)return;if(MAP==CITY&&y>12.1&&y<13.4&&x>19.5&&x<26.5){walkTo('park');return}cam.free=0;arrive=null;path=route(x,y)}
@@ -49,7 +49,7 @@ function draw(){const dpr=Math.min(devicePixelRatio||1,3);if(cv.width!=VW*dpr||c
  const h=G.t/60,sky=h<6||h>19.5?'#1d2b4a':h<7.5?'#e2a48c':h>17.8?'#d98a6b':G.wx=='晴'?'#8cc8cf':'#9fb3b6';cx.setTransform(1,0,0,1,0,0);cx.fillStyle=sky;cx.fillRect(0,0,cv.width,cv.height);
  cx.setTransform(dpr*cam.z,0,0,dpr*cam.z,(VW/2-cam.x*cam.z)*dpr,(VH/2-cam.y*cam.z)*dpr);cx.imageSmoothingQuality='high';if(bg)cx.drawImage(bg,-OX,-OY,BW,BH);
  const Z=MAP.props.map(p=>[p[0]+p[1],p[2]]);const rain=G.wx=='下雨';for(const n of MAP.npc)if(h>6&&h<23)Z.push([n.x+n.y,c=>person(c,n.x,n.y,n.L,{walk:1,ph:n.ph,dir:n.v>0?1:-1,umb:rain})]);for(const v of MAP.cars)if(v.x>-.5&&v.x<MW+.5)Z.push([v.x+v.y,c=>scooter(c,v)]);
- Z.push([G.x+G.y,c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain&&G.bag['伞']})]);if(MAP.sprites)Z.push(...MAP.sprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[1](cx);
+ Z.push([G.x+G.y,c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain&&G.bag['伞']})]);if(MAP.sprites)Z.push(...MAP.sprites());Z.push(...findSprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[1](cx);
  const [a,k]=shade();if(a>.01){cx.save();cx.setTransform(1,0,0,1,0,0);cx.globalCompositeOperation='multiply';const m=k.split(',').map(v=>255-(255-v)*a|0);cx.fillStyle=`rgb(${m})`;cx.fillRect(0,0,cv.width,cv.height);cx.restore();if(MAP==CITY&&(h<6.5||h>18))lights(cx,clamp(h<6.5?6.5-h:(h-18)/1.5,0,1))}
  if(MAP.over)MAP.over(cx);
  if(G.wish&&!paused&&!moving){const p=iso(G.x,G.y,72);rr(cx,p[0]-14,p[1]-14,28,18,9,'#fff');cx.fillStyle='#2a211c';for(const d of [-6,0,6]){cx.beginPath();cx.arc(p[0]+d,p[1]-5,1.9,0,7);cx.fill()}}

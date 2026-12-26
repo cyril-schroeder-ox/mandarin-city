@@ -1,9 +1,14 @@
 #!/bin/sh
-# Rebuild the subset fonts and icons in assets/ (needs: pip install fonttools brotli, and the reader checked out next to this repository).
+# Rebuild the subset fonts and icons in assets/ (needs: pip install fonttools brotli, and the reader checked out next to this repository;
+# Noto Sans SC is fetched from the google/fonts repository).
 set -e
 cd "$(dirname "$0")"
 A=../../mandarin-reader/src/assets/fonts
-cat js/*.js data/dict.json | python3 -c "import sys;print(''.join(sorted({c for c in sys.stdin.read() if ord(c)>0x2000 and ord(c)<0x1f000}|set('，。！？：“”·–×−…—♥'))))" > /tmp/city-chars.txt
-pyftsubset $A/sans.woff2 --text-file=/tmp/city-chars.txt --unicodes=U+0020-007E --flavor=woff2 --output-file=assets/city.woff2
+cat js/*.js data/dict.json data/dict2.json data/chars2.json data/pedia.json | python3 -c "import sys;print(''.join(sorted({c for c in sys.stdin.read() if ord(c)>0x2000 and ord(c)<0x1f000}|set('，。！？：“”·–×−…—♥'))))" > /tmp/city-chars.txt
+N=/tmp/city-noto.ttf
+[ -f $N ] || curl -sSfL -o $N 'https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf'
+pyftsubset $N --text-file=/tmp/city-chars.txt --unicodes=U+0020-007E --output-file=/tmp/city-sub.ttf
+fonttools varLib.instancer -q /tmp/city-sub.ttf wght=400:700 -o /tmp/city-lim.ttf
+fonttools ttLib.woff2 compress -o assets/city.woff2 /tmp/city-lim.ttf
 pyftsubset $A/xing.woff2 --text=面馆福 --flavor=woff2 --output-file=assets/brush.woff2
 node icons.mjs

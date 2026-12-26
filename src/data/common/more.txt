@@ -1,0 +1,138 @@
+# v
+改|时间改了，会议是三点。|The time has changed, the meeting is at three.
+修|自行车坏了，谁会修？|The bike is broken, who can fix it?
+修理|他在修理空调。|He is repairing the air conditioner.
+付|我来付钱。|I'll pay.
+骑|别骑太快！|Don't ride too fast!
+租|我们想租一辆车。|We want to rent a car.
+喊|外面有人喊你的名字。|Someone outside is shouting your name.
+赶|我要赶六点的火车。|I have to catch the six o'clock train.
+刷|这里可以刷卡吗？|Can I pay by card here?
+刮|今天刮大风。|A strong wind is blowing today.
+画|她在画一只猫。|She is drawing a cat.
+怕|别怕，狗很小。|Don't be afraid, the dog is small.
+愿意|你愿意帮我吗？|Are you willing to help me?
+登机|现在开始登机。|Boarding starts now.
+打招呼|见到邻居要打招呼。|You say hello when you see a neighbour.
+旅行|他一个人旅行。|He travels alone.
+祝贺|祝贺你找到工作！|Congratulations on finding a job!
+恭喜|恭喜你们！|Congratulations to you both!
+受不了|太辣了，我受不了！|It's too hot, I can't stand it!
+休假|他下周休假。|He is on leave next week.
+关门|商店九点关门。|The shop closes at nine.
+关上|请关上门。|Please close the door.
+试试|这件衣服可以试试吗？|Can I try this on?
+听不懂|对不起，我听不懂。|Sorry, I don't understand.
+吃药|别忘了吃药。|Don't forget to take your medicine.
+过来|你过来看看！|Come over and have a look!
+进去|我们进去吧。|Let's go in.
+上去|坐电梯上去。|Take the lift up.
+变成|水变成了冰。|The water has turned into ice.
+值得|这个地方值得看。|This place is worth seeing.
+得到|他得到了一份工作。|He got a job.
+接|我去机场接你。|I'll pick you up at the airport.
+戴|外面冷，戴上帽子。|It's cold out, put on a hat.
+飞|鸟飞走了。|The bird flew away.
+擦|他在擦桌子。|He is wiping the table.
+唱|她唱得真好听。|She sings beautifully.
+死|这条鱼死了。|This fish is dead.
+通|电话打不通。|The call won't go through.
+# a
+慢|车很慢，因为堵车。|The car is slow because of the traffic.
+亮|外面还很亮。|It's still light outside.
+急|别急，还有时间。|Don't rush, there is still time.
+强|风很强，别出门。|The wind is strong, don't go out.
+假|这个包是假的。|This bag is a fake.
+少|今天人很少。|There are few people today.
+早|太早了，商店还没开门。|It's too early, the shop isn't open yet.
+老|这棵树很老。|This tree is very old.
+严重|他病得很严重。|He is seriously ill.
+顺利|面试很顺利。|The interview went smoothly.
+平常|这是很平常的事。|This is a very ordinary thing.
+主要|这是主要的问题。|This is the main problem.
+重要|这件事很重要。|This matter is important.
+真的|这个消息是真的。|The news is true.
+不够|钱不够，怎么办？|There isn't enough money, what now?
+不行|今天不行，明天吧。|Not today, how about tomorrow?
+不辣|有没有不辣的菜？|Do you have any dishes that aren't spicy?
+素|这个菜是素的。|This dish is vegetarian.
+自然|这张照片很自然。|This photo looks natural.
+美|这里的山真美！|The mountains here are beautiful!
+# d
+不是|我不是美国人。|I'm not American.
+该|该睡觉了！|It's time to go to bed!
+像|他像他爸爸。|He looks like his father.
+已|票已卖完。|Tickets are sold out.
+每|他每两天跑一次步。|He goes running every two days.
+可|东西很好，可太贵了。|It's nice, but too expensive.
+经常|她经常迟到。|She is often late.
+从来|他从来不喝酒。|He never drinks.
+终于|雨终于停了！|The rain has stopped at last!
+再说|明天再说吧。|Let's talk about it tomorrow.
+哪个|你要哪个？|Which one do you want?
+哪些|哪些地方好玩？|Which places are fun?
+多大|你的孩子多大了？|How old is your child?
+多少钱|这个多少钱？|How much is this?
+哪国人|你是哪国人？|Which country are you from?
+其他|其他人都走了。|The others have all left.
+其中|我有三个朋友，其中一个是中国人。|I have three friends, one of them is Chinese.
+各种|这里有各种水果。|There are all kinds of fruit here.
+不久|他不久就回来。|He'll be back before long.
+好久|我等了好久。|I waited for a long time.
+晚安|晚安，明天见。|Good night, see you tomorrow.
+作为|作为老师，她很忙。|As a teacher she is very busy.
+关于|这本书是关于中国历史的。|This book is about Chinese history.
+# q
+克|一碗米饭有两百克。|A bowl of rice is two hundred grams.
+米|他一米八高。|He is one metre eighty tall.
+周|我在这里住了两周。|I stayed here for two weeks.
+岁|她三十五岁。|She is thirty-five years old.
+年|我学了两年中文。|I studied Chinese for two years.
+号|我住在八号楼。|I live in building eight.
+间|我要一间安静的房间。|I'd like a quiet room.
+首|再唱一首歌！|Sing another song!
+分|我考了九十分。|I got ninety points.
+许多|许多人在排队。|Many people are queueing.
+以上|身高一米二以上要买票。|Over one metre twenty you need a ticket.
+以下|六岁以下免费。|Free for children under six.
+# n
+味道|这个汤味道很好。|This soup tastes very good.
+袋子|要袋子吗？|Do you want a bag?
+市场|我去市场买鱼。|I'm going to the market to buy fish.
+食堂|我们在食堂吃午饭。|We have lunch in the canteen.
+咖啡馆|那家咖啡馆很安静。|That café is quiet.
+姓名|请写下您的姓名。|Please write down your full name.
+数字|八是最好的数字。|Eight is the best number.
+笔|有笔吗？|Do you have a pen?
+图|请看这张图。|Please look at this picture.
+街|这条街很热闹。|This street is lively.
+左|往左走。|Go left.
+右|往右走。|Go right.
+地点|见面的地点在哪里？|Where is the meeting place?
+院子|院子里有一棵树。|There is a tree in the yard.
+花园|他在花园里喝茶。|He is having tea in the garden.
+牌子|门口有一个牌子。|There is a sign at the door.
+力气|他力气很大。|He is very strong.
+心情|今天我心情很好。|I'm in a good mood today.
+梦|我做了一个梦。|I had a dream.
+人生|人生很长，慢慢来。|Life is long, take your time.
+故事|奶奶给我讲故事。|Grandma tells me a story.
+歌|这是我最喜欢的歌。|This is my favourite song.
+酒|这种酒很贵。|This wine is expensive.
+火|小心火！|Careful, fire!
+男人|那个男人是谁？|Who is that man?
+女人|那个女人是我姐姐。|That woman is my sister.
+大人|大人两张，孩子一张。|Two adults and one child.
+高中|我妹妹在上高中。|My sister is at senior high school.
+高考|他正在准备高考。|He is preparing for the university entrance exam.
+四季|这里四季都有花。|There are flowers here all year round.
+东南|风从东南来。|The wind comes from the southeast.
+西南|云南在中国的西南。|Yunnan is in the southwest of China.
+前方|前方有红绿灯。|There are traffic lights ahead.
+东方|太阳从东方升起。|The sun rises in the east.
+星期二|星期二我有中文课。|I have Chinese on Tuesday.
+星期四|我们星期四见。|See you on Thursday.
+星期五|星期五晚上我想休息。|On Friday evening I want to rest.
+韩语|她会说韩语。|She speaks Korean.
+德语|德语很难。|German is hard.
+大小|这双鞋大小正好。|These shoes are just the right size.

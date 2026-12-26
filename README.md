@@ -4,7 +4,7 @@ A life game for learning to read Chinese. You start as a baby at home, go to sch
 
 Live: https://cyril-schroeder-ox.github.io/mandarin-city/
 
-It shares no data with Dú, apart from playing Dú's recorded clips when they are already on the device.
+It shares no progress with Dú. It covers many of the same words and sentences, and plays Dú's recorded clips when they are already on the device.
 
 - `src/js/10-life.js`: the stages of life with their word lists, progress, and the learning rounds the games share.
 - `src/js/11-baby.js`: the family home and its games. `12-kid.js`: the school lane. `13-school.js`: lessons and the exam. `14-more.js`: animals, clothes, sky, hobbies, buses, geography, science, music, time.
@@ -12,12 +12,15 @@ It shares no data with Dú, apart from playing Dú's recorded clips when they ar
 - `src/js/03-world.js` to `08-home.js`: isometric drawing, walking, and the city street.
 - `src/js/09-recall.js`: the journal, and blocks, homework or mahjong, where journal words come back at growing intervals.
 - `src/js/00-content.js`: dishes, goods, messages, stations. Chinese is written with a space between words.
+- `src/js/22-pedia.js`: the encyclopedia 百科: sets by topic and by stage of life, rounds, the map, and the daily finds in the street. `99-boot.js` starts the game.
+- `src/data/pedia/`, `common/`, `texts/`: what the encyclopedia is made of: entries with a clue, common words with a sentence, texts as they stand on signs, menus and labels. `src/pedia.py` cuts the Chinese into words, looks each up, adds sentences from Dú's texts for further common words, and writes `pedia.json`, `dict2.json` and `chars2.json`. `fix.txt` corrects meanings and readings, `cuts.txt` the cutting, `shelves.txt` ties sets to stages. `python3 src/pedia.py -v` prints everything worth a second look.
 - `src/data/gloss.json`: words missing from Dú's dictionary, or used here in another sense.
 - `src/build.mjs`: builds the repository root (served by GitHub Pages) and `dist/claude/` (Claude artifact). Do not edit the built files by hand.
 
       node src/build.mjs          # rebuild
       node src/build.mjs --dict   # after adding words; needs mandarin-reader next to this repository
+      python3 src/pedia.py        # after changing the encyclopedia; needs jieba, pypinyin and CC-CEDICT
       sh src/assets.sh            # after adding characters: fonts and icons
       npm install playwright && node tests/run.mjs
 
-Fonts: Noto Sans SC and Zhi Mang Xing (SIL Open Font License), subset. Meanings from CC-CEDICT (CC BY-SA 4.0), characters from Make Me a Hanzi. Stroke data in `src/data/strokes.json` from hanzi-writer-data (Arphic Public License).
+Fonts: Noto Sans SC and Zhi Mang Xing (SIL Open Font License), subset. Meanings from CC-CEDICT (CC BY-SA 4.0), characters from Make Me a Hanzi. The outline of the map is from Natural Earth (public domain). Stroke data in `src/data/strokes.json` from hanzi-writer-data (Arphic Public License).

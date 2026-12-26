@@ -12,8 +12,8 @@ const citySet=c=>({k:'@'+c,zh:c,en:ENTRY[c][2],pic:ENTRY[c][1],items:[ENTRY[c],.
 /* Chinese shown without counting it as met. */
 const qz=(s,en)=>{const q=quiet;quiet=true;try{return zh(s,en)}finally{quiet=q}};
 /* Credit for a word of the encyclopedia: marked p unless a stage of life has already shown it. */
-function usedP(w){const p=!G.sk[w]||G.sk[w].p;G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0,f:Date.now()};used(w);if(p)G.sk[w].p=1}
-function missP(w){const p=!G.sk[w]||G.sk[w].p;G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0,f:Date.now()};graded(w,false);if(p)G.sk[w].p=1}
+function usedP(w){if(!DICT[w])return;const p=!G.sk[w]||G.sk[w].p,s=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0,f:Date.now()},up=s.ok>0&&s.lv&&isDue(s)&&s.lv+1;if(p)s.p=1;used(w,true);if(up)setLv(s,up)}
+function missP(w){if(!DICT[w])return;const p=!G.sk[w]||G.sk[w].p;G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0,f:Date.now()};graded(w,false);if(p)G.sk[w].p=1}
 const clue=e=>`<div class="say"><p>${qz(e[3])}</p><button class="en" data-en="${esc(e[4])}">EN</button></div>`;
 const pcard=e=>`<div class="reveal">${e[1]?`<span class="pic">${e[1]}</span>`:''}<b>${qz(e[0])}</b><div class="py">${pyHTML(DICT[e[0]][0])} <button class="ic" data-act="say" data-w="${esc(e[0])}" aria-label="Listen">${I.spk}</button></div><p>${esc(e[2])}</p></div>${clue(e)}`;
 

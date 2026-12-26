@@ -6,14 +6,16 @@ let src=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p));
 /* Every run of Chinese in the code, split at spaces: strings, templates and object keys alike. Comments do not count. */
 const js=fs.readdirSync(path.join(SRC,'js')).sort().map(f=>rd('js/'+f)).join('\n').replace(/\/\*[\s\S]*?\*\//g,'').replace(/^const BASE_KNOWN=.*$/m,'');
 const words=new Set((js.match(/\p{Script=Han}[\p{Script=Han} ]*/gu)||[]).flatMap(r=>r.split(' ')).filter(Boolean));
+const GM=JSON.parse(rd('data/games.json')),GC=new Set([...GM.sim.replace(/ /g,''),...GM.rid.join(''),...Object.values(GM.rad).flatMap(r=>r[1].split(' ').map(x=>x[0]))]);for(const w of GM.words.split(' '))words.add(w);   // characters and words the games ask for
 for(const c in JSON.parse(rd('data/strokes.json')))words.add(c);   // characters to trace
 const DRAWN=new Set(['面馆福','面馆超市药店地铁站','号楼','公交站','和平街','禁止停车','请不要走草地']); // painted on walls, never tappable
 /* Words the reader's dictionary lacks, or whose first meaning there is not the one used here. */
 const GLOSS=JSON.parse(rd('data/gloss.json')),PED=JSON.parse(rd('data/pedia.json')),D2=JSON.parse(rd('data/dict2.json'));
 if(process.argv.includes('--dict')){
  const RD=path.join(OUT,'..','mandarin-reader','src','data'),W=new Map(JSON.parse(fs.readFileSync(path.join(RD,'words.json'))).map(x=>[x[0],x[1]])),C=new Map(JSON.parse(fs.readFileSync(path.join(RD,'chars.json'))).map(x=>[x[0],x]));
- const tidy=t=>t.replace(/\((?:[^()]*)\)/g,'').replace(/\[[^\]]*\]/g,'').split(/;\s*/).map(x=>x.replace(/\bsth\b/g,'something').replace(/\bsb\b/g,'somebody').replace(/,?\s*etc\.?/g,'').trim()).filter(x=>x&&!/^(variant|surname|CL:|see |also |abbr)/i.test(x)).slice(0,3).join('; ');
+ const tidy=t=>t.replace(/\((?:[^()]*)\)/g,'').replace(/\[[^\]]*\]/g,'').split(/;\s*/).map(x=>x.replace(/\bsth\b/g,'something').replace(/\bsb\b/g,'somebody').replace(/,?\s*\betc\b\.?/g,'').trim()).filter(x=>x&&!/^(variant|surname|CL:|see |also |abbr)/i.test(x)).slice(0,3).join('; ');
  const D={},K={},miss=[];for(const w of [...words].sort()){if(DRAWN.has(w))continue;const g=GLOSS[w]||(W.has(w)?[W.get(w)[0][0],tidy(W.get(w)[0][1])]:D2[w]);if(!g||!g[1]){miss.push(w);continue}D[w]=g;if([...w].length>1)for(const c of w)if(C.has(c))K[c]=[C.get(c)[1].split('/')[0],C.get(c)[2]]}
+ for(const c of GC)if(C.has(c))K[c]=[C.get(c)[1].split('/')[0],C.get(c)[2]];
  if(miss.length){console.error('No meaning for:',miss.join(' '));process.exit(1)}
  fs.writeFileSync(path.join(SRC,'data/dict.json'),JSON.stringify({d:D,c:K},null,0).replace(/\],"/g,'],\n"')+'\n')}
 const {d:D,c:K}=JSON.parse(rd('data/dict.json'));
@@ -21,9 +23,10 @@ const {d:D,c:K}=JSON.parse(rd('data/dict.json'));
 for(const w in D2)if(!D[w])D[w]=D2[w];
 for(const s of [...PED.sets.flatMap(s=>[s.zh,...s.items.flatMap(i=>[i[0],i[3]])]),...PED.texts.flatMap(t=>[t.zh,...t.items.map(i=>i[0])]),...PED.opp.flat()])for(const w of s.split(' '))if(/\p{Script=Han}/u.test(w))words.add(w);
 for(const [c,v] of Object.entries(JSON.parse(rd('data/chars2.json'))))K[c]??=v;
+for(const c of GC)if(!K[c]){console.error('No character entry:',c);process.exit(1)}
 const lack=[...words].filter(w=>!D[w]&&!DRAWN.has(w));if(lack.length){console.error('Run with --dict. Missing:',lack.join(' '));process.exit(1)}
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
-let html=src.replace('__DICT__',()=>lit(D)).replace('__CHARS__',()=>lit(K)).replace('__STROKES__',()=>rd('data/strokes.json').trim()).replace('__PEDIA__',()=>lit(PED)).replace('__MAP__',()=>rd('data/map.json').trim());html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
+let html=src.replace('__DICT__',()=>lit(D)).replace('__CHARS__',()=>lit(K)).replace('__STROKES__',()=>rd('data/strokes.json').trim()).replace('__GAMES__',()=>lit({rad:GM.rad,sim:GM.sim,rid:GM.rid})).replace('__PEDIA__',()=>lit(PED)).replace('__MAP__',()=>rd('data/map.json').trim());html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
 fs.mkdirSync(path.join(OUT,'dist','claude','fonts'),{recursive:true});fs.writeFileSync(path.join(OUT,'dist','claude','index.html'),html); // Claude artifact version
 const head=`<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#c8281f">\n<link rel="icon" href="any-192.png">\n<link rel="apple-touch-icon" href="icon-192.png">\n<meta name="mobile-web-app-capable" content="yes">\n`;
 /* Same update rules as the reader: check on open and on return; reload at once when just opened or hidden, otherwise on the next return. */

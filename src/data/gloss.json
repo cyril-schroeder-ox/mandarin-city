@@ -3189,7 +3189,7 @@
 ],
 "越": [
 "yuè",
-"(越来越) more and more"
+"the more ... (越 A 越 B: the more A, the more B)"
 ],
 "过节": [
 "guò jié",
@@ -3386,5 +3386,305 @@
 "百科": [
 "bǎi kē",
 "encyclopedia"
+],
+"除以": [
+"chú yǐ",
+"divided by"
+],
+"平方": [
+"píng fāng",
+"square (of a number)"
+],
+"根号": [
+"gēn hào",
+"square root sign"
+],
+"大于": [
+"dà yú",
+"greater than"
+],
+"小于": [
+"xiǎo yú",
+"less than"
+],
+"分之": [
+"fēn zhī",
+"(in fractions: bottom 分之 top)"
+],
+"百分之": [
+"bǎi fēn zhī",
+"per cent"
+],
+"算术": [
+"suàn shù",
+"arithmetic"
+],
+"三百": [
+"sān bǎi",
+"three hundred"
+],
+"退票": [
+"tuì piào",
+"to return a ticket"
+],
+"哎呀": [
+"āi yā",
+"oh dear!"
+],
+"赚钱": [
+"zhuàn qián",
+"to earn money; to make a profit"
+],
+"算了": [
+"suàn le",
+"forget it"
+],
+"勺": [
+"sháo",
+"spoon; (counts spoonfuls)"
+],
+"面皮": [
+"miàn pí",
+"dumpling wrapper; dough"
+],
+"大火": [
+"dà huǒ",
+"high heat"
+],
+"小火": [
+"xiǎo huǒ",
+"low heat"
+],
+"清蒸": [
+"qīng zhēng",
+"steamed"
+],
+"第三": [
+"dì sān",
+"third"
+],
+"烤鱼": [
+"kǎo yú",
+"grilled fish"
+],
+"反义词": [
+"fǎn yì cí",
+"opposite; antonym"
+],
+"不一样": [
+"bù yī yàng",
+"different"
+],
+"倒置": [
+"dào zhì",
+"upside down; to turn upside down"
+],
+"刀片": [
+"dāo piàn",
+"blade; razor blade"
+],
+"刘": [
+"liú",
+"Liu, a surname"
+],
+"李": [
+"lǐ",
+"Li, a surname"
+],
+"陈": [
+"chén",
+"Chen, a surname"
+],
+"口渴": [
+"kǒu kě",
+"thirsty"
+],
+"口腔科": [
+"kǒu qiāng kē",
+"dental department; dentist"
+],
+"喝水": [
+"hē shuǐ",
+"to drink water"
+],
+"四川人": [
+"sì chuān rén",
+"person from Sichuan"
+],
+"失物招领": [
+"shī wù zhāo lǐng",
+"lost and found"
+],
+"尾号": [
+"wěi hào",
+"last digits of a number"
+],
+"快递柜": [
+"kuài dì guì",
+"parcel locker"
+],
+"怕晒": [
+"pà shài",
+"keep out of the sun"
+],
+"抽血": [
+"chōu xiě",
+"to take blood"
+],
+"拆开": [
+"chāi kāi",
+"to open up; to take apart"
+],
+"拍片": [
+"pāi piàn",
+"to have an X-ray taken"
+],
+"拔掉": [
+"bá diào",
+"to pull out"
+],
+"拼字": [
+"pīn zì",
+"to put a character together"
+],
+"接龙": [
+"jiē lóng",
+"word chain"
+],
+"易碎": [
+"yì suì",
+"fragile"
+],
+"洒水": [
+"sǎ shuǐ",
+"to sprinkle water"
+],
+"清汤": [
+"qīng tāng",
+"clear broth"
+],
+"火眼金睛": [
+"huǒ yǎn jīn jīng",
+"sharp eyes that see through everything, like the Monkey King's"
+],
+"猜灯谜": [
+"cāi dēng mí",
+"to guess lantern riddles"
+],
+"生鲜": [
+"shēng xiān",
+"fresh food"
+],
+"用量": [
+"yòng liàng",
+"dose; amount to use"
+],
+"皮肤科": [
+"pí fū kē",
+"dermatology; skin clinic"
+],
+"睡前": [
+"shuì qián",
+"before going to bed"
+],
+"请勿": [
+"qǐng wù",
+"please do not, written style"
+],
+"货架": [
+"huò jià",
+"shelf for goods"
+],
+"踩踏": [
+"cǎi tà",
+"to step on"
+],
+"轻拿轻放": [
+"qīng ná qīng fàng",
+"handle with care"
+],
+"饭前": [
+"fàn qián",
+"before meals"
+],
+"饭后": [
+"fàn hòu",
+"after meals"
+],
+"驿站": [
+"yì zhàn",
+"parcel pick-up station"
+],
+"骨科": [
+"gǔ kē",
+"orthopaedics; bones and joints"
+],
+"鸳鸯": [
+"yuān yāng",
+"mandarin ducks; a pair of two different things"
+],
+"保安": [
+"bǎo ān",
+"security guard"
+],
+"凭": [
+"píng",
+"by showing; on the strength of"
+],
+"干燥": [
+"gān zào",
+"dry"
+],
+"木头": [
+"mù tou",
+"wood; log"
+],
+"舌头": [
+"shé tou",
+"tongue"
+],
+"粉色": [
+"fěn sè",
+"pink"
+],
+"顶": [
+"dǐng",
+"(counts hats); top"
+],
+"副": [
+"fù",
+"(counts pairs: glasses, gloves)"
+],
+"晕倒": [
+"yūn dǎo",
+"to faint; to collapse"
+],
+"摔": [
+"shuāi",
+"to fall; to throw down"
+],
+"杨": [
+"yáng",
+"Yang, a surname; poplar"
+],
+"化验": [
+"huà yàn",
+"lab test"
+],
+"检查": [
+"jiǎn chá",
+"to check; examination"
+],
+"骨头": [
+"gǔ tou",
+"bone"
+],
+"清楚": [
+"qīng chu",
+"clear; clearly"
+],
+"用力": [
+"yòng lì",
+"with strength; to try hard"
 ]
 }

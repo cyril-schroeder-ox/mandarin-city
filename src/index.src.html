@@ -10,7 +10,7 @@
 <canvas id="world" aria-label="City street"></canvas>
 <div id="top"><div id="clock"></div><div id="money"></div><div id="needs"></div></div>
 <div id="task" hidden></div>
-<div id="dock"><button id="bbk" aria-label="Words"></button><button id="bbag" aria-label="Bag"></button><button id="bph" aria-label="Phone"></button></div>
+<div id="dock"><button id="bbk" aria-label="Journal"></button><button id="bbag" aria-label="Bag"></button><button id="bph" aria-label="Phone"></button></div>
 <div id="scene"><canvas id="art" aria-hidden="true"></canvas><button id="leave" class="ic close" aria-label="Leave"></button><div id="body"></div></div>
 <div id="dim"></div><div id="sheet" role="dialog"></div><div id="pop" role="dialog"></div><div id="toasts" role="status"></div>
 <script>{
@@ -24,7 +24,8 @@ const DICT=__DICT__,CHARS=__CHARS__;
 @@include js/06-places.js
 @@include js/07-metro.js
 @@include js/08-home.js
+@@include js/09-recall.js
 $('bbk').innerHTML=I.book;$('leave').innerHTML=I.x;
-@@include js/09-boot.js
+@@include js/10-boot.js
 }</script>
 </body></html>

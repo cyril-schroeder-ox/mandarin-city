@@ -1,11 +1,11 @@
 /* ---------- Chinese text and look-ups ---------- */
-/* Text with spaces between words → tappable words. A second argument at call sites is the English, kept beside the text for whoever edits it. */
-function zh(s){return `<span class="zh" lang="zh-CN">`+s.split(' ').map(w=>{if(!DICT[w]){if(HAN.test(w))console.warn('no entry: '+w);return esc(w)}met(w);return `<span class="z ${isNew(w)?'new':''}" data-w="${esc(w)}">${esc(w)}</span>`}).join('')+'</span>'}
+/* Text with spaces between words → tappable words. en is the English; expressions with one go into the journal. */
+function zh(s,en){metEx(s,en);return `<span class="zh" lang="zh-CN">`+s.split(' ').map(w=>{if(!DICT[w]){if(HAN.test(w))console.warn('no entry: '+w);return esc(w)}met(w);return `<span class="z ${isNew(w)?'new':''}" data-w="${esc(w)}">${esc(w)}</span>`}).join('')+'</span>'}
 const tone=s=>{const n=s.normalize('NFD');return /\u0304/.test(n)?1:/\u0301/.test(n)?2:/\u030c/.test(n)?3:/\u0300/.test(n)?4:5};
 const pyHTML=p=>p.split(/\s+/).map(s=>`<span class="t${tone(s)}">${esc(s)}</span>`).join(' ');
 const LOOK=5;
 function openWord(w){const d=DICT[w];if(!d)return;const k=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0};const again=k.lk&&k.lk!=G.d||k.lt;let cost=0;
- if(again&&k.lk!=G.d){cost=LOOK;pass(LOOK)}k.lk=G.d;k.lt=1;
+ if(again&&k.lk!=G.d){cost=LOOK;pass(LOOK)}k.lk=G.d;k.lt=1;setLv(k,0);
  if(isNew(w)&&!G.newd.includes(w))G.newd.push(w);save();
  const cs=[...w].length>1?[...w].filter(c=>CHARS[c]).map(c=>`<div class="chr"><b lang="zh-CN">${c}</b><span>${pyHTML(CHARS[c][0])}</span><i>${esc(CHARS[c][1])}</i></div>`).join(''):'';
  $('pop').innerHTML=`<div class="ph"><b lang="zh-CN">${esc(w)}</b><div><div class="py">${pyHTML(d[0])}</div><div>${esc(d[1])}</div></div><button class="ic" data-act="say" data-w="${esc(w)}" aria-label="Listen">${I.spk}</button></div>${cs}

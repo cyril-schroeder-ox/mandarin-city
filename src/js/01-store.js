@@ -4,23 +4,38 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const HAN=/\p{Script=Han}/u;
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),rnd=n=>Math.random()*n|0,any=a=>a[rnd(a.length)];
 const GKEY='city1';
-/* d: day (1 = Monday), t: minutes since midnight. sk[w]: words met. n times seen, ok read unaided, lk day of the last look-up. */
-const fresh=()=>({v:1,d:1,t:9*60,money:200,food:38,energy:90,mood:60,x:10.4,y:11.4,bag:{},home:false,room:[],tasks:[],msgs:[],sk:{},step:0,job:false,sent:0,
+/* ex: expressions met, by their text. Words and expressions carry lv and due for spaced recall.
+   d: day (1 = Monday), t: minutes since midnight. sk[w]: words met. n times seen, ok read unaided, lk day of the last look-up. */
+const fresh=()=>({v:1,d:1,t:9*60,money:200,food:38,energy:90,mood:60,x:10.4,y:11.4,bag:{},home:false,room:[],tasks:[],msgs:[],sk:{},ex:{},step:0,job:false,sent:0,
   wx:'晴',wx2:'阴',wish:null,ill:null,med:null,friends:{},newd:[],seenIntro:false,lastReq:0,lastMeet:0});
 let G=fresh();
 try{const j=JSON.parse(localStorage.getItem(GKEY));if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
 function save(){try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}}
 
 /* ---------- word knowledge ----------
-   A word counts as known when it was read unaided on three days, or when all its characters are basic ones. */
+   A word counts as known when it was read unaided on three days, recalled at three spaced intervals, or when all its characters are basic ones. */
 const BASE=new Set(BASE_KNOWN);
-const isNew=w=>HAN.test(w)&&(G.sk[w]?.ok||0)<3&&!([...w].every(c=>BASE.has(c))&&!G.sk[w]?.lk);
+const basic=w=>[...w].every(c=>BASE.has(c))&&!G.sk[w]?.lk;
+const isNew=w=>HAN.test(w)&&(G.sk[w]?.ok||0)<3&&(G.sk[w]?.lv||0)<3&&!basic(w);
+
+/* ---------- spaced recall ----------
+   Intervals are real time. A miss or a look-up brings an item back in ten minutes. */
+const MIN=6e4,DAY=1440*MIN,IVL=[10*MIN,DAY,3*DAY,7*DAY,16*DAY,35*DAY,90*DAY];
+const item=k=>G.ex[k]||G.sk[k];
+const setLv=(s,l)=>{s.lv=clamp(l,0,IVL.length-1);s.due=Date.now()+IVL[s.lv]};
+const isDue=s=>(s.due||0)<=Date.now();
+const recallable=()=>[...Object.keys(G.sk).filter(w=>DICT[w]&&!basic(w)),...Object.keys(G.ex)];
+const dueNow=()=>recallable().filter(k=>isDue(item(k)));
+function graded(k,right){const s=item(k);if(right){if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState!='visible')save()});
 
 /* ---------- reading skill ---------- */
-function met(w){const s=G.sk[w]=G.sk[w]||{n:0,ok:0,lk:0};if(!s.n++&&isNew(w))G.newd.push(w)}
+let quiet=false;   // the journal and the recall table show words without counting them as met again
+function metEx(s,en){if(quiet||!en||s.split(' ').filter(w=>DICT[w]).length<2)return;const x=G.ex[s];if(x){x.d=G.d;return}
+ G.ex[s]={en,d:G.d,f:Date.now(),lv:0,due:Date.now()+IVL[0]};const k=Object.keys(G.ex);if(k.length>400)delete G.ex[k.sort((a,b)=>G.ex[a].f-G.ex[b].f)[0]]}
+function met(w){if(quiet)return;const s=G.sk[w]=G.sk[w]||{n:0,ok:0,lk:0,f:Date.now(),lv:0,due:Date.now()+IVL[0]};if(!s.n++&&isNew(w))G.newd.push(w)}
 /* Credit for acting on a text correctly, for every word in it that was not looked up today. */
-function used(zh){for(const w of new Set(zh.split(' '))){if(!DICT[w])continue;const s=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0};if(s.lk!=G.d&&s.od!=G.d){s.ok++;s.od=G.d}}checkOpen()}
+function used(zh){for(const w of new Set(zh.split(' '))){if(!DICT[w])continue;const s=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0};if(s.lk!=G.d&&s.od!=G.d){s.ok++;s.od=G.d;if(!s.lv)setLv(s,1);else if(isDue(s))setLv(s,s.lv)}}checkOpen()}
 const skillN=()=>Object.values(G.sk).filter(s=>s.ok>0).length;
 const tier=()=>OPEN.filter(o=>skillN()>=o.n).length;
 const isOpen=k=>{const o=OPEN.find(o=>o.k==k);return !o||skillN()>=o.n};

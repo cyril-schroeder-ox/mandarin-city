@@ -37,6 +37,7 @@ function tick(force){const s=STORY[G.step];if(s&&s.when()&&(G.step==0||G.t>=(G.w
  if(G.step<4||paused&&!force)return;
  if(G.lastReq<G.d&&G.t>8*60&&G.t<17*60&&!G.tasks.some(t=>t.k=='buy')&&G.step>4){G.lastReq=G.d;const m=isOpen('menu3')?3:isOpen('menu2')?2:1,pool=Object.keys(SHELF).filter(s=>s!='家具').flatMap(s=>SHELF[s]).filter(i=>i[6]<=m),n=1+rnd(2)+(m>2),it=choose(pool,n,i=>i[0]),a=any(ASK),w=it.map(i=>i[0]).join(' 和 '),e=it.map(i=>i[7]).join(' and ');
   const L=a[0]=='landlord',t={k:'buy',who:a[0],need:it.map(i=>i[0]),b:L?'b1':'b2',f:L?6:3,n:L?'602':'301',pay:it.reduce((s,i)=>s+i[1],0)+15,zh:a[1].replace('@',w),en:a[2].replace('@',e)};G.tasks.push(t);msg(t.who,t.zh,t.en);return}
+ if(G.friends.wang&&G.lastGame!=G.d&&G.t>9*60&&G.t<18*60&&dueNow().length>=HAND){G.lastGame=G.d;msg('wang','我们 在 公园 打 麻将 ， 你 来 吗 ？','We are playing mahjong in the park, are you coming?');return}
  if(G.step>=STORY.length&&G.lastMeet<G.d-1&&G.t>8.5*60&&G.t<12*60&&!G.tasks.some(t=>t.k=='meet')){G.lastMeet=G.d;const sts=Object.keys(SIGHT).filter(s=>s!='人民 广场'&&s!='火车站'&&(isOpen('line2')||LINE[1].includes(s))&&!(s=='博物馆'&&G.d%7==1)),st=any(sts.length?sts:['大学']),at=any([14,15,16]),ex=st=='动物园'||st=='大学'||st=='图书馆'?rnd(2):SIGHT[st][0],x=EXIT[st][ex],q=any(MEET),h=`下午 ${isOpen('menu2')?NUM[at-12]||at-12:at-12} 点`;
   const f=(s,p,r,w)=>s.replace('@',p).replace('%',w).replace('#',r),t={k:'meet',who:'li',st,ex,at,day:G.d,zh:f(q[0],st,x[0],h),en:f(q[1],STEN[st].toLowerCase(),x[1],`at ${at-12} this afternoon`)};G.tasks.push(t);msg('li',t.zh,t.en)}}
 
@@ -45,9 +46,4 @@ $('bph').addEventListener('click',()=>{const L=[...G.msgs].reverse();const h=L.m
  sheet(`<h2>${zh('手机','phone')}</h2><div class="msgs">${h||'<p class="mute">No messages</p>'}</div>`,'tall')});
 $('bbag').addEventListener('click',()=>{const k=Object.keys(G.bag);sheet(`<h2>${zh('包','bag')}</h2>${k.length?`<div class="rows">${k.map(x=>`<div class="row"><div>${'ed'.includes(ITEMS[x][3])?zh(ITEMS[x][3]=='d'?'喝':'吃')+' ':''}${zh(x,ITEMS[x][7])}<span class="pr">×${G.bag[x]}</span></div>${'ed'.includes(ITEMS[x][3])?`<button class="go" data-eat="${esc(x)}" aria-label="Choose">${I.go}</button>`:''}</div>`).join('')}</div>`:`<p class="mute">Empty</p>`}`)});
 $('sheet').addEventListener('click',e=>{const b=e.target.closest('[data-eat]');if(!b)return;const k=b.dataset.eat;closeSheet();bagTake(k);used(k);scene('hall',async()=>{art('street','me');await eat(k)})});
-$('bbk').addEventListener('click',()=>{const L=Object.entries(G.sk).filter(([w])=>DICT[w]).sort((a,b)=>b[1].n-a[1].n),nx=OPEN.find(o=>skillN()<o.n),pv=OPEN.filter(o=>skillN()>=o.n).at(-1)?.n||0;
- sheet(`<h2>Words</h2><div class="prog"><b>${skillN()}</b> read without help${nx?`<i><u style="width:${(skillN()-pv)/(nx.n-pv)*100}%"></u></i><span class="mute">Something new opens at ${nx.n}</span>`:''}</div>
- ${wordList(L.map(x=>x[0]))}
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version @@VER</span></p>`,'tall');
- $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this game?'}})});
 $('task').addEventListener('click',e=>{if(!e.target.closest('.z'))$('task').classList.toggle('min')});

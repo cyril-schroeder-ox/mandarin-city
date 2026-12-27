@@ -210,3 +210,23 @@ T恤|👕|T-shirt|夏天穿，短袖，像一个字母。|Worn in summer, short 
 护照|🛂|passport|出国一定要带。|You must take it abroad.
 名片|📇|business card|第一次见面，用两只手给对方。|Given with both hands at a first meeting.
 湿巾|🧻|wet wipe|没有水的时候，用它擦手。|Wipes your hands when there is no water.
+
+# materials|材料和手感|Materials and how things feel|🪵|家
+木头|🪵|wood|从树上来的，可以做桌子和椅子。|Comes from trees, makes tables and chairs.
+金属|🔩|metal|很硬，可以做剪刀和钥匙。|Very hard, scissors and keys are made of it.
+玻璃|🪟|glass|透明，也很容易破。|See-through, and easily broken.
+橡胶|🛞|rubber|可以做轮胎和球，雨鞋也常常用它。|Makes tyres and balls, and often rain boots.
+陶瓷|🏺|ceramic|中国的杯子和碗很多是用它做的。|Many Chinese cups and bowls are made of it.
+羊毛|🐑|wool|羊身上的毛，做毛衣很暖和。|The hair of sheep, makes warm jumpers.
+棉花|☁️|cotton|白白的、软软的，可以做衣服。|White and soft, clothes are made of it.
+石头|🪨|stone|又重又硬，山上和河边有很多。|Heavy and hard, there is a lot on mountains and by rivers.
+布|🧵|cloth|做衣服、帽子和枕头都要用它。|Needed for clothes, hats and pillows.
+皮|👢|leather, skin|牛的可以做靴子和包。|That of cows makes boots and bags.
+砖|🧱|brick|红红的，很多房子是用它做的。|Red, many houses are built of them.
+轮胎|🛞|tyre|车下面黑色的，圆圆的。|Black and round, under a car.
+光滑|🥚|smooth|摸起来像鸡蛋一样。|Feels like an egg.
+粗糙|🧱|rough|摸起来像砖一样，不光滑。|Feels like a brick, not smooth.
+毛茸茸|🧸|furry, fluffy|小猫和玩具熊摸起来的感觉。|How a kitten or a teddy bear feels.
+锋利|🔪|sharp (it cuts)|好的刀都是这样，小心你的手！|All good knives are like this, mind your hands!
+尖|🌵|pointed|铅笔和仙人掌都是这样的。|Pencils and cactuses are like this.
+透明|🧊|transparent|水和玻璃都是这样，可以看到后面。|Water and glass are like this, you can see behind them.

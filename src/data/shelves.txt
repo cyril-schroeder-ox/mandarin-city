@@ -1,5 +1,5 @@
 baby: fruit bed bath family pets body colours
-kid: drink veg snack study clothes weather flowers birds wild sport time feel 
+kid: materials drink veg snack study clothes weather flowers birds wild sport time feel 
 teen: electric fun carry sea land story
 student: breakfast staple places transport health lang people
 travel: directions city sight region food8 dish world tea

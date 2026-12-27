@@ -327,3 +327,6 @@
 方形|🟦|square shape|四个边一样长，象棋盘上有很多。|Four equal sides, a chessboard has many.
 三角形|🔺|triangle|有三个边，粽子就是这个样子。|Three sides, the shape of rice dumplings in leaves.
 心形|❤️|heart shape|情人节的巧克力常常是这个样子。|Valentine's chocolates often have this shape.
+长方形|🚪|rectangle|门和手机都是这个样子。|Doors and phones have this shape.
+椭圆形|🥚|oval|鸡蛋的样子。|The shape of an egg.
+星形|⭐|star shape|中国国旗上有五个。|There are five on China's flag.

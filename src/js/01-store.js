@@ -10,7 +10,7 @@ try{localStorage.removeItem('city1')}catch(e){}   // the game before this one
    d: day (1 = Monday), t: minutes since midnight. sk[w]: words met. n times seen, ok read unaided, lk day of the last look-up. */
 const fresh=()=>({v:1,stage:'baby',age:[],since:1,d:1,t:9*60,money:200,food:38,energy:90,mood:60,x:4.5,y:8.7,bag:{},home:false,room:[],tasks:[],msgs:[],sk:{},ex:{},step:0,job:false,sent:0,
   wx:'晴',wx2:'阴',wish:null,ill:null,med:null,friends:{},newd:[],seenIntro:false,lastReq:0,lastMeet:0,
-  days:null,frozen:{},frz:0,rev:null});   // real days: words read right on each, days saved by a freeze, freezes in hand, today's revision
+  days:null,frozen:{},frz:0,rev:null,rset:{by:'n',n:20,min:10,blk:0}});   // real days: words read right on each, days saved by a freeze, freezes in hand, the last day of revision, its size
 let G=fresh();
 try{const j=JSON.parse(localStorage.getItem(GKEY));if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
 function save(){try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}}

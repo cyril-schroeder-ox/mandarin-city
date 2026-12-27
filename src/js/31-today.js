@@ -1,7 +1,7 @@
 /* ---------- the start of a real day ----------
    The first time the game is opened on a day: a greeting with the streak, then the daily revision.
    A day counts for the streak once a word was read right, anywhere in the game. Every seventh day earns a freeze (two at most), which saves a missed day. */
-const REVISE=15,FREEZES=2;
+const FREEZES=2;
 const keyOf=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`,dkey=off=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-off);return keyOf(d)};
 /* Lives begun before days were counted: the days on which words were first met. */
 if(!G.days){G.days={};for(const s of [...Object.values(G.sk),...Object.values(G.ex)])if(s.f&&s.f<Date.now())G.days[keyOf(new Date(s.f))]=1}
@@ -12,21 +12,31 @@ let inRev=false;
 function dayMark(){const k=dkey(0),first=!G.days[k];G.days[k]=(G.days[k]||0)+1;if(!first)return;const n=streak();let more='';if(n%7==0&&(G.frz||0)<FREEZES){G.frz=(G.frz||0)+1;more=' · ❄️ +1'}if(n>1&&!inRev)toast(`🔥 ${n}-day streak${more}`)}
 /* Days missed since the last one are covered when there are enough freezes for all of them. */
 function thaw(){let off=1;const gap=[];while(off<=FREEZES+1&&!dayOK(off))gap.push(off++);if(!gap.length||!dayOK(off)||gap.length>(G.frz||0))return 0;for(const o of gap)G.frozen[dkey(o)]=1;G.frz-=gap.length;return gap.length}
-const revLeft=()=>recallable().length<4?0:Math.max(0,REVISE-(G.rev?.k==dkey(0)?G.rev.n:0));
+const revDone=()=>G.rev==dkey(0);
+/* How many words there are to revise: what is due, or everything met when hardly anything is. */
+const revMax=()=>{const d=dueNow().length;return d>=4?d:recallable().length};
 const weekRow=flame=>{const L=[6,5,4,3,2,1,0];return `<div class="week10 ${flame?'':'mid10'}">${flame?`<b>🔥 ${streak()}</b>`:''}${L.map(o=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-o);const k=dkey(o),st=G.days[k]?'on':G.frozen[k]?'ice':'';return `<span class="${st} ${o?'':'now'}" role="img" aria-label="${k}${st=='on'?', studied':st?', freeze used':''}"><i>${st=='ice'?'❄️':st?'✓':''}</i><small lang="zh-CN">${'日 一 二 三 四 五 六'.split(' ')[d.getDay()]}</small></span>`}).join('')}</div>`};
 const skyHour=()=>clamp(Math.round((new Date().getHours()-5)/16*12),1,12);
-const revDot=()=>$('bbk').classList.toggle('dot10',revLeft()>0);
-/* force: from the journal, straight to the words. */
+const revDot=()=>$('bbk').classList.toggle('dot10',!revDone()&&recallable().length>3);
+/* Words or minutes, and how many words make a block. 0 stands for all. */
+const REVN={n:[1,5],min:[1,5],blk:[2,1]};
+const stepper=(k,v,all,unit)=>`<div class="step10" data-k="${k}"><button data-by="-1" aria-label="Less">−</button><input type="number" inputmode="numeric" min="1" value="${v||''}" placeholder="${k=='n'?revMax():''}" aria-label="${{n:'Words',min:'Minutes',blk:'Words in a block'}[k]}"><button data-by="1" aria-label="More">+</button><span class="mute">${unit}</span>${all?`<button class="all10" data-all aria-pressed="${!v}">All</button>`:''}</div>`;
+const revForm=()=>{const s=G.rset,m=revMax();return `<div class="form10"><div class="tabs" id="rby"><button data-r="n" aria-pressed="${s.by=='n'}">Words</button><button data-r="min" aria-pressed="${s.by=='min'}">Minutes</button></div>${s.by=='n'?stepper('n',s.n&&Math.min(s.n,m),1,'of '+m):stepper('min',s.min,0,'min')}<label>In blocks of</label>${stepper('blk',s.blk,1,'words')}</div>`};
+$('body').addEventListener('click',e=>{const b=e.target.closest('.form10 button');if(!b)return;const s=G.rset,k=b.closest('.step10')?.dataset.k;if(b.dataset.r)s.by=b.dataset.r;else if(b.dataset.all!=null)s[k]=0;else{const [lo,by]=REVN[k],m=revMax(),d=+b.dataset.by*by,v=k=='n'?s.n?Math.min(s.n,m):m:s[k];s[k]=k=='blk'&&!v?d>0?5:0:Math.max(lo,d>0&&v<by?by:v+d);if(k=='n'&&s.n>=m)s.n=0}
+ save();document.querySelector('.form10').outerHTML=revForm()});
+$('body').addEventListener('change',e=>{const b=e.target.closest('.form10 input');if(!b)return;const k=b.closest('.step10').dataset.k,v=Math.max(0,Math.round(+b.value||0));G.rset[k]=v?Math.max(REVN[k][0],v):k=='min'?10:0;if(k=='n'&&v>=revMax())G.rset.n=0;save();document.querySelector('.form10').outerHTML=revForm()});
+/* force: from the journal, without the greeting. */
 function dayStart(force){revDot();if(!force&&(G.hi==dkey(0)||!G.seenIntro||paused||recallable().length<4))return;const iced=force?0:thaw();G.hi=dkey(0);save();
- return scene('today',async()=>{const h=new Date().getHours(),n=streak(),left=revLeft();
-  if(!force){art('dayat',stage().look,'|'+skyHour());ANS='go';
-   const go=await ask(`<div class="reveal hello10"><b>${qz(h<11?'早上好':h<18?'下午好':'晚上好')}</b><h2>Welcome back!</h2><p class="fire10">${iced?`❄️ A freeze saved your streak: ${n} days.`:n>1?`🔥 ${n}-day streak`:n?'🔥 Your streak has started':'Good to see you'}</p></div>${weekRow()}`,left?[[`${qz('开始 复习','start the revision')}<span class="pr">${left}</span>`,'go']]:[],{bar:left?'':'<button class="btn red wide" data-next>OK</button>'});if(!go)return}
-  let size=left||REVISE;while(size)size=await reviseRound(Math.max(4,size))}).then(revDot)}
-async function reviseRound(size){const wall=deal(size,4),total=wall.length,missed=new Set(),inEn=new Set(shuffle(wall).slice(0,Math.round(total*ENGLISH))),k0=dkey(0);let done=0;art('dayat',stage().look,'|'+skyHour());inRev=true;
- const top=()=>`<div class="prog rev10"><i role="img" aria-label="${done} of ${total}"><u style="width:${done/total*100}%"></u></i></div>`;
- try{while(wall.length){const k=wall.shift(),{right,show,hint}=await tileAsk(k,inEn.has(k),top(),missed);
-  if(right){done++;G.rev={k:k0,n:(G.rev?.k==k0?G.rev.n:0)+1};save();$('leave').hidden=true;$('body').innerHTML=top()+show;await wait(900)}
-  else{missed.add(k);wall.splice(Math.min(2,wall.length),0,k);save();await tell(top()+show+hint)}}}finally{inRev=false}
- need('mood',12);G.rev={k:k0,n:Math.max(REVISE,G.rev.n)};save();const n=streak(),more=Math.min(REVISE,dueNow().length);ANS=0;
- return ask(`<div class="reveal hello10"><b>${qz('复习 完 了 ！','Revision done!')}</b><p class="fire10">🔥 ${n}-day streak</p><p>${total-missed.size} of ${total} right the first time</p></div>${weekRow()}${missed.size?`<h3>To remember</h3>${[...missed].map(k=>G.ex[k]?lineEn(k,G.ex[k].en):wordList([k])).join('')}`:''}`,more>=4?[[`${qz('再 来 一 次 。','One more time.')}<span class="pr">${more}</span>`,more]]:[],{bar:'<button class="btn red wide" data-next>OK</button>',leave:false})}
+ return scene('today',async()=>{const h=new Date().getHours(),n=streak();let top=force?`<div class="reveal hello10"><b>${qz('每天 复习','daily revision')}</b></div>`:`<div class="reveal hello10"><b>${qz(h<11?'早上好':h<18?'下午好':'晚上好')}</b><h2>Welcome back!</h2><p class="fire10">${n>1?`🔥 ${n}-day streak${iced?' ❄️':''}`:n?'🔥 Your streak has started':'Good to see you'}</p></div>${weekRow()}`;
+  do{art('dayat',stage().look,'|'+skyHour());ANS='go';await ask(top+revForm(),[[qz('开始 复习','start the revision'),'go']]);top=`<div class="reveal hello10"><b>${qz('每天 复习','daily revision')}</b></div>`}while(await revise())}).then(revDot)}
+async function revise(){const s=G.rset,m=revMax(),all=ranked().slice(0,s.by=='min'?m:Math.min(s.n||m,m)),end=s.by=='min'?Date.now()+s.min*MIN:0,blk=s.blk||all.length,blocks=[];for(let i=0;i<all.length;i+=blk)blocks.push(all.slice(i,i+blk));
+ const missed=new Set(),over=()=>end&&Date.now()>=end;let done=0,first=0;inRev=true;
+ const top=()=>`<div class="prog rev10"><i role="img" aria-label="${done} words done"><u style="width:${end?clamp(100-(end-Date.now())/(s.min*600),0,100):done/all.length*100}%"></u></i></div>`;
+ try{for(const [i,b] of blocks.entries()){const wall=shuffle(b),miss=new Set();
+   while(wall.length&&!over()){const k=wall.shift(),{right,show,hint}=await tileAsk(k,Math.random()<ENGLISH,top(),miss);save();
+    if(right){done++;if(!miss.has(k))first++;$('leave').hidden=true;$('body').innerHTML=top()+show;await wait(900)}else{miss.add(k);missed.add(k);wall.splice(Math.min(2,wall.length),0,k);await tell(top()+show+hint)}}
+   if(over())break;if(i<blocks.length-1){ANS=undefined;await ask(`${top()}<div class="reveal hello10"><b>${i+1} / ${blocks.length}</b><p>${b.length-miss.size} of ${b.length} right the first time</p></div>${missList(miss)}`,[],{bar:'<button class="btn red wide" data-next>Next block</button>'})}}}finally{inRev=false}
+ need('mood',12);G.rev=dkey(0);save();const more=dueNow().length;ANS=0;
+ return ask(`<div class="reveal hello10"><b>${qz('复习 完 了 ！','Revision done!')}</b><p class="fire10">🔥 ${streak()}-day streak</p><p>${first} of ${done} right the first time</p></div>${weekRow()}${missList(missed)}`,more>=4?[[`${qz('再 来 一 次 。','One more time.')}<span class="pr">${more} left</span>`,1]]:[],{bar:'<button class="btn red wide" data-next>OK</button>',leave:false})}
+const missList=S=>S.size?`<h3>To remember</h3>${[...S].map(k=>G.ex[k]?lineEn(k,G.ex[k].en):wordList([k])).join('')}`:'';
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='visible')dayStart()});

@@ -54,7 +54,10 @@ def spoken(t,py):
         out.append(r if bad else c)
         if bad:ch.append(c+'→'+r)
     return ''.join(out),ch
-SAY={t:spoken(t,v[0]) for t,v in W.items()};odd={t:s for t,s in SAY.items() if s[1]}
+# A line of a dialogue may name its speaker, B: a man, C: a boy; everything else is said by the woman of the word list.
+WHO={'B':50,'C':51}
+def split(t):return (t[0],t[2:]) if t[:2] in('B:','C:') else ('',t)
+SAY={t:spoken(split(t)[1],v[0]) for t,v in W.items()};odd={t:s for t,s in SAY.items() if s[1]}
 print(len(W),'texts,',len(odd),'with a reading put right')
 if '--check' in sys.argv:
     for t,(s,c) in odd.items():print(t,W[t][0],s)
@@ -63,16 +66,17 @@ old,idx=clips_of(OUT);rd,_=clips_of(RA,'zh');clips=dict(old);todo=[]
 for t,(s,c) in SAY.items():
     k=gen.fnv(t)
     if k in clips:continue
-    if not c and s==t and k in rd:clips[k]=rd[k]
-    else:todo.append((k,s))
+    if not split(t)[0] and not c and s==t and k in rd:clips[k]=rd[k]
+    else:todo.append((k,s,split(t)[0]))
 print(len(todo),'to record',flush=True)
-def one(x):return x[0],gen.synth(('zh',x[1]))[2]
+WOMAN=gen.ZH_SID
+def one(x):gen.ZH_SID=WHO.get(x[2],WOMAN);return x[0],gen.synth(('zh',x[1]))[2]
 if todo:
-    lex=gen.lexicon(M,[s for _,s in todo])
+    lex=gen.lexicon(M,[x[1] for x in todo])
     with Pool(os.cpu_count(),initializer=gen.init,initargs=(M,lex)) as pool:
         for i,(k,b) in enumerate(pool.imap_unordered(one,todo,chunksize=4)):
             if b:clips[k]=b
-            else:print('nothing recorded for',dict(todo)[k])
+            else:print('nothing recorded for',{x[0]:x[1] for x in todo}[k])
             if i%500==0:print(i,flush=True)
 os.makedirs(OUT,exist_ok=True);packs=idx['packs'] if idx else [];c=idx['c'] if idx else {};cur=bytearray()
 def flush():

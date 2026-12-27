@@ -18,6 +18,9 @@ PY
 for f in neon=zcoolqingkehuangyou/ZCOOLQingKeHuangYou plaque=mashanzheng/MaShanZheng cute=zcoolkuaile/ZCOOLKuaiLe serif=zcoolxiaowei/ZCOOLXiaoWei cloth=zhimangxing/ZhiMangXing; do
  n=${f%%=*};F=/tmp/city-$n.ttf;[ -f $F ] || curl -sSfL -o $F "https://raw.githubusercontent.com/google/fonts/main/ofl/${f#*=}-Regular.ttf"
  pyftsubset $F --text-file=/tmp/city-signs.txt --unicodes=U+0020-007E --flavor=woff2 --output-file=assets/$n.woff2;done
-pyftsubset $A/kai.woff2 --text-file=/tmp/city-signs.txt --unicodes=U+0020-007E --flavor=woff2 --output-file=assets/paper.woff2
+# Handwriting: also everything in the box of letters.
+K=/tmp/city-kai.ttf;[ -f $K ] || curl -sSfL -o $K https://github.com/lxgw/LxgwWenKai/releases/download/v1.501/LXGWWenKai-Regular.ttf
+cat /tmp/city-signs.txt js/49-letters.js > /tmp/city-hand.txt
+pyftsubset $K --text-file=/tmp/city-hand.txt --unicodes=U+0020-007E --flavor=woff2 --output-file=assets/paper.woff2
 pyftsubset $A/xing.woff2 --text=面馆福 --flavor=woff2 --output-file=assets/brush.woff2
 node icons.mjs

@@ -33,8 +33,8 @@ async function revise(){const s=G.rset,m=revMax(),all=ranked().slice(0,s.by=='mi
  const missed=new Set(),over=()=>end&&Date.now()>=end;let done=0,first=0;inRev=true;
  const top=()=>`<div class="prog rev10"><i role="img" aria-label="${done} words done"><u style="width:${end?clamp(100-(end-Date.now())/(s.min*600),0,100):done/all.length*100}%"></u></i></div>`;
  try{for(const [i,b] of blocks.entries()){const wall=shuffle(b),miss=new Set();
-   while(wall.length&&!over()){const k=wall.shift(),{right,show,hint}=await tileAsk(k,Math.random()<ENGLISH,top(),miss);save();
-    if(right){done++;if(!miss.has(k))first++;$('leave').hidden=true;$('body').innerHTML=top()+show;await wait(900)}else{miss.add(k);missed.add(k);wall.splice(Math.min(2,wall.length),0,k);await tell(top()+show+hint)}}
+   while(wall.length&&!over()){const k=wall.shift(),{right,show}=await tileAsk(k,Math.random()<ENGLISH,top(),miss);save();
+    if(right){done++;if(!miss.has(k))first++;$('leave').hidden=true;$('body').innerHTML=top()+show;await wait(900)}else{miss.add(k);missed.add(k);wall.splice(Math.min(2,wall.length),0,k);await tell(top()+show)}}
    if(over())break;if(i<blocks.length-1){ANS=undefined;await ask(`${top()}<div class="reveal hello10"><b>${i+1} / ${blocks.length}</b><p>${b.length-miss.size} of ${b.length} right the first time</p></div>${missList(miss)}`,[],{bar:'<button class="btn red wide" data-next>Next block</button>'})}}}finally{inRev=false}
  need('mood',12);G.rev=dkey(0);save();const more=dueNow().length;ANS=0;
  return ask(`<div class="reveal hello10"><b>${qz('复习 完 了 ！','Revision done!')}</b><p class="fire10">🔥 ${streak()}-day streak</p><p>${first} of ${done} right the first time</p></div>${weekRow()}${missList(missed)}`,more>=4?[[`${qz('再 来 一 次 。','One more time.')}<span class="pr">${more} left</span>`,1]]:[],{bar:'<button class="btn red wide" data-next>OK</button>',leave:false})}

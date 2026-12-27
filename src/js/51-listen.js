@@ -64,7 +64,7 @@ ARCADE.make={zh:'造句',en:'Make sentences',pic:'🧱',async play(){const step=
 
 /* Some words of the recall are heard instead of read, more of them with every stage. "Not now" keeps the rest of the visit silent. */
 let quiet9=false;
-const toHear=(L,not)=>{const s=typeShare()*.6,W=s&&!quiet9?L.filter(k=>!G.ex[k]&&!not.has(k)&&/^[\u4e00-\u9fff]{1,4}$/.test(k)&&reads(k)>1):[];return new Set(shuffle(W).slice(0,Math.ceil(W.length*s)))};
+const toHear=(L,not)=>{const s=.15+.02*ORDER.indexOf(G.stage),W=!G.mute&&!quiet9?L.filter(k=>!G.ex[k]&&!not.has(k)&&/^[\u4e00-\u9fff]{1,4}$/.test(k)&&reads(k)>(calm()?0:1)):[];return new Set(shuffle(W).slice(0,Math.ceil(W.length*s)))};
 async function tileHear(k,top,missed){if(quiet9)return tileAsk(k,false,top,missed);const {r}=await heard([[k]],()=>{ANS=k;return ask(top+earBox(false),[...shuffle([k,...soundAlike(k)]).map(x=>[han(x),x,'tile']),['I can’t listen now','off','tile']],{cls:'opts zhs mid ear4'})});
  if(r=='off'){quiet9=true;return tileAsk(k,false,top,missed)}const right=r==k;if(!missed.has(k)||!right)graded(k,right);return {right,show:right?`<div class="cue">${face(k,'ok')}<div class="py">${pyHTML(DICT[k][0])}</div><p>${esc(DICT[k][1])}</p></div>`:duo(k,r)}}
 for(const [s,x] of Object.entries({kid:{school:'listen',club:'make'},teen:{school:'make',home:'listen'},student:{lecture:'listen',library:'make'},travel:{way:'listen',rest:'make'},job:{metro:'listen',b1:'make'},career:{office:'make',metro:'listen'},married:{home:'listen',kin:'make'},parent:{home:'make',school:'listen'},retired:{home:'listen',uni:'make'},grandparent:{home:'listen',books:'make'}}))Object.assign(HOSTS[s],x);

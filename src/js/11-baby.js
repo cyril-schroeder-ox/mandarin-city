@@ -42,7 +42,7 @@ const HOME={w:14,h:12,zoom:.82,look:()=>{const r=G.req,o=r&&(r.kind=='show'||r.b
  things:()=>OBJ.filter(o=>o.w!='窗户'&&o.w!='门').map(o=>[o.x+o.y+(o.dz||0),o.draw,o.b]),sprites:at=>folk().map((f,i)=>[at(f.x,f.y),c=>person(c,f.x,f.y,LOOKS[f.L],{dir:(i+G.d)%2?1:-1})]),
  tap(p){let b=null,d=1;for(const o of things()){const q=iso(o.x,o.y,o.z),e=Math.hypot(p[0]-q[0],p[1]-q[1])/o.r;if(e<d){d=e;b=o}}
   if(b){const [x,y]=b.near||[b.x,b.y+.6];walkNear(x,y,()=>touch(b));return}const [x,y]=unIso(...p);cam.free=0;arrive=null;path=route(clamp(x,0,14),clamp(y,0,12))},
- over(c){const r=G.req,o=r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);if(o){const q=iso(o.x,o.y,o.z),y=q[1]-o.r*.7-14+Math.sin(ph*5)*4,W=r.w.length*18+20;rr(c,q[0]-W/2,y-26,W,28,8,'#fffdf8');poly(c,[[q[0]-7,y+1],[q[0]+7,y+1],[q[0],y+10]],'#fffdf8');txt(c,r.w,q[0],y-11,18,'#c8281f')}
+ over(c){const r=G.req;if(label9&&(label9.t-=.016)<0)label9=null;const o=label9?.o||r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);if(o){const q=iso(o.x,o.y,o.z),y=q[1]-o.r*.7-14+Math.sin(ph*5)*4,W=o.w.length*18+20;rr(c,q[0]-W/2,y-26,W,28,8,'#fffdf8');poly(c,[[q[0]-7,y+1],[q[0]+7,y+1],[q[0],y+10]],'#fffdf8');txt(c,o.w,q[0],y-11,18,'#c8281f')}
   if(yay>0){yay-=.016;const q=iso(G.x,G.y,58);c.globalAlpha=clamp(yay,0,1);c.font='24px sans-serif';c.textAlign='center';c.fillText('❤️',q[0]+8,q[1]-(1.2-yay)*22);c.globalAlpha=1}}};
 
 /* What someone in the family says next. */
@@ -55,18 +55,19 @@ function babyNext(){if(prog().ready)return duty('party');if(G.energy<14)return d
  G.turn=(G.turn||0)+1;if(G.turn%3==0&&G.todo.length)return duty(G.todo[0]);
  const pool=[...STAGES.baby.words.home,...STAGES.baby.words.people.slice(0,4)].filter(w=>w!=G.lastW),w=pickWords(pool,1)[0];if(G.sk[w]?.od==G.d&&G.todo.length)return duty(G.todo[0]);if(G.sk[w]?.od==G.d)return duty('sleep');G.lastW=w;
  const who=any(FOLK.filter(f=>f[0]!=w))[1];if(unmet(w))return {kind:'show',k:'word',w,who,zh:`这 是 ${w} 。`,en:`This is ${theEn(w)}.`};
- const f=any(FIND);return {kind:'find',k:'word',w,who,zh:f[0].replace('@',w),en:f[1].replace('@',theEn(w))}}
+ const f=any(FIND);return {kind:'find',k:'word',w,who,ear:hearNow(w)?1:0,zh:f[0].replace('@',w),en:f[1].replace('@',theEn(w))}}
 function touch(o){const r=G.req;if(r&&r.w==o.w){
-  if(r.kind=='show'){met(o.w);G.sk[o.w].in=1;G.fresh=(G.fresh||0)+1;G.req=null;spend(2);sheet(card(o.w)).then(()=>setTimeout(plan,300));return}
-  if(r.kind=='find'){if(r.bad){miss(o.w);G.req=null}else{used(r.zh);G.req=null;yay=1.2;need('mood',3)}spend(4);hud();save();setTimeout(plan,900*PACE);return}
+  if(r.kind=='show'){met(o.w);G.sk[o.w].in=1;G.fresh=(G.fresh||0)+1;G.req=null;spend(2);if(!G.mute)speak(o.w);sheet(card(o.w)).then(()=>setTimeout(plan,300));return}
+  if(r.kind=='find'){if(r.bad){miss(o.w);G.req=null}else{if(r.ear&&!r.open){heardRight(o.w);label9={w:o.w,o,t:2.2}}else used(r.zh);G.req=null;yay=1.2;need('mood',3)}spend(4);hud();save();setTimeout(plan,900*PACE);return}
   return babyGo(r.k)}
  if(r&&r.kind=='find')r.bad=(r.bad||0)+1;
  sheet(card(o.w)+(o.go?`<button class="btn red wide" id="ogo">${han({meal:'吃饭',bath:'洗澡',book:'看 书',blocks:'玩 积木',toys:'看 动物',sky:'看 外边',dress:'穿 衣服',sleep:'睡觉'}[o.go])}</button>`:''));if(o.go)$('ogo').onclick=()=>{closeSheet();babyGo(o.go)}}
 function babyGo(k){return ({meal,bath,toys,sky:window1,dress:dressing,book:storybook,blocks:async()=>{const n=G.d;await mahjong();done('blocks')},积木:()=>babyGo('blocks'),table:()=>babyGo('blocks'),sleep:()=>scene('bed',async()=>{art('night');await sleep()}),party:birthday})[k]()}
 
 /* Meal: someone names a food, or shows one. */
+const foodSay=w=>`宝宝 ， ${w=='水'||w=='牛奶'?'喝':'吃'} ${w} ！`;
 const meal=()=>scene('meal',async()=>{const who=any(['mama','nai']),P=STAGES.baby.words.food;art('wall',who,'🥣');
- await drill(pickWords(P,5),w=>{const d=w=='水'||w=='牛奶';return G.sk[w]?.ok>0&&Math.random()<.5?picToWord(w,P):wordToPic(w,P,talk(who,`宝宝 ， ${d?'喝':'吃'} ${w} ！`,`Baby, ${d?'drink':'eat'} the ${meaning(w)}!`))});
+ await drill(pickWords(P,5),w=>{const d=w=='水'||w=='牛奶';return G.sk[w]?.ok>0&&Math.random()<.5?picToWord(w,P):wordToPic(w,P,[who,foodSay(w),`Baby, ${d?'drink':'eat'} the ${meaning(w)}!`])});
  G.food=100;need('mood',5);spend(8);G.food=100;done('meal')});
 
 /* Bath: touch the part of the body that is named. */
@@ -83,7 +84,7 @@ ARTS.bath=(c,W,H,wet)=>{c.fillStyle='#d6ecf1';c.fillRect(0,0,W,H);c.strokeStyle=
  for(const d of [-24,24]){e(d,-78,8,10,'#2a1d18');e(d+3,-82,3,3,'#fff')}e(0,-57,7,5,D);e(-44,-52,10,7,'rgba(230,100,80,.35)');e(44,-52,10,7,'rgba(230,100,80,.35)');c.strokeStyle='#b0503c';c.lineWidth=4;c.beginPath();c.arc(0,-46,17,.4,Math.PI-.4);c.stroke();
  for(const p of BODY)if(p[0]==wet)for(let i=0;i<7;i++){c.strokeStyle='#7fc4d6';c.lineWidth=1.5;c.fillStyle='rgba(255,255,255,.9)';c.beginPath();c.arc(p[1]+Math.cos(i*2.4)*i*3.4,p[2]+Math.sin(i*2.4)*i*3.4,7+i%3*2,0,7);c.fill();c.stroke()}c.restore()};
 const bath=()=>scene('bath',async()=>{$('scene').classList.add('close-up');art('bath');
- await drill(pickWords(STAGES.baby.words.body,6),async w=>{ANS=w;art('bath');const a=await askArt(talk('mama',`洗 ${w} ！`,`Wash your ${meaning(w)}!`),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return bodyHit((x-cx)/s,(y-cy)/s,w)});if(a==w){art('bath',null,w);used('洗');await wait(650);return true}await tell(card(w));return false});
+ await drill(pickWords(STAGES.baby.words.body,6),async w=>{ANS=w;art('bath');const a=await askArt(earTalk('mama',`洗 ${w} ！`,`Wash your ${meaning(w)}!`,w),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return bodyHit((x-cx)/s,(y-cy)/s,w)});if(a==w){art('bath',null,w);used('洗');await wait(650);return true}await tell(card(w));return false});
  need('mood',6);spend(9);done('bath')});
 
 /* Picture book: read the line, find its picture. */

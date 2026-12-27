@@ -9,7 +9,8 @@ try{localStorage.removeItem('city1')}catch(e){}   // the game before this one
    Words met only in the encyclopedia carry p: recall asks for them after the others, and they do not count towards what the street opens.
    d: day (1 = Monday), t: minutes since midnight. sk[w]: words met. n times seen, ok read unaided, lk day of the last look-up. */
 const fresh=()=>({v:1,stage:'baby',age:[],since:1,d:1,t:9*60,money:200,food:38,energy:90,mood:60,x:4.5,y:8.7,bag:{},home:false,room:[],tasks:[],msgs:[],sk:{},ex:{},step:0,job:false,sent:0,
-  wx:'晴',wx2:'阴',wish:null,ill:null,med:null,friends:{},newd:[],seenIntro:false,lastReq:0,lastMeet:0});
+  wx:'晴',wx2:'阴',wish:null,ill:null,med:null,friends:{},newd:[],seenIntro:false,lastReq:0,lastMeet:0,
+  days:null,frozen:{},frz:0,rev:null,rset:{by:'n',n:20,min:10,blk:0}});   // real days: words read right on each, days saved by a freeze, freezes in hand, the last day of revision, its size
 let G=fresh();
 try{const j=JSON.parse(localStorage.getItem(GKEY));if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
 function save(){try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}}
@@ -30,7 +31,7 @@ const isDue=s=>(s.due||0)<=Date.now();
 const short=s=>/^[\p{Script=Han} ]+[。！？]?$/u.test(s)&&s.replace(/[^\p{Script=Han}]/gu,'').length<=6;
 const recallable=()=>[...Object.keys(G.sk).filter(w=>DICT[w]&&!basic(w)),...Object.keys(G.ex).filter(short)];
 const dueNow=()=>recallable().filter(k=>isDue(item(k)));
-function graded(k,right){const s=item(k);if(right){if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}
+function graded(k,right){const s=item(k);if(right){dayMark();if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState!='visible')save()});
 
 /* ---------- reading skill ---------- */
@@ -39,7 +40,7 @@ function metEx(s,en){if(quiet||!en||s.split(' ').filter(w=>DICT[w]).length<2)ret
  G.ex[s]={en,d:G.d,f:Date.now(),lv:0,due:Date.now()+IVL[0]};const k=Object.keys(G.ex);if(k.length>400)delete G.ex[k.sort((a,b)=>G.ex[a].f-G.ex[b].f)[0]]}
 function met(w){if(quiet||inBook)return;const s=G.sk[w]=G.sk[w]||{n:0,ok:0,lk:0,f:Date.now(),lv:0,due:Date.now()+IVL[0]};delete s.p;if(!s.n++&&isNew(w))G.newd.push(w)}
 /* Credit for acting on a text correctly, for every word in it that was not looked up today. */
-function used(zh,keep){for(const w of new Set(zh.split(' '))){if(!DICT[w])continue;const s=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0};if(!keep)delete s.p;if(s.lk!=G.d&&s.od!=G.d){s.ok++;s.od=G.d;if(!s.lv)setLv(s,1);else if(isDue(s))setLv(s,s.lv)}}checkOpen()}
+function used(zh,keep){for(const w of new Set(zh.split(' '))){if(!DICT[w])continue;const s=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0};if(!keep)delete s.p;if(s.lk!=G.d&&s.od!=G.d){dayMark();s.ok++;s.od=G.d;if(!s.lv)setLv(s,1);else if(isDue(s))setLv(s,s.lv)}}checkOpen()}
 /* Words read without help since the street opened; base: those of the opening day. */
 const skillN=()=>Math.max(0,Object.values(G.sk).filter(s=>s.ok>0&&!s.p&&(s.od==null||s.od>=G.since)).length-(G.base||0));
 const tier=()=>OPEN.filter(o=>skillN()>=o.n).length;

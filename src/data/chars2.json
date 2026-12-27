@@ -131,6 +131,10 @@
 "ào",
 "proud, haughty, overbearing"
 ],
+"僧": [
+"sēng",
+"Buddhist priest, monk"
+],
 "允": [
 "yǔn",
 "to grant, to consent; just, fair"
@@ -307,6 +311,10 @@
 "dīng",
 "to persistently exhort or urge; sting (as of an insect)"
 ],
+"吐": [
+"tǔ",
+"to vomit, to spew out, to cough up; to say"
+],
 "吞": [
 "tūn",
 "to absorb, to annex; to engulf; to swallow"
@@ -322,6 +330,10 @@
 "呢": [
 "né",
 "wool; interrogative or emphatic final particle"
+],
+"咀": [
+"jǔ",
+"to suck; to chew"
 ],
 "咱": [
 "zán",
@@ -343,6 +355,10 @@
 "wéi",
 "only; sole"
 ],
+"喂": [
+"wèi",
+"interjection used to call attention"
+],
 "喇": [
 "lǎ",
 "horn, bugle; llama; final particle"
@@ -350,6 +366,10 @@
 "喷": [
 "pēn",
 "to blow, to puff, to spray, to spurt"
+],
+"嘉": [
+"jiā",
+"excellent; joyful; auspicious"
 ],
 "器": [
 "qì",
@@ -374,6 +394,10 @@
 "坛": [
 "tán",
 "altar; arena; examination hall"
+],
+"坝": [
+"bà",
+"embankment; dam"
 ],
 "坡": [
 "pō",
@@ -430,6 +454,10 @@
 "够": [
 "gòu",
 "enough, adequate; to reach, to attain; to pass muster"
+],
+"央": [
+"yāng",
+"central; to beg; to run out"
 ],
 "夹": [
 "jiā",
@@ -659,6 +687,10 @@
 "qì",
 "to abandon, to discard, to reject; to desert; to forget"
 ],
+"弄": [
+"nòng",
+"to do; to mock, to tease; to play with"
+],
 "引": [
 "yǐn",
 "to pull, to stretch; to draw; to attract"
@@ -739,6 +771,10 @@
 "wù",
 "to apprehend, to realize, to become aware"
 ],
+"悬": [
+"xuán",
+"to hang, to hoist, to suspend; hung"
+],
 "愉": [
 "yú",
 "pleasant, delightful; to please"
@@ -810,6 +846,10 @@
 "掌": [
 "zhǎng",
 "in charge; the palm of the hand, the sole of the foot"
+],
+"掏": [
+"tāo",
+"to take out; to pull out; to clean out"
 ],
 "控": [
 "kòng",
@@ -1059,6 +1099,10 @@
 "shì",
 "clan, family; maiden name"
 ],
+"氧": [
+"yǎng",
+"oxygen"
+],
 "池": [
 "chí",
 "pool, pond; moat; cistern"
@@ -1122,6 +1166,10 @@
 "浪": [
 "làng",
 "breaker, wave; reckless, wasteful"
+],
+"浮": [
+"fú",
+"to drift, to float; mobile, temporary, unstable; reckless"
 ],
 "涕": [
 "tì",
@@ -1215,6 +1263,10 @@
 "zhà",
 "to explode; to fry in oil; to scald"
 ],
+"焦": [
+"jiāo",
+"burned, scorched; anxious, vexed"
+],
 "煌": [
 "huáng",
 "bright, shining, luminous"
@@ -1227,6 +1279,10 @@
 "méi",
 "carbon, charcoal, coal, coke"
 ],
+"煲": [
+"bāo",
+"to heat, to boil; saucepan"
+],
 "熨": [
 "yùn",
 "to press, to iron; an iron"
@@ -1238,6 +1294,10 @@
 "爆": [
 "bào",
 "crackle, pop; burst, explode"
+],
+"爪": [
+"zhǎo",
+"claws, nails, talons"
 ],
 "牡": [
 "mǔ",
@@ -1259,6 +1319,10 @@
 "huán",
 "bracelet, ring; to surround, to loop"
 ],
+"玻": [
+"bō",
+"glass"
+],
 "瑞": [
 "ruì",
 "auspicious; a good omen"
@@ -1266,6 +1330,10 @@
 "瑰": [
 "guī",
 "extraordinary, fabulous; rose; semi-precious stone"
+],
+"璃": [
+"lí",
+"glass; colored glaze"
 ],
 "瓶": [
 "píng",
@@ -1387,6 +1455,10 @@
 "pèng",
 "to touch; to meet with; to collide, to bump into"
 ],
+"磁": [
+"cí",
+"magnetic; porcelain"
+],
 "磨": [
 "mó",
 "millstone; to grind, to polish, to rub, to wear out"
@@ -1494,6 +1566,10 @@
 "纯": [
 "chún",
 "pure, clean; simple, genuine"
+],
+"纳": [
+"nà",
+"to adopt, to accept; to receive, to take"
 ],
 "纹": [
 "wén",
@@ -1819,6 +1895,10 @@
 "dàn",
 "to give birth, to bear children; birth, birthday"
 ],
+"询": [
+"xún",
+"to ask about, to inquire into; to consult"
+],
 "详": [
 "xiáng",
 "complete, detailed, thorough"
@@ -1887,9 +1967,17 @@
 "tǎng",
 "to recline, to lie down"
 ],
+"轨": [
+"guǐ",
+"track, rut, path"
+],
 "载": [
 "zài",
 "load; to carry, to convey, to transport"
+],
+"辆": [
+"liàng",
+"measure word for vehicles"
 ],
 "辈": [
 "bèi",
@@ -1906,6 +1994,10 @@
 "连": [
 "lián",
 "to join, to connect; continuous; even"
+],
+"迭": [
+"dié",
+"repeatedly, frequently"
 ],
 "透": [
 "tòu",
@@ -2050,6 +2142,10 @@
 "隐": [
 "yǐn",
 "to hide, to conceal; secret, hidden"
+],
+"隙": [
+"xì",
+"crack, fissure, split; grudge"
 ],
 "隧": [
 "suì",

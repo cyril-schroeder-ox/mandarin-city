@@ -71,6 +71,9 @@ const meal=()=>scene('meal',async()=>{const who=any(['mama','nai']),P=STAGES.bab
 
 /* Bath: touch the part of the body that is named. */
 const BODY=[['头',0,-122],['眼睛',-24,-78],['眼睛',24,-78],['鼻子',0,-58],['嘴巴',0,-34],['耳朵',-66,-70],['耳朵',66,-70],['肚子',0,38],['手',-88,8],['手',88,8],['脚',-34,128],['脚',34,128]];
+/* What a finger touches: the whole of each part, small ones first. The face belongs to the head, arms count as hands and legs as feet. */
+const TOUCH=[['眼睛',24,-78,18,18],['鼻子',0,-58,13,12],['嘴巴',0,-34,26,13],['耳朵',70,-70,20,24],['头',0,-76,70,72],['手',78,10,44,28],['肚子',0,40,54,56],['脚',36,116,34,42]];
+const bodyHit=(x,y,want)=>{const on=TOUCH.filter(([,a,b,p,q])=>((Math.abs(x)-a)/p)**2+((y-b)/q)**2<=1).map(t=>t[0]);return want=='头'&&on.includes('头')?'头':on[0]};
 const bodyAt=(W,H)=>[W/2,H*.52,Math.min(W/250,H/310)];
 ARTS.bath=(c,W,H,wet)=>{c.fillStyle='#d6ecf1';c.fillRect(0,0,W,H);c.strokeStyle='#bfdde4';c.lineWidth=1.5;for(let x=0;x<W;x+=34){c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke()}for(let y=0;y<H;y+=34){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}
  const [x,y,s]=bodyAt(W,H);c.save();c.translate(x,y);c.scale(s,s);const S='#f6cfab',D='#e5b48c',e=(a,b,p,q,k,r=0)=>{c.fillStyle=k;c.beginPath();c.ellipse(a,b,p,q,r,0,7);c.fill()};
@@ -80,7 +83,7 @@ ARTS.bath=(c,W,H,wet)=>{c.fillStyle='#d6ecf1';c.fillRect(0,0,W,H);c.strokeStyle=
  for(const d of [-24,24]){e(d,-78,8,10,'#2a1d18');e(d+3,-82,3,3,'#fff')}e(0,-57,7,5,D);e(-44,-52,10,7,'rgba(230,100,80,.35)');e(44,-52,10,7,'rgba(230,100,80,.35)');c.strokeStyle='#b0503c';c.lineWidth=4;c.beginPath();c.arc(0,-46,17,.4,Math.PI-.4);c.stroke();
  for(const p of BODY)if(p[0]==wet)for(let i=0;i<7;i++){c.strokeStyle='#7fc4d6';c.lineWidth=1.5;c.fillStyle='rgba(255,255,255,.9)';c.beginPath();c.arc(p[1]+Math.cos(i*2.4)*i*3.4,p[2]+Math.sin(i*2.4)*i*3.4,7+i%3*2,0,7);c.fill();c.stroke()}c.restore()};
 const bath=()=>scene('bath',async()=>{$('scene').classList.add('close-up');art('bath');
- await drill(pickWords(STAGES.baby.words.body,6),async w=>{ANS=w;art('bath');const a=await askArt(talk('mama',`洗 ${w} ！`,`Wash your ${meaning(w)}!`),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return nearest(BODY,(x-cx)/s,(y-cy)/s,46)});if(a==w){art('bath',null,w);used('洗');await wait(650);return true}await tell(card(w));return false});
+ await drill(pickWords(STAGES.baby.words.body,6),async w=>{ANS=w;art('bath');const a=await askArt(talk('mama',`洗 ${w} ！`,`Wash your ${meaning(w)}!`),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return bodyHit((x-cx)/s,(y-cy)/s,w)});if(a==w){art('bath',null,w);used('洗');await wait(650);return true}await tell(card(w));return false});
  need('mood',6);spend(9);done('bath')});
 
 /* Picture book: read the line, find its picture. */

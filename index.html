@@ -4556,7 +4556,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  ${recallable().length<4?'':`<div class="row"><div>${qz('每天 复习','daily revision')}<span class="pr">${revDone()?'✓':''}</span></div><button class="go" id="jrev" aria-label="Go">${I.go}</button></div>`}
  <div class="row"><div>${zh(...stage().recall.zh)}<span class="pr">${due?due+' to recall':''}</span></div><button class="go" id="jgo" aria-label="Go">${I.go}</button></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version a15b26c</span></p>`,'tall');journalList();
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version b4803d2</span></p>`,'tall');journalList();
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
@@ -4752,6 +4752,9 @@ const meal=()=>scene('meal',async()=>{const who=any(['mama','nai']),P=STAGES.bab
 
 /* Bath: touch the part of the body that is named. */
 const BODY=[['头',0,-122],['眼睛',-24,-78],['眼睛',24,-78],['鼻子',0,-58],['嘴巴',0,-34],['耳朵',-66,-70],['耳朵',66,-70],['肚子',0,38],['手',-88,8],['手',88,8],['脚',-34,128],['脚',34,128]];
+/* What a finger touches: the whole of each part, small ones first. The face belongs to the head, arms count as hands and legs as feet. */
+const TOUCH=[['眼睛',24,-78,18,18],['鼻子',0,-58,13,12],['嘴巴',0,-34,26,13],['耳朵',70,-70,20,24],['头',0,-76,70,72],['手',78,10,44,28],['肚子',0,40,54,56],['脚',36,116,34,42]];
+const bodyHit=(x,y,want)=>{const on=TOUCH.filter(([,a,b,p,q])=>((Math.abs(x)-a)/p)**2+((y-b)/q)**2<=1).map(t=>t[0]);return want=='头'&&on.includes('头')?'头':on[0]};
 const bodyAt=(W,H)=>[W/2,H*.52,Math.min(W/250,H/310)];
 ARTS.bath=(c,W,H,wet)=>{c.fillStyle='#d6ecf1';c.fillRect(0,0,W,H);c.strokeStyle='#bfdde4';c.lineWidth=1.5;for(let x=0;x<W;x+=34){c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke()}for(let y=0;y<H;y+=34){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}
  const [x,y,s]=bodyAt(W,H);c.save();c.translate(x,y);c.scale(s,s);const S='#f6cfab',D='#e5b48c',e=(a,b,p,q,k,r=0)=>{c.fillStyle=k;c.beginPath();c.ellipse(a,b,p,q,r,0,7);c.fill()};
@@ -4761,7 +4764,7 @@ ARTS.bath=(c,W,H,wet)=>{c.fillStyle='#d6ecf1';c.fillRect(0,0,W,H);c.strokeStyle=
  for(const d of [-24,24]){e(d,-78,8,10,'#2a1d18');e(d+3,-82,3,3,'#fff')}e(0,-57,7,5,D);e(-44,-52,10,7,'rgba(230,100,80,.35)');e(44,-52,10,7,'rgba(230,100,80,.35)');c.strokeStyle='#b0503c';c.lineWidth=4;c.beginPath();c.arc(0,-46,17,.4,Math.PI-.4);c.stroke();
  for(const p of BODY)if(p[0]==wet)for(let i=0;i<7;i++){c.strokeStyle='#7fc4d6';c.lineWidth=1.5;c.fillStyle='rgba(255,255,255,.9)';c.beginPath();c.arc(p[1]+Math.cos(i*2.4)*i*3.4,p[2]+Math.sin(i*2.4)*i*3.4,7+i%3*2,0,7);c.fill();c.stroke()}c.restore()};
 const bath=()=>scene('bath',async()=>{$('scene').classList.add('close-up');art('bath');
- await drill(pickWords(STAGES.baby.words.body,6),async w=>{ANS=w;art('bath');const a=await askArt(talk('mama',`洗 ${w} ！`,`Wash your ${meaning(w)}!`),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return nearest(BODY,(x-cx)/s,(y-cy)/s,46)});if(a==w){art('bath',null,w);used('洗');await wait(650);return true}await tell(card(w));return false});
+ await drill(pickWords(STAGES.baby.words.body,6),async w=>{ANS=w;art('bath');const a=await askArt(talk('mama',`洗 ${w} ！`,`Wash your ${meaning(w)}!`),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return bodyHit((x-cx)/s,(y-cy)/s,w)});if(a==w){art('bath',null,w);used('洗');await wait(650);return true}await tell(card(w));return false});
  need('mood',6);spend(9);done('bath')});
 
 /* Picture book: read the line, find its picture. */
@@ -6110,7 +6113,7 @@ async function boot(){size();for(const m of G.msgs)metEx(m.zh,m.en);
  enterStage();$('load').remove();requestAnimationFrame(loop);
  if(!G.seenIntro){sheet(`<div class="intro"><div class="logo" lang="zh-CN">人生</div><h2>You are a baby, and everyone around you speaks Chinese.</h2><p>Do what the note at the top says. Tap any Chinese word to look it up. Learn enough and you grow up.</p><button class="btn red wide" data-close>Start</button></div>`).then(()=>{G.seenIntro=true;G.hi=dkey(0);plan();tick();save()})}else{plan();dayStart()}
  setInterval(()=>{if(!paused)save()},8000)}
-if(location.hostname=='localhost')window.cityTest={SPY:{things:SPY,room:spyRoom,clue:spyClue,fits:spyFits,draw:spyDraw,en:SPYEN},get ground(){return bg},dayStart,streak,dkey,revDone,revMax,CNOTE,SPOKEN,APPS,noteScene,noteTime,peek,closeWord,cardHTML,XC,ARCADE,CHARS,HEADS,GDATA,playGame,openGames,cn,SUMS,likeSum,wayTo,COOK,openBook,findSet,playP,review,ENTRY,PEDIA,findList,foundIt,interview,skillN,face:()=>[mback,mdir],moving:()=>moving,dueNow,item,dict:DICT,strokes:STROKES,CITY5,GOAL,SKYAT,PIC,ORDER,deal,pinyinAnswers,englishAnswers,enter,grow:k=>scene('grow',()=>grow(k)),plan,pass,things,touch,prog,stageWords,stage,closeAll,get inPlay(){return inPlay},get map(){return MAP},get ans(){return ANS},set pace(v){PACE=v},get art(){return artHit},get rows(){return askRes&&askRes.rows},trace:()=>!!traceNow&&(traceNow(),true),SPOTS,BODY,RIDDLE,tick,morning,walkTo,night:()=>scene('hall',night),get G(){return G},get paused(){return paused},iso,cam};
+if(location.hostname=='localhost')window.cityTest={bodyHit,SPY:{things:SPY,room:spyRoom,clue:spyClue,fits:spyFits,draw:spyDraw,en:SPYEN},get ground(){return bg},dayStart,streak,dkey,revDone,revMax,CNOTE,SPOKEN,APPS,noteScene,noteTime,peek,closeWord,cardHTML,XC,ARCADE,CHARS,HEADS,GDATA,playGame,openGames,cn,SUMS,likeSum,wayTo,COOK,openBook,findSet,playP,review,ENTRY,PEDIA,findList,foundIt,interview,skillN,face:()=>[mback,mdir],moving:()=>moving,dueNow,item,dict:DICT,strokes:STROKES,CITY5,GOAL,SKYAT,PIC,ORDER,deal,pinyinAnswers,englishAnswers,enter,grow:k=>scene('grow',()=>grow(k)),plan,pass,things,touch,prog,stageWords,stage,closeAll,get inPlay(){return inPlay},get map(){return MAP},get ans(){return ANS},set pace(v){PACE=v},get art(){return artHit},get rows(){return askRes&&askRes.rows},trace:()=>!!traceNow&&(traceNow(),true),SPOTS,BODY,RIDDLE,tick,morning,walkTo,night:()=>scene('hall',night),get G(){return G},get paused(){return paused},iso,cam};
 boot();
 }</script>
 <script>if("serviceWorker" in navigator){const sw=navigator.serviceWorker,t0=Date.now(),had=!!sw.controller;let pend=false;const go=()=>{const l=+(sessionStorage.cityup||0);if(Date.now()-l<15000)return;sessionStorage.cityup=Date.now();location.reload()};

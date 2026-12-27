@@ -223,6 +223,10 @@
 "fèng",
 "male phoenix; symbol of joy"
 ],
+"凭": [
+"píng",
+"to lean on; to rely on"
+],
 "凰": [
 "huáng",
 "female phoenix"
@@ -230,6 +234,10 @@
 "击": [
 "jī",
 "to strike, to hit, to beat; to attack, to fight"
+],
+"列": [
+"liè",
+"a line; to arrange, to classify"
 ],
 "则": [
 "zé",
@@ -263,6 +271,10 @@
 "tì",
 "to shave"
 ],
+"剩": [
+"shèng",
+"leftovers, residue, remains"
+],
 "办": [
 "bàn",
 "to set up; to manage, to run; to deal with, to handle"
@@ -282,6 +294,10 @@
 "劳": [
 "láo",
 "to labor, to toil; to do manual work"
+],
+"势": [
+"shì",
+"power, force; tendency, attitude"
 ],
 "勤": [
 "qín",
@@ -339,6 +355,10 @@
 "jiào",
 "cry, shout; to call, to greet, to hail"
 ],
+"叭": [
+"bā",
+"trumpet"
+],
 "叮": [
 "dīng",
 "to persistently exhort or urge; sting (as of an insect)"
@@ -358,6 +378,14 @@
 "启": [
 "qǐ",
 "to open; to begin, to commence; to explain"
+],
+"呢": [
+"né",
+"wool; interrogative or emphatic final particle"
+],
+"咋": [
+"zǎ",
+"question-forming particle: why? what? how?; to bite; loud"
 ],
 "咱": [
 "zán",
@@ -383,9 +411,25 @@
 "wéi",
 "only; sole"
 ],
+"啦": [
+"la",
+"final particle of an assertion"
+],
+"喇": [
+"lǎ",
+"horn, bugle; llama; final particle"
+],
 "喷": [
 "pēn",
 "to blow, to puff, to spray, to spurt"
+],
+"嗯": [
+"en",
+"interjection indicating agreement or appreciation"
+],
+"嘛": [
+"ma",
+"final exclamatory particle"
 ],
 "器": [
 "qì",
@@ -491,6 +535,10 @@
 "rú",
 "as, as if, like, such as, supposing"
 ],
+"妒": [
+"dù",
+"jealous, envious"
+],
 "姑": [
 "gū",
 "father's sister; husband's mother"
@@ -498,6 +546,10 @@
 "娥": [
 "é",
 "beautiful, pretty; good; surname"
+],
+"嫉": [
+"jí",
+"jealous, envious"
 ],
 "嫦": [
 "cháng",
@@ -571,9 +623,17 @@
 "yóu",
 "especially, particularly"
 ],
+"尬": [
+"gà",
+"awkward, embarrassed; to limp, to stagger"
+],
 "就": [
 "jiù",
 "just, simply; to go to; to approach, near"
+],
+"尴": [
+"gān",
+"embarrassed; ill-at-ease"
 ],
 "尼": [
 "ní",
@@ -622,6 +682,10 @@
 "崖": [
 "yá",
 "cliff, precipice; precipitous"
+],
+"崩": [
+"bēng",
+"to rupture, to split apart; to collapse; death, demise"
 ],
 "巢": [
 "cháo",
@@ -731,10 +795,6 @@
 "tài",
 "manner, bearing, attitude"
 ],
-"思": [
-"sī",
-"to think, to ponder, to consider; final particle"
-],
 "怪": [
 "guài",
 "unusual, strange, peculiar"
@@ -823,6 +883,10 @@
 "shí",
 "to collect, to pick up, to tidy up; ten (bankers' anti-fraud numeral)"
 ],
+"挺": [
+"tǐng",
+"to straighten, to stand upright; rigid, stiff"
+],
 "据": [
 "jù",
 "to possess, to occupy; position; base"
@@ -854,6 +918,10 @@
 "插": [
 "chā",
 "to insert, to stick in; to pierce; to plant"
+],
+"搞": [
+"gǎo",
+"to do, to fix, to make, to settle"
 ],
 "摄": [
 "shè",
@@ -891,6 +959,10 @@
 "dūn",
 "honest, candid, sincere; kind-hearted; to esteem"
 ],
+"敬": [
+"jìng",
+"to respect, to honor; respectfully"
+],
 "整": [
 "zhěng",
 "neat, orderly, whole; to repair, to mend"
@@ -914,6 +986,10 @@
 "既": [
 "jì",
 "already, since, then; both; de facto"
+],
+"旬": [
+"xún",
+"ten-day period; period of time"
 ],
 "晨": [
 "chén",
@@ -1059,6 +1135,10 @@
 "cǐ",
 "this, these; in this case, then"
 ],
+"死": [
+"sǐ",
+"dead; death; impassable, inflexible"
+],
 "残": [
 "cán",
 "to injure, to ruin, to spoil; cruel, oppressive, savage; disabled, incomplete"
@@ -1155,6 +1235,10 @@
 "shī",
 "wet, moist, humid, damp; illness"
 ],
+"溃": [
+"kuì",
+"a flooding river; a military defeat; to break down, to disperse"
+],
 "溪": [
 "xī",
 "brook, creek, stream"
@@ -1166,6 +1250,10 @@
 "满": [
 "mǎn",
 "to fill; full, packed; satisfied"
+],
+"滴": [
+"dī",
+"to drip; a drop of water"
 ],
 "漆": [
 "qī",
@@ -1359,6 +1447,10 @@
 "méi",
 "eyebrows; upper margin of book"
 ],
+"矩": [
+"jǔ",
+"carpenter's square, ruler, rule"
+],
 "短": [
 "duǎn",
 "brief, short; deficient, lacking"
@@ -1499,6 +1591,14 @@
 "jīng",
 "essence, germ, spirit"
 ],
+"糟": [
+"zāo",
+"sediment, dregs; to waste, to spoil"
+],
+"繁": [
+"fán",
+"complex, difficult; many, diverse"
+],
 "纯": [
 "chún",
 "pure, clean; simple, genuine"
@@ -1554,6 +1654,10 @@
 "绵": [
 "mián",
 "continuous, unbroken; cotten, silk; soft, downy"
+],
+"缘": [
+"yuán",
+"reason, cause; fate; margin, hem"
 ],
 "缺": [
 "quē",
@@ -1859,9 +1963,17 @@
 "dú",
 "to study, to learn; to read, to pronounce"
 ],
+"谈": [
+"tán",
+"to talk, to chat; conversation; surname"
+],
 "谊": [
 "yì",
 "friendship; appropriate, suitable"
+],
+"谱": [
+"pǔ",
+"chart, list, table; spectrum; musical score"
 ],
 "豫": [
 "yù",
@@ -1911,9 +2023,17 @@
 "jiàn",
 "to trample, to tread on, to walk over"
 ],
+"躺": [
+"tǎng",
+"to recline, to lie down"
+],
 "载": [
 "zài",
 "load; to carry, to convey, to transport"
+],
+"辈": [
+"bèi",
+"generation, lifetime; contemporary"
 ],
 "输": [
 "shū",
@@ -1938,6 +2058,10 @@
 "逛": [
 "guàng",
 "to ramble, to stroll, to wander"
+],
+"逾": [
+"yú",
+"to jump over; to exceed, to surpass"
 ],
 "遍": [
 "biàn",
@@ -2023,6 +2147,10 @@
 "bì",
 "to shut, to close; to obstruct, to block"
 ],
+"闷": [
+"mèn",
+"gloomy, depressed, melancholy"
+],
 "闸": [
 "zhá",
 "sluice, floodgate, canal lock"
@@ -2030,6 +2158,10 @@
 "闹": [
 "nào",
 "busy, lively; to dispute, to quarrel"
+],
+"闺": [
+"guī",
+"women's quarters; lady's apartment"
 ],
 "阅": [
 "yuè",
@@ -2042,6 +2174,10 @@
 "阶": [
 "jiē",
 "stairs, steps; degree, rank"
+],
+"陆": [
+"lù",
+"land, continent; six (bankers' anti-fraud numeral)"
 ],
 "降": [
 "jiàng",

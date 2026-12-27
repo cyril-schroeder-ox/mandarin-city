@@ -1,4 +1,16 @@
 {
+"520": [
+"wǔ èr líng",
+"I love you (online)"
+],
+"666": [
+"liù liù liù",
+"brilliant! (online)"
+],
+"88": [
+"bā bā",
+"bye-bye (online)"
+],
 "T恤": [
 "T xù",
 "T-shirt"
@@ -10,6 +22,10 @@
 "一切": [
 "yī qiè",
 "everything; every; all"
+],
+"一口": [
+"yī kǒu",
+"readily; flatly; a mouthful"
 ],
 "一口气": [
 "yì kǒu qì",
@@ -71,6 +87,10 @@
 "yì píng",
 "a bottle of"
 ],
+"一生一世": [
+"yī shēng yī shì",
+"a whole lifetime; all my life"
+],
 "一眼": [
 "yì yǎn",
 "a glance"
@@ -87,9 +107,17 @@
 "yī bān",
 "ordinary; same; so-so"
 ],
+"一路平安": [
+"yī lù píng ān",
+"to have a pleasant journey; Bon voyage!"
+],
 "一路顺风": [
 "yī lù shùn fēng",
 "to have a pleasant journey"
+],
+"一辈子": [
+"yī bèi zi",
+"a lifetime"
 ],
 "一边": [
 "yī biān",
@@ -151,6 +179,14 @@
 "shàng cì",
 "last time"
 ],
+"上海话": [
+"Shàng hǎi huà",
+"Shanghainese"
+],
+"上火": [
+"shàng huǒ",
+"to get angry; to suffer from excessive internal heat"
+],
 "上衣": [
 "shàng yī",
 "jacket; upper outer garment"
@@ -187,12 +223,16 @@
 "xià shān",
 "to go down a hill; to set"
 ],
+"下旬": [
+"xià xún",
+"last third of the month"
+],
 "下蛋": [
 "xià dàn",
 "to lay eggs"
 ],
 "下载": [
-"xià zǎi",
+"xià zài",
 "to download"
 ],
 "下降": [
@@ -202,6 +242,10 @@
 "下雪": [
 "xià xuě",
 "to snow"
+],
+"不一定": [
+"bù yī dìng",
+"not necessarily; maybe"
 ],
 "不久": [
 "bù jiǔ",
@@ -307,6 +351,18 @@
 "bù mǎn",
 "resentful; discontented; dissatisfied"
 ],
+"不然": [
+"bù rán",
+"not so; no; or else"
+],
+"不用了": [
+"bù yòng le",
+"No thanks"
+],
+"不用谢": [
+"bù yòng xiè",
+"You're welcome; Don't mention it"
+],
 "不知道": [
 "bù zhī dào",
 "to not know"
@@ -383,6 +439,10 @@
 "dōng nán",
 "southeast"
 ],
+"东南西北": [
+"dōng nán xī běi",
+"east, south, west and north; all directions"
+],
 "东坡肉": [
 "Dōng pō ròu",
 "Dongpo pork"
@@ -411,6 +471,10 @@
 "Sī chóu zhī Lù",
 "the Silk Road"
 ],
+"两下": [
+"liǎng xià",
+"twice; for a little while"
+],
 "两千年": [
 "liǎng qiān nián",
 "two thousand years"
@@ -431,9 +495,17 @@
 "yán gé",
 "strict; stringent; tight"
 ],
+"严禁": [
+"yán jìn",
+"strictly forbidden"
+],
 "个子": [
 "gè zi",
 "height; stature; build"
+],
+"中医": [
+"zhōng yī",
+"traditional Chinese medical science; a doctor trained in Chinese medicine"
 ],
 "中国结": [
 "zhōng guó jié",
@@ -447,9 +519,17 @@
 "zhōng nián",
 "middle age"
 ],
+"中心": [
+"zhōng xīn",
+"center; heart; core"
+],
 "中药": [
 "zhōng yào",
 "Chinese medicine"
+],
+"中辣": [
+"zhōng là",
+"medium spicy"
 ],
 "中餐": [
 "zhōng cān",
@@ -478,6 +558,10 @@
 "为了": [
 "wèi le",
 "for; for the purpose of; in order to"
+],
+"主人": [
+"zhǔ rén",
+"master; host; owner"
 ],
 "主播": [
 "zhǔ bō",
@@ -519,6 +603,10 @@
 "zhī hòu",
 "after; behind; afterwards"
 ],
+"之间": [
+"zhī jiān",
+"between; among; amid"
+],
 "乌鲁木齐": [
 "Wū lǔ mù qí",
 "Ürümqi"
@@ -550,6 +638,10 @@
 "乘客": [
 "chéng kè",
 "passenger"
+],
+"乘车": [
+"chéng chē",
+"to ride; to drive; to motor"
 ],
 "九十": [
 "jiǔ shí",
@@ -591,6 +683,10 @@
 "liǎo jiě",
 "to understand; to realize; to find out"
 ],
+"事儿": [
+"shìr",
+"thing, matter"
+],
 "二号": [
 "èr hào",
 "number two"
@@ -598,6 +694,10 @@
 "二月": [
 "èr yuè",
 "February"
+],
+"二百五": [
+"èr bǎi wǔ",
+"idiot; stupid person; a dope"
 ],
 "二维码": [
 "èr wéi mǎ",
@@ -655,6 +755,10 @@
 "jiāo liú",
 "to exchange; exchange; communication"
 ],
+"交给": [
+"jiāo gěi",
+"to give; to deliver; to hand over"
+],
 "交警": [
 "jiāo jǐng",
 "traffic police"
@@ -674,6 +778,10 @@
 "产生": [
 "chǎn shēng",
 "to arise; to come into being; to come about"
+],
+"京": [
+"jīng",
+"capital city"
 ],
 "京剧": [
 "Jīng jù",
@@ -695,6 +803,10 @@
 "rén yuán",
 "staff; crew; personnel"
 ],
+"人山人海": [
+"rén shān rén hǎi",
+"multitude; vast crowd"
+],
 "人数": [
 "rén shù",
 "number of people"
@@ -706,6 +818,10 @@
 "亿": [
 "yì",
 "100 million"
+],
+"什么意思": [
+"shén me yì si",
+"What does that mean?"
 ],
 "什么时候": [
 "shén me shí hou",
@@ -859,6 +975,10 @@
 "dàn shì",
 "but; however"
 ],
+"位子": [
+"wèi zi",
+"place; seat"
+],
 "位置": [
 "wèi zhi",
 "position; place; seat"
@@ -914,6 +1034,10 @@
 "作者": [
 "zuò zhě",
 "author; writer"
+],
+"你哪儿人": [
+"nǐ nǎr rén",
+"Where are you from?"
 ],
 "使用": [
 "shǐ yòng",
@@ -987,6 +1111,10 @@
 "liǎ",
 "two (people)"
 ],
+"修车": [
+"xiū chē",
+"to repair a bike"
+],
 "倍": [
 "bèi",
 "times (as much)"
@@ -1002,6 +1130,14 @@
 "借给": [
 "jiè gěi",
 "to lend to somebody"
+],
+"借过": [
+"jiè guò",
+"Excuse me, coming through"
+],
+"借钱": [
+"jiè qián",
+"to borrow money; to lend money"
 ],
 "值得": [
 "zhí de",
@@ -1039,6 +1175,10 @@
 "zuò cài",
 "to cook; cooking"
 ],
+"停下来": [
+"tíng xià lái",
+"to stop"
+],
 "停止": [
 "tíng zhǐ",
 "to stop; to halt; to cease"
@@ -1054,6 +1194,10 @@
 "偶尔": [
 "ǒu ěr",
 "occasionally; once in a while; sometimes"
+],
+"傻": [
+"shǎ",
+"foolish"
 ],
 "像": [
 "xiàng",
@@ -1087,6 +1231,10 @@
 "xiān sheng",
 "gentleman; sir; mister"
 ],
+"先走了": [
+"xiān zǒu le",
+"I'm off"
+],
 "光临": [
 "guāng lín",
 "to visit (polite)"
@@ -1102,6 +1250,10 @@
 "入": [
 "rù",
 "to enter; to go into; to join"
+],
+"入内": [
+"rù nèi",
+"to enter"
 ],
 "入学": [
 "rù xué",
@@ -1122,6 +1274,10 @@
 "全球": [
 "quán qiú",
 "entire; total; global"
+],
+"全糖": [
+"quán táng",
+"full sugar"
 ],
 "全身": [
 "quán shēn",
@@ -1146,6 +1302,10 @@
 "公共汽车": [
 "gōng gòng qì chē",
 "bus"
+],
+"公筷": [
+"gōng kuài",
+"serving chopsticks"
 ],
 "公路": [
 "gōng lù",
@@ -1235,6 +1395,10 @@
 "nèi",
 "inside; inner; internal"
 ],
+"内卷": [
+"nèi juǎn",
+"rat race"
+],
 "内容": [
 "nèi róng",
 "content; substance; details"
@@ -1255,6 +1419,10 @@
 "nèi yī",
 "underwear"
 ],
+"内部": [
+"nèi bù",
+"interior; inside; internal"
+],
 "再次": [
 "zài cì",
 "one more time; again; one more"
@@ -1267,13 +1435,25 @@
 "zài shuō yí biàn",
 "to say it again"
 ],
+"再说吧": [
+"zài shuō ba",
+"We'll see"
+],
 "写下": [
 "xiě xià",
+"to write down"
+],
+"写出来": [
+"xiě chū lái",
 "to write down"
 ],
 "军人": [
 "jūn rén",
 "soldier"
+],
+"农历": [
+"nóng lì",
+"the traditional Chinese calendar; the lunar calendar"
 ],
 "农村": [
 "nóng cūn",
@@ -1399,6 +1579,10 @@
 "fèng huáng",
 "phoenix"
 ],
+"凭票入场": [
+"píng piào rù chǎng",
+"entry with ticket only"
+],
 "出国": [
 "chū guó",
 "to go abroad; to leave the country"
@@ -1443,6 +1627,10 @@
 "fēn shù",
 "marks; score"
 ],
+"分离": [
+"fēn lí",
+"to separate"
+],
 "分类": [
 "fēn lèi",
 "to classify"
@@ -1454,6 +1642,10 @@
 "划船": [
 "huá chuán",
 "to row a boat; rowing boat; rowing"
+],
+"列车": [
+"liè chē",
+"train"
 ],
 "刚": [
 "gāng",
@@ -1479,6 +1671,10 @@
 "pàn duàn",
 "to judge; to determine; judgment"
 ],
+"别闹": [
+"bié nào",
+"Stop it, be serious"
+],
 "刮": [
 "guā",
 "to scrape; to blow; to shave"
@@ -1491,9 +1687,17 @@
 "dào chù",
 "everywhere"
 ],
+"到家说一声": [
+"dào jiā shuō yī shēng",
+"Text me when you're home"
+],
 "到底": [
 "dào dǐ",
 "after all; in the end"
+],
+"到时候": [
+"dào shí hòu",
+"when the moment comes; at that time"
 ],
 "到来": [
 "dào lái",
@@ -1555,6 +1759,10 @@
 "shèng",
 "to remain; to be left; to have as remainder"
 ],
+"剩下": [
+"shèng xià",
+"to remain; to be left over"
+],
 "剪头发": [
 "jiǎn tóu fa",
 "haircut"
@@ -1595,6 +1803,10 @@
 "jiā shàng",
 "plus; to put in; to add"
 ],
+"加个微信": [
+"jiā gè wēi xìn",
+"Let's connect on WeChat"
+],
 "加入": [
 "jiā rù",
 "to become a member; to join; to mix into"
@@ -1630,6 +1842,10 @@
 "勤劳": [
 "qín láo",
 "hardworking; industrious; diligent"
+],
+"勿": [
+"wù",
+"do not"
 ],
 "北京大学": [
 "Běi jīng Dà xué",
@@ -1699,6 +1915,10 @@
 "shēng qǐ",
 "to rise"
 ],
+"午睡": [
+"wǔ shuì",
+"to take a nap; siesta"
+],
 "午餐": [
 "wǔ cān",
 "lunch; luncheon"
@@ -1719,9 +1939,17 @@
 "bàn nián",
 "half a year"
 ],
+"半糖": [
+"bàn táng",
+"half sugar"
+],
 "单位": [
 "dān wèi",
 "unit; work unit"
+],
+"单数": [
+"dān shù",
+"positive odd number; singular"
 ],
 "单程": [
 "dān chéng",
@@ -1731,9 +1959,17 @@
 "dān cí",
 "word"
 ],
+"单身狗": [
+"dān shēn gǒu",
+"single person (joking)"
+],
 "卖完": [
 "mài wán",
 "to be sold out"
+],
+"卖家": [
+"mài jiā",
+"seller"
 ],
 "南京": [
 "Nán jīng",
@@ -1807,9 +2043,17 @@
 "jí shǐ",
 "even if; even though"
 ],
+"即可": [
+"jí kě",
+"and that's it, will do"
+],
 "却": [
 "què",
 "but; yet; however"
+],
+"卷": [
+"juǎn",
+"to roll; to compete too hard"
 ],
 "卷尺": [
 "juǎn chǐ",
@@ -1879,6 +2123,10 @@
 "cān sài",
 "to compete; to take part in a competition"
 ],
+"叉": [
+"chā",
+"fork; pitchfork; prong"
+],
 "叉子": [
 "chā zi",
 "fork"
@@ -1886,6 +2134,10 @@
 "叉烧": [
 "chā shāo",
 "char siu, roast pork"
+],
+"及": [
+"jí",
+"and; to reach; up to"
 ],
 "及时": [
 "jí shí",
@@ -1907,6 +2159,10 @@
 "shuāng shí yī",
 "Singles' Day sales"
 ],
+"双数": [
+"shuāng shù",
+"even number"
+],
 "双皮奶": [
 "shuāng pí nǎi",
 "double-skin milk"
@@ -1915,9 +2171,17 @@
 "shuāng bāo tāi",
 "twins"
 ],
+"反": [
+"fǎn",
+"contrary; in reverse; inside out or upside down"
+],
 "反对": [
 "fǎn duì",
 "to oppose; to be against; to object to"
+],
+"发": [
+"fā",
+"to send; to get rich"
 ],
 "发出": [
 "fā chū",
@@ -1938,6 +2202,10 @@
 "发票": [
 "fā piào",
 "invoice; receipt or bill for purchase"
+],
+"发财": [
+"fā cái",
+"to get rich"
 ],
 "发货": [
 "fā huò",
@@ -1986,6 +2254,10 @@
 "口语": [
 "kǒu yǔ",
 "colloquial speech; spoken language; vernacular language"
+],
+"口音": [
+"kǒu yīn",
+"oral speech sounds"
 ],
 "口香糖": [
 "kǒu xiāng táng",
@@ -2059,6 +2331,10 @@
 "kě bù kě yǐ",
 "may I?; is it possible?"
 ],
+"可不是嘛": [
+"kě bú shì ma",
+"You can say that again"
+],
 "可回收": [
 "kě huí shōu",
 "recyclable"
@@ -2107,6 +2383,10 @@
 "hào mǎ",
 "number"
 ],
+"吃了吗": [
+"chī le ma",
+"How's it going?"
+],
 "吃完": [
 "chī wán",
 "to finish eating"
@@ -2119,6 +2399,14 @@
 "chī yào",
 "to take medicine"
 ],
+"吃货": [
+"chī huò",
+"foodie"
+],
+"吃醋": [
+"chī cù",
+"jealous (in love)"
+],
 "吃饱": [
 "chī bǎo",
 "to eat one's fill"
@@ -2130,6 +2418,10 @@
 "各种": [
 "gè zhǒng",
 "every kind of; all kinds of; various"
+],
+"合作": [
+"hé zuò",
+"to cooperate; to collaborate; to work together"
 ],
 "合格": [
 "hé gé",
@@ -2215,6 +2507,10 @@
 "xià",
 "to frighten; to scare"
 ],
+"吓我一跳": [
+"xià wǒ yī tiào",
+"You scared me!"
+],
 "吓跑": [
 "xià pǎo",
 "to scare away"
@@ -2230,6 +2526,10 @@
 "含": [
 "hán",
 "to keep in the mouth; to contain"
+],
+"听不到": [
+"tīng bú dào",
+"cannot hear"
 ],
 "听不懂": [
 "tīng bu dǒng",
@@ -2251,6 +2551,10 @@
 "tīng lì",
 "hearing; listening ability"
 ],
+"听得懂": [
+"tīng de dǒng",
+"to understand; to catch"
+],
 "听懂": [
 "tīng dǒng",
 "to understand; to catch"
@@ -2258,6 +2562,10 @@
 "听见": [
 "tīng jiàn",
 "to hear"
+],
+"听起来": [
+"tīng qǐ lái",
+"to sound (like)"
 ],
 "启事": [
 "qǐ shì",
@@ -2291,6 +2599,10 @@
 "chuī fēng jī",
 "hair dryer"
 ],
+"呀": [
+"ya",
+"(softens the tone)"
+],
 "员工": [
 "yuán gōng",
 "staff; personnel; employee"
@@ -2319,6 +2631,14 @@
 "Hū hé hào tè",
 "Hohhot"
 ],
+"咋了": [
+"zǎ le",
+"What's up? What's wrong?"
+],
+"咋样": [
+"zǎ yàng",
+"how is it (casual)"
+],
 "和尚": [
 "hé shang",
 "Buddhist monk"
@@ -2343,9 +2663,25 @@
 "xián cài",
 "pickled vegetables"
 ],
+"哈哈哈": [
+"hā hā hā",
+"Hahaha"
+],
+"哈喽": [
+"hā lou",
+"hello"
+],
 "哈密瓜": [
 "hā mì guā",
 "Hami melon"
+],
+"哎呀": [
+"āi ya",
+"oh dear"
+],
+"哥们儿": [
+"gē menr",
+"buddy, mate"
 ],
 "哪些": [
 "nǎ xiē",
@@ -2354,6 +2690,14 @@
 "哪国人": [
 "nǎ guó rén",
 "person from which country?"
+],
+"哪里哪里": [
+"nǎ lǐ nǎ lǐ",
+"not at all (modest answer to praise)"
+],
+"唉": [
+"ài",
+"(a sigh) oh dear"
 ],
 "唐朝": [
 "Táng cháo",
@@ -2367,6 +2711,10 @@
 "shòu piào chù",
 "ticket office"
 ],
+"售罄": [
+"shòu qìng",
+"sold out"
+],
 "售货员": [
 "shòu huò yuán",
 "shop assistant"
@@ -2379,9 +2727,29 @@
 "shāng pǐn",
 "commodity; goods; merchandise"
 ],
+"啥": [
+"shá",
+"what (casual)"
+],
+"啦": [
+"la",
+"(了 + 啊, lively)"
+],
+"喇叭": [
+"lǎ ba",
+"horn; loudspeaker; brass wind instrument"
+],
+"喜": [
+"xǐ",
+"to be fond of; to like; to enjoy"
+],
 "喜爱": [
 "xǐ ài",
 "to like; to love; to be fond of"
+],
+"喜酒": [
+"xǐ jiǔ",
+"wedding feast; liquor drunk at a wedding feast"
 ],
 "喜鹊": [
 "xǐ què",
@@ -2395,6 +2763,10 @@
 "pēn huǒ",
 "to shoot flames; to erupt; flaming"
 ],
+"嗯嗯": [
+"èn èn",
+"yes, sure"
+],
 "嘴": [
 "zuǐ",
 "mouth"
@@ -2406,6 +2778,10 @@
 "器": [
 "qì",
 "device; tool; utensil"
+],
+"囍": [
+"xǐ",
+"double happiness; symbol of good luck, esp. marriage"
 ],
 "四合院": [
 "sì hé yuàn",
@@ -2422,6 +2798,10 @@
 "回信": [
 "huí xìn",
 "to reply; to write back; letter written in reply"
+],
+"回头见": [
+"huí tóu jiàn",
+"See you later"
 ],
 "回形针": [
 "huí xíng zhēn",
@@ -2511,6 +2891,10 @@
 "zài yī qǐ",
 "together"
 ],
+"在吗": [
+"zài ma",
+"Are you there?"
+],
 "在家": [
 "zài jiā",
 "to be at home; to be in; to remain a layman"
@@ -2531,6 +2915,10 @@
 "dì qū",
 "local; regional; district"
 ],
+"地名": [
+"dì míng",
+"place name"
+],
 "地板": [
 "dì bǎn",
 "floor"
@@ -2547,9 +2935,21 @@
 "dì zhèn",
 "earthquake"
 ],
+"均": [
+"jūn",
+"equal; even; all"
+],
 "坏处": [
 "huài chu",
 "harm; troubles"
+],
+"坏话": [
+"huài huà",
+"unpleasant talk; malicious words"
+],
+"坐月子": [
+"zuò yuè zi",
+"to rest for a month after giving birth"
 ],
 "坐电梯": [
 "zuò diàn tī",
@@ -2618,6 +3018,10 @@
 "填表": [
 "tián biǎo",
 "fill a form"
+],
+"墓地": [
+"mù dì",
+"graveyard"
 ],
 "墙": [
 "qiáng",
@@ -2707,6 +3111,10 @@
 "duō dà",
 "how old?; how big?"
 ],
+"多大了": [
+"duō dà le",
+"How old are you?"
+],
 "多少钱": [
 "duō shao qián",
 "how much (money)?"
@@ -2734,6 +3142,10 @@
 "大三巴": [
 "Dà sān bā",
 "Ruins of St. Paul's"
+],
+"大事": [
+"dà shì",
+"big event"
 ],
 "大使馆": [
 "dà shǐ guǎn",
@@ -2770,6 +3182,14 @@
 "大小": [
 "dà xiǎo",
 "dimension; magnitude; size"
+],
+"大年初一": [
+"dà nián chū yī",
+"Chinese New Year's Day"
+],
+"大拇指": [
+"dà mu zhǐ",
+"thumb"
 ],
 "大楼": [
 "dà lóu",
@@ -2827,6 +3247,10 @@
 "dà zhá xiè",
 "hairy crab"
 ],
+"大陆": [
+"dà lù",
+"mainland China; continent; mainland"
+],
 "大雁塔": [
 "Dà yàn tǎ",
 "the Giant Wild Goose Pagoda"
@@ -2875,9 +3299,17 @@
 "tài hǎo le",
 "very good"
 ],
+"太客气了": [
+"tài kè qì le",
+"You shouldn't have"
+],
 "太极": [
 "tài jí",
 "taiji, yin and yang"
+],
+"太棒了": [
+"tài bàng le",
+"Awesome!"
 ],
 "太空": [
 "tài kōng",
@@ -2934,6 +3366,10 @@
 "夹": [
 "jiā",
 "to press from either side; to place in between; to sandwich"
+],
+"夹菜": [
+"jiā cài",
+"to put food on somebody's plate"
 ],
 "奇怪": [
 "qí guài",
@@ -3003,10 +3439,6 @@
 "hǎo jiǔ bu jiàn",
 "long time no see"
 ],
-"好事": [
-"hǎo shì",
-"good action, deed, thing or work; charity; happy occasion"
-],
 "好几": [
 "hǎo jǐ",
 "several; quite a few"
@@ -3015,6 +3447,10 @@
 "hǎo hē",
 "tasty"
 ],
+"好嘞": [
+"hǎo lei",
+"Sure thing!"
+],
 "好处": [
 "hǎo chu",
 "benefit; advantage; merit"
@@ -3022,6 +3458,18 @@
 "好多": [
 "hǎo duō",
 "many; quite a lot; much better"
+],
+"好日子": [
+"hǎo rì zi",
+"auspicious day; good day; happy life"
+],
+"好朋友": [
+"hǎo péng you",
+"good friend"
+],
+"好滴": [
+"hǎo dī",
+"Okey-dokey"
 ],
 "好玩": [
 "hǎo wán",
@@ -3043,13 +3491,13 @@
 "Hǎo lái wù",
 "Hollywood"
 ],
-"好运": [
-"hǎo yùn",
-"good luck"
-],
 "如果": [
 "rú guǒ",
 "if; in case; in the event that"
+],
+"如需帮助": [
+"rú xū bāng zhù",
+"if you need help"
 ],
 "姐妹": [
 "jiě mèi",
@@ -3079,6 +3527,10 @@
 "hūn",
 "to marry; marriage; wedding"
 ],
+"嫉妒": [
+"jí dù",
+"to be jealous of; to envy"
+],
 "嫦娥": [
 "cháng é",
 "Chang'e"
@@ -3098,6 +3550,10 @@
 "字典": [
 "zì diǎn",
 "Chinese character dictionary; dictionary"
+],
+"字幕": [
+"zì mù",
+"caption; subtitle"
 ],
 "字母": [
 "zì mǔ",
@@ -3162,6 +3618,10 @@
 "完成": [
 "wán chéng",
 "to complete; to accomplish"
+],
+"定": [
+"dìng",
+"to set; to fix; to determine"
 ],
 "实在": [
 "shí zài",
@@ -3251,6 +3711,10 @@
 "duì huà",
 "to talk; dialogue; conversation"
 ],
+"对象": [
+"duì xiàng",
+"partner, boyfriend or girlfriend"
+],
 "寻": [
 "xún",
 "to search; to look for; to seek"
@@ -3287,6 +3751,10 @@
 "zūn zhòng",
 "to esteem; to respect; to honor"
 ],
+"小事": [
+"xiǎo shì",
+"trifle; trivial matter"
+],
 "小伙子": [
 "xiǎo huǒ zi",
 "young man; young guy; lad"
@@ -3298,6 +3766,14 @@
 "小吃": [
 "xiǎo chī",
 "snack; refreshments"
+],
+"小哥": [
+"xiǎo gē",
+"young man (courier)"
+],
+"小声": [
+"xiǎo shēng",
+"in a low voice; in whispers"
 ],
 "小姐": [
 "xiǎo jie",
@@ -3323,9 +3799,17 @@
 "xiǎo dǎo",
 "isle"
 ],
+"小店": [
+"xiǎo diàn",
+"small store"
+],
 "小心地滑": [
 "xiǎo xīn dì huá",
 "caution - wet floor"
+],
+"小指": [
+"xiǎo zhǐ",
+"little finger"
 ],
 "小提琴": [
 "xiǎo tí qín",
@@ -3353,7 +3837,11 @@
 ],
 "小球": [
 "xiǎo qiú",
-"sports such as ping-pong and badminton that use small balls"
+"small ball"
+],
+"小病": [
+"xiǎo bìng",
+"minor illness; indisposition"
 ],
 "小票": [
 "xiǎo piào",
@@ -3375,6 +3863,10 @@
 "xiǎo mán yāo",
 "slim waist (nickname of the tower)"
 ],
+"小费": [
+"xiǎo fèi",
+"tip; gratuity"
+],
 "小路": [
 "xiǎo lù",
 "minor road; lane; pathway"
@@ -3386,6 +3878,10 @@
 "小鸡炖蘑菇": [
 "xiǎo jī dùn mó gu",
 "chicken stewed with mushrooms"
+],
+"少冰": [
+"shǎo bīng",
+"less ice"
 ],
 "少年": [
 "shào nián",
@@ -3427,6 +3923,10 @@
 "jiù yào",
 "about to; will soon"
 ],
+"尴尬": [
+"gān gà",
+"awkward; embarrassed"
+],
 "尼泊尔": [
 "Ní bó ěr",
 "Nepal"
@@ -3451,6 +3951,10 @@
 "Tú Yōu yōu",
 "Tu Youyou, Nobel Prize winner"
 ],
+"山东": [
+"Shān dōng",
+"Shandong (province)"
+],
 "山楂": [
 "shān zhā",
 "hawthorn"
@@ -3459,6 +3963,10 @@
 "shān shuǐ",
 "water from a mountain; mountains and rivers; scenery"
 ],
+"山河": [
+"shān hé",
+"mountains and rivers; the whole country"
+],
 "山洞": [
 "shān dòng",
 "cave"
@@ -3466,6 +3974,10 @@
 "山药": [
 "shān yao",
 "Chinese yam"
+],
+"山西": [
+"Shān xī",
+"Shanxi (province)"
 ],
 "山路": [
 "shān lù",
@@ -3478,6 +3990,10 @@
 "峨眉山": [
 "é méi Shān",
 "Emeishan city"
+],
+"崩溃": [
+"bēng kuì",
+"I'm losing it"
 ],
 "川菜": [
 "Chuān cài",
@@ -3531,6 +4047,10 @@
 "chà diǎn r",
 "almost; nearly"
 ],
+"已满": [
+"yǐ mǎn",
+"full"
+],
 "巴西": [
 "Bā xī",
 "Brazil"
@@ -3559,6 +4079,10 @@
 "Bù dá lā gōng",
 "the Potala Palace"
 ],
+"帅哥": [
+"shuài gē",
+"handsome; young man"
+],
 "希望": [
 "xī wàng",
 "to hope; a hope; a wish"
@@ -3570,6 +4094,10 @@
 "带来": [
 "dài lái",
 "to bring; to bring about; to produce"
+],
+"带走": [
+"dài zǒu",
+"to carry; to take away"
 ],
 "带鱼": [
 "dài yú",
@@ -3590,6 +4118,14 @@
 "幅": [
 "fú",
 "(counts paintings)"
+],
+"干嘛": [
+"gàn má",
+"what are you doing?; whatever for?; why on earth?"
+],
+"干嘛呢": [
+"gàn má ne",
+"What are you up to?"
 ],
 "干妈": [
 "gān mā",
@@ -3631,6 +4167,10 @@
 "nián shòu",
 "the Nian monster"
 ],
+"年夜饭": [
+"nián yè fàn",
+"New Year's Eve family dinner"
+],
 "年底": [
 "nián dǐ",
 "the end of the year; year-end"
@@ -3658,6 +4198,10 @@
 "广东": [
 "Guǎng dōng",
 "Guangdong (province)"
+],
+"广东话": [
+"Guǎng dōng huà",
+"Cantonese"
 ],
 "广告": [
 "guǎng gào",
@@ -3847,13 +4391,13 @@
 "dé yì",
 "pleased with oneself"
 ],
-"微": [
-"wēi",
-"tiny; miniature; slightly"
-],
 "微波炉": [
 "wēi bō lú",
 "microwave"
+],
+"微辣": [
+"wēi là",
+"slightly spicy"
 ],
 "德语": [
 "Dé yǔ",
@@ -3885,7 +4429,7 @@
 ],
 "快点儿": [
 "kuài diǎn r",
-"to do smh more quickly; Hurry up!"
+"Hurry up!"
 ],
 "快要": [
 "kuài yào",
@@ -3915,9 +4459,21 @@
 "tài du",
 "manner; bearing; attitude"
 ],
+"怎么了": [
+"zěn me le",
+"what's wrong?; what's up?"
+],
 "怎么办": [
 "zěn me bàn",
 "what's to be done"
+],
+"怎么卖": [
+"zěn me mài",
+"How much is it?"
+],
+"怎么走": [
+"zěn me zǒu",
+"How do I get there?"
 ],
 "怎样": [
 "zěn yàng",
@@ -3991,10 +4547,6 @@
 "Yì dà lì miàn",
 "spaghetti"
 ],
-"意思": [
-"yì si",
-"idea; opinion; meaning"
-],
 "意见": [
 "yì jiàn",
 "idea; opinion; suggestion"
@@ -4039,6 +4591,10 @@
 "màn màn lái",
 "take your time; take it easy"
 ],
+"慢走": [
+"màn zǒu",
+"take care (goodbye)"
+],
 "懂得": [
 "dǒng de",
 "to understand; to know; to comprehend"
@@ -4058,6 +4614,18 @@
 "成吉思汗": [
 "Chéng jí sī hán",
 "Genghis Khan"
+],
+"成语": [
+"chéng yǔ",
+"Chinese set expression, typically of 4 characters, often alluding to a story or historical quotation; idiom; proverb"
+],
+"我去": [
+"wǒ qù",
+"Whoa!"
+],
+"我的天": [
+"wǒ de tiān",
+"Oh my!"
 ],
 "或": [
 "huò",
@@ -4083,6 +4651,10 @@
 "shàn bèi",
 "scallop"
 ],
+"手势": [
+"shǒu shì",
+"gesture; sign; signal"
+],
 "手心": [
 "shǒu xīn",
 "palm; control"
@@ -4099,6 +4671,10 @@
 "shǒu xù",
 "procedure; formalities"
 ],
+"打不开": [
+"dǎ bù kāi",
+"won't open"
+],
 "打中": [
 "dǎ zhòng",
 "to hit"
@@ -4114,6 +4690,10 @@
 "打字": [
 "dǎ zì",
 "to type"
+],
+"打工人": [
+"dǎ gōng rén",
+"working stiff"
 ],
 "打扰": [
 "dǎ rǎo",
@@ -4195,6 +4775,10 @@
 "bān shǒu",
 "spanner"
 ],
+"找对象": [
+"zhǎo duì xiàng",
+"to seek a marriage partner; looking for a mate"
+],
 "技术": [
 "jì shù",
 "technology; technique; skill"
@@ -4202,6 +4786,10 @@
 "把手": [
 "bǎ shǒu",
 "to shake hands"
+],
+"抓周": [
+"zhuā zhōu",
+"custom of placing a variety of articles before an infant on its first birthday to see which one he or she picks up"
 ],
 "抢": [
 "qiǎng",
@@ -4287,6 +4875,10 @@
 "zhāo shǒu",
 "to wave; to beckon"
 ],
+"招牌": [
+"zhāo pai",
+"signboard; shop sign; reputation of a business"
+],
 "招牌菜": [
 "zhāo pái cài",
 "signature dish; a restaurant’s most famous dish"
@@ -4294,6 +4886,10 @@
 "招聘": [
 "zhāo pìn",
 "to invite applications for a job; to recruit"
+],
+"拜拜": [
+"bái bái",
+"bye-bye"
 ],
 "拳击": [
 "quán jī",
@@ -4310,6 +4906,10 @@
 "拿到": [
 "ná dào",
 "to get; to obtain"
+],
+"拿走": [
+"ná zǒu",
+"to take away"
 ],
 "拿铁": [
 "ná tiě",
@@ -4359,9 +4959,17 @@
 "wā",
 "to dig; to excavate; to scoop out"
 ],
+"挣": [
+"zhèng",
+"to earn"
+],
 "挺": [
 "tǐng",
 "quite; rather"
+],
+"挺好的": [
+"tǐng hǎo de",
+"pretty good"
 ],
 "捏": [
 "niē",
@@ -4447,9 +5055,21 @@
 "tí gāo",
 "to raise; to increase; to improve"
 ],
+"插": [
+"chā",
+"to stick in; to insert"
+],
 "插座": [
 "chā zuò",
 "socket"
+],
+"插队": [
+"chā duì",
+"to jump the queue"
+],
+"搞定": [
+"gǎo dìng",
+"to sort out; done!"
 ],
 "搬": [
 "bān",
@@ -4466,6 +5086,10 @@
 "摔倒": [
 "shuāi dǎo",
 "to fall down; to slip and fall; to throw somebody to the ground"
+],
+"摸鱼": [
+"mō yú",
+"to slack off at work"
 ],
 "播放": [
 "bō fàng",
@@ -4486,6 +5110,10 @@
 "支付": [
 "zhī fù",
 "to pay"
+],
+"支付宝": [
+"Zhī fù bǎo",
+"Alipay, online payment platform"
 ],
 "支持": [
 "zhī chí",
@@ -4591,9 +5219,17 @@
 "jiào yù",
 "to educate; to teach; education"
 ],
+"散": [
+"sàn",
+"to break up; to scatter"
+],
 "敦煌": [
 "Dūn huáng",
 "Dunhuang"
+],
+"敬请谅解": [
+"jìng qǐng liàng jiě",
+"we apologise"
 ],
 "数量": [
 "shù liàng",
@@ -4614,10 +5250,6 @@
 "整齐": [
 "zhěng qí",
 "orderly; neat; even"
-],
-"文化": [
-"wén huà",
-"culture; civilization; cultural"
 ],
 "文字": [
 "wén zì",
@@ -4679,6 +5311,10 @@
 "fāng fǎ",
 "method; way; means"
 ],
+"方言": [
+"fāng yán",
+"topolect; dialect"
+],
 "方面": [
 "fāng miàn",
 "respect; aspect; field"
@@ -4691,6 +5327,14 @@
 "lǚ guǎn",
 "hotel"
 ],
+"旗开得胜": [
+"qí kāi dé shèng",
+"success at the first try"
+],
+"无": [
+"wú",
+"not to have; no; none"
+],
 "无人": [
 "wú rén",
 "unmanned; uninhabited"
@@ -4701,7 +5345,7 @@
 ],
 "无糖": [
 "wú táng",
-"sugar free"
+"no sugar"
 ],
 "无线": [
 "wú xiàn",
@@ -4714,6 +5358,10 @@
 "无论": [
 "wú lùn",
 "no matter what or how; regardless of whether..."
+],
+"无语": [
+"wú yǔ",
+"I'm speechless"
 ],
 "既": [
 "jì",
@@ -4747,6 +5395,14 @@
 "Rì yǔ",
 "Japanese"
 ],
+"早上好": [
+"zǎo shang hǎo",
+"Good morning!"
+],
+"早安": [
+"zǎo ān",
+"Good morning!"
+],
 "早晨": [
 "zǎo chén",
 "early morning"
@@ -4766,6 +5422,10 @@
 "早起": [
 "zǎo qǐ",
 "to get up early"
+],
+"早餐店": [
+"zǎo cān diàn",
+"breakfast place"
 ],
 "时刻": [
 "shí kè",
@@ -4795,13 +5455,25 @@
 "xīng qī rì",
 "Sunday"
 ],
+"春运": [
+"chūn yùn",
+"passenger transportation around Chinese New Year"
+],
 "昨": [
 "zuó",
 "yesterday"
 ],
+"是不是": [
+"shì bù shì",
+"is or isn't; yes or no; whether or not"
+],
 "是否": [
 "shì fǒu",
 "whether; if; is or isn't"
+],
+"是的": [
+"shì de",
+"yes, that's right"
 ],
 "晒太阳": [
 "shài tài yáng",
@@ -4859,6 +5531,10 @@
 "zàn tíng",
 "to suspend; time-out; stoppage"
 ],
+"暂停营业": [
+"zàn tíng yíng yè",
+"closed for the time being"
+],
 "暂时": [
 "zàn shí",
 "temporary; provisional; for the time being"
@@ -4887,6 +5563,10 @@
 "tì",
 "to substitute for; to take the place of; to replace"
 ],
+"最多": [
+"zuì duō",
+"at most; maximum; greatest"
+],
 "最好": [
 "zuì hǎo",
 "best; had better"
@@ -4894,6 +5574,10 @@
 "最终": [
 "zuì zhōng",
 "final; ultimate"
+],
+"最近咋样": [
+"zuì jìn zǎ yàng",
+"How have you been?"
 ],
 "最高": [
 "zuì gāo",
@@ -4903,9 +5587,17 @@
 "yuè fèn",
 "month"
 ],
+"月子": [
+"yuè zi",
+"the month of rest after a birth"
+],
 "月牙泉": [
 "Yuè yá quán",
 "Crescent Lake"
+],
+"有事": [
+"yǒu shì",
+"to have something to deal with"
 ],
 "有些": [
 "yǒu xiē",
@@ -4935,9 +5627,17 @@
 "yǒu méi yǒu",
 "Do have ...?; Is there a ...?; Did ?"
 ],
+"有没有空": [
+"yǒu méi yǒu kòng",
+"Are you free?"
+],
 "有点儿": [
 "yǒu diǎn r",
 "slightly; a little; somewhat"
+],
+"有点儿贵": [
+"yǒu diǎnr guì",
+"a bit pricey"
 ],
 "有用": [
 "yǒu yòng",
@@ -4947,17 +5647,37 @@
 "yǒu de",
 "some"
 ],
+"有空": [
+"yǒu kòng",
+"to have time"
+],
+"有缘分": [
+"yǒu yuán fèn",
+"to be meant to meet"
+],
 "有趣": [
 "yǒu qù",
 "interesting; fascinating; amusing"
 ],
 "有钱": [
 "yǒu qián",
-"well-off; wealthy"
+"rich; to have money"
+],
+"朋友圈": [
+"Péng you quān",
+"WeChat Moments"
+],
+"服": [
+"fú",
+"clothes; dress; garment"
 ],
 "服务": [
 "fú wù",
 "service; to serve"
+],
+"服务费": [
+"fú wù fèi",
+"service charge; cover charge"
 ],
 "朝上": [
 "cháo shàng",
@@ -4994,6 +5714,14 @@
 "末班车": [
 "mò bān chē",
 "last bus or train"
+],
+"本命年": [
+"běn mìng nián",
+"year of your own zodiac animal"
+],
+"本店": [
+"běn diàn",
+"this shop, we"
 ],
 "本来": [
 "běn lái",
@@ -5059,6 +5787,10 @@
 "tiáo wén",
 "stripe"
 ],
+"来一个": [
+"lái yí gè",
+"I'll have one"
+],
 "来不及": [
 "lái bu jí",
 "there's not enough time; it's too late"
@@ -5118,6 +5850,10 @@
 "枣": [
 "zǎo",
 "jujube"
+],
+"枪": [
+"qiāng",
+"gun; firearm; rifle"
 ],
 "枫叶": [
 "fēng yè",
@@ -5475,6 +6211,10 @@
 "tǎn zi",
 "blanket"
 ],
+"民政局": [
+"Mín zhèng jú",
+"Bureau of Civil Affairs"
+],
 "民族": [
 "mín zú",
 "nationality; ethnic group"
@@ -5603,13 +6343,29 @@
 "méi shì",
 "it's not important; it's nothing; never mind"
 ],
+"没事儿": [
+"méi shìr",
+"it's fine, never mind"
+],
+"没想到": [
+"méi xiǎng dào",
+"didn't expect"
+],
 "没意思": [
 "méi yì si",
-"boring; of no interest"
+"Boring"
+],
+"没用": [
+"méi yòng",
+"useless"
+],
+"没门儿": [
+"méi ménr",
+"no way!"
 ],
 "没问题": [
 "méi wèn tí",
-"no problem"
+"No problem"
 ],
 "河南": [
 "Hé nán",
@@ -5663,6 +6419,10 @@
 "pào pao",
 "bubbles"
 ],
+"泡脚": [
+"pào jiǎo",
+"to soak one's feet"
+],
 "泡茶": [
 "pào chá",
 "to make tea"
@@ -5698,6 +6458,10 @@
 "泳衣": [
 "yǒng yī",
 "swimsuit"
+],
+"洗头": [
+"xǐ tóu",
+"to wash one's hair; to have a shampoo"
 ],
 "洗手": [
 "xǐ shǒu",
@@ -5899,6 +6663,10 @@
 "xiāo fáng tōng dào",
 "fire exit; fire lane"
 ],
+"涨": [
+"zhǎng",
+"to rise"
+],
 "涮羊肉": [
 "shuàn yáng ròu",
 "Beijing lamb hotpot"
@@ -5963,6 +6731,10 @@
 "hú",
 "lake"
 ],
+"湖北": [
+"Hú běi",
+"Hubei (province)"
+],
 "湖南": [
 "Hú nán",
 "Hunan (province)"
@@ -5990,6 +6762,10 @@
 "满意": [
 "mǎn yì",
 "satisfied"
+],
+"满月": [
+"mǎn yuè",
+"full moon; whole month; baby's one-month old birthday"
 ],
 "漓江": [
 "Lí jiāng",
@@ -6050,6 +6826,10 @@
 "火药": [
 "huǒ yào",
 "gunpowder"
+],
+"火车票": [
+"huǒ chē piào",
+"train ticket"
 ],
 "火龙果": [
 "huǒ lóng guǒ",
@@ -6127,6 +6907,10 @@
 "yān",
 "cigarette; smoke"
 ],
+"烟火": [
+"yān huǒ",
+"smoking and open fire; fireworks"
+],
 "烤全羊": [
 "kǎo quán yáng",
 "whole roast lamb"
@@ -6146,6 +6930,14 @@
 "烦恼": [
 "fán nǎo",
 "worries; troubled"
+],
+"烦死了": [
+"fán sǐ le",
+"So annoying"
+],
+"烧开": [
+"shāo kāi",
+"to boil"
 ],
 "烧水": [
 "shāo shuǐ",
@@ -6178,6 +6970,10 @@
 "热气球": [
 "rè qì qiú",
 "hot air balloon"
+],
+"热水壶": [
+"rè shuǐ hú",
+"electric kettle"
 ],
 "热茶": [
 "rè chá",
@@ -6331,10 +7127,6 @@
 "wù",
 "thing; object; matter"
 ],
-"特": [
-"tè",
-"special; unique; distinguished"
-],
 "特价": [
 "tè jià",
 "special price"
@@ -6346,6 +7138,10 @@
 "特点": [
 "tè diǎn",
 "characteristic; trait; feature"
+],
+"特辣": [
+"tè là",
+"extra spicy"
 ],
 "犀牛": [
 "xī niú",
@@ -6519,9 +7315,9 @@
 "shēng yi",
 "business"
 ],
-"生活": [
-"shēng huó",
-"to live; life; livelihood"
+"生日快乐": [
+"shēng rì kuài lè",
+"Happy birthday"
 ],
 "生煎包": [
 "shēng jiān bāo",
@@ -6542,6 +7338,10 @@
 "用来": [
 "yòng lái",
 "to be used for"
+],
+"用餐": [
+"yòng cān",
+"to eat a meal"
 ],
 "由": [
 "yóu",
@@ -6643,6 +7443,10 @@
 "bìng cán",
 "sick or disabled; invalid; disability"
 ],
+"痘": [
+"dòu",
+"pimple; pustule"
+],
 "痛": [
 "tòng",
 "ache; pain; sorrow"
@@ -6710,6 +7514,10 @@
 "盖": [
 "gài",
 "to cover; lid"
+],
+"盖子": [
+"gài zi",
+"cover; lid; shell"
 ],
 "盘": [
 "pán",
@@ -6783,6 +7591,10 @@
 "méi mao",
 "eyebrow"
 ],
+"看一看": [
+"kàn yī kàn",
+"to have a look"
+],
 "看不见": [
 "kàn bu jiàn",
 "cannot see; cannot be seen; invisible"
@@ -6799,6 +7611,10 @@
 "kàn de jiàn",
 "can see"
 ],
+"看情况": [
+"kàn qíng kuàng",
+"it depends"
+],
 "看懂": [
 "kàn dǒng",
 "to understand what one is reading or watching"
@@ -6813,7 +7629,7 @@
 ],
 "看病": [
 "kàn bìng",
-"to visit a doctor; to see a patient"
+"to see a doctor"
 ],
 "真是": [
 "zhēn shi",
@@ -6827,6 +7643,10 @@
 "zhēn de",
 "really; true"
 ],
+"真的假的": [
+"zhēn de jiǎ de",
+"Seriously?"
+],
 "眼前": [
 "yǎn qián",
 "before one's eyes; now; at present"
@@ -6838,6 +7658,10 @@
 "眼罩": [
 "yǎn zhào",
 "eye mask"
+],
+"着凉": [
+"zháo liáng",
+"to catch a cold"
 ],
 "着急": [
 "zháo jí",
@@ -6923,6 +7747,14 @@
 "shè huì",
 "society"
 ],
+"社恐": [
+"shè kǒng",
+"shy, socially anxious"
+],
+"社死": [
+"shè sǐ",
+"to die of embarrassment"
+],
 "票价": [
 "piào jià",
 "ticket price; fare; admission fee"
@@ -6939,6 +7771,10 @@
 "lí kāi",
 "to depart; to leave"
 ],
+"秋裤": [
+"qiū kù",
+"long underwear pants"
+],
 "种树": [
 "zhòng shù",
 "to plant trees"
@@ -6946,6 +7782,10 @@
 "种类": [
 "zhǒng lèi",
 "kind; genus; type"
+],
+"种草": [
+"zhòng cǎo",
+"to make someone want something"
 ],
 "科学家": [
 "kē xué jiā",
@@ -7019,6 +7859,10 @@
 "chuān zhe",
 "wearing"
 ],
+"穿衣": [
+"chuān yī",
+"to wear clothes; clothing"
+],
 "穿过": [
 "chuān guò",
 "to pass through"
@@ -7059,6 +7903,10 @@
 "zhú chuán",
 "bamboo raft"
 ],
+"笑死我了": [
+"xiào sǐ wǒ le",
+"That's hilarious"
+],
 "笑话": [
 "xiào hua",
 "joke; jest; to laugh at"
@@ -7097,7 +7945,7 @@
 ],
 "等一下": [
 "děng yī xià",
-"to wait a moment; later; in awhile"
+"Wait a sec"
 ],
 "等位": [
 "děng wèi",
@@ -7118,6 +7966,10 @@
 "答应": [
 "dā ying",
 "to promise; to agree"
+],
+"简体": [
+"jiǎn tǐ",
+"simplified (characters)"
 ],
 "简单": [
 "jiǎn dān",
@@ -7199,6 +8051,10 @@
 "táng cù lǐ jǐ",
 "sweet and sour pork"
 ],
+"糟了": [
+"zāo le",
+"Oh no!"
+],
 "系好": [
 "jì hǎo",
 "to fasten properly"
@@ -7218,6 +8074,14 @@
 "紫菜": [
 "zǐ cài",
 "laver seaweed"
+],
+"累死了": [
+"lèi sǐ le",
+"I'm dead tired"
+],
+"繁体": [
+"fán tǐ",
+"traditional (characters)"
 ],
 "红叶": [
 "hóng yè",
@@ -7262,6 +8126,10 @@
 "纸巾": [
 "zhǐ jīn",
 "tissue"
+],
+"纸钱": [
+"zhǐ qián",
+"ritual money made of paper burnt for the Gods or the dead"
 ],
 "纽约": [
 "Niǔ yuē",
@@ -7327,9 +8195,29 @@
 "jié",
 "knot; to tie"
 ],
+"结婚证": [
+"jié hūn zhèng",
+"marriage certificate"
+],
 "结果": [
 "jié guǒ",
 "outcome; result; conclusion"
+],
+"给力": [
+"gěi lì",
+"great, it delivers"
+],
+"给我来": [
+"gěi wǒ lái",
+"Give me …"
+],
+"给面子": [
+"gěi miàn zi",
+"to do somebody honour"
+],
+"绝了": [
+"jué le",
+"Out of this world"
 ],
 "继续": [
 "jì xù",
@@ -7351,9 +8239,17 @@
 "lǜ chá",
 "green tea"
 ],
+"绿豆": [
+"lǜ dòu",
+"mung bean"
+],
 "绿豆糕": [
 "lǜ dòu gāo",
 "mung bean cake"
+],
+"缘分": [
+"yuán fèn",
+"fate or chance that brings people together; predestined affinity or relationship; destiny"
 ],
 "缝": [
 "féng",
@@ -7383,6 +8279,14 @@
 "wǎng qiú",
 "tennis"
 ],
+"网红": [
+"wǎng hóng",
+"internet famous"
+],
+"网红店": [
+"wǎng hóng diàn",
+"shop famous online"
+],
 "网约车": [
 "wǎng yuē chē",
 "ride ordered by app"
@@ -7398,6 +8302,10 @@
 "罚款": [
 "fá kuǎn",
 "to fine; penalty; fine"
+],
+"罚钱": [
+"fá qián",
+"to fine"
 ],
 "羊肉串": [
 "yáng ròu chuàn",
@@ -7419,6 +8327,10 @@
 "xiàn mù",
 "to envy, admire"
 ],
+"群": [
+"qún",
+"group; crowd; flock, herd, pack"
+],
 "羽毛": [
 "yǔ máo",
 "feather; plumage; plume"
@@ -7439,9 +8351,21 @@
 "fān yì",
 "interpreter, translator"
 ],
+"老公": [
+"lǎo gōng",
+"husband"
+],
 "老城": [
 "lǎo chéng",
 "old town; old district of a city"
+],
+"老外": [
+"lǎo wài",
+"foreigner; layman; amateur"
+],
+"老婆": [
+"lǎo pó",
+"wife"
 ],
 "老子": [
 "lǎo zi",
@@ -7466,6 +8390,10 @@
 "老鹰": [
 "lǎo yīng",
 "eagle"
+],
+"考场": [
+"kǎo chǎng",
+"exam room"
 ],
 "考拉": [
 "kǎo lā",
@@ -7492,8 +8420,8 @@
 "earrings"
 ],
 "聊天儿": [
-"liáo tiān r",
-"to chat; to gossip"
+"liáo tiānr",
+"to chat"
 ],
 "职业": [
 "zhí yè",
@@ -7523,6 +8451,10 @@
 "cháng fěn",
 "rice noodle roll"
 ],
+"股票": [
+"gǔ piào",
+"shares, stocks"
+],
 "肥皂": [
 "féi zào",
 "soap"
@@ -7534,6 +8466,10 @@
 "肯定": [
 "kěn dìng",
 "surely; certain"
+],
+"肯定的": [
+"kěn dìng de",
+"Definitely"
 ],
 "胃": [
 "wèi",
@@ -7578,6 +8514,10 @@
 "能不能": [
 "néng bùnéng",
 "Can you"
+],
+"能便宜点吗": [
+"néng pián yi diǎn ma",
+"Can you go lower?"
 ],
 "能力": [
 "néng lì",
@@ -7635,6 +8575,10 @@
 "zì dài",
 "to bring your own"
 ],
+"自来水": [
+"zì lái shuǐ",
+"running water; tap water"
+],
 "臭": [
 "chòu",
 "smelly"
@@ -7642,6 +8586,10 @@
 "臭豆腐": [
 "chòu dòu fu",
 "stinky tofu"
+],
+"至": [
+"zhì",
+"to arrive; most; to"
 ],
 "至少": [
 "zhì shǎo",
@@ -7670,10 +8618,6 @@
 "节假日": [
 "jié jià rì",
 "public holiday"
-],
-"节日": [
-"jié rì",
-"holiday; festival"
 ],
 "节目": [
 "jié mù",
@@ -7742,6 +8686,10 @@
 "英文": [
 "Yīng wén",
 "English"
+],
+"苹": [
+"píng",
+"(in 苹果) apple"
 ],
 "茉莉花茶": [
 "mò li huā chá",
@@ -8035,6 +8983,10 @@
 "zhuāng",
 "to pack; to install; to pretend"
 ],
+"装修": [
+"zhuāng xiū",
+"to decorate; interior decoration; to fit up"
+],
 "西兰花": [
 "xī lán huā",
 "broccoli"
@@ -8091,6 +9043,10 @@
 "yāo qiú",
 "to request; to require; requirement"
 ],
+"要钱": [
+"yào qián",
+"to charge; to demand payment"
+],
 "见到": [
 "jiàn dào",
 "to see"
@@ -8107,9 +9063,17 @@
 "Guān yīn",
 "Guanyin, goddess of mercy"
 ],
+"规则": [
+"guī zé",
+"rule"
+],
 "规定": [
 "guī dìng",
 "to stipulate; to specify; to prescribe"
+],
+"规矩": [
+"guī ju",
+"rule; custom"
 ],
 "视频": [
 "shì pín",
@@ -8174,6 +9138,10 @@
 "讨论": [
 "tǎo lùn",
 "to discuss; to talk over"
+],
+"让座": [
+"ràng zuò",
+"to give up one's seat for somebody"
 ],
 "记": [
 "jì",
@@ -8307,9 +9275,17 @@
 "diào chá",
 "to investigate; survey"
 ],
+"谈话": [
+"tán huà",
+"to talk; to have a conversation; talk"
+],
+"谢啦": [
+"xiè la",
+"Thanks!"
+],
 "谢绝": [
 "xiè jué",
-"to refuse politely"
+"no … please"
 ],
 "豆沙": [
 "dòu shā",
@@ -8363,6 +9339,10 @@
 "zé rèn",
 "responsibility; blame; duty"
 ],
+"账单": [
+"zhàng dān",
+"bill"
+],
 "账号": [
 "zhàng hào",
 "account; username"
@@ -8390,6 +9370,10 @@
 "贵姓": [
 "guì xìng",
 "what is your surname?; your surname?"
+],
+"贵州": [
+"Guì zhōu",
+"Guizhou (province)"
 ],
 "费用": [
 "fèi yòng",
@@ -8435,6 +9419,10 @@
 "qǐ dào",
 "to have (a effect); to play (a role)"
 ],
+"超好吃": [
+"chāo hǎo chī",
+"super tasty"
+],
 "超过": [
 "chāo guò",
 "to surpass; to exceed; to outstrip"
@@ -8459,6 +9447,10 @@
 "Bào tū quán",
 "Baotu Spring"
 ],
+"跌": [
+"diē",
+"to fall; to tumble; to trip"
+],
 "跑道": [
 "pǎo dào",
 "athletic track; track; runway"
@@ -8474,6 +9466,10 @@
 "路上": [
 "lù shang",
 "on the way"
+],
+"路上小心": [
+"lù shàng xiǎo xīn",
+"Get home safely"
 ],
 "路由器": [
 "lù yóu qì",
@@ -8499,6 +9495,14 @@
 "jiàn tà",
 "to trample"
 ],
+"踩雷": [
+"cǎi léi",
+"to pick a dud"
+],
+"蹲": [
+"dūn",
+"to crouch; to squat; to stay"
+],
 "身上": [
 "shēn shang",
 "on the body"
@@ -8510,6 +9514,10 @@
 "躺": [
 "tǎng",
 "to recline; to lie down"
+],
+"躺平": [
+"tǎng píng",
+"to opt out, lie flat"
 ],
 "车位": [
 "chē wèi",
@@ -8551,6 +9559,10 @@
 "qīng sōng",
 "light; gentle; relaxed"
 ],
+"轻轻": [
+"qīng qīng",
+"lightly; softly"
+],
 "辆": [
 "liàng",
 "(counts cars and bikes)"
@@ -8562,6 +9574,10 @@
 "辛苦": [
 "xīn kǔ",
 "exhausting; hard; tough"
+],
+"辛苦了": [
+"xīn kǔ le",
+"thanks for your hard work"
 ],
 "辣条": [
 "là tiáo",
@@ -8591,6 +9607,10 @@
 "guò chéng",
 "course of events; process"
 ],
+"过马路": [
+"guò mǎ lù",
+"to cross the street"
+],
 "运": [
 "yùn",
 "to move; to transport; to use"
@@ -8602,6 +9622,10 @@
 "运动员": [
 "yùn dòng yuán",
 "athlete"
+],
+"运气": [
+"yùn qi",
+"luck"
 ],
 "近": [
 "jìn",
@@ -8683,6 +9707,10 @@
 "tuì",
 "to retreat; to withdraw; to reject"
 ],
+"退回": [
+"tuì huí",
+"to return; to send back; to go back"
+],
 "送信": [
 "sòng xìn",
 "to send word; to deliver a letter"
@@ -8691,6 +9719,18 @@
 "sòng dào",
 "Deliver"
 ],
+"送终": [
+"sòng zhōng",
+"to be with someone as they die"
+],
+"送货": [
+"sòng huò",
+"to deliver goods"
+],
+"送钟": [
+"sòng zhōng",
+"to give a clock"
+],
 "适应": [
 "shì yìng",
 "to get used to"
@@ -8698,6 +9738,10 @@
 "透明": [
 "tòu míng",
 "transparent; open to scrutiny"
+],
+"逗": [
+"dòu",
+"funny; to tease"
 ],
 "通": [
 "tōng",
@@ -8717,7 +9761,7 @@
 ],
 "逛街": [
 "guàng jiē",
-"to take a walk; to window-shop; to stroll down the street"
+"to go round the shops"
 ],
 "速度": [
 "sù dù",
@@ -8726,6 +9770,10 @@
 "造": [
 "zào",
 "to make; to build; to manufacture"
+],
+"逾期": [
+"yú qī",
+"after the deadline"
 ],
 "遇见": [
 "yù jiàn",
@@ -8783,6 +9831,10 @@
 "yù jīn xiāng",
 "tulip"
 ],
+"郁闷": [
+"yù mèn",
+"Feeling down"
+],
 "郊区": [
 "jiāo qū",
 "suburban district; outskirts; suburbs"
@@ -8807,13 +9859,17 @@
 "Dū jiāng yàn",
 "the Dujiangyan waterworks"
 ],
+"都行": [
+"dōu xíng",
+"Either is fine"
+],
 "酒吧": [
 "jiǔ bā",
 "bar"
 ],
 "酒水": [
 "jiǔ shuǐ",
-"beverage; drink"
+"drinks"
 ],
 "酥油茶": [
 "sū yóu chá",
@@ -8935,6 +9991,10 @@
 "tiě qiāo",
 "shovel"
 ],
+"铃": [
+"líng",
+"bell"
+],
 "铜": [
 "tóng",
 "copper; bronze"
@@ -9039,6 +10099,10 @@
 "nào zhōng",
 "alarm clock"
 ],
+"闺蜜": [
+"guī mì",
+"best friend (among women)"
+],
 "闻": [
 "wén",
 "to smell"
@@ -9062,6 +10126,10 @@
 "阳光": [
 "yáng guāng",
 "sunshine; upbeat; energetic"
+],
+"阳历": [
+"yáng lì",
+"solar calendar; Western calendar"
 ],
 "阴天": [
 "yīn tiān",
@@ -9109,7 +10177,11 @@
 ],
 "随便": [
 "suí biàn",
-"as one wishes; as one pleases; at random"
+"Whatever, I don't mind"
+],
+"随意": [
+"suí yì",
+"as one wishes; according to one's wishes; at will"
 ],
 "随手": [
 "suí shǒu",
@@ -9191,6 +10263,10 @@
 "léi",
 "thunder"
 ],
+"雷声": [
+"léi shēng",
+"thunder"
+],
 "雾": [
 "wù",
 "fog"
@@ -9235,9 +10311,17 @@
 "kào diàn",
 "cushion"
 ],
+"靠谱": [
+"kào pǔ",
+"reliable"
+],
 "面前": [
 "miàn qián",
 "in front of"
+],
+"面子": [
+"miàn zi",
+"face, reputation"
 ],
 "面对": [
 "miàn duì",
@@ -9291,6 +10375,10 @@
 "shùn xù",
 "sequence; order"
 ],
+"须": [
+"xū",
+"must; to have to; to wait"
+],
 "顾客": [
 "gù kè",
 "customer; client"
@@ -9331,6 +10419,10 @@
 "fēi xíng yuán",
 "pilot"
 ],
+"食指": [
+"shí zhǐ",
+"index finger"
+],
 "食物": [
 "shí wù",
 "food"
@@ -9362,6 +10454,10 @@
 "饼": [
 "bǐng",
 "flatbread"
+],
+"饿死了": [
+"è sǐ le",
+"I'm starving"
 ],
 "馄饨": [
 "hún tun",
@@ -9574,6 +10670,10 @@
 "麻烦": [
 "má fan",
 "trouble; inconvenience; inconvenient"
+],
+"麻烦你了": [
+"má fán nǐ le",
+"Thanks for your trouble"
 ],
 "麻花": [
 "má huā",

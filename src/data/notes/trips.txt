@@ -1,0 +1,519 @@
+# 北京|the capital|🏯|#b5382a|高铁
+@ 🚄|ticket|到北京|Arriving
+: 你坐高铁到了北京。车站很大，有很多出口。|You arrive in Beijing by high-speed rail. The station is huge and has many exits.
+北京南站|Beijing South station
+地铁四号线：往北|Metro line 4: north
+出租车：地下一层|Taxis: basement level 1
+? 你想坐出租车，去哪儿？|You want a taxi. Where do you go?
++ 地下一层|basement level 1
+- 二楼|second floor
+- 四号线|line 4
+@ 🏯|sign|故宫|The Forbidden City
+: 故宫有红色的墙和黄色的屋顶。以前皇帝住在这里，别人不能进来。|The Forbidden City has red walls and yellow roofs. Emperors used to live here and nobody else could enter.
+从午门进，从神武门出|Enter by the Meridian Gate, leave by the Gate of Divine Might
+周一闭馆|Closed on Mondays
+请提前预约，带好护照|Please book ahead and bring your passport
+? 以前谁住在故宫里？|Who used to live in the Forbidden City?
++ 皇帝|the emperor
+- 老师|the teacher
+- 很多游客|many tourists
+@ 🦆|menu|吃烤鸭|Roast duck
+: 师傅在桌子旁边切烤鸭。你拿一张薄饼，放上鸭肉、葱和甜面酱，然后包起来吃。|The chef carves the duck next to your table. Take a thin pancake, add duck, spring onion and sweet bean sauce, then wrap it up and eat.
+烤鸭半只|half a roast duck
+薄饼十张|ten thin pancakes
+葱、黄瓜、甜面酱|spring onion, cucumber, sweet bean sauce
+? 烤鸭怎么吃？|How do you eat roast duck?
++ 用薄饼包起来|wrapped in a thin pancake
+- 放在汤里|in soup
+- 用叉子吃|with a fork
+@ 🧱|note|长城|The Great Wall
+: 你爬长城，很累，可是风景很美。中国人说：不到长城非好汉。|You climb the Great Wall. It is tiring but the view is beautiful. The Chinese say: who has not been to the Great Wall is no true hero.
+上山可以坐缆车|You can take the cable car up
+今天风大，请戴好帽子|Windy today, hold on to your hat
+? 不想爬，可以坐什么？|If you do not want to climb, what can you take?
++ 缆车|the cable car
+- 地铁|the metro
+- 船|a boat
+@ 🗣️|chat|胡同里|In a hutong
+: 胡同是北京的老街，很窄。老人在门口聊天，说话的时候喜欢加一个“儿”。|Hutongs are the narrow old lanes of Beijing. Old people chat at their doors, and they like to add an "er" when they speak.
+大爷：您上哪儿啊？|Old man: Where are you off to?
+大爷：往前走，见胡同口儿往左拐。|Old man: Go ahead and turn left at the end of the lane.
+? 你要怎么走？|How do you go?
++ 先往前，再往左|ahead, then left
+- 先往左，再往右|left, then right
+- 一直往后走|straight back
+@ 🥣|menu|早饭|Breakfast
+: 豆汁是北京人的早饭，有点酸，味道很特别。很多外地人喝一口就不想喝了！|Douzhi is a Beijing breakfast: a little sour, with a very special taste. Many visitors stop after one sip!
+豆汁一碗|a bowl of douzhi (fermented mung bean drink)
+焦圈两个|two fried dough rings
+? 豆汁是什么味道？|What does douzhi taste like?
++ 酸的|sour
+- 甜的|sweet
+- 辣的|spicy
+% 胡同 故宫 长城 烤鸭 皇帝
+# 上海|the big city|🌃|#3a4a8c|飞机
+@ 🚈|sign|从机场进城|From the airport
+: 上海的机场有磁悬浮列车，几分钟就能走三十公里。|Shanghai's airport has a maglev train that covers thirty kilometres in a few minutes.
+磁悬浮：很快，八分钟|Maglev: very fast, eight minutes
+地铁二号线：便宜，一个小时|Metro line 2: cheap, one hour
+? 哪个更便宜？|Which is cheaper?
++ 地铁|the metro
+- 磁悬浮|the maglev
+- 都不要钱|both are free
+@ 🌃|sign|外滩|The Bund
+: 晚上你去外滩。这边是一百年前的老房子，河的对面是很高的新楼。|In the evening you go to the Bund. On this side are hundred-year-old buildings, across the river very tall new towers.
+坐船过江：两元|Ferry across the river: 2 yuan
+末班：二十二点|Last boat: 22 h
+? 河的对面有什么？|What is on the other side of the river?
++ 很高的新楼|very tall new towers
+- 老房子|old houses
+- 山和树|hills and trees
+@ 🥟|menu|小笼包|Soup dumplings
+: 小笼包里有热汤，要小心！先咬一个小口，喝汤，再吃包子。|There is hot soup inside the dumplings, so be careful! First bite a small hole, drink the soup, then eat the dumpling.
+鲜肉小笼：一笼八个|pork dumplings: eight per basket
+蟹粉小笼：一笼六个|crab dumplings: six per basket
+姜和醋：免费|ginger and vinegar: free
+? 先做什么？|What do you do first?
++ 咬一个小口|bite a small hole
+- 一口吃完|eat it in one go
+- 放很多糖|add a lot of sugar
+@ 🏘️|chat|弄堂|In a lane
+: 上海的老街叫弄堂。邻居们说上海话，“你”叫“侬”。|The old lanes of Shanghai are called longtang. The neighbours speak Shanghainese, where "you" is 侬.
+阿姨：侬好！|Auntie: Hello! (Shanghainese)
+阿姨：来，吃点水果。|Auntie: Come, have some fruit.
+? “侬好”是什么意思？|What does 侬好 mean?
++ 你好|hello
+- 再见|goodbye
+- 谢谢|thank you
+@ 🗼|sign|东方明珠|The Oriental Pearl
+: 东方明珠是一座塔，有几个大球。上面的地板是玻璃的，可以看见下面的人。|The Oriental Pearl is a tower with several big balls. The floor up there is glass, and you can see the people below.
+一号球：九十米|Ball 1: 90 m
+二号球：二百六十三米|Ball 2: 263 m
+怕高的人请慢慢走|If you are afraid of heights, walk slowly
+? 上面的地板是什么做的？|What is the floor up there made of?
++ 玻璃|glass
+- 木头|wood
+- 石头|stone
+@ 🛍️|sign|南京路|Nanjing Road
+: 南京路是步行街，车不能进来。晚上灯都亮了，人山人海。|Nanjing Road is a pedestrian street, no cars allowed. At night all the lights are on and it is packed.
+步行街，禁止骑车|Pedestrian street, no cycling
+? 在这里不能做什么？|What is not allowed here?
++ 骑车|cycling
+- 走路|walking
+- 买东西|shopping
+% 外滩 磁悬浮 弄堂 小笼包 步行街
+# 西安|the old capital|🏺|#a8703a|高铁
+@ 🏺|sign|兵马俑|The Terracotta Army
+: 一九七四年，几个农民想找水，找到了兵马俑。有几千个士兵，每个人的脸都不一样。|In 1974 some farmers were looking for water and found the Terracotta Army. There are thousands of soldiers, and every face is different.
+一号坑：最大|Pit 1: the biggest
+二号坑：有马|Pit 2: with horses
+请勿触摸|Do not touch
+? 谁找到了兵马俑？|Who found the Terracotta Army?
++ 农民|farmers
+- 皇帝|an emperor
+- 警察|the police
+@ 🚲|sign|城墙|The city wall
+: 西安的城墙很宽，上面可以骑自行车。骑一圈差不多十四公里。|The city wall of Xi'an is so wide that you can cycle on it. One round is about fourteen kilometres.
+自行车：两个小时四十五元|Bicycle: 45 yuan for two hours
+押金：二百元|Deposit: 200 yuan
+还车：南门|Return: South Gate
+? 在哪儿还车？|Where do you return the bike?
++ 南门|at the South Gate
+- 北门|at the North Gate
+- 酒店|at the hotel
+@ 🍲|menu|羊肉泡馍|Mutton soup with bread
+: 服务员给你一个空碗和一个馍。你要自己用手把馍掰成小块，然后他们加上热汤和羊肉。|The waiter gives you an empty bowl and a flat bread. You tear the bread into small pieces yourself, then they add hot soup and mutton.
+羊肉泡馍|mutton soup with bread
+肉夹馍|"Chinese hamburger", meat in flat bread
+冰峰汽水|Bingfeng, orange soda from Xi'an
+? 馍要怎么办？|What do you do with the bread?
++ 用手掰成小块|tear it into small pieces by hand
+- 用刀切|cut it with a knife
+- 给服务员|give it to the waiter
+@ 🍜|note|一个很难的字|A very hard character
+: 西安有一种面，又宽又长，像裤带。它的名字有五十多笔，电脑打不出来，所以大家写拼音。|Xi'an has noodles as wide and long as a belt. The character has more than fifty strokes and computers cannot type it, so people write it in pinyin.
+今天有 biang biang 面！|Biangbiang noodles today!
+宽的、长的、香的|Wide, long, tasty
+? 这种面是什么样的？|What are these noodles like?
++ 又宽又长|wide and long
+- 又细又短|thin and short
+- 又圆又小|round and small
+@ 🛕|sign|大雁塔|The Giant Wild Goose Pagoda
+: 唐朝的时候，玄奘从印度带回来很多书，放在大雁塔里。他就是《西游记》里的唐僧。|In the Tang dynasty, Xuanzang brought many books back from India and kept them in this pagoda. He is the monk of "Journey to the West".
+塔高六十四米，共七层|64 metres high, seven storeys
+雨天不能上塔|The tower is closed when it rains
+? 玄奘从哪儿带回来很多书？|Where did Xuanzang bring the books from?
++ 印度|India
+- 日本|Japan
+- 法国|France
+@ 🌙|menu|回民街|The Muslim Quarter
+: 晚上你去回民街。这里的饭馆是清真的，没有猪肉。空气里都是羊肉串的味道。|In the evening you go to the Muslim Quarter. The restaurants are halal, there is no pork. The air smells of lamb skewers.
+烤羊肉串|lamb skewers
+柿子饼|persimmon cakes
+石榴汁|pomegranate juice
+? 这里没有什么？|What can you not get here?
++ 猪肉|pork
+- 羊肉|lamb
+- 果汁|juice
+% 兵马俑 城墙 羊肉泡馍 肉夹馍 清真
+# 成都|pandas and teahouses|🐼|#3f7d4e|高铁
+@ 🐼|sign|看熊猫|Seeing the pandas
+: 看熊猫要早一点去。早上它们吃竹子，很活泼。中午以后，它们都在睡觉。|Go early to see the pandas. In the morning they eat bamboo and are lively. After noon they are all asleep.
+请勿大声说话|Please do not speak loudly
+请勿投喂熊猫|Do not feed the pandas
+月亮产房：排队三十分钟|Moon nursery: 30 minutes' queue
+? 什么时候去最好？|When is the best time to go?
++ 早上|in the morning
+- 下午|in the afternoon
+- 晚上|in the evening
+@ 🍲|menu|成都火锅|Chengdu hotpot
+: 火锅又麻又辣。四川人把菜放进一碗香油和蒜里，这样没有那么辣。|The hotpot is numbing and hot. People in Sichuan dip the food in a bowl of sesame oil and garlic, that makes it less spicy.
+毛肚：十五秒|beef tripe: 15 seconds
+土豆：五分钟|potatoes: 5 minutes
+鸳鸯锅：一半辣，一半不辣|divided pot: half spicy, half not
+? 哪个煮得最快？|Which cooks fastest?
++ 毛肚|beef tripe
+- 土豆|potatoes
+- 都一样|all the same
+@ 🍵|chat|人民公园的茶馆|The teahouse in People's Park
+: 成都人喜欢慢慢生活。在茶馆，一碗茶可以喝一个下午，还有人帮你掏耳朵。|People in Chengdu like to take life slowly. In a teahouse a bowl of tea lasts all afternoon, and somebody will even clean your ears.
+师傅：掏耳朵吗？很舒服的！|Ear cleaner: Clean your ears? It's very pleasant!
+师傅：三十块，十分钟。|Ear cleaner: 30 yuan, ten minutes.
+? 师傅想帮你做什么？|What does he want to do for you?
++ 掏耳朵|clean your ears
+- 剪头发|cut your hair
+- 倒茶|pour tea
+@ 🎭|poster|川剧变脸|Face changing
+: 晚上看川剧。演员的脸一下子从红变成绿，再变成黑。没有人知道是怎么做的！|In the evening you watch Sichuan opera. In a flash the actor's face goes from red to green, then black. Nobody knows how it is done!
+今晚八点：变脸、吐火|Tonight at 8: face changing, fire breathing
+前排二百八十元，后排一百二十元|Front rows 280 yuan, back rows 120 yuan
+? 便宜的座位在哪儿？|Where are the cheap seats?
++ 后排|in the back rows
+- 前排|in the front rows
+- 外面|outside
+@ 🗣️|chat|四川话|Sichuanese
+: 四川话跟普通话有点像。“巴适”的意思是很舒服、很好。|Sichuanese is a little like standard Chinese. 巴适 means comfortable, very nice.
+老板：味道怎么样？|Owner: How does it taste?
+你：巴适！|You: Great!
+老板：要得，下次再来！|Owner: Fine, come again!
+? “巴适”是什么意思？|What does 巴适 mean?
++ 很好|very good
+- 太辣了|too spicy
+- 多少钱|how much
+@ 🀄|note|晚上|At night
+: 街上到处都有打麻将的声音。人们说，飞机到成都的时候，在天上就能听见。|Everywhere you hear the sound of mahjong. They say you can hear it from the plane when you arrive in Chengdu.
+三缺一！|Three players, one missing!
+谁来？带二十块钱。|Who's in? Bring 20 yuan.
+? 他们少几个人？|How many players are they short of?
++ 一个|one
+- 三个|three
+- 二十个|twenty
+% 熊猫 火锅 茶馆 变脸 巴适
+# 重庆|the city on the mountains|🌉|#8a3b52|高铁
+@ 🚝|sign|李子坝|Liziba
+: 重庆的山很多，路很少。在李子坝，轻轨从一座楼的中间开过去！|Chongqing has many hills and little room for roads. At Liziba the train drives right through the middle of a building!
+轻轨二号线|Light rail line 2
+观景平台：对面楼下|Viewing platform: downstairs across the road
+? 轻轨从哪儿开过去？|Where does the train drive through?
++ 楼的中间|the middle of a building
+- 河的下面|under the river
+- 山的上面|over the hill
+@ 🏙️|chat|几楼？|Which floor?
+: 在重庆，地图常常不好用。你从一楼进门，坐电梯到十楼，外面又是一条街！|In Chongqing maps often fail. You go in on the first floor, take the lift to the tenth, and outside there is a street again!
+路人：地铁站？先上十一楼。|Passer-by: The metro? First go up to the 11th floor.
+路人：出门过马路就到了。|Passer-by: Go out, cross the road and you're there.
+? 地铁站怎么走？|How do you get to the metro?
++ 先坐电梯上楼|first take the lift up
+- 先下楼|first go downstairs
+- 坐船|take a boat
+@ 🌉|sign|洪崖洞|Hongya Cave
+: 晚上，洪崖洞的灯都亮了，十一层的老楼像动画片里的地方。|At night the lights of Hongya Cave go on, and the eleven-storey old building looks like a place in an animated film.
+开灯：十九点，关灯：二十三点|Lights on: 19 h, lights off: 23 h
+人多的时候请往左走|Please keep left when it is crowded
+? 你想看灯，几点去？|You want to see the lights. When do you go?
++ 晚上八点|8 pm
+- 下午四点|4 pm
+- 早上十点|10 am
+@ 🌶️|menu|重庆小面|Chongqing noodles
+: 早上，人们坐在路边的小椅子上吃小面。小心：重庆的微辣，也很辣！|In the morning people sit on little stools by the road eating noodles. Careful: even "slightly spicy" is very spicy in Chongqing!
+小面：八元|noodles: 8 yuan
+加鸡蛋：两元|with an egg: 2 yuan more
+不辣：没有|not spicy: we don't have it
+? 小面加鸡蛋，一共多少钱？|How much are noodles with an egg?
++ 十元|10 yuan
+- 八元|8 yuan
+- 六元|6 yuan
+@ 🚡|sign|长江索道|The cable car over the Yangtze
+: 以前没有桥，人们坐索道过长江去上班。现在坐的都是游客。|There used to be no bridge, and people took the cable car across the Yangtze to work. Now the passengers are tourists.
+单程二十元，往返三十元|One way 20 yuan, return 30 yuan
+排队大约一小时|About one hour's queue
+? 去和回来，一共多少钱？|How much is it there and back?
++ 三十元|30 yuan
+- 二十元|20 yuan
+- 五十元|50 yuan
+@ 🚢|note|两江|Two rivers
+: 在朝天门，嘉陵江和长江在这里见面。夏天，一条河是绿的，一条河是黄的。|At Chaotianmen the Jialing meets the Yangtze. In summer one river is green and the other yellow.
+明天坐船去三峡|Tomorrow by ship to the Three Gorges
+早上七点在码头见|Meet at the pier at 7 am
+? 明天去哪儿？|Where are you going tomorrow?
++ 三峡|the Three Gorges
+- 北京|Beijing
+- 动物园|the zoo
+% 轻轨 长江 夜景 索道 三峡
+# 广州|food, food, food|🥟|#b8762a|高铁
+@ 🫖|menu|喝早茶|Morning tea
+: 广州人的早茶不只是茶。点心一笼一笼的，一家人从早上聊到中午。|Morning tea in Guangzhou is not just tea. The dim sum comes basket after basket, and families chat from morning till noon.
+虾饺、烧卖|prawn dumplings, pork dumplings
+叉烧包|barbecue pork buns
+凤爪|chicken feet ("phoenix claws")
+? “凤爪”是什么？|What are "phoenix claws"?
++ 鸡的脚|chicken feet
+- 一种茶|a kind of tea
+- 牛肉|beef
+@ 🗣️|chat|广东话|Cantonese
+: 广东话跟普通话很不一样。请人帮忙，或者说谢谢，都可以说“唔该”。|Cantonese is very different from Mandarin. 唔该 (m4 goi1) works for "please" and "thank you".
+你：唔该，买单！|You: Excuse me, the bill!
+服务员：好，请扫码。|Waiter: Sure, please scan the code.
+? “唔该”什么时候说？|When do you say 唔该?
++ 请人帮忙的时候|when you ask for something
+- 吵架的时候|when you quarrel
+- 睡觉以前|before going to sleep
+@ 🗼|sign|小蛮腰|The "slim waist"
+: 广州塔很高，中间很细，所以大家叫它“小蛮腰”。|Canton Tower is very tall and thin in the middle, so everybody calls it "slim waist".
+摩天轮：四百五十米|Ferris wheel: at 450 metres
+下雨、刮风停开|Closed in rain and wind
+? 今天刮大风，摩天轮开吗？|It is very windy today. Is the wheel running?
++ 不开|no
+- 开|yes
+- 晚上开|in the evening
+@ 🍲|menu|煲汤|Slow soup
+: 天气热，广东人觉得要喝汤。汤煮三四个小时，吃饭以前先喝。|In hot weather, the Cantonese believe in soup. It simmers for three or four hours, and you drink it before the meal.
+今日例汤：冬瓜排骨|Soup of the day: winter melon and ribs
+凉茶：有点苦，下火|Herbal tea: a little bitter, cools you down
+? 汤什么时候喝？|When do you drink the soup?
++ 吃饭以前|before the meal
+- 吃饭以后|after the meal
+- 睡觉以前|before bed
+@ 🌧️|note|回南天|The wet days
+: 春天有几天非常湿，墙上都是水，衣服不干。这叫回南天。|In spring there are days so damp that water runs down the walls and clothes do not dry. This is called "huinantian".
+今天别开窗！|Don't open the windows today!
+地很滑，小心|The floor is slippery, careful
+? 为什么不要开窗？|Why keep the windows shut?
++ 外面太湿了|it is too damp outside
+- 外面太吵了|it is too noisy outside
+- 外面太冷了|it is too cold outside
+@ 🐏|poster|五羊的故事|The story of the five goats
+: 听说很久以前，五只羊带来了吃的，人们不再饿了。所以广州也叫羊城。|They say that long ago five goats brought food, and the people were no longer hungry. So Guangzhou is also called the City of Goats.
+越秀公园：五羊石像|Yuexiu Park: statue of the five goats
+? 广州也叫什么？|What else is Guangzhou called?
++ 羊城|City of Goats
+- 花城市场|Flower City Market
+- 马城|City of Horses
+% 早茶 点心 虾饺 叉烧包 凉茶
+# 杭州|lake and tea|🍃|#3d8a7a|高铁
+@ 🌅|sign|西湖|West Lake
+: 西湖很美，下雨的时候也很美。你可以坐船，也可以骑车走一圈。|West Lake is beautiful, even in the rain. You can take a boat or cycle round it.
+游船：五十五元，到小岛|Boat: 55 yuan, to the island
+手划船：一小时一百五十元|Rowing boat: 150 yuan an hour
+? 坐游船能到哪儿？|Where does the boat take you?
++ 小岛|to the island
+- 机场|to the airport
+- 山上|up the hill
+@ 🐍|poster|白蛇的故事|The White Snake
+: 一条白蛇变成了漂亮的女人。下雨的时候，她在断桥上遇到了许仙，借了他的伞。他们结婚了。|A white snake turned into a beautiful woman. In the rain she met Xu Xian on the Broken Bridge and borrowed his umbrella. They got married.
+今晚：白蛇传|Tonight: Legend of the White Snake
+地点：断桥旁边|Place: next to the Broken Bridge
+? 她借了什么？|What did she borrow?
++ 伞|an umbrella
+- 船|a boat
+- 钱|money
+@ 🍵|list|龙井茶|Longjing tea
+: 龙井是中国最有名的绿茶。春天的茶最好，也最贵。用八十度的水，不要用开水。|Longjing is China's most famous green tea. Spring tea is the best and the dearest. Use water of 80 degrees, not boiling.
+三月的茶：五百元|March tea: 500 yuan
+五月的茶：一百元|May tea: 100 yuan
+水：八十度|Water: 80 degrees
+? 哪个季节的茶最贵？|Tea of which season is the dearest?
++ 春天|spring
+- 夏天|summer
+- 冬天|winter
+@ 🥩|menu|东坡肉|Dongpo pork
+: 苏东坡是诗人，也在杭州工作过。听说这个菜是他想出来的：肉用酒慢慢煮，很软。|Su Dongpo was a poet and once worked in Hangzhou. They say he invented this dish: pork slowly cooked in wine, very tender.
+东坡肉：一人一块|Dongpo pork: one piece each
+龙井虾仁|shrimps with Longjing tea
+西湖醋鱼|West Lake fish in vinegar
+? 苏东坡是谁？|Who was Su Dongpo?
++ 诗人|a poet
+- 歌手|a singer
+- 司机|a driver
+@ 🛕|sign|灵隐寺|Lingyin temple
+: 寺庙在山里，树很多，很安静。人们拿三根香，拜三次。|The temple is in the hills among many trees, and it is quiet. People hold three incense sticks and bow three times.
+请香：每人三根，免费|Incense: three sticks each, free
+请走左边|Please keep left
+? 香要多少钱？|How much is the incense?
++ 不要钱|nothing
+- 三元|3 yuan
+- 三十元|30 yuan
+@ 🧣|chat|买丝绸|Buying silk
+: 杭州的丝绸很有名。真的丝绸很轻、很滑，也不便宜。|Hangzhou silk is famous. Real silk is light and smooth, and it isn't cheap.
+店员：这条围巾是真丝的。|Assistant: This scarf is real silk.
+店员：不能用洗衣机洗。|Assistant: Not for the washing machine.
+? 这条围巾怎么洗？|How do you wash this scarf?
++ 用手洗|by hand
+- 用洗衣机洗|in the washing machine
+- 不用洗|it needs no washing
+% 西湖 龙井茶 丝绸 诗人 寺庙
+# 哈尔滨|ice and snow|❄️|#4a7fb5|飞机
+@ 🧥|sign|零下二十五度|25 degrees below zero
+: 冬天的哈尔滨非常冷。手机在外面几分钟就没电了，头发也会变白。|Winter in Harbin is bitterly cold. Outside, your phone is empty within minutes and your hair turns white.
+今天：零下二十五度，晴|Today: minus 25, sunny
+请穿羽绒服，戴手套|Please wear a down jacket and gloves
+? 为什么手机没电了？|Why is the phone empty?
++ 太冷了|it is too cold
+- 太热了|it is too hot
+- 太旧了|it is too old
+@ 🏰|sign|冰雪大世界|Ice and Snow World
+: 这里的房子和城堡都是用冰做的。晚上灯亮了，有红的、蓝的、绿的。|Houses and castles here are made of ice. At night the lights are on, red, blue and green.
+冰滑梯：排队两小时|Ice slide: two hours' queue
+请勿舔冰！|Do not lick the ice!
+? 城堡是用什么做的？|What are the castles made of?
++ 冰|ice
+- 石头|stone
+- 木头|wood
+@ 🍦|menu|中央大街|Central Street
+: 中央大街有很多俄罗斯式的老楼。零下二十度，大家还在外面吃冰棍！|Central Street has many old buildings in Russian style. At minus twenty people still eat ice lollies outside!
+马迭尔冰棍：牛奶味|Modern ice lolly: milk flavour
+红肠|smoked red sausage
+大列巴：俄式面包|"dalieba": big Russian bread
+? 大家在外面吃什么？|What do people eat outside?
++ 冰棍|ice lollies
+- 火锅|hotpot
+- 西瓜|watermelon
+@ 🗣️|chat|东北话|North-eastern speech
+: 东北人很热情，说话很有意思。“老好吃了”的意思是非常好吃，“嘎哈”就是干什么。|People in the north-east are warm and funny to listen to. 老好吃了 means "really tasty", and 嘎哈 is "what are you doing?".
+大姐：你嘎哈去啊？|Woman: Where are you off to?
+大姐：这家锅包肉老好吃了！|Woman: The sweet and sour pork here is so good!
+? “老好吃了”是什么意思？|What does 老好吃了 mean?
++ 非常好吃|very tasty
+- 太老了，不好吃|too old, not tasty
+- 以前好吃|it used to be good
+@ ⛸️|sign|松花江|The Songhua river
+: 冬天松花江的冰很厚，人可以在上面走，还可以滑冰、坐马车。|In winter the ice on the Songhua is thick: you can walk on it, skate or ride in a horse cart.
+滑冰鞋：一小时三十元|Skates: 30 yuan an hour
+冰薄，请勿靠近！|Thin ice, keep away!
+? 看见“冰薄”，你应该做什么？|You see "thin ice". What should you do?
++ 不要走过去|do not go there
+- 去滑冰|go skating
+- 坐下来|sit down
+@ 🥟|menu|东北菜|North-eastern food
+: 东北的菜，盘子很大！两个人点两个菜就够了。|North-eastern dishes come on huge plates! Two dishes are enough for two people.
+锅包肉|sweet and sour pork
+地三鲜：土豆、茄子、青椒|"three treasures": potato, aubergine, green pepper
+酸菜饺子|dumplings with pickled cabbage
+? 两个人点几个菜？|How many dishes for two people?
++ 两个|two
+- 四个|four
+- 六个|six
+% 冰棍 羽绒服 锅包肉 零下 滑冰
+# 丽江|old town and snow mountain|🏔️|#6a5fa8|飞机
+@ 🏮|sign|丽江古城|The old town
+: 古城里没有汽车，只有小路、小桥和水。晚上很容易迷路。跟着水往上走，就能找到大门。|There are no cars in the old town, only lanes, small bridges and water. At night it is easy to get lost. Follow the water upstream and you will find the main gate.
+车辆禁止入内|No vehicles
+大水车：往北三百米|Big water wheel: 300 m north
+? 迷路了怎么办？|What do you do when you are lost?
++ 跟着水往上走|follow the water upstream
+- 等公交车|wait for the bus
+- 过大桥|cross the big bridge
+@ 🖋️|poster|东巴文|Dongba script
+: 丽江有纳西族。他们的老文字像画：一个人、一座山、一条鱼，看着图就能猜。|The Naxi people live in Lijiang. Their old script looks like drawings: a person, a mountain, a fish. You can guess from the pictures.
+学写东巴字：半小时四十元|Learn to write Dongba: 40 yuan for half an hour
+? 东巴文像什么？|What does Dongba script look like?
++ 画|drawings
+- 数字|numbers
+- 英文|English
+@ 🏔️|sign|玉龙雪山|Jade Dragon Snow Mountain
+: 雪山很高，上面空气很少，走路要慢。很多人买一瓶氧气。|The snow mountain is high and the air is thin, so walk slowly. Many people buy a bottle of oxygen.
+大索道：到四千五百米|Big cable car: up to 4,500 metres
+头疼、头晕请马上下山|Headache or dizziness: go down at once
+? 头晕的时候要做什么？|What should you do when you feel dizzy?
++ 马上下山|go down at once
+- 快点往上走|hurry on up
+- 喝酒|drink alcohol
+@ 🍜|menu|过桥米线|Crossing-the-bridge noodles
+: 汤非常热，可是看不见热气，要小心。先放肉，再放菜，最后放米线。|The soup is extremely hot but gives off no steam, so be careful. First put in the meat, then the vegetables, and the rice noodles last.
+过桥米线：汤、肉、菜、米线|crossing-the-bridge noodles: soup, meat, vegetables, rice noodles
+鲜花饼：用玫瑰花做的|flower cake: made with roses
+? 先放什么？|What goes in first?
++ 肉|the meat
+- 菜|the vegetables
+- 米线|the rice noodles
+@ 🍵|chat|马帮的茶|Tea of the horse caravans
+: 以前，人们用马把普洱茶从云南带到西藏，要走几个月。路上茶慢慢变了，更好喝了。|In the past, horses carried Pu'er tea from Yunnan to Tibet, a journey of months. On the way the tea slowly changed and tasted better.
+老板：这个茶二十年了。|Owner: This tea is twenty years old.
+老板：普洱茶越老越贵。|Owner: The older the Pu'er, the dearer.
+? 哪个普洱茶更贵？|Which Pu'er tea costs more?
++ 老的|the old one
+- 新的|the new one
+- 都一样|all the same
+@ 🔥|note|晚上跳舞|Dancing at night
+: 晚上，广场上有火。纳西族的老人和游客手拉手，一起跳舞。|In the evening there is a fire in the square. Old Naxi people and tourists dance together, hand in hand.
+七点在四方街见|See you at seven in Square Street
+穿舒服的鞋！|Wear comfortable shoes!
+? 在哪儿见面？|Where do you meet?
++ 四方街|in Square Street
+- 雪山|on the snow mountain
+- 茶馆|at the teahouse
+% 古城 雪山 米线 氧气 迷路
+# 香港|another way of writing|🚋|#2f7d8c|高铁
+@ 🚇|sign|到香港|Arriving
+: 香港写繁体字，说广东话和英文，用港币。车都在左边开。|Hong Kong writes traditional characters, speaks Cantonese and English and uses Hong Kong dollars. Cars drive on the left.
+往中环方向|To Central|往中環方向
+小心月台空隙|Mind the gap|小心月台空隙
+望右|Look right|望右
+? 过马路先往哪边看？|Which way do you look first when crossing?
++ 右边|right
+- 左边|left
+- 后面|behind
+@ 💳|sign|八达通|The Octopus card
+: 八达通是一张卡，坐地铁、坐船、买东西都可以用。|Octopus is a card for the metro, the ferries and the shops.
+增值|top up|增值
+查询余额|check your balance|查詢餘額
+请在此拍卡|Tap your card here|請在此拍卡
+? 卡里没有钱了，你按哪个？|There is no money left on the card. Which do you press?
++ 增值|top up
+- 余额|balance
+- 拍卡|tap
+@ 🥐|menu|茶餐厅|A "tea restaurant"
+: 茶餐厅什么都有，上菜很快。菠萝包里没有菠萝，只是看起来像。|A cha chaan teng has everything, and it comes fast. A pineapple bun has no pineapple in it, it only looks like one.
+冻奶茶|iced milk tea|凍奶茶
+菠萝油|pineapple bun with butter|菠蘿油
+云吞面|wonton noodles|雲吞麵
+? 菠萝包里有菠萝吗？|Is there pineapple in a pineapple bun?
++ 没有|no
+- 有很多|a lot
+- 有一点|a little
+@ 🚋|sign|叮叮车|The ding-ding tram
+: 香港的老电车有两层，走得很慢，很便宜。因为它的声音，大家叫它“叮叮”。|Hong Kong's old trams have two decks, are slow and cheap. Because of the sound, everybody calls them "ding ding".
+后门上车，前门下车|Board at the back, get off at the front|後門上車，前門下車
+下车付钱|Pay when you get off|下車付錢
+? 从哪个门上车？|Which door do you board by?
++ 后门|the back door
+- 前门|the front door
+- 都可以|either
+@ 🌃|sign|维多利亚港|Victoria Harbour
+: 晚上坐天星小轮过海，看两边的高楼。只要几块钱，可能是世界上最便宜的风景。|In the evening take the Star Ferry across and look at the towers on both sides. It costs a few dollars, perhaps the cheapest view in the world.
+往尖沙咀|To Tsim Sha Tsui|往尖沙咀
+上层|upper deck|上層
+? 你坐什么过海？|How do you cross the harbour?
++ 船|by boat
+- 飞机|by plane
+- 自行车|by bicycle
+@ 🏮|poster|找一找繁体字|Spot the traditional characters
+: 很多繁体字你可以猜。看一看跟简体字一样的部分。|You can guess many traditional characters. Look at the part that is the same as in the simplified one.
+药店|pharmacy|藥店
+医院|hospital|醫院
+图书馆|library|圖書館
+? “醫院”是什么地方？|What place is 醫院?
++ 看病的地方|where you see a doctor
+- 看书的地方|where you read books
+- 买药的地方|where you buy medicine
+% 繁体字 奶茶 电车 港币 菠萝包

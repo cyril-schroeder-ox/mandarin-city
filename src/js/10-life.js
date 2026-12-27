@@ -10,7 +10,7 @@ const PIC={妈妈:'👩',爸爸:'👨',爷爷:'👴',奶奶:'👵',宝宝:'👶'
 for(const w in PIC)if(!PIC[w])delete PIC[w];
 Object.assign(LOOKS,{baby:{baby:1,s:.95,hair:'#3a2a22',top:'#f2b632',leg:'#f7f3e8',skin:'#f6cfab'},kid:{s:.82,hair:'#2b211d',top:'#f2b632',leg:'#34506b',skin:'#f0c39c',bag:'#c8281f'},
  mama:{hair:'#2c1f1c',top:'#d8574a',leg:'#4b4a66',skin:'#f1c7a2',bun:1},papa:{hair:'#1d1a1c',top:'#3f7fa8',leg:'#3a3f4a',skin:'#e8b88f'},ye:{hair:'#b9b5b0',top:'#6b7d5a',leg:'#4c4c48',skin:'#e5b48c'},nai:{hair:'#c9c5c0',top:'#8f5a9a',leg:'#4a4354',skin:'#ecbf9b',bun:1},
- teacher:{hair:'#241c1a',top:'#2f7d6d',leg:'#33363f',skin:'#efc29c',bun:1},friend:{s:.82,hair:'#1f1b1b',top:'#4f86c6',leg:'#5b4a3a',skin:'#eebf97',cap:'#2f7d43'},kid2:{s:.8,hair:'#352621',top:'#e07aa0',leg:'#5b6f86',skin:'#f1c7a2',bun:1}});
+ teacher:{hair:'#241c1a',top:'#2f7d6d',leg:'#33363f',skin:'#efc29c',bun:1},friend:{s:.82,hair:'#1f1b1b',top:'#4f86c6',leg:'#5b4a3a',skin:'#eebf97',cap:'#d8574a'},kid2:{s:.8,hair:'#352621',top:'#e07aa0',leg:'#5b6f86',skin:'#f1c7a2',bun:1}});
 Object.assign(WHO,{mama:'妈妈',papa:'爸爸',ye:'爷爷',nai:'奶奶',teacher:'老师',friend:'小明'});
 const myLook=()=>LOOKS[stage().look];
 

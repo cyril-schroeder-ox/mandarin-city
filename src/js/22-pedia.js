@@ -19,7 +19,7 @@ function teach(w){const s=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0,f:Date.now(),p:1};s.in
 /* An answer that was never explained carries its meaning in small print. */
 const helped=new Set(),gloss=w=>{if(!DICT[w]||readable(w))return '';helped.add(w);return `<small class="gl11">${esc(DICT[w][1].replace(/\s*\([^()]*\)/g,'').split(/; ?/)[0])}</small>`};
 /* The English of a line stands open when too much of it is unknown, otherwise behind its button. */
-const enOf=(z,e)=>!e?'':within(z)?enBtn(e):`<span class="ens">${esc(e)}</span>`;
+const enOf=(z,e)=>e?enBtn(e):'';
 const clue=e=>`<div class="say"><p>${qz(e[3])}</p>${enOf(e[3],e[4])}</div>`;
 const pcard=e=>`<div class="reveal">${e[1]?`<span class="pic">${e[1]}</span>`:''}<b>${qz(e[0])}</b><div class="py">${pyHTML(DICT[e[0]][0])} <button class="ic" data-act="say" data-w="${esc(e[0])}" aria-label="Listen">${I.spk}</button></div><p>${esc(e[2])}</p></div>${clue(e)}`;
 
@@ -40,7 +40,7 @@ const pedRound=s=>scene('pedia',async()=>{inBook=true;let more=true;try{while(mo
    left--;if(!bad.has(e)){usedP(e[0]);need('mood',1)}save()}
   at();more=await ask(`<div class="got">${L.map(e=>`<div>${e[1]?`<span class="pic sm">${e[1]}</span>`:''}${qz(e[0])}</div>`).join('')}</div><div class="prog"><b>${gotN(s)}</b> of ${s.items.length}<i><u style="width:${gotN(s)/s.items.length*100}%"></u></i></div>`,[[qz('再 来 一 次 。'),true],[qz('好 了 。'),false]],{leave:false})}}finally{inBook=false}});
 const textRound=s=>scene('pedia',async()=>{inBook=true;G.tx=G.tx||{};let more=true;try{while(more){const L=s.items.map((i,n)=>[(G.tx[i[0]]||0)+n*1e-3+Math.random()*.2,i]).sort((a,b)=>a[0]-b[0]).slice(0,5).map(x=>x[1]);
-  for(const [z,e,right,...wrong] of L){art('pedia',null,s.pic);ANS=right;const a=await ask(`<div class="board1">${qz(z)}</div>`,tiles(shuffle([right,...wrong]),esc),{cls:'opts'}),ok=a==right;if(ok){G.tx[z]=(G.tx[z]||0)+1;const n=quiet;metEx(z,e);quiet=n}await mark(ok,'',`<div class="board1">${qz(z)}</div><p class="hint">${esc(e)}</p>`);save()}
+  for(const [z,e,right,...wrong] of L){art('pedia',null,s.pic);ANS=right;const a=await ask(`<div class="board1">${qz(z)}</div>`,tiles(shuffle([right,...wrong]),esc),{cls:'opts'}),ok=a==right;if(ok){G.tx[z]=(G.tx[z]||0)+1;const n=quiet;metEx(z,e);quiet=n}await mark(ok,'',`<div class="board1">${qz(z)}</div><p class="hint">${enBtn(e)}</p>`);save()}
   more=await ask(`<div class="prog"><b>${gotN(s)}</b> of ${s.items.length}<i><u style="width:${gotN(s)/s.items.length*100}%"></u></i></div>`,[[qz('再 来 一 次 。'),true],[qz('好 了 。'),false]],{leave:false})}}finally{inBook=false}});
 const playP=s=>s.text?textRound(s):pedRound(s);
 /* What is due from the encyclopedia, filled up with new words of this stage of life. */

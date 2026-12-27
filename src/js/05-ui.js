@@ -40,13 +40,14 @@ function fit(tapArt){const S=$('scene'),B=$('body'),a=$('art');if(!S.classList.c
  if(tapArt||!artH)artH=full;a.style.height=artH+'px';const over=B.scrollHeight-B.clientHeight;if(over>0){artH=Math.max(Math.min(96,artH),artH-over-2);a.style.height=artH+'px'}paintArt()}
 function talk(who,z,e){const n=who&&WHO[who];return `<div class="say">${n?`<small>${zh(n)}</small>`:''}<p>${zh(z,e)}</p>${e?`<button class="en" data-en="${esc(e)}">EN</button>`:''}</div>`}
 /* rows: [html, value]. Resolves with the value. */
-function ask(top,rows,{bar='',cls='',leave=true}={}){$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`<button class="tile" data-i="${i}">${r[0]}</button>`:r[2]=='head'?`<h3>${r[0]}</h3>`:`<div class="row ${r[2]||''}"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="Choose">${I.go}</button></div>`).join('')+`</div>`+bar;addEN($('body'));$('body').scrollTop=0;hud();fit(!rows.length&&!bar);
+function ask(top,rows,{bar='',cls='',leave=true}={}){$('leave').hidden=!leave;$('body').classList.remove('enl');$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`<button class="tile" data-i="${i}">${r[0]}</button>`:r[2]=='head'?`<h3>${r[0]}</h3>`:`<div class="row ${r[2]||''}"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="Choose">${I.go}</button></div>`).join('')+`</div>`+bar;addEN($('body'));$('body').scrollTop=0;hud();fit(!rows.length&&!bar);
  return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label='OK')=>ask(top,[],{bar:`<button class="btn red wide" data-next>${label}</button>`,leave:false});
 function answer(k,v){const a=askRes;if(!a)return;askRes=null;closeWord();a[k](v)}
 $('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)b.classList.add('hit');if(b)answer('pick',+b.dataset.i);else if(e.target.closest('[data-next]'))answer('next')});
 $('leave').addEventListener('click',()=>answer('leave'));
-document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){const free=calm()||inBook;if(!free)pass(10);b.outerHTML=`<span class="ens">${esc(b.dataset.en)}${free?'':' <i class="cost">+10 min</i>'}</span>`;return}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){const s=b.nextElementSibling;if(b.classList.toggle('on')){if(s?.classList.contains('ens'))s.hidden=false;else{const free=calm()||inBook;if(!free)pass(10);b.insertAdjacentHTML('afterend',`<span class="ens">${esc(b.dataset.en)}${free?'':' <i class="cost">+10 min</i>'}</span>`)}if($('body').contains(b)&&!artHit)fit(false)}else if(s)s.hidden=true;return}
+ if(e.target.closest('[data-enl]')){$('body').classList.toggle('enl');return}
  if(e.target.closest('[data-close]')||e.target==$('dim'))closeAll()});
 
 /* Android back closes the word, then the panel, then leaves the place. */

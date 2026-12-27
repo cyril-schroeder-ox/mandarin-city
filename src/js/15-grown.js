@@ -29,7 +29,7 @@ const milestone=()=>scene('mile',async()=>{const M=stage().mile;if(M.end)return 
 /* ---------- games used in several stages ---------- */
 /* Messages on the phone: [their line, English, [fitting answer, English], wrong answers…]. */
 const chat=(who,L)=>async()=>{const T=any(L);let log='';art('phone');for(const [z,e,...R] of T){log+=`<div class="bub">${zh(z,e)}<button class="en" data-en="${esc(e)}">EN</button></div>`;for(;;){ANS=R[0];const a=await ask(`<div class="chat"><h3>${zh(who)}</h3>${log}</div>`,shuffle(R).map(r=>[zh(r[0],r[1]),r]));if(a==R[0]){used(z);used(a[0]);log+=`<div class="bub me">${zh(...a)}</div>`;break}
-  await tell(`<div class="chat"><div class="bub">${zh(z,e)}</div><div class="bub me no">${zh(...a)}</div></div><p class="hint">${esc(e)}</p><p class="hint">${esc(a[1])}</p>`)}}
+  await tell(`<div class="chat"><div class="bub">${zh(z,e)}</div><div class="bub me no">${zh(...a)}</div></div><p class="hint">${enBtn(e)}</p><p class="hint">${esc(a[1])}</p>`)}}
  await tell(`<div class="chat"><h3>${zh(who)}</h3>${log}</div>`)};
 ARTS.phone=(c,W,H)=>{c.fillStyle='#5aa469';c.fillRect(0,0,W,H);c.fillStyle='rgba(255,255,255,.14)';for(let i=0;i<14;i++){c.beginPath();c.arc((i*67)%W,(i*41)%H,8+i%4*7,0,7);c.fill()}rr(c,W/2-46,18,92,H+30,14,'#20262b');rr(c,W/2-39,28,78,H,6,'#f4f1ea');for(let i=0;i<4;i++)rr(c,i%2?W/2-8:W/2-32,42+i*26,40,18,8,i%2?'#95d97a':'#fff')};
 /* A notice, letter or story with questions: [text, English, [question, English, right, wrong…]…]. */
@@ -37,7 +37,7 @@ const readText=(L,cls='slip')=>async()=>{const [z,e,...Q]=any(L),top=`<div class
 /* What to say: [situation in Chinese, English, right, wrong…]. */
 const reply=(L,n=3)=>async()=>{for(const [who,z,e,...A] of shuffle(L).slice(0,n)){ANS=A[0];const a=await ask(talk(who,z,e),shuffle(A).map(r=>[zh(r[0],r[1]),r]));if(a==A[0]){used(z);used(a[0])}else await tell(talk(who,z,e)+`<div class="line sm">${zh(...A[0])}</div><p class="hint">${esc(A[0][1])}</p>`)}};
 /* Rules: may you or may you not? [text, English, picture, allowed]. */
-const signs=(L,n=4)=>async()=>{for(const [z,e,right,...wrong] of shuffle(L).slice(0,n)){ANS=right;const a=await ask(`<div class="board1">${zh(z,e)}</div>`,tiles(shuffle([right,...wrong]),x=>x),{cls:'opts'});if(a==right)used(z);await mark(a==right,'',`<div class="board1">${zh(z,e)}</div><p class="hint">${esc(e)}</p>`)}};
+const signs=(L,n=4)=>async()=>{for(const [z,e,right,...wrong] of shuffle(L).slice(0,n)){ANS=right;const a=await ask(`<div class="board1">${zh(z,e)}</div>`,tiles(shuffle([right,...wrong]),x=>x),{cls:'opts'});if(a==right)used(z);await mark(a==right,'',`<div class="board1">${zh(z,e)}</div><p class="hint">${enBtn(e)}</p>`)}};
 /* Karaoke: sing the line by tapping its pinyin in order. */
 const sing=S=>async()=>{const [name,en,...L]=any(S);for(const [l,le] of L){const W=l.split(' '),py=W.map((w,i)=>[pyHTML(DICT[w][0]),i]),mix=shuffle(py);let i=0,bad=0;while(i<W.length){ANS=mix.find(m=>m[0]==py[i][0]&&m[1]>=i);const a=await ask(`<div class="score1">${zh(name,en)}</div><div class="line notes">${W.map((w,j)=>`<span class="${j<i?'was':''}">${zh(w)}</span>`).join('')}</div>`,mix.map(m=>[m[0],m,'tile']),{cls:'by3 py4'});if(a[0]==py[i][0]){note(1+(i*2+W.length)%7);i++}else{bad++;note(1,true);miss(W[i]);await mark(false,W[i])}}if(!bad)used(l);await tell(`<div class="line">${zh(l,le)}</div><p class="hint">${esc(le)}</p>`)}};
 /* Order food: read what the friend wants, choose the dish that fits. Dishes: name, English, picture, price, meat, spicy. */

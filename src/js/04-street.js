@@ -2,8 +2,11 @@
 const CITY_DOOR={b1:[4.5,5.8],noodle:[10.5,6.1],b2:[16.5,5.8],shop:[23.5,5.9],pharm:[30.1,5.8],b3:[35.5,5.8],metro:[10,11.6],park:[20.5,12.6],table:[24.2,13.5]};
 const CITY_HIT=[['b1',2,.4,7,5,190],['noodle',7.5,0,13.5,5.9,92],['b2',14,.4,19,5,190],['shop',20,.6,27,5,70],['pharm',28,.6,32,5,62],['b3',33,.4,38,5,190],['metro',4,12.4,9.5,15,60],['table',22.1,13.7,24.1,15.3,34]];
 const cityFree=(x,y)=>{if(x<.4||x>MW-.4||y<5.2||y>MH-.4)return false;if(y>7&&y<10.6)return (x>9.2&&x<12.2)||(x>25.8&&x<28.6);if(x>4&&x<9.6&&y>12.2&&y<15.4)return false;if(x>18.6&&x<22&&y>14)return false;if(x>21.9&&x<24.1&&y>13.6&&y<15.4)return false;if(x>29.3&&x<32.7&&y>12.1&&y<13.4)return false;return true};
-/* Nobody walks through a bench or a tree trunk. */
-const inWay=(p,x,y)=>p[4]?x>p[4][0]-.3&&x<p[4][2]+.3&&y>p[4][1]-.3&&y<p[4][3]+.3:p[3]=='tree'&&Math.hypot(p[0]-x,p[1]-y)<.4;
+/* Nobody walks through a bench, a tree trunk or the post of a sign or lamp. */
+const POST={tree:.4,lamp:.3,post:.3};
+const inWay=(p,x,y)=>p[4]?x>p[4][0]-.3&&x<p[4][2]+.3&&y>p[4][1]-.3&&y<p[4][3]+.3:!!POST[p[3]]&&Math.hypot(p[0]-x,p[1]-y)<POST[p[3]];
+/* Passers-by keep to their line and step round what stands on it. */
+function aside(n){const y=n.y0??=n.y,a=n.x-.2,b=n.x+.2;for(const p of MAP.props){const r=p[4]?[p[4][0]-.6,p[4][1]-.35,p[4][2]+.6,p[4][3]+.35]:POST[p[3]]?[p[0]-.8,p[1]-.4,p[0]+.8,p[1]+.4]:0;if(r&&b>r[0]&&a<r[2]&&y>r[1]&&y<r[3])return y-r[1]<r[3]-y?r[1]:r[3]}return y}
 const free=(x,y)=>MAP.free(x,y)&&!MAP.props.some(p=>inWay(p,x,y));
 let path=[],arrive=null,ph=0,mdir=1,mback=false,moving=false,cam={x:0,y:0,z:1.35,free:0},paused=0,VW=0,VH=0;
 function route(tx,ty){const N=2,k=(a,b)=>a*1000+b,s=[Math.round(G.x*N),Math.round(G.y*N)];let g=null,bd=1e9;
@@ -51,7 +54,7 @@ function depth(x,y,list){let k=x+y;for(const [z,,b] of list)if(b&&x>b[0]-1.3&&x<
 function step(dt){ph+=dt;moving=false;
  if(!paused){if(path.length){let s=(G.energy<15?2.3:3.9)*dt;const fx=G.x,fy=G.y;while(s>0&&path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy);if(d<=s){G.x=tx;G.y=ty;path.shift();s-=d}else{G.x+=dx/d*s;G.y+=dy/d*s;s=0}}moving=true;turn(G.x-fx,G.y-fy,dt);if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}
   if(!calm())acc+=dt;while(acc>=1.2){acc-=1.2;pass(1,true)}}
- for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
+ for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;n.y+=clamp(aside(n)-n.y,-dt*Math.abs(n.v),dt*Math.abs(n.v));if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
  const L=!path.length&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(inView(q[1])-cam.y)*k}}
 function draw(){const dpr=Math.min(devicePixelRatio||1,3);if(cv.width!=VW*dpr||cv.height!=VH*dpr){cv.width=VW*dpr;cv.height=VH*dpr}
  const h=G.t/60,sky=h<6||h>19.5?'#1d2b4a':h<7.5?'#e2a48c':h>17.8?'#d98a6b':G.wx=='晴'?'#8cc8cf':'#9fb3b6';cx.setTransform(1,0,0,1,0,0);cx.fillStyle=sky;cx.fillRect(0,0,cv.width,cv.height);

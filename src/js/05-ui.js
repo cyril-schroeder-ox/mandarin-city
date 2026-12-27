@@ -36,7 +36,7 @@ function addEN(root){for(const s of root.querySelectorAll('.zh[data-tr]')){if(!/
 /* The picture gives way when a screen would not fit: nobody should have to scroll to reach the button. It stays small for the rest of the scene,
    except when the picture itself is what to tap. */
 let artH=0;
-function fit(tapArt){const S=$('scene'),B=$('body'),a=$('art');if(!S.classList.contains('on')||getComputedStyle(a).display=='none')return;const full=S.clientHeight*(S.classList.contains('close-up')?.56:.38);
+function fit(tapArt){const S=$('scene'),B=$('body'),a=$('art');if(!S.classList.contains('on')||getComputedStyle(a).display=='none')return;const full=S.clientHeight*(S.classList.contains('live9')?.65:S.classList.contains('close-up')?.56:.38);
  if(tapArt||!artH)artH=full;a.style.height=artH+'px';const over=B.scrollHeight-B.clientHeight;if(over>0){artH=Math.max(Math.min(96,artH),artH-over-2);a.style.height=artH+'px'}paintArt()}
 function talk(who,z,e){const n=who&&WHO[who];return `<div class="say">${n?`<small>${zh(n)}</small>`:''}<p>${zh(z,e)}</p>${e?`<button class="en" data-en="${esc(e)}">EN</button>`:''}</div>`}
 /* rows: [html, value]. Resolves with the value. */

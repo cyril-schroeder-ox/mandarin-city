@@ -220,6 +220,7 @@ svg.em{width:1.12em;height:1.12em;vertical-align:-.16em;display:inline-block;fil
 .mean9{text-align:center;color:var(--mute);margin:6px 0 10px}.ear4 .tile:last-child{grid-column:1/-1;min-height:44px;font-size:16px;color:var(--mute)}.ask9{margin-bottom:10px}.q9{margin:0 52px 4px 0;font-size:18px;color:var(--mute)}.dlg9 .bub{display:flex;align-items:center;gap:6px;margin-bottom:7px;padding:7px 12px;max-width:94%;font-size:20px}.dlg9 .bub .zh:first-child{flex:1}.dlg9 .bub .en{margin:0}.dlg9 .ic{flex:0 0 34px;height:34px}
 .noart #body:has(.ear9,.ord9,.hd9,.dlg9){padding-top:16px}#body:has(.ear9,.ord9,.hd9) .score{padding-right:52px;min-height:36px;align-items:center}
 #body:has(#seen9:not([hidden])) .tile{min-height:46px;padding:5px 8px}#body:has(#seen9:not([hidden])) .ask9{padding:8px 12px}
+.hear9{display:flex;align-items:center;justify-content:center;gap:14px;margin:4px 0 12px;position:relative}.hear9 small{color:var(--mute);font-size:16px}.hear9 .h9{width:68px;height:68px;border-radius:50%;background:#c8281f;border:0;display:grid;place-items:center;padding:0;margin:0}.hear9 .h9 svg{width:32px;height:32px;fill:#fff}#task .hear9{display:inline-flex;margin:0}#task .hear9 .h9{width:42px;height:42px;min-height:42px;padding:0;margin:0}#task .hear9 .h9 svg{width:22px;height:22px}.mute9{font-size:22px}
 </style></head><body>
 <div id="load"></div>
 <canvas id="world" aria-label="City street"></canvas>
@@ -4650,9 +4651,9 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  sheet(`<h2>Journal</h2><button id="jlook" aria-label="Change your look"><canvas></canvas></button>${weekRow(true)}${lifeLine()}<div class="prog"><b>${calm()?prog().n:skillN()}</b> ${calm()?`of ${prog().all} words read without help`:'read without help'}${nx?`<i><u style="width:${(skillN()-pv)/(nx.n-pv)*100}%"></u></i><span class="mute">Something new opens at ${nx.n}</span>`:''}</div>
  ${recallable().length<4?'':`<div class="row"><div>${qz('每天 复习','daily revision')}<span class="pr">${revDone()?'✓':''}</span></div><button class="go" id="jrev" aria-label="Go">${I.go}</button></div>`}
  <div class="row"><div>${zh(...stage().recall.zh)}<span class="pr">${due?due+' to recall':''}</span></div><button class="go" id="jgo" aria-label="Go">${I.go}</button></div>
- <div class="row voice9"><button class="ic" data-act="say" data-w="你好" aria-label="Listen">${I.spk}</button>${dial()}</div>
+ <div class="row voice9">${muteBtn()}${dial()}</div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 44d4f46</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 1bb6022</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
@@ -4721,10 +4722,10 @@ const GROW=.85;   // share of the words that ends a stage
 const prog=()=>{const w=stageWords(),n=w.filter(learned).length;return {n,all:w.length,part:clamp(n/(w.length*GROW),0,1),ready:n>=w.length*GROW}};
 const lifeLine=()=>(setTimeout(()=>document.querySelector('.life .on')?.scrollIntoView({inline:'center',block:'nearest'}),0),`<div class="life">${ORDER.map((k,i)=>`<div class="${k==G.stage?'on':i<ORDER.indexOf(G.stage)?'was':''}"><b>${STAGES[k].pic}</b>${zh(...STAGES[k].name)}</div>`).join('')}</div>`);
 function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,100);G.t=480+(100-G.energy)*6.6}
-function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.zh].join();if(k==hudKey)return;hudKey=k;const say=r&&WHO[r.who];
+function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.zh,r&&r.open].join();if(k==hudKey)return;hudKey=k;const say=r&&WHO[r.who];
  $('clock').innerHTML=`<b class="face">${stage().pic}</b><div class="grow">${zh(...stage().name)}<i role="img" aria-label="${p.n} of ${p.all} words"><u style="width:${p.part*100}%"></u></i></div>`;$('money').innerHTML='';
  $('needs').innerHTML=[['food',G.food,'Food'],['bolt',G.energy,'Energy'],['heart',G.mood,'Mood']].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0} of 100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join('');
- $('bph').hidden=$('bbag').hidden=true;$('task').hidden=!r;$('task').classList.remove('min');if(r)$('task').innerHTML=`<div>${say?`<small>${zh(say)}</small>`:''}${zh(r.zh,r.en)}</div>`;addEN($('task'))}
+ $('bph').hidden=$('bbag').hidden=true;$('task').hidden=!r;$('task').classList.remove('min');if(r)$('task').innerHTML=`<div>${say?`<small>${zh(say)}</small>`:''}${r.ear&&!r.open?`<span class="hear9"><button class="h9 en" data-h9 aria-label="Listen">${I.spk}</button><button class="en" data-t9>Text</button></span>`:zh(r.zh,r.en)}</div>`;addEN($('task'))}
 
 /* ---------- learning rounds ---------- */
 let ANS=null,PACE=1;   // the right answer and the speed of pauses, for the tests
@@ -4738,14 +4739,14 @@ function pickWords(pool,n){const cap=stage().fresh-(G.fresh||0);let news=0;const
 const picture=(w,c='pic')=>PIC[w]||PICP[w]?`<span class="${c}">${PIC[w]||PICP[w]}</span>`:'';
 const usedRows=w=>{const u=usesOf(w).filter(entry).slice(0,2);return u.length?`<div class="cs">${u.map(x=>rowOf(x,entry(x).py,lead(entry(x).en,1))).join('')}</div>`:''};
 const card=w=>`<div class="reveal">${picture(w)}<b>${zh(w)}</b><div class="py">${pyHTML(DICT[w][0])} <button class="ic" data-act="say" data-w="${esc(w)}" aria-label="Listen">${I.spk}</button></div><p>${esc(DICT[w][1])}</p></div>${usedRows(w)}`;
-async function intro(w){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1;await tell(card(w))}
+async function intro(w){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1;if(calm()&&!G.mute)speak(w);await tell(card(w))}
 async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){const w=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,w);if(unmet(w)){await intro(w);again();continue}
-  if(await test(w)){if(!bad.has(w)){used(w);need('mood',2)}}else{bad.add(w);miss(w);again()}save();hud()}return ws.length-bad.size}
+  byEar=null;const ok=await test(w),ear=byEar?.w==w;byEar=null;if(ok){if(ear){heardRight(w);if(!bad.has(w))need('mood',2);await writtenNow(w)}else if(!bad.has(w)){used(w);need('mood',2)}}else{bad.add(w);miss(w);again()}save();hud()}return ws.length-bad.size}
 /* Marks the chosen answer; a wrong one shows what the word was. */
 async function mark(ok,w,extra=''){const b=document.querySelector('#body .hit');b?.classList.add(ok?'good':'bad');await wait(ok?420:260);if(!ok)await tell(extra||card(w));return ok}
 const three=(w,pool,key=x=>x)=>{const seen=new Set([key(w)]);return shuffle(pool).filter(x=>{const k=key(x);if(!k||seen.has(k))return false;seen.add(k);return true}).slice(0,3)};
 const big=(s,en)=>`<div class="line">${zh(s,en)}</div>`,tiles=(ws,html)=>ws.map(w=>[html(w),w,'tile']),han=w=>`<span lang="zh-CN" class="zh">${esc(w.replace(/ /g,''))}</span>`;
-async function wordToPic(w,pool,line){ANS=w;const o=shuffle([w,...three(w,pool.filter(x=>PIC[x]),x=>PIC[x])]),a=await ask(line||big(w),tiles(o,x=>picture(x,'pt')),{cls:'pics'});return mark(a==w,w)}
+async function wordToPic(w,pool,line){ANS=w;const o=shuffle([w,...three(w,pool.filter(x=>PIC[x]),x=>PIC[x])]),a=await ask(typeof line=='string'?line:earTalk(...(line||['',w,'']),w),tiles(o,x=>picture(x,'pt')),{cls:'pics'});return mark(a==w,w)}
 async function picToWord(w,pool){ANS=w;const o=shuffle([w,...three(w,pool.filter(x=>PIC[x]),x=>PIC[x])]),a=await ask(`<div class="line">${picture(w)}</div>`,tiles(o,han),{cls:'pics words'});return mark(a==w,w)}
 async function wordToPinyin(w){ANS='ok';const a=await ask(big(w),pinyinAnswers(w).map(o=>[o.h,o,'tile']),{cls:'opts py4'});return mark(!!a.ok,w)}
 const wordTest=(w,pool)=>!PIC[w]?wordToPinyin(w):G.sk[w]?.ok>0&&Math.random()<.6?picToWord(w,pool):wordToPic(w,pool);
@@ -4757,7 +4758,7 @@ ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRe
 const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
 
 /* ---------- days in the calm stages ---------- */
-function plan(){if(!calm()||G.req||!G.seenIntro)return;G.req=stage().next();hud();save()}
+function plan(){if(!calm()||G.req||!G.seenIntro)return;G.req=stage().next();hud();save();sayReq()}
 function done(k){if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req&&(G.req.k==k||!k)){if(!G.req.bad)used(G.req.zh);G.req=null}hud();setTimeout(plan,500*PACE)}
 async function sleep(){const ws=[...new Set(G.newd)].filter(w=>DICT[w]&&(G.sk[w].in||stageWords().includes(w))),p=prog();G.t=21.5*60;await tell(`<h2>${zh('晚安','good night')}</h2><div class="prog"><b>${p.n}</b> of ${p.all} words read without help<i><u style="width:${p.part*100}%"></u></i></div>${ws.length?`<h3>New today</h3>${wordList(ws)}`:''}`,'Sleep');
  G.newd=[];G.fresh=0;G.d++;G.energy=100;G.food=clamp(G.food,45,100);G.t=480;G.todo=null;G.req=null;save();setTimeout(()=>festTime().then(plan),500)}
@@ -4822,7 +4823,7 @@ const HOME={w:14,h:12,zoom:.82,look:()=>{const r=G.req,o=r&&(r.kind=='show'||r.b
  things:()=>OBJ.filter(o=>o.w!='窗户'&&o.w!='门').map(o=>[o.x+o.y+(o.dz||0),o.draw,o.b]),sprites:at=>folk().map((f,i)=>[at(f.x,f.y),c=>person(c,f.x,f.y,LOOKS[f.L],{dir:(i+G.d)%2?1:-1})]),
  tap(p){let b=null,d=1;for(const o of things()){const q=iso(o.x,o.y,o.z),e=Math.hypot(p[0]-q[0],p[1]-q[1])/o.r;if(e<d){d=e;b=o}}
   if(b){const [x,y]=b.near||[b.x,b.y+.6];walkNear(x,y,()=>touch(b));return}const [x,y]=unIso(...p);cam.free=0;arrive=null;path=route(clamp(x,0,14),clamp(y,0,12))},
- over(c){const r=G.req,o=r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);if(o){const q=iso(o.x,o.y,o.z),y=q[1]-o.r*.7-14+Math.sin(ph*5)*4,W=r.w.length*18+20;rr(c,q[0]-W/2,y-26,W,28,8,'#fffdf8');poly(c,[[q[0]-7,y+1],[q[0]+7,y+1],[q[0],y+10]],'#fffdf8');txt(c,r.w,q[0],y-11,18,'#c8281f')}
+ over(c){const r=G.req;if(label9&&(label9.t-=.016)<0)label9=null;const o=label9?.o||r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);if(o){const q=iso(o.x,o.y,o.z),y=q[1]-o.r*.7-14+Math.sin(ph*5)*4,W=o.w.length*18+20;rr(c,q[0]-W/2,y-26,W,28,8,'#fffdf8');poly(c,[[q[0]-7,y+1],[q[0]+7,y+1],[q[0],y+10]],'#fffdf8');txt(c,o.w,q[0],y-11,18,'#c8281f')}
   if(yay>0){yay-=.016;const q=iso(G.x,G.y,58);c.globalAlpha=clamp(yay,0,1);c.font='24px sans-serif';c.textAlign='center';c.fillText('❤️',q[0]+8,q[1]-(1.2-yay)*22);c.globalAlpha=1}}};
 
 /* What someone in the family says next. */
@@ -4835,18 +4836,19 @@ function babyNext(){if(prog().ready)return duty('party');if(G.energy<14)return d
  G.turn=(G.turn||0)+1;if(G.turn%3==0&&G.todo.length)return duty(G.todo[0]);
  const pool=[...STAGES.baby.words.home,...STAGES.baby.words.people.slice(0,4)].filter(w=>w!=G.lastW),w=pickWords(pool,1)[0];if(G.sk[w]?.od==G.d&&G.todo.length)return duty(G.todo[0]);if(G.sk[w]?.od==G.d)return duty('sleep');G.lastW=w;
  const who=any(FOLK.filter(f=>f[0]!=w))[1];if(unmet(w))return {kind:'show',k:'word',w,who,zh:`这 是 ${w} 。`,en:`This is ${theEn(w)}.`};
- const f=any(FIND);return {kind:'find',k:'word',w,who,zh:f[0].replace('@',w),en:f[1].replace('@',theEn(w))}}
+ const f=any(FIND);return {kind:'find',k:'word',w,who,ear:hearNow(w)?1:0,zh:f[0].replace('@',w),en:f[1].replace('@',theEn(w))}}
 function touch(o){const r=G.req;if(r&&r.w==o.w){
-  if(r.kind=='show'){met(o.w);G.sk[o.w].in=1;G.fresh=(G.fresh||0)+1;G.req=null;spend(2);sheet(card(o.w)).then(()=>setTimeout(plan,300));return}
-  if(r.kind=='find'){if(r.bad){miss(o.w);G.req=null}else{used(r.zh);G.req=null;yay=1.2;need('mood',3)}spend(4);hud();save();setTimeout(plan,900*PACE);return}
+  if(r.kind=='show'){met(o.w);G.sk[o.w].in=1;G.fresh=(G.fresh||0)+1;G.req=null;spend(2);if(!G.mute)speak(o.w);sheet(card(o.w)).then(()=>setTimeout(plan,300));return}
+  if(r.kind=='find'){if(r.bad){miss(o.w);G.req=null}else{if(r.ear&&!r.open){heardRight(o.w);label9={w:o.w,o,t:2.2}}else used(r.zh);G.req=null;yay=1.2;need('mood',3)}spend(4);hud();save();setTimeout(plan,900*PACE);return}
   return babyGo(r.k)}
  if(r&&r.kind=='find')r.bad=(r.bad||0)+1;
  sheet(card(o.w)+(o.go?`<button class="btn red wide" id="ogo">${han({meal:'吃饭',bath:'洗澡',book:'看 书',blocks:'玩 积木',toys:'看 动物',sky:'看 外边',dress:'穿 衣服',sleep:'睡觉'}[o.go])}</button>`:''));if(o.go)$('ogo').onclick=()=>{closeSheet();babyGo(o.go)}}
 function babyGo(k){return ({meal,bath,toys,sky:window1,dress:dressing,book:storybook,blocks:async()=>{const n=G.d;await mahjong();done('blocks')},积木:()=>babyGo('blocks'),table:()=>babyGo('blocks'),sleep:()=>scene('bed',async()=>{art('night');await sleep()}),party:birthday})[k]()}
 
 /* Meal: someone names a food, or shows one. */
+const foodSay=w=>`宝宝 ， ${w=='水'||w=='牛奶'?'喝':'吃'} ${w} ！`;
 const meal=()=>scene('meal',async()=>{const who=any(['mama','nai']),P=STAGES.baby.words.food;art('wall',who,'🥣');
- await drill(pickWords(P,5),w=>{const d=w=='水'||w=='牛奶';return G.sk[w]?.ok>0&&Math.random()<.5?picToWord(w,P):wordToPic(w,P,talk(who,`宝宝 ， ${d?'喝':'吃'} ${w} ！`,`Baby, ${d?'drink':'eat'} the ${meaning(w)}!`))});
+ await drill(pickWords(P,5),w=>{const d=w=='水'||w=='牛奶';return G.sk[w]?.ok>0&&Math.random()<.5?picToWord(w,P):wordToPic(w,P,[who,foodSay(w),`Baby, ${d?'drink':'eat'} the ${meaning(w)}!`])});
  G.food=100;need('mood',5);spend(8);G.food=100;done('meal')});
 
 /* Bath: touch the part of the body that is named. */
@@ -4863,7 +4865,7 @@ ARTS.bath=(c,W,H,wet)=>{c.fillStyle='#d6ecf1';c.fillRect(0,0,W,H);c.strokeStyle=
  for(const d of [-24,24]){e(d,-78,8,10,'#2a1d18');e(d+3,-82,3,3,'#fff')}e(0,-57,7,5,D);e(-44,-52,10,7,'rgba(230,100,80,.35)');e(44,-52,10,7,'rgba(230,100,80,.35)');c.strokeStyle='#b0503c';c.lineWidth=4;c.beginPath();c.arc(0,-46,17,.4,Math.PI-.4);c.stroke();
  for(const p of BODY)if(p[0]==wet)for(let i=0;i<7;i++){c.strokeStyle='#7fc4d6';c.lineWidth=1.5;c.fillStyle='rgba(255,255,255,.9)';c.beginPath();c.arc(p[1]+Math.cos(i*2.4)*i*3.4,p[2]+Math.sin(i*2.4)*i*3.4,7+i%3*2,0,7);c.fill();c.stroke()}c.restore()};
 const bath=()=>scene('bath',async()=>{$('scene').classList.add('close-up');art('bath');
- await drill(pickWords(STAGES.baby.words.body,6),async w=>{ANS=w;art('bath');const a=await askArt(talk('mama',`洗 ${w} ！`,`Wash your ${meaning(w)}!`),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return bodyHit((x-cx)/s,(y-cy)/s,w)});if(a==w){art('bath',null,w);used('洗');await wait(650);return true}await tell(card(w));return false});
+ await drill(pickWords(STAGES.baby.words.body,6),async w=>{ANS=w;art('bath');const a=await askArt(earTalk('mama',`洗 ${w} ！`,`Wash your ${meaning(w)}!`,w),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return bodyHit((x-cx)/s,(y-cy)/s,w)});if(a==w){art('bath',null,w);used('洗');await wait(650);return true}await tell(card(w));return false});
  need('mood',6);spend(9);done('bath')});
 
 /* Picture book: read the line, find its picture. */
@@ -5031,7 +5033,8 @@ const toys=()=>scene('toys',async()=>{const w0=any(['papa','ye']),A=STAGES.baby.
 /* Getting dressed: what is on hangs on the line. */
 let worn=[];
 ARTS.line=(c,W,H)=>{ARTS.wall(c,W,H);c.strokeStyle='#8a7a60';c.lineWidth=2;c.beginPath();c.moveTo(0,H*.3);c.quadraticCurveTo(W/2,H*.4,W,H*.3);c.stroke();c.font='38px sans-serif';c.textAlign='center';c.textBaseline='top';worn.slice(-6).forEach((w,i)=>c.fillText(PIC[w],W*(i+.5)/6,H*.33));c.save();c.translate(W*.5,H-8);c.scale(2,2);person(c,0,0,LOOKS.baby,{dir:1});c.restore()};
-const dressing=()=>scene('line',async()=>{worn=[];art('line');const P=STAGES.baby.words.clothes;await drill(pickWords(P,5),async w=>{const v=w=='帽子'||w=='手套'?'戴':'穿',z=`宝宝 ， ${v} ${w} ！`,r=G.sk[w]?.ok>0&&Math.random()<.4?await picToWord(w,P):await wordToPic(w,P,talk('mama',z,`Baby, put on the ${meaning(w)}!`));if(r){used(v);worn.push(w);paintArt()}return r});need('mood',5);spend(8);done('dress')});
+const wearSay=w=>`宝宝 ， ${w=='帽子'||w=='手套'?'戴':'穿'} ${w} ！`;
+const dressing=()=>scene('line',async()=>{worn=[];art('line');const P=STAGES.baby.words.clothes;await drill(pickWords(P,5),async w=>{const v=w=='帽子'||w=='手套'?'戴':'穿',z=wearSay(w),r=G.sk[w]?.ok>0&&Math.random()<.4?await picToWord(w,P):await wordToPic(w,P,['mama',z,`Baby, put on the ${meaning(w)}!`]);if(r){if(!byEar)used(v);worn.push(w);paintArt()}return r});need('mood',5);spend(8);done('dress')});
 /* Looking out of the window: day on the left, night on the right. Touch what is named. */
 const SKYAT=[['太阳',.14,.13],['云',.36,.20],['雨',.36,.37],['树',.12,.72],['山',.36,.60],['星星',.62,.12],['月亮',.86,.15],['雪',.68,.40],['花',.28,.88],['鸟',.18,.40],['房子',.80,.74]];
 ARTS.sky=(c,W,H,got)=>{const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#7cc4e0');g.addColorStop(1,'#d9f0f0');c.fillStyle=g;c.fillRect(0,0,W/2,H);c.fillStyle='#232f55';c.fillRect(W/2,0,W/2,H);c.fillStyle='#fff';for(let i=0;i<34;i++)c.fillRect(W/2+(i*53+9)%(W/2),(i*37+5)%(H*.6),1.8,1.8);
@@ -5050,7 +5053,7 @@ ARTS.sky=(c,W,H,got)=>{const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,
  at('雪',()=>{c.strokeStyle='#fff';c.lineWidth=2.500;for(const [x,y] of [[-22,-12],[8,-18],[30,2],[-8,10],[18,24]])for(let i=0;i<3;i++){const a=i*Math.PI/3;c.beginPath();c.moveTo(x-Math.cos(a)*9,y-Math.sin(a)*9);c.lineTo(x+Math.cos(a)*9,y+Math.sin(a)*9);c.stroke()}});
  at('房子',()=>{rr(c,-28,-10,56,46,1,'#d8a870');poly(c,[[-38,-8],[0,-42],[38,-8]],'#a8402f');rr(c,-8,10,16,26,1,'#7a3a22');rr(c,-22,2,11,11,1,'#ffe07a');rr(c,11,2,11,11,1,'#ffe07a')});
  const s=got&&SKYAT.find(s=>s[0]==got);if(s){c.strokeStyle='#f2b632';c.lineWidth=5;c.beginPath();c.arc(W*s[1],H*s[2],44*u,0,7);c.stroke()}};
-const window1=()=>scene('sky',async()=>{$('scene').classList.add('close-up');art('sky');const who=any(['nai','ye']);await drill(pickWords(STAGES.baby.words.sky,6),async w=>{ANS=w;art('sky');const a=await askArt(talk(who,`宝宝 ， 看 ${w} ！`,`Look at the ${meaning(w)}, baby!`),(x,y,W,H)=>nearest(SKYAT.map(s=>[s[0],s[1]*W,s[2]*H]),x,y,60));if(a==w){art('sky',null,w);await wait(650);return true}await tell(card(w));return false});need('mood',6);spend(8);done('sky')});
+const window1=()=>scene('sky',async()=>{$('scene').classList.add('close-up');art('sky');const who=any(['nai','ye']);await drill(pickWords(STAGES.baby.words.sky,6),async w=>{ANS=w;art('sky');const a=await askArt(earTalk(who,`宝宝 ， 看 ${w} ！`,`Look at the ${meaning(w)}, baby!`,w),(x,y,W,H)=>nearest(SKYAT.map(s=>[s[0],s[1]*W,s[2]*H]),x,y,60));if(a==w){art('sky',null,w);await wait(650);return true}await tell(card(w));return false});need('mood',6);spend(8);done('sky')});
 
 /* ---------- step by step: read the plan, tap its pictures in order ---------- */
 const STEP={
@@ -7255,17 +7258,39 @@ ARCADE.make={zh:'造句',en:'Make sentences',pic:'🧱',async play(){const step=
 
 /* Some words of the recall are heard instead of read, more of them with every stage. "Not now" keeps the rest of the visit silent. */
 let quiet9=false;
-const toHear=(L,not)=>{const s=typeShare()*.6,W=s&&!quiet9?L.filter(k=>!G.ex[k]&&!not.has(k)&&/^[\u4e00-\u9fff]{1,4}$/.test(k)&&reads(k)>1):[];return new Set(shuffle(W).slice(0,Math.ceil(W.length*s)))};
+const toHear=(L,not)=>{const s=.15+.02*ORDER.indexOf(G.stage),W=!G.mute&&!quiet9?L.filter(k=>!G.ex[k]&&!not.has(k)&&/^[\u4e00-\u9fff]{1,4}$/.test(k)&&reads(k)>(calm()?0:1)):[];return new Set(shuffle(W).slice(0,Math.ceil(W.length*s)))};
 async function tileHear(k,top,missed){if(quiet9)return tileAsk(k,false,top,missed);const {r}=await heard([[k]],()=>{ANS=k;return ask(top+earBox(false),[...shuffle([k,...soundAlike(k)]).map(x=>[han(x),x,'tile']),['I can’t listen now','off','tile']],{cls:'opts zhs mid ear4'})});
  if(r=='off'){quiet9=true;return tileAsk(k,false,top,missed)}const right=r==k;if(!missed.has(k)||!right)graded(k,right);return {right,show:right?`<div class="cue">${face(k,'ok')}<div class="py">${pyHTML(DICT[k][0])}</div><p>${esc(DICT[k][1])}</p></div>`:duo(k,r)}}
 for(const [s,x] of Object.entries({kid:{school:'listen',club:'make'},teen:{school:'make',home:'listen'},student:{lecture:'listen',library:'make'},travel:{way:'listen',rest:'make'},job:{metro:'listen',b1:'make'},career:{office:'make',metro:'listen'},married:{home:'listen',kin:'make'},parent:{home:'make',school:'listen'},retired:{home:'listen',uni:'make'},grandparent:{home:'listen',books:'make'}}))Object.assign(HOSTS[s],x);
+/* ---------- the first words, by ear ----------
+   A baby hears a word long before it can read it. While a thing is shown, its name is said; the next time the name is only heard, and the right
+   thing is tapped; then the word is seen written, and from the next time on it is read. A tap on Text shows what was said at any time, and
+   then the answer counts as read. The same goes for the drills of the first two stages. */
+const VOICE9={papa:'B',ye:'B',friend:'C'},SAID9=[];
+{const W=STAGES.baby.words,both=z=>SAID9.push([z],['B',z]);for(const w of [...W.home,...W.people.slice(0,4)]){both(`这 是 ${w} 。`);for(const f of FIND)both(f[0].replace('@',w))}for(const k in DUTY)both(DUTY[k][1]);
+ for(const w of W.food)SAID9.push([foodSay(w)]);for(const w of W.body)SAID9.push([`洗 ${w} ！`]);for(const w of W.clothes)SAID9.push([wearSay(w)]);for(const w of W.sky)both(`宝宝 ， 看 ${w} ！`)}
+let byEar=null,label9=null;   // what is asked by ear now, and a word to write over its thing
+const hearNow=w=>!G.mute&&!quiet9&&Math.random()<(G.sk[w]?.hr?.25:1);
+const heardRight=w=>{const s=G.sk[w];if(s)s.hr=(s.hr||0)+1};
+const sayAs=(who,z)=>sayLine(z,VOICE9[who]||'');
+function earTalk(who,z,e,w){const top=()=>who?talk(who,z,e):big(z,e);byEar=null;if(!hearNow(w))return top();const me=byEar={w,z,who,top};setTimeout(()=>{if(byEar==me)sayAs(who,z)},200*PACE);
+ return `<div class="hear9">${who?`<small>${zh(WHO[who])}</small>`:''}<button class="h9" data-h9 aria-label="Listen">${I.spk}</button><button class="en" data-t9>Text</button></div>`}
+/* After a right answer by ear: the word as it is written. */
+async function writtenNow(w){$('leave').hidden=true;$('body').innerHTML=`<div class="cue">${face(w,'ok')}<div class="py">${pyHTML(DICT[w][0])}</div></div>`;await wait(1300)}
+const sayReq=()=>{const r=G.req;if(r&&G.stage=='baby'&&!G.mute&&!$('scene').classList.contains('on'))sayAs(r.who,r.zh)};
+document.addEventListener('click',e=>{const h=e.target.closest?.('[data-h9]'),t=e.target.closest?.('[data-t9]');if(!h&&!t)return;if((h||t).closest('#task')){const r=G.req;if(!r)return;if(h)sayAs(r.who,r.zh);else{r.open=true;hudKey='';hud()}return}
+ const b=byEar;if(!b)return;if(h)sayAs(b.who,b.z);else{byEar=null;t.closest('.hear9').outerHTML=b.top();addEN($('body'));fit(!askRes?.rows?.length)}});
+/* The journal's switch for people who cannot listen now: nothing is said by itself or asked by ear. */
+const muteBtn=()=>`<button class="ic mute9" data-mute aria-label="Sound" aria-pressed="${!G.mute}">${G.mute?'🔇':'🔊'}</button>`;
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-mute]');if(!b)return;G.mute=!G.mute;save();if(G.mute)hush();b.outerHTML=muteBtn()});
+document.addEventListener('change',e=>{if(e.target.closest?.('.voice9'))speak('你好')});
 /* ---------- start ---------- */
 async function boot(){size();for(const m of G.msgs)metEx(m.zh,m.en);
  try{await Promise.all([document.fonts.load('700 20px "City Sans"','面馆超市药店地铁站'),document.fonts.load('700 20px "City Brush"','面馆福')])}catch(e){}
  enterStage();$('load').remove();requestAnimationFrame(loop);
  if(!G.seenIntro){sheet(`<div class="intro"><div class="logo" lang="zh-CN">人生</div><h2>You are a baby, and everyone around you speaks Chinese.</h2><p>Do what the note at the top says. Tap any Chinese word to look it up. Learn enough and you grow up.</p><button class="btn red wide" data-close>Start</button></div>`).then(()=>{G.seenIntro=true;G.hi=dkey(0);save();return firstLook()}).then(()=>{plan();tick();save()})}else if(!G.look)firstLook().then(()=>{plan();dayStart()});else{plan();dayStart()}
  setInterval(()=>{if(!paused)save()},8000)}
-if(location.hostname=='localhost')window.cityTest={HOSTS,SENTS,SENT9,PHR9,DLG9,LINES,soundAlike,RATE,typeReady,typeShare,get ord(){return ORD},get aud(){return aud},get ime(){return IME},typeCands,typeRight,RADIO9,swipeTone,openLook,festTime,LOOKS,bodyHit,entry,clip,SPY:{things:SPY,room:spyRoom,clue:spyClue,fits:spyFits,draw:spyDraw,en:SPYEN},get ground(){return bg},dayStart,streak,dkey,revDone,revMax,CNOTE,SPOKEN,APPS,noteScene,noteTime,peek,closeWord,cardHTML,XC,ARCADE,CHARS,GDATA,playGame,openGames,cn,SUMS,likeSum,wayTo,COOK,openBook,findSet,playP,review,ENTRY,PEDIA,findList,foundIt,interview,skillN,face:()=>[mback,mdir],moving:()=>moving,dueNow,item,dict:DICT,strokes:STROKES,CITY5,GOAL,SKYAT,PIC,ORDER,deal,pinyinAnswers,englishAnswers,enter,grow:k=>scene('grow',()=>grow(k)),plan,pass,things,touch,prog,stageWords,stage,closeAll,get inPlay(){return inPlay},get map(){return MAP},get ans(){return ANS},set pace(v){PACE=v},get art(){return artHit},get rows(){return askRes&&askRes.rows},trace:()=>!!traceNow&&(traceNow(),true),SPOTS,BODY,RIDDLE,tick,morning,walkTo,night:()=>scene('hall',night),get G(){return G},get paused(){return paused},iso,cam};
+if(location.hostname=='localhost')window.cityTest={HOSTS,hud,SAID9,get byEar(){return byEar},plan,SENTS,SENT9,PHR9,DLG9,LINES,soundAlike,RATE,typeReady,typeShare,get ord(){return ORD},get aud(){return aud},get ime(){return IME},typeCands,typeRight,RADIO9,swipeTone,openLook,festTime,LOOKS,bodyHit,entry,clip,SPY:{things:SPY,room:spyRoom,clue:spyClue,fits:spyFits,draw:spyDraw,en:SPYEN},get ground(){return bg},dayStart,streak,dkey,revDone,revMax,CNOTE,SPOKEN,APPS,noteScene,noteTime,peek,closeWord,cardHTML,XC,ARCADE,CHARS,GDATA,playGame,openGames,cn,SUMS,likeSum,wayTo,COOK,openBook,findSet,playP,review,ENTRY,PEDIA,findList,foundIt,interview,skillN,face:()=>[mback,mdir],moving:()=>moving,dueNow,item,dict:DICT,strokes:STROKES,CITY5,GOAL,SKYAT,PIC,ORDER,deal,pinyinAnswers,englishAnswers,enter,grow:k=>scene('grow',()=>grow(k)),plan,pass,things,touch,prog,stageWords,stage,closeAll,get inPlay(){return inPlay},get map(){return MAP},get ans(){return ANS},set pace(v){PACE=v},get art(){return artHit},get rows(){return askRes&&askRes.rows},trace:()=>!!traceNow&&(traceNow(),true),SPOTS,BODY,RIDDLE,tick,morning,walkTo,night:()=>scene('hall',night),get G(){return G},get paused(){return paused},iso,cam};
 boot();
 }</script>
 <script>if("serviceWorker" in navigator){const sw=navigator.serviceWorker,t0=Date.now(),had=!!sw.controller;let pend=false;const go=()=>{const l=+(sessionStorage.cityup||0);if(Date.now()-l<15000)return;sessionStorage.cityup=Date.now();location.reload()};

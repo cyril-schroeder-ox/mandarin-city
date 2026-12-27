@@ -6,7 +6,8 @@ const toys=()=>scene('toys',async()=>{const w0=any(['papa','ye']),A=STAGES.baby.
 /* Getting dressed: what is on hangs on the line. */
 let worn=[];
 ARTS.line=(c,W,H)=>{ARTS.wall(c,W,H);c.strokeStyle='#8a7a60';c.lineWidth=2;c.beginPath();c.moveTo(0,H*.3);c.quadraticCurveTo(W/2,H*.4,W,H*.3);c.stroke();c.font='38px sans-serif';c.textAlign='center';c.textBaseline='top';worn.slice(-6).forEach((w,i)=>c.fillText(PIC[w],W*(i+.5)/6,H*.33));c.save();c.translate(W*.5,H-8);c.scale(2,2);person(c,0,0,LOOKS.baby,{dir:1});c.restore()};
-const dressing=()=>scene('line',async()=>{worn=[];art('line');const P=STAGES.baby.words.clothes;await drill(pickWords(P,5),async w=>{const v=w=='帽子'||w=='手套'?'戴':'穿',z=`宝宝 ， ${v} ${w} ！`,r=G.sk[w]?.ok>0&&Math.random()<.4?await picToWord(w,P):await wordToPic(w,P,talk('mama',z,`Baby, put on the ${meaning(w)}!`));if(r){used(v);worn.push(w);paintArt()}return r});need('mood',5);spend(8);done('dress')});
+const wearSay=w=>`宝宝 ， ${w=='帽子'||w=='手套'?'戴':'穿'} ${w} ！`;
+const dressing=()=>scene('line',async()=>{worn=[];art('line');const P=STAGES.baby.words.clothes;await drill(pickWords(P,5),async w=>{const v=w=='帽子'||w=='手套'?'戴':'穿',z=wearSay(w),r=G.sk[w]?.ok>0&&Math.random()<.4?await picToWord(w,P):await wordToPic(w,P,['mama',z,`Baby, put on the ${meaning(w)}!`]);if(r){if(!byEar)used(v);worn.push(w);paintArt()}return r});need('mood',5);spend(8);done('dress')});
 /* Looking out of the window: day on the left, night on the right. Touch what is named. */
 const SKYAT=[['太阳',.14,.13],['云',.36,.20],['雨',.36,.37],['树',.12,.72],['山',.36,.60],['星星',.62,.12],['月亮',.86,.15],['雪',.68,.40],['花',.28,.88],['鸟',.18,.40],['房子',.80,.74]];
 ARTS.sky=(c,W,H,got)=>{const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#7cc4e0');g.addColorStop(1,'#d9f0f0');c.fillStyle=g;c.fillRect(0,0,W/2,H);c.fillStyle='#232f55';c.fillRect(W/2,0,W/2,H);c.fillStyle='#fff';for(let i=0;i<34;i++)c.fillRect(W/2+(i*53+9)%(W/2),(i*37+5)%(H*.6),1.8,1.8);
@@ -25,7 +26,7 @@ ARTS.sky=(c,W,H,got)=>{const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,
  at('雪',()=>{c.strokeStyle='#fff';c.lineWidth=2.500;for(const [x,y] of [[-22,-12],[8,-18],[30,2],[-8,10],[18,24]])for(let i=0;i<3;i++){const a=i*Math.PI/3;c.beginPath();c.moveTo(x-Math.cos(a)*9,y-Math.sin(a)*9);c.lineTo(x+Math.cos(a)*9,y+Math.sin(a)*9);c.stroke()}});
  at('房子',()=>{rr(c,-28,-10,56,46,1,'#d8a870');poly(c,[[-38,-8],[0,-42],[38,-8]],'#a8402f');rr(c,-8,10,16,26,1,'#7a3a22');rr(c,-22,2,11,11,1,'#ffe07a');rr(c,11,2,11,11,1,'#ffe07a')});
  const s=got&&SKYAT.find(s=>s[0]==got);if(s){c.strokeStyle='#f2b632';c.lineWidth=5;c.beginPath();c.arc(W*s[1],H*s[2],44*u,0,7);c.stroke()}};
-const window1=()=>scene('sky',async()=>{$('scene').classList.add('close-up');art('sky');const who=any(['nai','ye']);await drill(pickWords(STAGES.baby.words.sky,6),async w=>{ANS=w;art('sky');const a=await askArt(talk(who,`宝宝 ， 看 ${w} ！`,`Look at the ${meaning(w)}, baby!`),(x,y,W,H)=>nearest(SKYAT.map(s=>[s[0],s[1]*W,s[2]*H]),x,y,60));if(a==w){art('sky',null,w);await wait(650);return true}await tell(card(w));return false});need('mood',6);spend(8);done('sky')});
+const window1=()=>scene('sky',async()=>{$('scene').classList.add('close-up');art('sky');const who=any(['nai','ye']);await drill(pickWords(STAGES.baby.words.sky,6),async w=>{ANS=w;art('sky');const a=await askArt(earTalk(who,`宝宝 ， 看 ${w} ！`,`Look at the ${meaning(w)}, baby!`,w),(x,y,W,H)=>nearest(SKYAT.map(s=>[s[0],s[1]*W,s[2]*H]),x,y,60));if(a==w){art('sky',null,w);await wait(650);return true}await tell(card(w));return false});need('mood',6);spend(8);done('sky')});
 
 /* ---------- step by step: read the plan, tap its pictures in order ---------- */
 const STEP={

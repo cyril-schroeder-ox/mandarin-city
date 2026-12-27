@@ -22,10 +22,10 @@ const GROW=.85;   // share of the words that ends a stage
 const prog=()=>{const w=stageWords(),n=w.filter(learned).length;return {n,all:w.length,part:clamp(n/(w.length*GROW),0,1),ready:n>=w.length*GROW}};
 const lifeLine=()=>(setTimeout(()=>document.querySelector('.life .on')?.scrollIntoView({inline:'center',block:'nearest'}),0),`<div class="life">${ORDER.map((k,i)=>`<div class="${k==G.stage?'on':i<ORDER.indexOf(G.stage)?'was':''}"><b>${STAGES[k].pic}</b>${zh(...STAGES[k].name)}</div>`).join('')}</div>`);
 function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,100);G.t=480+(100-G.energy)*6.6}
-function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.zh].join();if(k==hudKey)return;hudKey=k;const say=r&&WHO[r.who];
+function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.zh,r&&r.open].join();if(k==hudKey)return;hudKey=k;const say=r&&WHO[r.who];
  $('clock').innerHTML=`<b class="face">${stage().pic}</b><div class="grow">${zh(...stage().name)}<i role="img" aria-label="${p.n} of ${p.all} words"><u style="width:${p.part*100}%"></u></i></div>`;$('money').innerHTML='';
  $('needs').innerHTML=[['food',G.food,'Food'],['bolt',G.energy,'Energy'],['heart',G.mood,'Mood']].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0} of 100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join('');
- $('bph').hidden=$('bbag').hidden=true;$('task').hidden=!r;$('task').classList.remove('min');if(r)$('task').innerHTML=`<div>${say?`<small>${zh(say)}</small>`:''}${zh(r.zh,r.en)}</div>`;addEN($('task'))}
+ $('bph').hidden=$('bbag').hidden=true;$('task').hidden=!r;$('task').classList.remove('min');if(r)$('task').innerHTML=`<div>${say?`<small>${zh(say)}</small>`:''}${r.ear&&!r.open?`<span class="hear9"><button class="h9 en" data-h9 aria-label="Listen">${I.spk}</button><button class="en" data-t9>Text</button></span>`:zh(r.zh,r.en)}</div>`;addEN($('task'))}
 
 /* ---------- learning rounds ---------- */
 let ANS=null,PACE=1;   // the right answer and the speed of pauses, for the tests
@@ -39,14 +39,14 @@ function pickWords(pool,n){const cap=stage().fresh-(G.fresh||0);let news=0;const
 const picture=(w,c='pic')=>PIC[w]||PICP[w]?`<span class="${c}">${PIC[w]||PICP[w]}</span>`:'';
 const usedRows=w=>{const u=usesOf(w).filter(entry).slice(0,2);return u.length?`<div class="cs">${u.map(x=>rowOf(x,entry(x).py,lead(entry(x).en,1))).join('')}</div>`:''};
 const card=w=>`<div class="reveal">${picture(w)}<b>${zh(w)}</b><div class="py">${pyHTML(DICT[w][0])} <button class="ic" data-act="say" data-w="${esc(w)}" aria-label="Listen">${I.spk}</button></div><p>${esc(DICT[w][1])}</p></div>${usedRows(w)}`;
-async function intro(w){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1;await tell(card(w))}
+async function intro(w){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1;if(calm()&&!G.mute)speak(w);await tell(card(w))}
 async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){const w=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,w);if(unmet(w)){await intro(w);again();continue}
-  if(await test(w)){if(!bad.has(w)){used(w);need('mood',2)}}else{bad.add(w);miss(w);again()}save();hud()}return ws.length-bad.size}
+  byEar=null;const ok=await test(w),ear=byEar?.w==w;byEar=null;if(ok){if(ear){heardRight(w);if(!bad.has(w))need('mood',2);await writtenNow(w)}else if(!bad.has(w)){used(w);need('mood',2)}}else{bad.add(w);miss(w);again()}save();hud()}return ws.length-bad.size}
 /* Marks the chosen answer; a wrong one shows what the word was. */
 async function mark(ok,w,extra=''){const b=document.querySelector('#body .hit');b?.classList.add(ok?'good':'bad');await wait(ok?420:260);if(!ok)await tell(extra||card(w));return ok}
 const three=(w,pool,key=x=>x)=>{const seen=new Set([key(w)]);return shuffle(pool).filter(x=>{const k=key(x);if(!k||seen.has(k))return false;seen.add(k);return true}).slice(0,3)};
 const big=(s,en)=>`<div class="line">${zh(s,en)}</div>`,tiles=(ws,html)=>ws.map(w=>[html(w),w,'tile']),han=w=>`<span lang="zh-CN" class="zh">${esc(w.replace(/ /g,''))}</span>`;
-async function wordToPic(w,pool,line){ANS=w;const o=shuffle([w,...three(w,pool.filter(x=>PIC[x]),x=>PIC[x])]),a=await ask(line||big(w),tiles(o,x=>picture(x,'pt')),{cls:'pics'});return mark(a==w,w)}
+async function wordToPic(w,pool,line){ANS=w;const o=shuffle([w,...three(w,pool.filter(x=>PIC[x]),x=>PIC[x])]),a=await ask(typeof line=='string'?line:earTalk(...(line||['',w,'']),w),tiles(o,x=>picture(x,'pt')),{cls:'pics'});return mark(a==w,w)}
 async function picToWord(w,pool){ANS=w;const o=shuffle([w,...three(w,pool.filter(x=>PIC[x]),x=>PIC[x])]),a=await ask(`<div class="line">${picture(w)}</div>`,tiles(o,han),{cls:'pics words'});return mark(a==w,w)}
 async function wordToPinyin(w){ANS='ok';const a=await ask(big(w),pinyinAnswers(w).map(o=>[o.h,o,'tile']),{cls:'opts py4'});return mark(!!a.ok,w)}
 const wordTest=(w,pool)=>!PIC[w]?wordToPinyin(w):G.sk[w]?.ok>0&&Math.random()<.6?picToWord(w,pool):wordToPic(w,pool);
@@ -58,7 +58,7 @@ ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRe
 const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
 
 /* ---------- days in the calm stages ---------- */
-function plan(){if(!calm()||G.req||!G.seenIntro)return;G.req=stage().next();hud();save()}
+function plan(){if(!calm()||G.req||!G.seenIntro)return;G.req=stage().next();hud();save();sayReq()}
 function done(k){if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req&&(G.req.k==k||!k)){if(!G.req.bad)used(G.req.zh);G.req=null}hud();setTimeout(plan,500*PACE)}
 async function sleep(){const ws=[...new Set(G.newd)].filter(w=>DICT[w]&&(G.sk[w].in||stageWords().includes(w))),p=prog();G.t=21.5*60;await tell(`<h2>${zh('晚安','good night')}</h2><div class="prog"><b>${p.n}</b> of ${p.all} words read without help<i><u style="width:${p.part*100}%"></u></i></div>${ws.length?`<h3>New today</h3>${wordList(ws)}`:''}`,'Sleep');
  G.newd=[];G.fresh=0;G.d++;G.energy=100;G.food=clamp(G.food,45,100);G.t=480;G.todo=null;G.req=null;save();setTimeout(()=>festTime().then(plan),500)}

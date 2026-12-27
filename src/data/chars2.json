@@ -315,10 +315,6 @@
 "bà",
 "embankment; dam"
 ],
-"坡": [
-"pō",
-"slope, hillside, embankment"
-],
 "坪": [
 "píng",
 "plain; level ground"
@@ -382,6 +378,10 @@
 "妒": [
 "dù",
 "jealous, envious"
+],
+"妖": [
+"yāo",
+"strange, weird, supernatural; bewitching, enchanting, seductive"
 ],
 "嫉": [
 "jí",
@@ -635,6 +635,10 @@
 "cái",
 "ability, talent, gift; just, only"
 ],
+"扒": [
+"bā",
+"to scratch, to dig up; to crouch, to crawl"
+],
 "扳": [
 "bān",
 "to drag, to pull; to twist"
@@ -671,6 +675,10 @@
 "jù",
 "to possess, to occupy; position; base"
 ],
+"捷": [
+"jié",
+"nimble, quick; triumph, victory"
+],
 "掏": [
 "tāo",
 "to take out; to pull out; to clean out"
@@ -698,6 +706,10 @@
 "摄": [
 "shè",
 "to absorb, to take in; to photograph; to act on behalf of"
+],
+"摊": [
+"tān",
+"to spread out, to open, to allot; a merchant's stand"
 ],
 "擦": [
 "cā",
@@ -755,10 +767,6 @@
 "chén",
 "dawn, early morning"
 ],
-"普": [
-"pǔ",
-"widespread, universal, general"
-],
 "暂": [
 "zàn",
 "temporary"
@@ -814,6 +822,10 @@
 "桑": [
 "sāng",
 "mulberry tree; surname"
+],
+"档": [
+"dàng",
+"shelve, frame; files, records; grade, level"
 ],
 "梁": [
 "liáng",
@@ -1135,6 +1147,10 @@
 "yán",
 "to grind, to rub; to study, to research"
 ],
+"砖": [
+"zhuān",
+"tile, brick"
+],
 "破": [
 "pò",
 "to break, to rout; to ruin, to destroy"
@@ -1158,6 +1174,14 @@
 "磨": [
 "mó",
 "millstone; to grind, to polish, to rub, to wear out"
+],
+"祈": [
+"qí",
+"to pray, to entreat, to beseech"
+],
+"祷": [
+"dǎo",
+"to pray, to entreat, to beg; prayer"
 ],
 "秀": [
 "xiù",
@@ -1538,6 +1562,10 @@
 "越": [
 "yuè",
 "to exceed, to surpass, to transcend"
+],
+"跨": [
+"kuà",
+"to straddle, to ride; to span, to stretch across"
 ],
 "践": [
 "jiàn",

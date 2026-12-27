@@ -1,6 +1,6 @@
 /* ---------- Chinese text and look-ups ---------- */
 /* Text with spaces between words → tappable words. en is the English; expressions with one go into the journal. */
-function zh(s,en){metEx(s,en);return `<span class="zh" lang="zh-CN"${en?` data-tr="${esc(en)}"`:''}>`+s.split(' ').map(w=>{if(!DICT[w]){if(HAN.test(w))console.warn('no entry: '+w);return esc(w)}met(w);return `<span class="z ${isNew(w)?'new':''}" data-w="${esc(w)}">${esc(w)}</span>`}).join('')+'</span>'}
+function zh(s,en){metEx(s,en);return `<span class="zh" lang="zh-CN"${en?` data-tr="${esc(en)}"`:''}>`+s.split(' ').map((w,i,S)=>{if(!DICT[w]){if(HAN.test(w))console.warn('no entry: '+w);return (/^[a-z]/i.test(w)&&/[a-z]$/i.test(S[i-1]||'')?' ':'')+esc(w)}met(w);return `<span class="z ${isNew(w)?'new':''}" data-w="${esc(w)}">${esc(w)}</span>`}).join('')+'</span>'}
 const tone=s=>{const n=s.normalize('NFD');return /\u0304/.test(n)?1:/\u0301/.test(n)?2:/\u030c/.test(n)?3:/\u0300/.test(n)?4:5};
 const pyHTML=p=>p.split(/\s+/).map(s=>`<span class="t${tone(s)}">${esc(s)}</span>`).join(' ');
 const LOOK=5;

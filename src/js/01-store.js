@@ -35,7 +35,9 @@ const taught=w=>{const s=G.sk[w];return !!s&&!!(s.ok||s.in||s.lk||s.lv)},readabl
 const strange=z=>z.split(' ').filter(w=>DICT[w]&&!readable(w)),within=z=>{const n=z.split(' ').filter(w=>DICT[w]).length;return strange(z).length<=n/4};
 const recallable=()=>[...Object.keys(G.sk).filter(w=>DICT[w]&&!basic(w)&&taught(w)),...Object.keys(G.ex).filter(s=>short(s)&&!strange(s).length)];
 const dueNow=()=>recallable().filter(k=>isDue(item(k)));
-function graded(k,right){const s=item(k);if(right){dayMark();if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}
+/* How often a word was read right: in the game (once a day) and in the recall. */
+const reads=k=>{const s=item(k);return s?(s.ok||0)+(s.r||0):0};
+function graded(k,right){const s=item(k);if(right){dayMark();s.r=(s.r||0)+1;if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState!='visible')save()});
 
 /* ---------- reading skill ---------- */

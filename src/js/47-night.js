@@ -83,4 +83,4 @@ ARCADE.night={zh:'夜 火车',en:'Night train',pic:'🚉',async play(){const D=G
   const N9=D.n=D.n||{};for(const q of shuffle(NIGHTS).sort((a,b)=>(N9[a[2]]||0)-(N9[b[2]]||0)).slice(0,3).concat([['👮',`还有 二十 分钟 到 ${to} ， 请 准备 下车 。`,'Twenty minutes to our destination, please get ready to leave.','你 做 什么 ？','What do you do?','收拾 行李','继续 睡觉','去 买 票']])){of++;S.pic=q[0];S.z=q[0]=='😴';ANS=q[5];const body=lineEn(q[1],q[2])+askLine(q[3],q[4]),a=await ask(body,shuffle(q.slice(5)).map(x=>[zt(bare(x)),x,'tile']),{cls:'opts zhs mid two12'}),ok=a==q[5];if(ok){n++;N9[q[2]]=(N9[q[2]]||0)+1}await mark(ok,'',body+`<div class="line sm">${qz(q[5])}</div>`)}
   if(n>=of-1)D._=lv+1;D[to]=(D[to]||0)+1;stop();artH=0;art('city11',null,to+'|🌅');ANS=null;await tell(`<div class="reveal"><b>${qz(to)}</b></div>${lineEn(`早上 好 ！ 我们 到 ${to} 了 。`,'Good morning! We have arrived.')}`);return {n,of,html:list}}
  finally{stop();jump9=null;$('scene').classList.remove('close-up');artH=0}}};
-Object.assign(HOSTS.student,{gate:'night'});
+Object.assign(HOSTS.student,{home:'night'});Object.assign(HOSTS.travel,{rail:'night'});

@@ -41,12 +41,13 @@ const face=(k,c='')=>`<span class="mj ${bare(k).length>3?'long':''} ${c}" lang="
 /* One tile to read: asks, grades it unless it was missed before, and gives what to show. */
 async function tileAsk(k,en,top,missed){const a=(ANS='ok',await ask(top+`<div class="cue">${face(k)}</div>`,(en?englishAnswers(k):pinyinAnswers(k)).map(o=>[o.h,o,'tile']),{cls:en?'opts':'opts py4'})),right=!!a.ok;if(!missed.has(k)||!right)graded(k,right);
  return {right,show:right||!a.w?`<div class="cue">${face(k,'ok')}<div class="py">${pyHTML(pyOf(parts(k)))}</div><p>${esc(G.ex[k]?.en||DICT[k][1])}</p></div>`:duo(k,a.w)}}
+async function tileType(k,top,missed){const r=await askType(top+`<div class="cue"><p>${esc(sense(k))}</p></div>`,k,{other:true});if(!r)return tileAsk(k,false,top,missed);if(!missed.has(k)||!r.ok)graded(k,r.ok);return {right:r.ok,show:`<div class="cue">${face(k,'ok')}<div class="py">${pyHTML(DICT[k][0])}</div><p>${esc(DICT[k][1])}</p>${r.ok||!r.got?'':`<p lang="zh-CN">✗ ${esc(r.got)}</p>`}</div>`}}
 /* After a mistake: the right word and the one chosen, side by side and alike in size. */
 const duo=(k,w)=>{const long=Math.max(bare(k).length,bare(w).length);return `<div class="duo ${long>3?'l4':long>2?'l3':''}">${[[k,'ok'],[w,'no']].map(([x,c])=>`<div>${face(x,c).replace(' long','')}<div class="py">${pyHTML(pyOf(parts(x)))}</div><p>${esc(G.ex[x]?.en||sense(x))}</p></div>`).join('')}</div>`};
 const wallGame=()=>scene('table',async()=>{const T=stage().recall,pay=!calm(),wall=deal();G.block=0;art(T.art);$('body').dataset.set=T.art;if(wall.length<4)return tell(talk(...T.few));
- const size=wall.length,hand=[],missed=new Set(),inEn=new Set(shuffle(wall).slice(0,Math.floor(size*ENGLISH+Math.random())));let run=0,best=0,won=0;
+ const size=wall.length,hand=[],missed=new Set(),inEn=new Set(shuffle(wall).slice(0,Math.floor(size*ENGLISH+Math.random())));let run=0,best=0,won=0;const write=toType(wall);
  const top=()=>`<div class="hand">${Array.from({length:size},(_,i)=>hand[i]?face(hand[i],'sm'):'<span class="mj sm back"></span>').join('')}</div><div class="score"><span>${run>1?`${run} in a row`:''}</span><span>${pay?`+${won} 元`:''}</span></div>`;
- while(wall.length){const k=wall.shift(),en=inEn.has(k)&&!(calm()&&G.ex[k]),{right,show}=await tileAsk(k,en,top(),missed);pass(1);save();
+ while(wall.length){const k=wall.shift(),en=inEn.has(k)&&!(calm()&&G.ex[k]),{right,show}=write.has(k)?await tileType(k,top(),missed):await tileAsk(k,en,top(),missed);pass(1);save();
   if(right){run++;best=Math.max(best,run);if(!missed.has(k))won+=run>=5?3:2;hand.push(k);G.block=hand.length;paintArt();$('leave').hidden=true;$('body').innerHTML=top()+show;await wait(1100)}
   else{run=0;missed.add(k);wall.splice(Math.min(2,wall.length),0,k);await tell(top()+show)}}
  if(!missed.size)won+=10;if(pay)G.money+=won;else spend(10);need('mood',12);checkOpen();

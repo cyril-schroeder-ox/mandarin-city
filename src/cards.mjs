@@ -34,6 +34,8 @@ const PL=Object.fromEntries([...fs.readFileSync(path.join(RD,'..','app/js/27-par
 /* What a part does: its meaning if it is a common one, or that it lends its sound. A character cut into bare strokes is not worth showing. */
 const syl=x=>plain((CH.get(x)?.[1]||'').split('/')[0]),alike=(a,b)=>a&&b&&(a==b||a.replace(/^(zh|ch|sh|[^aeiouü])/,'')==b.replace(/^(zh|ch|sh|[^aeiouü])/,''));
 const lack={},parts={},pm={};for(const x in C){if(!CHARS[x])lack[x]=[C[x][1].split('/')[0],OWNC[x]||C[x][2]];const p=PARTS.p[x];if(p&&p.length>1&&p.length<5&&!p.some(q=>STROKE.test(q))){const L=p.map(q=>{const m=GM.rad[q]?.[0]||PL[q]||(DICT[q]||CHARS[q]?short((DICT[q]||CHARS[q])[1]):'');if(OWNP[q])pm[q]=OWNP[q];if(!GM.rad[q]&&alike(syl(q),syl(x)))return q+'='+CH.get(q)[1].split('/')[0];if(m&&!/^\(/.test(m))pm[q]=m;else if(OWNP[q])pm[q]=OWNP[q];return q});if(L.some(q=>q.includes('=')||pm[q]))parts[x]=L.join(' ')}}
+/* How common words are, for the candidates when typing: the game's words among the reader's first 3000, commonest first. */
+const freq=[...W].filter(([w,e])=>e.r<4000&&(DICT[w]||CHARS[w])).sort((a,b)=>a[1].r-b[1].r).map(x=>x[0]).join(' ');
 const J=JSON.stringify,f={},lv={};for(const w of [...keys,...Object.keys(lack)]){const s=senses(w);if(s.length)f[w]=s;const l=W.get(w)?.lv;if(l)lv[w]=l}
-fs.writeFileSync(path.join(SRC,'data/cards.json'),`{"f":${J(f)},\n"lv":${J(lv)},\n"u":${J(uses)},\n"p":${J(phr)},\n"c":${J(lack)},\n"b":${J(parts)},\n"m":${J(pm)}}\n`.replace(/\],"/g,'],\n"'));
+fs.writeFileSync(path.join(SRC,'data/cards.json'),`{"f":${J(f)},\n"lv":${J(lv)},\n"u":${J(uses)},\n"p":${J(phr)},\n"c":${J(lack)},\n"b":${J(parts)},\n"m":${J(pm)},\n"q":${J(freq)}}\n`.replace(/\],"/g,'],\n"'));
 console.log(Object.keys(f).length,'with further senses,',Object.keys(uses).length,'with expressions,',Object.keys(phr).length,'expressions,',Object.keys(lack).length,'more characters,',Object.keys(parts).length,'characters with parts');

@@ -194,12 +194,29 @@ for h,L in block('data/notes/trips.txt'):
     TRIPS.append(t)
 # Messages to write: Chinese, English, other right answers.
 TYPED=[[seg(r[0]),r[1],*(['|'.join(r[2:])] if r[2:] else [])] for r in (l.strip().split('|') for l in open(S+'data/notes/typing.txt',encoding='utf-8') if l.strip() and l[0]!='#')]
+# What to hear and to put into sentences: {stage: {p: phrases, s: sentences [zh, en, other orders, gap word, wrong words], d: dialogues {zh, en, pic, L, q, a}}}.
+SENT={}
+for l in open(S+'data/notes/sentences.txt',encoding='utf-8'):
+    l=l.strip()
+    if not l or l[:2]=='# ' or l=='#':continue
+    if l[0]=='[':st=SENT[l[1:-1]]=dict(p=[],s=[],d=[]);continue
+    k,r=l[0],l[2:].split('|')
+    if k=='=':st['p'].append([seg(r[0]),r[1]])
+    elif k=='-':
+        r+=['']*(4-len(r));z=seg(r[0]);g,_,w=r[3].partition(': ');w=w.split()
+        if z.split().count(g)!=1:print('GAP',g,'|',z)
+        for x in w:used.add(x)
+        st['s'].append([z,r[1],r[2],g,w])
+    elif k=='@':st['d'].append(dict(zh=seg(r[0]),en=r[1],pic=r[2],L=[]))
+    elif k in 'ABC':st['d'][-1]['L'].append([k,seg(r[0]),r[1]])
+    elif k=='?':st['d'][-1].update(q=[seg(r[0]),r[1]],a=[seg(x) for x in r[2:]])
+assert all(len(d['a'])==3 for v in SENT.values() for d in v['d'])
 HAND=''.join(sorted({ch for d in [*[d for c in CASES for d in c['docs']],*DAY,*[x for t in TRIPS for x in t['S']]] if d['t'] in('note','letter') for z in [*[x[0] for x in d['L']],d['zh']] for ch in z if ord(ch)>0x2000}))
 OPP=[l.split() for l in open(S+'data/common/pairs.txt',encoding='utf-8') if l.strip()]
 for a,b in OPP:used|={a,b}
 D={w:look(w) for w in sorted(used)}
 for w in [w for w in D if not D[w]]:unk['!'+w]+=1
-json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump({w:v for w,v in D.items() if v and (OLD.get(w)!=v or w not in GL and w not in RW)},open(S+'data/dict2.json','w'),ensure_ascii=False,indent=0)
 CH={c[0]:c for c in json.load(open(RD+'data/chars.json'))};old=json.load(open(S+'data/dict.json'))['c']
 json.dump({c:[CH[c][1].split('/')[0],CH[c][2]] for c in sorted({c for w in D if len(w)>1 for c in w}) if c in CH and c not in old},open(S+'data/chars2.json','w'),ensure_ascii=False,indent=0)

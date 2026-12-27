@@ -1,0 +1,421 @@
+# What to hear and to put into sentences, by stage of life.
+# = phrase|English
+# - sentence|English|other right orders, with /|gap: wrong words
+# @ dialogue|English|picture, then A and B in turn, then ? question|English|right|wrong|wrong
+[kid]
+= 我的书包|my school bag
+= 两个苹果|two apples
+= 在学校|at school
+= 很好吃|very tasty
+= 我的朋友|my friend
+= 去公园玩|go and play in the park
+= 三只小猫|three kittens
+= 喝牛奶|drink milk
+- 我今年八岁。|I am eight years old this year.|今年我八岁|今年: 昨天 现在 星期
+- 我喜欢吃苹果。|I like eating apples.||吃: 喝 看 听
+- 这是我的书包。|This is my school bag.||的: 了 吗 不
+- 你叫什么名字？|What is your name?||什么: 哪儿 几 谁
+- 妈妈 在 家 做饭。|Mum is cooking at home.||在: 是 有 去
+- 我有两个好朋友。|I have two good friends.||两: 二 多 几
+- 今天天气很好。|The weather is nice today.||很: 是 有 了
+- 小猫在桌子下面。|The kitten is under the table.||下面: 今天 学校 朋友
+- 老师，我 不 会 写 这个 字。|Teacher, I can't write this character.||会: 是 有 在
+- 我们去公园玩吧！|Let's go and play in the park!||吧: 吗 的 了
+- 哥哥比我高。|My older brother is taller than me.||比: 和 在 是
+- 我想喝牛奶。|I want to drink some milk.||喝: 吃 坐 写
+- 这只狗很大。|This dog is big.||只: 本 杯 张
+- 你家有 几 个 人？|How many people are there in your family?||几: 什么 谁 哪
+@ 找书包|Looking for the school bag|🎒
+A 爸爸，我的书包在哪儿？|Dad, where is my school bag?
+B 是不是在床下面？|Is it perhaps under the bed?
+A 不在。床下面只有小猫。|No. There is only the kitten under the bed.
+B 啊，书包在门后面！|Ah, the bag is behind the door!
+? 书包在哪儿？|Where is the bag?|在门后面|在床下面|在学校
+@ 买水果|Buying fruit|🍎
+A 你想吃苹果还是香蕉？|Would you like an apple or a banana?
+C 我想吃香蕉。|I'd like a banana.
+A 好，我们买三个苹果，两个香蕉。|All right, we'll buy three apples and two bananas.
+C 谢谢妈妈！|Thank you, Mum!
+? 他们买几个香蕉？|How many bananas do they buy?|两个|三个|五个
+@ 去哪儿玩|Where to play|🛝
+A 明天是星期六，我们 去 哪儿 玩？|Tomorrow is Saturday, where shall we go and play?
+C 去动物园，好不好？|To the zoo, all right?
+A 明天下雨。|It will rain tomorrow.
+C 那我们在家看书吧。|Then let's read at home.
+? 他们明天做什么？|What will they do tomorrow?|在家看书|去动物园|去公园玩
+[teen]
+= 下课以后|after class
+= 数学作业|maths homework
+= 一起看电影|watch a film together
+= 我的手机|my phone
+= 太难了|too difficult
+= 一 杯 奶茶|a cup of milk tea
+= 星期五晚上|Friday evening
+= 听音乐|listen to music
+- 你 做 完 作业了吗？|Have you finished your homework?||完: 地 得 着
+- 明天有数学考试。|There is a maths test tomorrow.||有: 在 很 做
+- 我每天早上七点起床。|I get up at seven every morning.|每天早上七点我起床|起床: 天气 生日 作业
+- 他唱歌唱得很好听。|He sings very well.||得: 的 地 了
+- 下课以后我们去喝奶茶吧。|Let's go for milk tea after class.|我们下课以后去喝奶茶吧|以后: 什么 因为 已经
+- 这道题太难了。|This question is too difficult.||题: 书 课 字
+- 我忘了带书。|I forgot to bring my book.||忘: 记 找 想
+- 你为什么没来上课？|Why didn't you come to class?||没: 不要 别 很
+- 她比我 大 一 岁。|She is one year older than me.||岁: 本 次 张
+- 我正在写作业。|I'm doing my homework right now.||写: 听 喝 穿
+- 妈妈不让我玩手机。|Mum won't let me play on my phone.||让: 给 对 被
+- 我又迟到了。|I was late again.||又: 再 还 才
+- 周末你想跟我一起看电影吗？|Do you want to watch a film with me at the weekend?|你周末想跟我一起看电影吗|跟: 对 比 从
+- 如果下雨，我们就不去了。|If it rains, we won't go.||就: 才 又 还
+@ 作业|Homework|📚
+A 你数学作业做完了吗？|Have you finished your maths homework?
+B 还没有，第五题太难了。|Not yet, question five is too difficult.
+A 我教你吧。|I'll show you.
+B 太好了！我请你喝奶茶。|Great! The milk tea is on me.
+? 他为什么没做完作业？|Why hasn't he finished his homework?|第五题太难|他忘了带书|他在喝奶茶
+@ 看电影|Going to the cinema|🎬
+A 星期五晚上你有空吗？|Are you free on Friday evening?
+B 星期五我要学钢琴。星期六呢？|On Friday I have piano. What about Saturday?
+A 可以。六点在电影院门口见。|That works. Six o'clock at the entrance of the cinema.
+B 好，别迟到！|OK, don't be late!
+? 他们什么时候看电影？|When are they going to watch the film?|星期六六点|星期五六点|星期六五点
+@ 迟到|Late|⏰
+A 你怎么又迟到了？|Why are you late again?
+B 对不起，老师。公共汽车坏了。|Sorry, miss. The bus broke down.
+A 那你是怎么来的？|Then how did you get here?
+B 我是走路来的。|I walked.
+? 他是怎么来学校的？|How did he get to school?|走路|坐公共汽车|骑自行车
+[student]
+= 图书馆门口|the entrance of the library
+= 一张学生票|one student ticket
+= 我的室友|my roommate
+= 期末 考试|the final exams
+= 毕业以后|after graduating
+= 借两本书|borrow two books
+= 三楼的教室|the classroom on the third floor
+= 有一点儿累|a little tired
+- 我的专业是中文。|My major is Chinese.||专业: 图书馆 考试 学生
+- 图书馆晚上十点关门。|The library closes at ten in the evening.|晚上十点图书馆关门|关门: 上课 毕业 考试
+- 我的室友打呼噜打得很厉害。|My roommate snores terribly.||得: 的 了 过
+- 我想借这两本书。|I'd like to borrow these two books.||本: 个 张 件
+- 请问，三号教室在几楼？|Excuse me, which floor is classroom three on?||几: 多少 什么 谁
+- 我已经学了三年中文了。|I have been studying Chinese for three years.|我学了三年中文了|已经: 正在 马上 刚才
+- 他一边听音乐一边写论文。|He writes his essay while listening to music.|他一边写论文一边听音乐|写: 说 听 借
+- 食堂的饭又便宜又好吃。|The canteen food is both cheap and tasty.|食堂的饭又好吃又便宜|便宜: 迟到 认真 年轻
+- 你把书还了吗？|Have you returned the book?||把: 被 对 给
+- 我昨天晚上只睡了四个小时。|I only slept four hours last night.|昨天晚上我只睡了四个小时|小时: 点 分 岁
+- 老师 说 的 话 我都听懂了。|I understood everything the teacher said.|老师说的话，我都听懂了|话: 画 花 化
+- 毕业以后你想做什么工作？|What job do you want to do after graduating?|你毕业以后想做什么工作|做: 去 打 开
+- 虽然很累，但是我很开心。|I'm tired, but I'm happy.|我虽然很累，但是很开心|但是: 所以 因为 如果
+- 这个字我没学过。|I've never learnt this character.|我没学过这个字|过: 着 得 地
+@ 借书|Borrowing books|📖
+A 你好，我想借这三本书。|Hello, I'd like to borrow these three books.
+B 请给我看一下你的学生证。|Please show me your student card.
+A 给你。可以借多久？|Here you are. How long can I keep them?
+B 两个星期。|Two weeks.
+? 她可以借多久？|How long can she borrow them?|两个星期|三个星期|两个月
+@ 室友|Roommates|🛏️
+A 你昨天晚上几点睡的？|What time did you go to bed last night?
+B 三点。我在写论文。|Three. I was writing my essay.
+A 今天还有考试呢！|And there is an exam today!
+B 没关系，考试是下午。我上午睡觉。|It's fine, the exam is in the afternoon. I'll sleep in the morning.
+? 考试是什么时候？|When is the exam?|今天下午|今天上午|明天下午
+@ 食堂|In the canteen|🍚
+A 你吃什么？|What are you having?
+B 我要 一 碗 牛肉面。你呢？|I'll have beef noodles. You?
+A 我不吃肉。我要鸡蛋炒饭。|I don't eat meat. I'll have egg fried rice.
+B 好，我 去 买，你找座位。|OK, I'll buy them, you find seats.
+? 她为什么不吃牛肉面？|Why doesn't she have the beef noodles?|她不吃肉|太 贵 了|她不饿
+[travel]
+= 一张去上海的票|a ticket to Shanghai
+= 我的护照|my passport
+= 地铁站旁边|next to the metro station
+= 往左拐|turn left
+= 两个晚上|two nights
+= 靠窗的座位|a window seat
+= 行李箱|suitcase
+= 离这儿远吗|is it far from here
+- 请问，去火车站 怎么 走？|Excuse me, how do I get to the train station?||怎么: 什么 多少 哪
+- 我要一张去上海的票。|I'd like a ticket to Shanghai.||张: 个 本 件
+- 我的行李不见了。|My luggage has disappeared.||的: 了 得 地
+- 从这儿到机场要多长时间？|How long does it take from here to the airport?||从: 离 往 在
+- 酒店离地铁站很近。|The hotel is close to the metro station.||离: 从 到 往
+- 一直往前走，然后往左拐。|Go straight on, then turn left.||然后: 因为 但是 以前
+- 火车几点开？|What time does the train leave?||几点: 多少 几岁 谁
+- 我订了一个房间，住两个晚上。|I booked a room for two nights.||订: 坐 穿 带
+- 我迷路了，你能帮我吗？|I'm lost, can you help me?||帮: 让 给 跟
+- 这里可以刷卡吗？|Can I pay by card here?||刷卡: 起床 生日 好吃
+- 我是坐飞机来的。|I came by plane.||坐: 走 骑 做
+- 我来过这里，但是不记得路了。|I've been here before, but I don't remember the way.||过: 着 得 的
+- 请给我一个靠窗的座位。|Please give me a window seat.||座位: 苹果 护照 行李
+- 能帮我们拍张照片吗？|Could you take a photo of us?||拍: 听 说 写
+@ 问路|Asking the way|🗺️
+A 请问，博物馆怎么走？|Excuse me, how do I get to the museum?
+B 一直往前走，到银行往右拐。|Straight on, turn right at the bank.
+A 远吗？|Is it far?
+B 不远，走路十分钟。|No, ten minutes on foot.
+? 到哪儿往右拐？|Where do you turn right?|到银行|到博物馆|到车站
+@ 酒店|At the hotel|🏨
+A 你好，我订了一个房间。|Hello, I booked a room.
+B 请给我看一下你的护照。……你的房间在八楼，八零六号。|Your passport, please. … Your room is on the eighth floor, number 806.
+A 早饭是几点？|What time is breakfast?
+B 早上七点到十点，在二楼。|Seven to ten in the morning, on the second floor.
+? 在几楼吃早饭？|On which floor is breakfast?|二楼|八楼|七楼
+@ 火车票|A train ticket|🎫
+A 我想买一张明天去西安的票。|I'd like to buy a ticket to Xi'an for tomorrow.
+B 上午九点的没有了，下午两点的可以吗？|The nine o'clock is sold out. Is two in the afternoon all right?
+A 可以。多少钱？|That's fine. How much is it?
+B 三百二十块。|320 yuan.
+? 她坐几点的火车？|Which train does she take?|下午两点的|上午九点的|晚上九点的
+[job]
+= 第一天上班|the first day at work
+= 开会的时候|during the meeting
+= 坐地铁上班|go to work by metro
+= 便宜 一点|a little cheaper
+= 一 碗 面|a bowl of noodles
+= 下班以后|after work
+= 这个月的房租|this month's rent
+= 不要辣|not spicy, please
+- 我坐地铁上班。|I go to work by metro.||坐: 走 骑 做
+- 我们十点开会。|We have a meeting at ten.|十点我们开会|开会: 名字 开心 开水
+- 老板，能不能 便宜 一点？|Boss, can you make it a little cheaper?||便宜: 贵 多 近
+- 我要 一 碗 牛肉面，不要辣。|I'd like beef noodles, not spicy.||碗: 杯 张 条
+- 这个月的房租我已经付了。|I've already paid this month's rent.|我已经付了这个月的房租|付: 买 送 开
+- 对不起，我听不懂。|Sorry, I don't understand.||听不懂: 吃 坐 喝
+- 请你 再 说 一 遍。|Please say that again.||遍: 个 张 岁
+- 我想把钱存 在 银行里。|I want to put my money in the bank.||把: 被 跟 对
+- 他刚下班，还没吃饭。|He has just finished work and hasn't eaten yet.||刚: 正在 以后 马上
+- 外卖 什么时候 能 送 到 ？|When will the food delivery arrive?||到: 完 见 懂
+- 我感冒了，今天不能上班。|I have a cold, I can't work today.|我感冒了，今天不能上班|感冒: 便宜 好吃 方便
+- 地铁里人太多了，我差点儿没下车。|The metro was so crowded that I almost couldn't get off.||差点儿: 一点儿 有点儿 一会儿
+- 邻居的狗每天晚上都叫。|The neighbour's dog barks every night.|每天晚上邻居的狗都叫|都: 被 把 很
+- 我每个月存一千块钱。|I save a thousand yuan every month.|每个月我存一千块钱|存: 吃 住 听
+@ 面馆|In the noodle shop|🍜
+A 你好，吃点儿什么？|Hello, what would you like?
+B 一 碗 牛肉面，一 杯 豆浆。|Beef noodles and a soy milk.
+A 要辣的吗？|Spicy?
+B 一点点辣。多少钱？|Just a little. How much is it?
+A 二十二块。|22 yuan.
+? 他要的面辣不辣？|Are his noodles spicy?|有一点辣|不辣|非常辣
+@ 第一天上班|First day at work|💼
+A 你是新来的吧？我姓李。|You must be new. My name is Li.
+B 李姐好，我叫小王。|Hello, sister Li, I'm Xiao Wang.
+A 我们十点开会，会议室在五楼。|We have a meeting at ten, the meeting room is on the fifth floor.
+B 谢谢！厕所在哪儿？|Thanks! Where is the toilet?
+A 出门往右走。|Out of the door and to the right.
+? 会议室在哪儿？|Where is the meeting room?|在五楼|在十楼|出门往右
+@ 药店|At the pharmacy|💊
+A 你哪儿不舒服？|What seems to be the trouble?
+B 我头疼，还有一点发烧。|I have a headache and a slight fever.
+A 这个药一天吃三次，饭后吃。|Take this medicine three times a day, after meals.
+B 要吃几天？|For how many days?
+A 三天。多喝热水！|Three. And drink plenty of hot water!
+? 这个药什么时候吃？|When should the medicine be taken?|吃饭以后|吃饭以前|睡觉以前
+[career]
+= 下个星期的会|next week's meeting
+= 发一封邮件|send an email
+= 我的名片|my business card
+= 加班到九点|work late until nine
+= 签合同|sign a contract
+= 新的客户|a new client
+= 一份报告|a report
+= 太忙了|too busy
+- 请把报告发给我。|Please send me the report.||把: 被 让 对
+- 他一直加班到晚上九点。|He worked late until nine in the evening.||一直: 一起 一样 一点儿
+- 这是我的名片，请多关照。|This is my business card, pleased to work with you.||名片: 照片 合同 会议
+- 会议改到星期三下午了。|The meeting has been moved to Wednesday afternoon.||改: 做 说 开
+- 你应该早点儿告诉我。|You should have told me earlier.||应该: 可能 已经 刚才
+- 只有努力工作，才 能 成功。|Only by working hard can you succeed.||才: 就 也 都
+- 我对这份工作很满意。|I'm very satisfied with this job.||对: 给 跟 把
+- 老板让 我 去 北京出差。|The boss is sending me to Beijing on business.||让: 被 把 对
+- 合同我还没看完。|I haven't finished reading the contract yet.|我还没看完合同|完: 过 得 着
+- 越忙越要 好好 休息。|The busier you are, the more you need to rest well.||好好: 好吃 好看 好听
+- 客户对我们的产品很感兴趣。|The client is very interested in our product.||对: 把 比 被
+- 我想换一个工作。|I'd like to change jobs.||换: 花 还 加
+- 我每周去两次健身房。|I go to the gym twice a week.|每周我去两次健身房|次: 个 本 张
+- 会议室里坐着十几个人。|There are a dozen or so people sitting in the meeting room.||着: 过 完 地
+@ 改时间|A change of time|📅
+A 王经理，明天的会能改时间吗？|Manager Wang, could tomorrow's meeting be moved?
+B 怎么了？|What's the matter?
+A 客户的飞机晚点了，明天晚上才到。|The client's plane is delayed and only lands tomorrow evening.
+B 那改到后天上午十点吧。|Then let's move it to ten in the morning the day after tomorrow.
+? 为什么要改时间？|Why does the time have to change?|客户的飞机晚点了|王经理生病了|会议室没有空
+@ 加班|Working late|🌙
+A 都八点了，你还不回家？|It's already eight, aren't you going home?
+B 报告还没写完，明天早上就要用。|The report isn't finished, and it's needed tomorrow morning.
+A 你吃饭了吗？|Have you eaten?
+B 还没有。|Not yet.
+A 我帮你叫个外卖吧。|I'll order you something.
+? 报告什么时候要用？|When is the report needed?|明天早上|今天晚上|明天晚上
+@ 换工作|Changing jobs|🧳
+A 听说你要换工作？|I hear you're changing jobs?
+B 是的，新公司离家很近。|Yes, the new company is close to home.
+A 工资高吗？|Is the pay good?
+B 跟现在一样，但是不用加班。|The same as now, but no working late.
+? 新公司有什么好处？|What is good about the new company?|离家近，不用加班|工资高很多|可以去北京出差
+[married]
+= 我们的婚礼|our wedding
+= 一套房子|a flat
+= 倒垃圾|take out the rubbish
+= 我爱你|I love you
+= 洗衣服|do the washing
+= 一家人|one family
+= 新沙发|a new sofa
+= 今天谁做饭|who is cooking today
+- 今天谁做饭？|Who is cooking today?||谁: 哪 几 什么
+- 你洗碗，我倒垃圾。|You wash the dishes, I'll take out the rubbish.|我倒垃圾，你洗碗|倒: 洗 做 吃
+- 我们结婚三年了。|We have been married for three years.||结婚: 见面 吃饭 睡觉
+- 别生气了，是我不对。|Don't be angry any more, it was my fault.|是我不对，别生气了|别: 没 不 很
+- 你把钥匙放在哪儿了？|Where did you put the keys?||放: 走 住 穿
+- 这个沙发比那个贵一点儿。|This sofa is a little more expensive than that one.||比: 跟 把 对
+- 周末我们要去看爸妈。|We're visiting Mum and Dad at the weekend.|我们周末要去看爸妈|看: 听 说 做
+- 冰箱里什么都没有了。|There is nothing left in the fridge.||都: 就 才 又
+- 衣服洗好了，你去晒一下。|The washing is done, go and hang it out.||晒: 洗 穿 买
+- 我们打算明年 买 房子。|We plan to buy a flat next year.|明年我们打算买房子/我们明年打算买房子|打算: 已经 刚才 觉得
+- 灯坏了，你会修吗？|The light is broken, can you fix it?||修: 坏 关 吃
+- 你做的菜越来越好吃了。|Your cooking is getting better and better.||越来越: 一定 有点儿 一样
+- 谢谢你一直陪着我。|Thank you for always being by my side.||陪: 倍 赔 配
+- 婚礼 上 来 了 很多朋友。|Many friends came to the wedding.||来: 吃 做 住
+@ 做饭|Making dinner|🍳
+A 今天该你做饭了。|It's your turn to cook today.
+B 我知道，可是家里没有菜了。|I know, but there's no food left in the house.
+A 那我们出去吃吧。|Then let's eat out.
+B 好！去吃火锅，怎么样？|Good! Hotpot, how about it?
+? 他们为什么出去吃？|Why do they eat out?|家里没有菜了|他不会做饭|今天是生日
+@ 买沙发|Buying a sofa|🛋️
+A 你喜欢红色的还是灰色的？|Do you like the red one or the grey one?
+B 灰色的好看，红色的太大了。|The grey one looks nice, the red one is too big.
+A 灰色的多少钱？|How much is the grey one?
+B 三千块，下个星期可以送到家。|3,000 yuan, and they can deliver it next week.
+? 他们喜欢哪个沙发？|Which sofa do they like?|灰色的|红色的|白色的
+@ 钥匙|The keys|🔑
+A 你看见我的钥匙了吗？|Have you seen my keys?
+B 是不是在你的大衣里？|Aren't they in your coat?
+A 我找过了，没有。|I've looked, no.
+B 啊，在冰箱上面！|Oh, on top of the fridge!
+? 钥匙在哪儿？|Where are the keys?|在冰箱上面|在大衣里|在冰箱里
+[parent]
+= 接孩子放学|pick the child up from school
+= 讲故事|tell a story
+= 快睡觉|go to sleep now
+= 孩子的作业|the child's homework
+= 发烧了|has a fever
+= 小心一点|be careful
+= 三十九度|39 degrees
+= 刷牙洗脸|brush your teeth and wash your face
+- 快起床，要迟到了！|Get up quickly, you'll be late!||要: 过 刚 没
+- 我每天下午四点去接孩子。|I pick up the child at four every afternoon.|每天下午四点我去接孩子|接: 借 喝 开
+- 别一边吃饭一边看电视。|Don't watch television while you eat.|别一边看电视一边吃饭|别: 没 不 很
+- 先洗手，再吃饭。|Wash your hands first, then eat.||再: 又 还 也
+- 孩子发烧了，我们去医院吧。|The child has a fever, let's go to the hospital.||发烧: 放学 起床 睡觉
+- 你的玩具要自己收好。|You have to put your toys away yourself.|你要自己收好你的玩具|自己: 已经 非常 一起
+- 妈妈，再讲一个故事吧！|Mum, tell one more story!||再: 又 就 才
+- 他已经会自己 穿 衣服 了。|He can already get dressed by himself.||穿: 坐 喝 听
+- 老师说你今天很认真。|The teacher says you worked hard today.||认真: 便宜 新鲜 方便
+- 孩子越长越高了。|The child is getting taller and taller.||长: 做 坐 走
+- 我 把 你的书包放在门口了。|I've put your school bag by the door.||把: 被 让 给
+- 过马路的时候要小心。|Be careful when crossing the road.||时候: 时间 小时 以前
+- 我的手机被孩子弄坏了。|My phone got broken by the child.||被: 把 从 比
+- 只要你努力，爸爸就高兴。|As long as you try hard, Dad is happy.||就: 才 又 还
+@ 睡觉以前|Before going to bed|🌛
+A 九点了，该睡觉了。|It's nine, time for bed.
+C 妈妈，再讲一个故事吧！|Mum, one more story!
+A 你刷牙了吗？|Have you brushed your teeth?
+C 还没有……|Not yet…
+A 先去刷牙，我再给你讲。|Go and brush your teeth first, then I'll tell you one.
+? 他要先做什么？|What does he have to do first?|刷牙|听故事|洗衣服
+@ 看医生|Seeing the doctor|🩺
+A 孩子怎么了？|What's wrong with the child?
+B 昨天晚上开始发烧，三十九度。|The fever started last night, 39 degrees.
+A 咳嗽吗？|Any cough?
+B 不咳嗽，但是说嗓子疼。|No cough, but a sore throat.
+A 没事，吃点儿药，多喝水。|It's nothing serious. Some medicine and plenty of water.
+? 孩子哪儿不舒服？|What is wrong with the child?|发烧，嗓子疼|咳嗽，头疼|肚子疼
+@ 接孩子|The school run|🏫
+A 今天你能去接孩子吗？|Can you pick up the child today?
+B 几点？我五点有个会。|What time? I have a meeting at five.
+A 四点放学。|School finishes at four.
+B 没问题，我三点半就走。|No problem, I'll leave at half past three.
+? 几点放学？|When does school finish?|四点|三点半|五点
+[retired]
+= 每天早上|every morning
+= 打太极拳|do tai chi
+= 种花|grow flowers
+= 老朋友|an old friend
+= 下棋|play chess
+= 量血压|measure one's blood pressure
+= 慢慢来|take it slowly
+= 对身体好|good for your health
+- 我退休以后每天去公园。|Since I retired I go to the park every day.|退休以后我每天去公园|每天: 昨天 去年 刚才
+- 早睡早起对身体好。|Going to bed and getting up early is good for your health.||对: 给 跟 把
+- 我的 眼镜 找 不 到 了。|I can't find my glasses.|我找不到眼镜了|到: 过 得 着
+- 他们一边 喝茶 一边 下 棋。|They drink tea while playing chess.|他们一边下棋一边喝茶|下: 做 听 去
+- 慢慢来，不着急。|Take your time, there's no hurry.|不着急，慢慢来|着急: 新鲜 认真 高兴
+- 阳台上种着很多花。|There are many flowers growing on the balcony.||着: 过 完 得
+- 医生让我少吃盐。|The doctor told me to eat less salt.||少: 小 大 没
+- 我年轻的时候喜欢跳舞。|I liked dancing when I was young.|年轻的时候我喜欢跳舞|时候: 时间 小时 以后
+- 现在的手机我不太会用。|I'm not very good at using today's phones.|我不太会用现在的手机|用: 做 说 有
+- 我想学画画，你想不想一起去？|I want to learn painting, do you want to come along?||一起: 一样 一直 一定
+- 老朋友好久没见面了。|The old friends haven't met for a long time.||好久: 多少 经常 很多
+- 每个人都有自己的爱好。|Everyone has their own hobbies.||都: 才 又 再
+- 走路比坐车健康。|Walking is healthier than taking the car.||比: 和 从 对
+- 我们打算秋天去旅行。|We plan to travel in autumn.|秋天我们打算去旅行/我们秋天打算去旅行|打算: 觉得 已经 刚才
+@ 公园里|In the park|🌳
+A 老王，好久不见！身体怎么样？|Lao Wang, long time no see! How is your health?
+B 还不错，我每天早上打太极拳。|Not bad, I do tai chi every morning.
+A 几点？我也想学。|What time? I'd like to learn too.
+B 六点，就在湖边。明天来吧！|At six, right by the lake. Come tomorrow!
+? 他们在哪儿打太极拳？|Where do they do tai chi?|在湖边|在家里|在学校
+@ 眼镜|The glasses|👓
+A 你在找什么？|What are you looking for?
+B 我的眼镜。桌子上没有，床上也没有。|My glasses. Not on the table, not on the bed either.
+A 哈哈，眼镜就在你头上！|Ha ha, they're on your head!
+B 哎呀，我真是老了。|Oh dear, I really am getting old.
+? 眼镜在哪儿？|Where are the glasses?|在头上|在桌子上|在床上
+@ 看病|A check-up|🩺
+A 您的血压有点儿高。|Your blood pressure is a little high.
+B 那怎么办？|What should I do?
+A 少吃盐，多走路，每天量一次血压。|Less salt, more walking, and measure it once a day.
+B 能喝酒吗？|Can I drink alcohol?
+A 最好不要喝。|Better not.
+? 医生说他应该怎么做？|What does the doctor say he should do?|少吃盐，多走路|多吃盐，少走路|每天喝一点酒
+[grandparent]
+= 我的孙女|my granddaughter
+= 包饺子|make dumplings
+= 小时候|as a child
+= 红包|a red envelope
+= 一张老照片|an old photo
+= 过年回家|come home for New Year
+= 长大了|has grown up
+= 全家人|the whole family
+- 孙子长得像他爸爸。|My grandson looks like his father.||像: 是 想 向
+- 过年的时候全家人 一起 包 饺子。|At New Year the whole family makes dumplings together.|全家人过年的时候一起包饺子|包: 抱 跑 饱
+- 奶奶给我讲她小时候的故事。|Grandma tells me stories from her childhood.||给: 把 被 比
+- 这张照片是五十年前拍的。|This photo was taken fifty years ago.||前: 后 里 下
+- 时间过得真快！|How time flies!||得: 的 地 了
+- 你要好好学习，别忘了多吃饭。|Study hard, and don't forget to eat plenty.||别: 没 不 很
+- 我最想看到你们健康快乐。|What I want most is to see you healthy and happy.||最: 太 比 都
+- 孩子们都长大了，也都很忙。|The children have all grown up, and they're all busy.||长大: 见面 出生 上学
+- 爷爷，你年轻的时候是什么样的？|Grandpa, what were you like when you were young?||什么样: 多少 哪儿 几个
+- 外孙女从北京给我打了一个电话。|My granddaughter rang me from Beijing.||从: 离 往 向
+- 这把椅子比我的年纪还大。|This chair is even older than I am.||把: 本 条 杯
+- 只要一家人在一起，就 是 幸福。|As long as the family is together, that is happiness.||就: 才 又 还
+- 这条路我走了一辈子。|I have walked this road all my life.||一辈子: 一会儿 一点儿 一起
+- 汤里再放一点儿盐就好了。|Add a little more salt to the soup and it's done.||再: 又 还是 才
+@ 打电话|A phone call|📞
+A 爷爷，我下个星期回来看您！|Grandpa, I'm coming home to see you next week!
+B 太好了！你想吃什么？|Wonderful! What would you like to eat?
+A 我想吃您包的饺子。|Your dumplings.
+B 好，我给你包白菜猪肉的。|Good, I'll make you some with cabbage and pork.
+? 她什么时候回来？|When is she coming home?|下个星期|明天|过年的时候
+@ 老照片|The old photo|🖼️
+A 爷爷，照片上这个年轻人是谁？|Grandpa, who is this young man in the photo?
+B 是我啊！那时候我二十岁。|That's me! I was twenty then.
+A 旁边的人是奶奶吗？|Is that Grandma beside you?
+B 不是，是我妹妹。那时候我还不认识你奶奶。|No, that's my little sister. I didn't know your grandma yet.
+? 照片上旁边的人是谁？|Who is the person beside him in the photo?|他的妹妹|奶奶|他的妈妈
+@ 过年|New Year|🧧
+A 爷爷奶奶，新年快乐！|Happy New Year, Grandpa and Grandma!
+B 新年快乐！来，这是你的红包。|Happy New Year! Here, this is your red envelope.
+A 谢谢！我可以打开吗？|Thank you! Can I open it?
+B 晚上回家再打开吧。|Open it this evening when you're home.
+? 她什么时候打开红包？|When does she open the red envelope?|晚上回家以后|现在|明天早上

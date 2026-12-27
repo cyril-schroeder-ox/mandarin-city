@@ -9,6 +9,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  sheet(`<h2>Journal</h2><button id="jlook" aria-label="Change your look"><canvas></canvas></button>${weekRow(true)}${lifeLine()}<div class="prog"><b>${calm()?prog().n:skillN()}</b> ${calm()?`of ${prog().all} words read without help`:'read without help'}${nx?`<i><u style="width:${(skillN()-pv)/(nx.n-pv)*100}%"></u></i><span class="mute">Something new opens at ${nx.n}</span>`:''}</div>
  ${recallable().length<4?'':`<div class="row"><div>${qz('每天 复习','daily revision')}<span class="pr">${revDone()?'✓':''}</span></div><button class="go" id="jrev" aria-label="Go">${I.go}</button></div>`}
  <div class="row"><div>${zh(...stage().recall.zh)}<span class="pr">${due?due+' to recall':''}</span></div><button class="go" id="jgo" aria-label="Go">${I.go}</button></div>
+ <div class="row voice9"><button class="ic" data-act="say" data-w="你好" aria-label="Listen">${I.spk}</button>${dial()}</div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
  <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version @@VER</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
@@ -45,9 +46,9 @@ async function tileType(k,top,missed){const r=await askType(top+`<div class="cue
 /* After a mistake: the right word and the one chosen, side by side and alike in size. */
 const duo=(k,w)=>{const long=Math.max(bare(k).length,bare(w).length);return `<div class="duo ${long>3?'l4':long>2?'l3':''}">${[[k,'ok'],[w,'no']].map(([x,c])=>`<div>${face(x,c).replace(' long','')}<div class="py">${pyHTML(pyOf(parts(x)))}</div><p>${esc(G.ex[x]?.en||sense(x))}</p></div>`).join('')}</div>`};
 const wallGame=()=>scene('table',async()=>{const T=stage().recall,pay=!calm(),wall=deal();G.block=0;art(T.art);$('body').dataset.set=T.art;if(wall.length<4)return tell(talk(...T.few));
- const size=wall.length,hand=[],missed=new Set(),inEn=new Set(shuffle(wall).slice(0,Math.floor(size*ENGLISH+Math.random())));let run=0,best=0,won=0;const write=toType(wall);
+ const size=wall.length,hand=[],missed=new Set(),inEn=new Set(shuffle(wall).slice(0,Math.floor(size*ENGLISH+Math.random())));let run=0,best=0,won=0;const write=toType(wall),ear=toHear(wall,write);
  const top=()=>`<div class="hand">${Array.from({length:size},(_,i)=>hand[i]?face(hand[i],'sm'):'<span class="mj sm back"></span>').join('')}</div><div class="score"><span>${run>1?`${run} in a row`:''}</span><span>${pay?`+${won} 元`:''}</span></div>`;
- while(wall.length){const k=wall.shift(),en=inEn.has(k)&&!(calm()&&G.ex[k]),{right,show}=write.has(k)?await tileType(k,top(),missed):await tileAsk(k,en,top(),missed);pass(1);save();
+ while(wall.length){const k=wall.shift(),en=inEn.has(k)&&!(calm()&&G.ex[k]),{right,show}=write.has(k)?await tileType(k,top(),missed):ear.has(k)?await tileHear(k,top(),missed):await tileAsk(k,en,top(),missed);pass(1);save();
   if(right){run++;best=Math.max(best,run);if(!missed.has(k))won+=run>=5?3:2;hand.push(k);G.block=hand.length;paintArt();$('leave').hidden=true;$('body').innerHTML=top()+show;await wait(1100)}
   else{run=0;missed.add(k);wall.splice(Math.min(2,wall.length),0,k);await tell(top()+show)}}
  if(!missed.size)won+=10;if(pay)G.money+=won;else spend(10);need('mood',12);checkOpen();

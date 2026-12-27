@@ -59,6 +59,10 @@
 "yì tóu",
 "one (pig, cow)"
 ],
+"一套": [
+"yī tào",
+"suit; a set; a collection"
+],
 "一家": [
 "yì jiā",
 "one (shop, company); one family"
@@ -82,10 +86,6 @@
 "一次": [
 "yí cì",
 "once; one time"
-],
-"一点儿": [
-"yī diǎn r",
-"a bit; a little bit; the least bit"
 ],
 "一瓶": [
 "yì píng",
@@ -334,6 +334,10 @@
 "不大": [
 "bú dà",
 "not big; not very"
+],
+"不太": [
+"bù tài",
+"Not too"
 ],
 "不太好": [
 "bù tài hǎo",
@@ -927,10 +931,6 @@
 "jīn hòu",
 "hereafter; henceforth; in the future"
 ],
-"今年": [
-"jīn nián",
-"this year"
-],
 "今日": [
 "jīn rì",
 "today"
@@ -1242,6 +1242,10 @@
 "做出": [
 "zuò chū",
 "to put out; to issue"
+],
+"做完": [
+"zuò wán",
+"to finish; to complete the task"
 ],
 "做客": [
 "zuò kè",
@@ -1674,6 +1678,10 @@
 "几天": [
 "jǐ tiān",
 "a few days; how many days?"
+],
+"几岁": [
+"jǐ suì",
+"how old are you?"
 ],
 "几点": [
 "jǐ diǎn",
@@ -2235,10 +2243,6 @@
 "chú shī",
 "cook, chef"
 ],
-"去年": [
-"qù nián",
-"last year"
-],
 "参赛": [
 "cān sài",
 "to compete; to take part in a competition"
@@ -2410,10 +2414,6 @@
 "古筝": [
 "gǔ zhēng",
 "guzheng, zither"
-],
-"句子": [
-"jù zi",
-"sentence"
 ],
 "另外": [
 "lìng wài",
@@ -2682,10 +2682,6 @@
 "听到": [
 "tīng dào",
 "to hear"
-],
-"听力": [
-"tīng lì",
-"hearing; listening ability"
 ],
 "听得懂": [
 "tīng de dǒng",
@@ -3159,10 +3155,6 @@
 "tǎ",
 "pagoda, tower"
 ],
-"填": [
-"tián",
-"to fill or stuff; to fill in"
-],
 "填写": [
 "tián xiě",
 "to fill in a form; to write data in a box"
@@ -3226,6 +3218,10 @@
 "外地人": [
 "wài dì rén",
 "stranger; outsider"
+],
+"外孙女": [
+"wài sūn nǚ",
+"daughter's daughter; granddaughter"
 ],
 "外币": [
 "wài bì",
@@ -3623,9 +3619,9 @@
 "nǚ zhuāng",
 "women's clothes"
 ],
-"她们": [
-"tā men",
-"they; them"
+"好不好": [
+"hǎo bu hǎo",
+"all right?; OK?"
 ],
 "好久": [
 "hǎo jiǔ",
@@ -3698,6 +3694,10 @@
 "如需帮助": [
 "rú xū bāng zhù",
 "if you need help"
+],
+"姐": [
+"jiě",
+"older sister"
 ],
 "姐妹": [
 "jiě mèi",
@@ -3882,10 +3882,6 @@
 "对方": [
 "duì fāng",
 "the other person; the other side; the other party"
-],
-"对话": [
-"duì huà",
-"to talk; dialogue; conversation"
 ],
 "对象": [
 "duì xiàng",
@@ -4423,6 +4419,10 @@
 "nián jí",
 "grade; school year"
 ],
+"年纪": [
+"nián jì",
+"age"
+],
 "年龄": [
 "nián líng",
 "age"
@@ -4542,6 +4542,10 @@
 "弄": [
 "nòng",
 "to do; to make"
+],
+"弄坏": [
+"nòng huài",
+"to ruin; to spoil; to break"
 ],
 "弄堂": [
 "lòng táng",
@@ -5679,6 +5683,10 @@
 "zǎo diǎn pù",
 "breakfast stall"
 ],
+"早睡早起": [
+"zǎo shuì zǎo qǐ",
+"early to bed, early to rise; to keep early hours"
+],
 "早茶": [
 "zǎo chá",
 "morning tea"
@@ -5906,10 +5914,6 @@
 "有没有空": [
 "yǒu méi yǒu kòng",
 "Are you free?"
-],
-"有点儿": [
-"yǒu diǎn r",
-"slightly; a little; somewhat"
 ],
 "有点儿贵": [
 "yǒu diǎnr guì",
@@ -6322,6 +6326,10 @@
 "棉鞋": [
 "mián xié",
 "padded shoes"
+],
+"棋": [
+"qí",
+"chess; chess-like game; a game of chess"
 ],
 "棋牌室": [
 "qí pái shì",
@@ -7059,6 +7067,10 @@
 "Hú nán",
 "Hunan (province)"
 ],
+"湖边": [
+"hú biān",
+"lakeside"
+],
 "湘菜": [
 "Xiāng cài",
 "Hunan cuisine"
@@ -7422,6 +7434,10 @@
 "父母": [
 "fù mǔ",
 "father and mother; parents"
+],
+"爸妈": [
+"bà mā",
+"dad and mom"
 ],
 "牌": [
 "pái",
@@ -8226,10 +8242,6 @@
 "穷人": [
 "qióng rén",
 "poor people; the poor"
-],
-"空": [
-"kōng",
-"empty"
 ],
 "空气": [
 "kōng qì",
@@ -9883,6 +9895,10 @@
 "dǔ chǎng",
 "casino"
 ],
+"赔": [
+"péi",
+"to compensate for loss; to indemnify; to suffer a financial loss"
+],
 "赚": [
 "zhuàn",
 "to earn; to make a profit"
@@ -10303,10 +10319,6 @@
 "nà xiē",
 "those"
 ],
-"那儿": [
-"nà r",
-"there"
-],
 "那天": [
 "nà tiān",
 "that day; the other day"
@@ -10623,6 +10635,10 @@
 "yáng lì",
 "solar calendar; Western calendar"
 ],
+"阳台": [
+"yáng tái",
+"balcony; porch"
+],
 "阴天": [
 "yīn tiān",
 "overcast day"
@@ -10866,10 +10882,6 @@
 "顺便": [
 "shùn biàn",
 "while you're at it"
-],
-"顺序": [
-"shùn xù",
-"sequence; order"
 ],
 "须": [
 "xū",

@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Record every word, expression and character of the game for the listen button, so that it works without a connection.
+
+  python3 src/audio.py words.json /path/to/kokoro-multi-lang-v1_0        (add --check to list readings only)
+
+words.json is {text: [pinyin, kind]}, see README. Voice and tools are the reader's (../mandarin-reader/src/build/audio/gen.py); its clips are reused.
+Where the voice would read a character differently from the card (地 as dì in place of de), it is given a character with the right sound instead.
+Output: audio/index.json {packs:[{f,n}], c:{fnv1a(text):[pack,offset,length]}} and audio/pNN-*.bin. Existing packs stay as they are."""
+import collections,json,os,re,sys,unicodedata
+from multiprocessing import Pool
+S=os.path.dirname(os.path.abspath(__file__));sys.path[:0]=[S+'/../../mandarin-reader/src/build/audio']
+import gen
+import jieba,pypinyin;jieba.setLogLevel(60)
+OUT=S+'/../audio';RA=S+'/../../mandarin-reader-audio/audio';HAN=re.compile('[\u4e00-\u9fff]')
+def clips_of(d,pre=''):
+    if not os.path.exists(d+'/index.json'):return {},[]
+    i=json.load(open(d+'/index.json'));B=[open(f"{d}/{p['f']}",'rb').read() for p in i['packs']]
+    return {k[len(pre):]:B[p][o:o+n] for k,(p,o,n) in i['c'].items() if k.startswith(pre)},i
+W=json.load(open(sys.argv[1]));M=sys.argv[2];LEX={}
+for l in open(M+'/lexicon-zh.txt',encoding='utf-8'):
+    w,_,p=l.rstrip('\n').partition(' ');LEX.setdefault(w,p.replace(' ',''))
+TONE={'\u0304':1,'\u0301':2,'\u030c':3,'\u0300':4}
+def syl(p):
+    d=unicodedata.normalize('NFD',p.lower());t=next((TONE[c] for c in d if c in TONE),5);return unicodedata.normalize('NFC',''.join(c for c in d if c not in TONE)),t
+# One character for each sound: common, and with a single reading.
+FREQ=collections.Counter(c for w in W for c in w);SOUND={}
+for c in sorted((c for c in LEX if len(c)==1 and HAN.match(c)),key=lambda c:-FREQ[c]):
+    r=pypinyin.pinyin(c,style=pypinyin.Style.TONE,heteronym=True)[0]
+    if len(r)==1:SOUND.setdefault(syl(r[0]),[]).append(c)
+# The dictionary of the voice may itself be off for a rare character: take one that agrees with most others of that sound.
+for k,L in SOUND.items():m=collections.Counter(LEX[c] for c in L).most_common(1)[0][0];SOUND[k]=next(c for c in L if LEX[c]==m)
+SOUND.update({('de',5):'的',('le',5):'了',('zhe',5):'着',('ma',5):'吗',('ne',5):'呢',('ba',5):'吧',('zi',5):'子'})
+ARROW=str.maketrans('','','→↗↓↘')
+def spoken(t,py):
+    """The text to give to the voice, and which characters were replaced."""
+    P=[syl(x) for x in re.findall(r"[^\s'’·,，/]+",py)]
+    if re.search(r'\d',t):t=''.join('零一二三四五六七八九'[int(c)] if c.isdigit() else c for c in t)
+    H=[c for c in t if HAN.match(c)]
+    if len(H)!=len(P):return t,[]
+    said=[]
+    for w in jieba.cut(t):
+        if not HAN.search(w):continue
+        L=LEX.get(w);said+=[(w,L,c) for c in w if HAN.match(c)]
+    out=[];ch=[];n=0
+    for c in t:
+        if not HAN.match(c):out.append(c);continue
+        want=P[n];w,L,_=said[n];n+=1;r=SOUND.get(want);bad=False
+        if r and want[1]!=5 and c not in '一不':
+            full=LEX[r];bare=full.translate(ARROW)
+            if L is None or len(w)==1:have=LEX.get(c,'');bad=have.translate(ARROW)!=bare or have!=full
+            else:bad=bare not in L.translate(ARROW)
+        elif r and len(t)==1 and want[1]==5:bad=LEX.get(c,'')!=LEX[r]
+        elif r and want[1]==5:bad=(LEX.get(r,'').translate(ARROW) not in (L or LEX.get(c,'')).translate(ARROW))
+        out.append(r if bad else c)
+        if bad:ch.append(c+'→'+r)
+    return ''.join(out),ch
+SAY={t:spoken(t,v[0]) for t,v in W.items()};odd={t:s for t,s in SAY.items() if s[1]}
+print(len(W),'texts,',len(odd),'with a reading put right')
+if '--check' in sys.argv:
+    for t,(s,c) in odd.items():print(t,W[t][0],s)
+    sys.exit()
+old,idx=clips_of(OUT);rd,_=clips_of(RA,'zh');clips=dict(old);todo=[]
+for t,(s,c) in SAY.items():
+    k=gen.fnv(t)
+    if k in clips:continue
+    if not c and s==t and k in rd:clips[k]=rd[k]
+    else:todo.append((k,s))
+print(len(todo),'to record',flush=True)
+def one(x):return x[0],gen.synth(('zh',x[1]))[2]
+if todo:
+    lex=gen.lexicon(M,[s for _,s in todo])
+    with Pool(os.cpu_count(),initializer=gen.init,initargs=(M,lex)) as pool:
+        for i,(k,b) in enumerate(pool.imap_unordered(one,todo,chunksize=4)):
+            if b:clips[k]=b
+            else:print('nothing recorded for',dict(todo)[k])
+            if i%500==0:print(i,flush=True)
+os.makedirs(OUT,exist_ok=True);packs=idx['packs'] if idx else [];c=idx['c'] if idx else {};cur=bytearray()
+def flush():
+    global cur
+    if cur:
+        f='p%02d-%s.bin'%(len(packs),gen.fnv(bytes(cur).hex()[:4096]+str(len(cur))));open(f'{OUT}/{f}','wb').write(cur);packs.append({'f':f,'n':len(cur)});cur=bytearray()
+for k in sorted(clips):
+    if k in c:continue
+    if len(cur)+len(clips[k])>4<<20:flush()
+    c[k]=[len(packs),len(cur),len(clips[k])];cur+=clips[k]
+flush();json.dump({'packs':packs,'c':c},open(OUT+'/index.json','w'),separators=(',',':'))
+print(len(c),'clips,',len(packs),'packs,',round(sum(p['n'] for p in packs)/1e6,1),'MB')

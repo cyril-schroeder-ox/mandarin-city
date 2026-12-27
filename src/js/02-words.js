@@ -56,11 +56,17 @@ document.addEventListener('click',e=>{const pop=e.target.closest('#pop'),c=e.tar
  if(!pop)closeWord()},true);
 {let t0=null;$('pop').addEventListener('touchstart',e=>{t0=e.touches.length==1?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});$('pop').addEventListener('touchend',e=>{if(!t0)return;const t=e.changedTouches[0],dx=t.clientX-t0[0],dy=t.clientY-t0[1];t0=null;if(Math.abs(dx)>70&&Math.abs(dy)<Math.abs(dx)/2)cardUp()},{passive:true})}
 
-/* ---------- speech: the reader's recorded clips when this device has them, else the device voice ---------- */
-const AUR='/mandarin-reader/audio/';let AUI=null,aud=null;const PK={};
+/* ---------- speech ----------
+   The game's own recordings (src/audio.py), kept on the device after the first opening so that they play without a connection.
+   Until they are there: the reader's recordings if this device has them, else the device voice. */
+const AUDIO=[['life-audio',new URL('audio/',location.href).pathname,''],['mgr-audio','/mandarin-reader/audio/','zh']];let aud=null;const AUX={},PK={};
 const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(16).padStart(8,'0')};
-async function clip(t){try{if(!window.caches)return null;if(!AUI){const r=await caches.match(AUR+'index.json');if(!r)return null;AUI=await r.json()}
- const e=AUI.c['zh'+fnv(t)];if(!e)return null;const f=AUI.packs[e[0]].f;if(!PK[f]){const r=await caches.match(AUR+f);if(!r)return null;PK[f]=await r.blob()}return PK[f].slice(e[1],e[1]+e[2],'audio/webm')}catch(e){return null}}
+async function clip(t){for(const [cache,dir,pre] of AUDIO)try{if(!window.caches||!await caches.has(cache))continue;const c=await caches.open(cache);if(!AUX[dir]){const r=await c.match(dir+'index.json');if(!r)continue;AUX[dir]=await r.json()}
+ const e=AUX[dir].c[pre+fnv(t)];if(!e)continue;const f=dir+AUX[dir].packs[e[0]].f;if(!PK[f]){const r=await c.match(f);if(!r)continue;PK[f]=await r.blob()}return PK[f].slice(e[1],e[1]+e[2],'audio/webm')}catch(e){}return null}
+/* The list is stored last: once it is there, every recording in it is. */
+async function getAudio(){if(!navigator.serviceWorker||!window.caches||!navigator.onLine||navigator.connection?.saveData)return;try{const [cache,dir]=AUDIO[0],r=await fetch(dir+'index.json',{cache:'no-cache'});if(!r.ok)return;const x=await r.clone().json(),c=await caches.open(cache);
+ for(const p of x.packs)if(!await c.match(dir+p.f)){const q=await fetch(dir+p.f);if(!q.ok)return;await c.put(dir+p.f,q)}await c.put(dir+'index.json',r);AUX[dir]=x;for(const k of await c.keys())if(!k.url.endsWith('index.json')&&!x.packs.some(p=>k.url.endsWith(p.f)))await c.delete(k);navigator.storage?.persist?.()}catch(e){}}
+setTimeout(getAudio,4000);addEventListener('online',()=>setTimeout(getAudio,2000));
 async function speak(t){const b=await clip(t);if(b){aud=aud||new Audio();if(aud.src)URL.revokeObjectURL(aud.src);aud.src=URL.createObjectURL(b);aud.play().catch(()=>{});return}
  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='zh-CN';u.rate=.85;const v=speechSynthesis.getVoices().find(v=>/^zh[-_]CN/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
 

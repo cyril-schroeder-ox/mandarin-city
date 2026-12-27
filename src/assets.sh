@@ -10,5 +10,14 @@ N=/tmp/city-noto.ttf
 pyftsubset $N --text-file=/tmp/city-chars.txt --unicodes=U+0020-007E --output-file=/tmp/city-sub.ttf
 fonttools varLib.instancer -q /tmp/city-sub.ttf wght=400:700 -o /tmp/city-lim.ttf
 fonttools ttLib.woff2 compress -o assets/city.woff2 /tmp/city-lim.ttf
+# Lettering of the street signs and handwritten notes: only the characters that need it.
+python3 - <<'PY' > /tmp/city-signs.txt
+import json
+P=json.load(open('data/pedia.json'));print(''.join(sorted({c for s in P['signs'] for x in s[2] for c in ''.join(x[:1]+x[2:]) if ord(c)>0x2000}|set(P.get('hand','')))))
+PY
+for f in neon=zcoolqingkehuangyou/ZCOOLQingKeHuangYou plaque=mashanzheng/MaShanZheng cute=zcoolkuaile/ZCOOLKuaiLe serif=zcoolxiaowei/ZCOOLXiaoWei cloth=zhimangxing/ZhiMangXing; do
+ n=${f%%=*};F=/tmp/city-$n.ttf;[ -f $F ] || curl -sSfL -o $F "https://raw.githubusercontent.com/google/fonts/main/ofl/${f#*=}-Regular.ttf"
+ pyftsubset $F --text-file=/tmp/city-signs.txt --unicodes=U+0020-007E --flavor=woff2 --output-file=assets/$n.woff2;done
+pyftsubset $A/kai.woff2 --text-file=/tmp/city-signs.txt --unicodes=U+0020-007E --flavor=woff2 --output-file=assets/paper.woff2
 pyftsubset $A/xing.woff2 --text=面馆福 --flavor=woff2 --output-file=assets/brush.woff2
 node icons.mjs

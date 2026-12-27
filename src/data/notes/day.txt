@@ -1,0 +1,278 @@
+# 1|08:30|机场|🛬|sign
+国际到达|International arrivals
+行李提取 → 二楼|Baggage claim → second floor
+海关 → 直走|Customs → straight on
+? 你要拿行李，去哪儿？|You need your luggage. Where do you go?
++ 去二楼|to the second floor
+- 直走|straight on
+- 在这里等|wait here
+# 1|08:30|机场|🛬|sign
+外国人请走右边|Foreigners please keep right
+中国人请走左边|Chinese nationals please keep left
+请拿好护照，不要拍照|Have your passport ready, no photos
+? 你走哪边？|Which side do you take?
++ 右边|right
+- 左边|left
+- 都可以|either
+# 1|08:30|机场|🛬|sign
+行李提取三号：北京、西安|Belt 3: Beijing, Xi'an
+行李提取五号：东京、巴黎|Belt 5: Tokyo, Paris
+六号：正在维修|Belt 6: under repair
+? 你从巴黎来，去几号？|You come from Paris. Which belt?
++ 五号|number 5
+- 三号|number 3
+- 六号|number 6
+# 2|09:20|机场外面|🚌|sign
+出租车：请排队，不要上黑车|Taxis: please queue, do not use unlicensed cars
+机场大巴：三十元，到火车站|Airport coach: 30 yuan, to the railway station
+地铁：一楼，六点到二十三点|Metro: first floor, 6 to 23 h
+? 你要去火车站，想便宜一点。坐什么？|You want to get to the station cheaply. What do you take?
++ 机场大巴|the airport coach
+- 黑车|an unlicensed car
+- 出租车|a taxi
+# 2|09:20|地铁站|🚇|sign
+一号线：开往人民广场|Line 1: to People's Square
+二号线：开往动物园|Line 2: to the zoo
+三号线：今天停运|Line 3: not running today
+? 你的酒店在人民广场。坐几号线？|Your hotel is at People's Square. Which line?
++ 一号线|line 1
+- 二号线|line 2
+- 三号线|line 3
+# 2|09:20|公交站|🚌|sign
+一百零八路：机场，大学，火车站|Bus 108: airport, university, railway station
+末班车：二十二点|Last bus: 22 h
+票价两元，不找零钱|Fare 2 yuan, no change given
+? 你只有一张十元的，司机会找你钱吗？|You only have a ten-yuan note. Will the driver give you change?
++ 不会|no
+- 会|yes
+- 给你五元|five yuan back
+# 3|10:30|酒店|🏨|sign
+入住时间：下午两点以后|Check-in: after 2 pm
+行李可以放在前台，免费|Luggage can be left at reception, free of charge
+? 现在十点半。你可以做什么？|It is half past ten. What can you do?
++ 把行李放在前台|leave your luggage at reception
+- 去房间睡觉|go to your room and sleep
+- 付钱放行李|pay to leave your luggage
+# 3|10:30|酒店前台|🏨|chat
+前台：您好！请给我您的护照。|Reception: Hello! Your passport, please.
+前台：押金三百元，走的时候还给您。|Reception: The deposit is 300 yuan, you get it back when you leave.
+? 三百元是什么钱？|What are the 300 yuan for?
++ 押金|a deposit
+- 早饭的钱|breakfast
+- 房间一晚的钱|one night's stay
+# 3|10:30|酒店电梯|🛗|sign
+一楼：前台|1: reception
+二楼：早餐|2: breakfast
+三楼到九楼：客房|3 to 9: rooms
+十楼：健身房，正在装修|10: gym, being renovated
+? 明天早上吃饭去几楼？|Which floor for food tomorrow morning?
++ 二楼|second
+- 一楼|first
+- 十楼|tenth
+# 4|12:00|小饭馆|🍜|menu
+牛肉面 十八元|Beef noodles 18 yuan
+番茄鸡蛋面 十二元|Tomato and egg noodles 12 yuan
+麻辣牛肚 二十六元|Spicy tripe 26 yuan
+米饭 两元|Rice 2 yuan
+? 你不吃肉。你点什么？|You do not eat meat. What do you order?
++ 番茄鸡蛋面|tomato and egg noodles
+- 牛肉面|beef noodles
+- 麻辣牛肚|spicy tripe
+# 4|12:00|快餐店|🍱|sign
+请先付款，后取餐|Please pay first, then collect your food
+取餐请看号码|Watch for your number to collect
+吃完请自己收盘子|Please clear your own tray
+? 你先做什么？|What do you do first?
++ 付钱|pay
+- 找服务员|look for a waiter
+- 收盘子|clear the tray
+# 4|12:00|面馆|🍜|chat
+老板：吃点什么？|Owner: What will you have?
+老板：在这儿吃还是带走？|Owner: Eat here or take away?
+老板：要不要辣？|Owner: Spicy?
+? 你想坐下来吃。你说什么？|You want to sit down and eat. What do you say?
++ 在这儿吃|eat here
+- 带走|take away
+- 不要了|nothing, thanks
+# 5|13:10|手机地图|🗺️|sign
+故宫：步行二十五分钟|Forbidden City: 25 minutes on foot
+直行五百米，过马路，左转|Straight on for 500 m, cross the road, turn left
+? 过了马路以后往哪边走？|Which way after crossing the road?
++ 左边|left
+- 右边|right
+- 直走|straight on
+# 5|13:10|路口|🚦|sign
+前方施工，行人请走地下通道|Roadworks ahead, pedestrians please use the underpass
+? 你怎么过马路？|How do you cross the road?
++ 走地下通道|through the underpass
+- 走天桥|over the footbridge
+- 直接走过去|just walk across
+# 5|13:10|问路|🙋|chat
+老人：去博物馆啊？往前走，看见银行就右转。|Old man: To the museum? Go ahead, turn right when you see the bank.
+老人：不远，走五分钟就到。|Old man: Not far, five minutes' walk.
+? 在哪儿右转？|Where do you turn right?
++ 在银行|at the bank
+- 在博物馆|at the museum
+- 在前面的学校|at the school ahead
+# 6|13:40|博物馆|🏛️|sign
+周一闭馆|Closed on Mondays
+票价：成人四十元，学生半价|Admission: adults 40 yuan, students half price
+最后入场：十六点|Last entry: 16 h
+? 你是学生。多少钱？|You are a student. How much?
++ 二十元|20 yuan
+- 四十元|40 yuan
+- 免费|free
+# 6|13:40|公园门口|🌳|sign
+请勿踩草地|Keep off the grass
+请勿喂鸟|Do not feed the birds
+湖水很深，禁止游泳|Deep lake, no swimming
+? 在这里可以做什么？|What may you do here?
++ 拍照|take photos
+- 游泳|swim
+- 给鸟吃面包|give bread to the birds
+# 6|13:40|寺庙|🛕|sign
+进门请脱帽|Hats off when entering
+殿内禁止拍照|No photos inside the hall
+请安静|Quiet, please
+? 你戴着帽子。进去以前要做什么？|You are wearing a hat. What must you do before going in?
++ 把帽子拿下来|take off your hat
+- 脱鞋|take off your shoes
+- 买票|buy a ticket
+# 7|15:20|商场|🛍️|sign
+全场八折|20 per cent off everything
+特价商品不退不换|No returns or exchanges on sale items
+? 一百元的衣服现在多少钱？|A 100-yuan garment costs how much now?
++ 八十元|80 yuan
+- 二十元|20 yuan
+- 一百零八元|108 yuan
+# 7|15:20|超市|🛒|sign
+牛奶：今日买二送一|Milk: buy two get one free today
+面包：保质期到今天|Bread: best before today
+袋子五毛一个|Bags 50 cents each
+? 你买两盒牛奶，拿几盒？|You buy two cartons of milk. How many do you take?
++ 三盒|three
+- 两盒|two
+- 四盒|four
+# 7|15:20|服装店|👗|chat
+店员：您穿多大的？|Shop assistant: What size do you wear?
+店员：小号没有了，只有中号和大号。|Shop assistant: Small is sold out, only medium and large.
+店员：试衣间在后面。|Shop assistant: The fitting room is at the back.
+? 哪个号没有了？|Which size is sold out?
++ 小号|small
+- 中号|medium
+- 大号|large
+# 8|16:30|朋友的微信|💬|chat
+小林：你到了吗？|Xiao Lin: Have you arrived?
+小林：晚上一起吃火锅吧！|Xiao Lin: Let's have hotpot together tonight!
+小林：六点半，地铁站C口见。|Xiao Lin: Half past six, see you at metro exit C.
+? 在哪儿见面？|Where do you meet?
++ 地铁站的出口|at the metro exit
+- 火锅店里|in the hotpot restaurant
+- 你的酒店|at your hotel
+# 8|16:30|朋友的微信|💬|chat
+小林：不好意思，今天要加班。|Xiao Lin: Sorry, I have to work late today.
+小林：我们明天中午见，行吗？|Xiao Lin: Shall we meet tomorrow at noon instead?
+? 你们什么时候见面？|When do you meet?
++ 明天中午|tomorrow at noon
+- 今天晚上|tonight
+- 今天中午|today at noon
+# 8|16:30|手机短信|📱|sign
+您的快递已到，请到酒店前台取|Your parcel has arrived, collect it at the hotel reception
+今天晚上九点以前有效|Valid until nine tonight
+? 几点以前要去拿？|By what time must you fetch it?
++ 九点|nine
+- 八点|eight
+- 十二点|twelve
+# 9|17:10|药店|💊|list
+感冒药|Cold medicine
+每天三次，每次两片，饭后吃|Three times a day, two tablets, after meals
+吃药以后不要开车|Do not drive after taking it
+? 每次吃几片？|How many tablets at a time?
++ 两片|two
+- 三片|three
+- 一片|one
+# 9|17:10|医院|🏥|sign
+挂号：一楼|Registration: first floor
+牙科：三楼|Dentist: third floor
+急诊：请走后门|Emergency: please use the back door
+? 你牙疼，挂号以后去几楼？|You have toothache. Which floor after registering?
++ 三楼|third
+- 一楼|first
+- 后门|the back door
+# 9|17:10|公共厕所|🚻|sign
+左：女|Left: women
+右：男|Right: men
+中间：正在打扫|Middle: being cleaned
+? 右边是什么？|What is on the right?
++ 男厕所|the men's toilet
+- 女厕所|the women's toilet
+- 打扫的房间|the cleaning room
+# 10|18:30|火锅店|🍲|chat
+服务员：请问几位？|Waiter: How many people?
+服务员：现在没有位子，前面还有八桌。|Waiter: No tables now, there are eight parties before you.
+服务员：要等四十分钟，可以先喝茶。|Waiter: It's a 40 minute wait. Have some tea meanwhile.
+? 你现在可以吃饭吗？|Can you eat now?
++ 不可以，要等|no, you must wait
+- 可以，马上吃|yes, right away
+- 不可以，关门了|no, it is closed
+# 10|18:30|饭馆|🥢|menu
+锅底：红锅很辣，白锅不辣|Broth: the red pot is very spicy, the white one is not
+啤酒：买一送一，到晚上八点|Beer: two for one until 8 pm
+米饭：免费|Rice: free
+? 你不能吃辣。要哪个锅？|You cannot eat spicy food. Which pot?
++ 白锅|the white one
+- 红锅|the red one
+- 米饭|rice
+# 10|18:30|饭馆|🧾|receipt
+宫保鸡丁 三十八元|Kung pao chicken 38 yuan
+米饭两碗 四元|Rice, two bowls 4 yuan
+茶水 免费|Tea free
+一共 四十二元|Total 42 yuan
+? 茶多少钱？|How much is the tea?
++ 不要钱|nothing
+- 四元|4 yuan
+- 四十二元|42 yuan
+# 11|21:15|出租车|🚕|chat
+司机：您好，我到南门了。|Driver: Hello, I'm at the south gate.
+司机：这里不能停车，请快一点！|Driver: I can't stop here, please hurry!
+? 你应该去哪儿？|Where should you go?
++ 去南门|to the south gate
+- 去停车场|to the car park
+- 去北门|to the north gate
+# 11|21:15|地铁站|🚇|sign
+末班车：二十二点三十分|Last train: 22.30
+C口晚上九点关闭，请走A口|Exit C closes at 9 pm, please use exit A
+? 现在九点一刻。走哪个口？|It is a quarter past nine. Which exit?
++ A口|exit A
+- C口|exit C
+- 已经没有车了|there are no more trains
+# 11|21:15|路边|🌙|sign
+此路不通|No through road
+夜间施工，请绕行|Night works, please go round
+? 你可以一直走吗？|Can you go straight on?
++ 不可以，要走别的路|no, take another way
+- 可以，路上没有人|yes, nobody is there
+- 可以，前面是地铁站|yes, the metro is ahead
+# 12|22:30|酒店房间|🛏️|note
+亲爱的客人：|Dear guest,
+明天早上七点到十点停水。|there will be no water tomorrow from 7 to 10 am.
+对不起！|We are sorry!
+? 你明天八点能洗澡吗？|Can you shower at eight tomorrow?
++ 不能|no
+- 能|yes
+- 能，在二楼|yes, on the second floor
+# 12|22:30|酒店房间|🛏️|sign
+请勿打扰|Do not disturb
+请打扫房间|Please clean the room
+? 你想睡到十点，门上放哪个？|You want to sleep until ten. Which one goes on the door?
++ 请勿打扰|do not disturb
+- 请打扫房间|please clean the room
+- 两个都放|both
+# 12|22:30|酒店房间|🛏️|list
+无线网：密码是房间号|Wi-Fi: the password is your room number
+热水：晚上十一点以前|Hot water: until 11 pm
+前台电话：九|Reception: dial 9
+? 你的房间是五零八。密码是什么？|Your room is 508. What is the password?
++ 五零八|508
+- 九|9
+- 十一|11

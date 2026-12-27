@@ -155,11 +155,32 @@ for h,L in CHAT:
         if l[0]=='>':c['L'].append([seg(z),e])
         else:c['L'][-1].append([seg(z),e])
     CHATS.append(c)
+TRAD=str.maketrans('麵樓藥國銀報處','面楼药国银报处')
+SIGNS=[[seg(h[0]),h[1],[[seg(z.translate(TRAD)),e]+([z] if z.translate(TRAD)!=z else []) for z,e in (l.split('|') for l in L)]] for h,L in block('data/notes/signs.txt')]
+CASES=[]
+zp=lambda l:(lambda a:[seg(a[0]),a[1]])(l.split('|'))
+for h,L in block('data/notes/cases.txt'):
+    c=dict(k=h[0],zh=seg(h[1]),en=h[2],pic=h[3],st=h[4],intro=[],docs=[],who=None,end=[]);q=None
+    for l in L:
+        t,r=l[:2],l[2:]
+        if t==': ':c['intro'].append(zp(r))
+        elif t=='@ ':a=r.split('|');c['docs'].append(dict(t=a[0],zh=seg(a[1]),en=a[2],L=[]))
+        elif t in('? ','! '):q=[zp(r)];c['docs'][-1].update(q=q) if t=='? ' else c.update(who=q)
+        elif t in('+ ','- '):q.append(zp(r))
+        elif t=='= ':c['end'].append(zp(r))
+        else:c['docs'][-1]['L'].append(zp(l))
+    assert all(len(d['q'])==4 for d in c['docs']) and len(c['who'])==5,h
+    CASES.append(c)
+DAY=[]
+for h,L in block('data/notes/day.txt'):
+    q=[zp(l[2:]) for l in L if l[:2] in('? ','+ ','- ')];assert len(q)==4,h
+    DAY.append(dict(n=int(h[0]),at=h[1],zh=seg(h[2]),pic=h[3],t=h[4],L=[zp(l) for l in L if l[:2] not in('? ','+ ','- ')],q=q))
+HAND=''.join(sorted({ch for d in [*[d for c in CASES for d in c['docs']],*DAY] if d['t'] in('note','letter') for z,_ in [*d['L'],[d['zh'],0]] for ch in z if ord(ch)>0x2000}))
 OPP=[l.split() for l in open(S+'data/common/pairs.txt',encoding='utf-8') if l.strip()]
 for a,b in OPP:used|={a,b}
 D={w:look(w) for w in sorted(used)}
 for w in [w for w in D if not D[w]]:unk['!'+w]+=1
-json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump({w:v for w,v in D.items() if v and (OLD.get(w)!=v or w not in GL and w not in RW)},open(S+'data/dict2.json','w'),ensure_ascii=False,indent=0)
 CH={c[0]:c for c in json.load(open(RD+'data/chars.json'))};old=json.load(open(S+'data/dict.json'))['c']
 json.dump({c:[CH[c][1].split('/')[0],CH[c][2]] for c in sorted({c for w in D if len(w)>1 for c in w}) if c in CH and c not in old},open(S+'data/chars2.json','w'),ensure_ascii=False,indent=0)

@@ -1,0 +1,300 @@
+# cake|蛋糕去哪儿了|Where did the cake go?|🎂|teen
+: 今天是妹妹的生日。妈妈下午三点买了一个大蛋糕，放在冰箱里。|Today is your little sister's birthday. At three in the afternoon Mum bought a big cake and put it in the fridge.
+: 六点吃饭的时候，蛋糕不见了！家里有爸爸、奶奶、哥哥和小狗。|At six, at dinner time, the cake is gone! At home there are Dad, Grandma, your big brother and the dog.
+@ receipt|好味蛋糕店|Good Taste cake shop
+生日蛋糕，巧克力，一个|Birthday cake, chocolate, one
+一百二十八元|128 yuan
+下午两点四十分|2.40 pm
+请放在冰箱里，今天吃完|Keep in the fridge, eat today
+? 这是什么蛋糕？|What kind of cake is it?
++ 巧克力蛋糕|a chocolate cake
+- 草莓蛋糕|a strawberry cake
+- 水果蛋糕|a fruit cake
+@ note|冰箱上的纸条|The note on the fridge
+我去公园跳舞，七点回家。|I'm off to the park to dance, home at seven.
+饭在锅里。|The food is in the pot.
+奶奶，三点半|Grandma, half past three
+? 四点的时候，奶奶在哪儿？|Where was Grandma at four?
++ 在公园|in the park
+- 在家|at home
+- 在蛋糕店|in the cake shop
+@ chat|哥哥的手机|Your brother's phone
+哥哥：我五点去踢球，你来吗？|Brother: I'm playing football at five, are you coming?
+小李：来！你在哪儿？|Xiao Li: Yes! Where are you?
+哥哥：我还在学校，在写作业。|Brother: Still at school, doing homework.
+哥哥：踢完球再回家。|Brother: I'll go home after football.
+? 哥哥下午回家了吗？|Did your brother come home in the afternoon?
++ 没有，他在学校|No, he was at school
+- 回了，他在睡觉|Yes, he was asleep
+- 回了，他在做饭|Yes, he was cooking
+@ note|桌子下面|Under the table
+地上有巧克力，还有一张纸：|There is chocolate on the floor, and a piece of paper:
+医生说我不能吃甜的，别告诉妈妈！|The doctor says I can't have sweet things, don't tell Mum!
+? 谁写了这张纸？|Who wrote this paper?
++ 一个会写字的人|somebody who can write
+- 小狗|the dog
+- 做蛋糕的人|the person who made the cake
+@ list|爸爸的药|Dad's medicine
+每天一次，饭后吃|Once a day, after meals
+不能喝酒，不能吃糖和蛋糕|No alcohol, no sugar or cake
+? 谁不能吃甜的？|Who can't have sweet things?
++ 爸爸|Dad
+- 奶奶|Grandma
+- 妹妹|your sister
+! 谁吃了蛋糕？|Who ate the cake?
++ 爸爸|Dad
+- 奶奶|Grandma
+- 哥哥|your brother
+- 小狗|the dog
+= 奶奶在公园，哥哥在学校，小狗不会写字。医生说爸爸不能吃甜的，所以他写了那张纸。|Grandma was in the park, your brother at school, and the dog can't write. The doctor told Dad not to eat sweet things, so he wrote that paper.
+= 爸爸说：对不起，我再去买一个！|Dad says: sorry, I'll go and buy another one!
+# phone|手机丢了|The lost phone|📱|student
+: 你的朋友小王昨天丢了手机。他昨天去了很多地方，什么都不记得了。|Your friend Xiao Wang lost his phone yesterday. He went to many places and remembers nothing.
+: 他的包里有很多小票。你帮他找一找。|His bag is full of receipts. You help him look.
+@ ticket|地铁票|Metro ticket
+从大学站到人民广场站|From University to People's Square
+上午九点十分|9.10 am
+票价四元，手机支付|Fare 4 yuan, paid by phone
+? 九点的时候，手机还在吗？|Did he still have the phone at nine?
++ 在，他用手机付钱|Yes, he paid with it
+- 不在，他用现金|No, he paid cash
+- 不知道，没有写|It doesn't say
+@ receipt|东北饺子馆|North-east dumpling house
+猪肉饺子一份，二十二元|One portion of pork dumplings, 22 yuan
+可乐一杯，五元|One cola, 5 yuan
+十二点二十分，手机支付|12.20, paid by phone
+? 他中午吃了什么？|What did he have for lunch?
++ 饺子|dumplings
+- 面条|noodles
+- 包子|steamed buns
+@ receipt|国际电影院|International cinema
+下午两点，六号厅，八排五座|2 pm, hall 6, row 8 seat 5
+票在手机上，请出示手机|Your ticket is on your phone, please show it
+看电影的时候请关手机|Please turn your phone off during the film
+? 两点的时候，他要出示什么？|What did he have to show at two?
++ 手机|his phone
+- 护照|his passport
+- 学生证|his student card
+@ receipt|小明咖啡|Xiaoming coffee
+热咖啡一杯，十八元|One hot coffee, 18 yuan
+下午四点四十分|4.40 pm
+现金支付|Paid in cash
+? 他这次怎么付钱？|How did he pay this time?
++ 用现金|in cash
+- 用手机|by phone
+- 用银行卡|by card
+@ poster|失物招领|Lost and found
+昨天下午四点，在六号厅找到一个黑色的手机。|Found in hall 6 yesterday at 4 pm: a black phone.
+请带身份证来一楼。|Please bring your ID to the first floor.
+? 手机是什么颜色的？|What colour is the phone?
++ 黑色|black
+- 白色|white
+- 红色|red
+! 手机在哪儿？|Where is the phone?
++ 在电影院|at the cinema
+- 在地铁上|on the metro
+- 在饺子馆|at the dumpling place
+- 在咖啡馆|at the café
+= 两点他还有手机，四点四十分他用现金付钱。所以手机是看电影的时候丢的。|He still had it at two, and at 4.40 he paid cash. So he lost it during the film.
+= 小王拿到了手机，请你吃饺子。|Xiao Wang gets his phone back and treats you to dumplings.
+# flowers|谁送的花|Who sent the flowers?|💐|job
+: 星期一早上，同事小美的桌子上有一束花，没有名字。|On Monday morning there is a bunch of flowers on your colleague Xiaomei's desk, without a name.
+: 办公室里有三个男同事：小张、小李和老陈。小美很想知道是谁。|There are three men in the office: Xiao Zhang, Xiao Li and Lao Chen. Xiaomei would love to know who it was.
+@ note|花里的卡片|The card in the flowers
+你笑的时候，我一天都很高兴。|When you smile, I am happy all day.
+今天晚上七点，老地方见。|Tonight at seven, at the usual place.
+一个喜欢猫的人|Someone who likes cats
+? 写卡片的人喜欢什么？|What does the writer like?
++ 猫|cats
+- 狗|dogs
+- 鸟|birds
+@ receipt|四季花房|Four Seasons flower house
+玫瑰花十一朵，九十九元|Eleven roses, 99 yuan
+星期天晚上八点|Sunday, 8 pm
+请早上八点以前送到公司|Please deliver to the office before 8 am
+? 花是什么时候买的？|When were the flowers bought?
++ 星期天晚上|on Sunday evening
+- 星期一早上|on Monday morning
+- 星期六下午|on Saturday afternoon
+@ chat|小张的朋友圈|Xiao Zhang's Moments
+星期天，晚上九点，在北京机场。|Sunday, 9 pm, at Beijing airport.
+飞机晚点三个小时，累死了！|The plane is three hours late, I'm dead tired!
+我想我的狗了。|I miss my dog.
+? 星期天晚上，小张在哪儿？|Where was Xiao Zhang on Sunday evening?
++ 在机场|at the airport
+- 在花店|at the flower shop
+- 在公司|at the office
+@ list|老陈的日历|Lao Chen's calendar
+星期天：太太的生日，晚上在家吃饭|Sunday: my wife's birthday, dinner at home
+星期一：晚上七点接儿子|Monday: pick up my son at 7 pm
+星期二：给猫买吃的|Tuesday: buy cat food
+? 老陈结婚了吗？|Is Lao Chen married?
++ 结婚了|Yes
+- 没有结婚|No
+- 他有女朋友|He has a girlfriend
+@ note|小李的桌子上|On Xiao Li's desk
+一张照片：两只小猫，一黑一白。|A photo: two kittens, one black, one white.
+一本书：怎么跟喜欢的人说话|A book: how to talk to someone you like
+? 小李的桌子上有什么照片？|What photo is on Xiao Li's desk?
++ 两只猫|two cats
+- 一只狗|a dog
+- 他的太太|his wife
+! 花是谁送的？|Who sent the flowers?
++ 小李|Xiao Li
+- 小张|Xiao Zhang
+- 老陈|Lao Chen
+- 花店的老板|the owner of the flower shop
+= 小张星期天晚上在机场，他喜欢狗。老陈结婚了，星期一七点要接儿子。小李喜欢猫。|Xiao Zhang was at the airport on Sunday evening and likes dogs. Lao Chen is married and picks up his son at seven on Monday. Xiao Li likes cats.
+= 小美笑了：我也喜欢猫。|Xiaomei smiles: I like cats too.
+# cat|咪咪不见了|Mimi is missing|🐈|married
+: 邻居王奶奶的猫咪咪不见了。她很着急，请你帮忙。|The cat of your neighbour Granny Wang, Mimi, is missing. She is very worried and asks you to help.
+@ poster|寻猫启事|Missing cat
+咪咪，三岁，黄色，尾巴是白色的。|Mimi, three years old, yellow with a white tail.
+昨天早上八点在三号楼不见了。|Missing since 8 yesterday morning, building 3.
+它喜欢吃鱼，怕狗。找到的人请打电话！|She likes fish and is afraid of dogs. If you find her, please call!
+? 咪咪是什么样的？|What does Mimi look like?
++ 黄色，白尾巴|yellow, white tail
+- 白色，黄尾巴|white, yellow tail
+- 黑色，没有尾巴|black, no tail
+@ note|保安的本子|The guard's notebook
+八点十分：黄猫从三号楼跑出来，后面有一只大狗。|8.10: a yellow cat runs out of building 3, a big dog behind it.
+八点十五分：猫往北边跑了。|8.15: the cat ran north.
+? 猫往哪儿跑了？|Which way did the cat run?
++ 往北|north
+- 往南|south
+- 往东|east
+@ list|小区地图|Map of the estate
+北边：菜市场和停车场|North: the market and the car park
+南边：学校|South: the school
+东边：公园|East: the park
+? 北边有什么？|What is in the north?
++ 菜市场|the market
+- 学校|the school
+- 公园|the park
+@ chat|邻居们的微信群|The neighbours' chat group
+卖菜的：今天早上谁拿了我的葱？|Vegetable seller: who took my spring onions this morning?
+卖鱼的：我这儿少了两条鱼！|Fishmonger: two of my fish are gone!
+卖肉的：昨天晚上我听见猫叫。|Butcher: I heard a cat last night.
+? 卖鱼的人说什么？|What does the fishmonger say?
++ 少了两条鱼|two fish are missing
+- 多了两条鱼|there are two extra fish
+- 鱼很便宜|the fish is cheap
+@ poster|停车场的牌子|Sign at the car park
+晚上十点关门，早上六点开门|Closes at 10 pm, opens at 6 am
+车下有猫，开车以前请看一看！|Cats under the cars, please look before you drive!
+? 开车以前要做什么？|What should you do before driving off?
++ 看看车下面|look under the car
+- 先付停车费|pay the parking fee
+- 关好车门|close the doors properly
+@ note|鱼店门口|In front of the fish stall
+地上有水，还有小小的脚印，往停车场去。|There is water on the ground, and small footprints leading to the car park.
+? 脚印往哪儿去？|Where do the footprints lead?
++ 停车场|to the car park
+- 学校|to the school
+- 三号楼|to building 3
+! 咪咪在哪儿？|Where is Mimi?
++ 在停车场的车下面|under a car in the car park
+- 在学校里|in the school
+- 在公园的树上|up a tree in the park
+- 在卖肉的人家里|at the butcher's home
+= 它怕狗，往北跑，在市场吃了两条鱼，然后去停车场睡觉。|She was afraid of the dog, ran north, ate two fish at the market and then went to sleep in the car park.
+= 车下面还有四只小猫！王奶奶高兴得哭了。|Under the car there are four kittens as well! Granny Wang cries with joy.
+# painting|茶馆的画|The teahouse painting|🖼️|retired
+: 老茶馆有一幅很贵的画，画的是一匹马。星期五早上，墙上是空的！|The old teahouse has a very valuable painting of a horse. On Friday morning the wall is empty!
+: 只有三个人有钥匙：老板、厨师和服务员小周。|Only three people have a key: the owner, the cook and Xiao Zhou, the waiter.
+@ list|茶馆的上班时间|The teahouse rota
+星期四晚上：厨师和小周|Thursday evening: the cook and Xiao Zhou
+厨师九点下班|The cook finishes at nine
+小周十点关门|Xiao Zhou locks up at ten
+? 谁关的门？|Who locked up?
++ 小周|Xiao Zhou
+- 老板|the owner
+- 厨师|the cook
+@ ticket|火车票|Train ticket
+星期四，北京到西安|Thursday, Beijing to Xi'an
+晚上八点开，第二天早上到|Leaves at 8 pm, arrives the next morning
+姓名：钱老板|Name: Mr Qian, the owner
+? 星期四晚上，老板在哪儿？|Where was the owner on Thursday night?
++ 在火车上|on the train
+- 在茶馆|at the teahouse
+- 在家睡觉|asleep at home
+@ chat|小周和妈妈|Xiao Zhou and his mum
+妈妈：你怎么还没回家？十一点了！|Mum: why aren't you home yet? It's eleven!
+小周：我十点关门以后去医院了，手切到了。|Xiao Zhou: after locking up at ten I went to hospital, I cut my hand.
+小周：医生说没事，十二点到家。|Xiao Zhou: the doctor says it's nothing. Home by twelve.
+? 十点以后小周去哪儿了？|Where did Xiao Zhou go after ten?
++ 去医院|to hospital
+- 去饭店|to a restaurant
+- 去火车站|to the station
+@ receipt|好运出租车|Good Luck taxi
+从茶馆门口到古玩市场|From the teahouse door to the antiques market
+星期四晚上十一点半|Thursday, 11.30 pm
+行李：一个很大很平的包|Luggage: one very large flat bag
+? 出租车去了哪儿？|Where did the taxi go?
++ 古玩市场|to the antiques market
+- 火车站|to the station
+- 医院|to hospital
+@ poster|古玩市场的牌子|Board at the antiques market
+今天的新东西：马的画，一幅，五万元|New today: painting of a horse, one, 50,000 yuan
+卖画的人身上有油和葱的味道！|The man who sold it smelled of oil and spring onions!
+? 卖画的人有什么味道？|What did the seller smell of?
++ 油和葱|oil and spring onions
+- 花和茶|flowers and tea
+- 药|medicine
+! 谁拿了画？|Who took the painting?
++ 厨师|the cook
+- 老板|the owner
+- 小周|Xiao Zhou
+- 出租车司机|the taxi driver
+= 老板在火车上，小周在医院。厨师有钥匙，做饭的人身上有油和葱的味道。|The owner was on the train and Xiao Zhou in hospital. The cook has a key, and somebody who cooks smells of oil and spring onions.
+= 警察找到了画。茶馆找新的厨师！|The police found the painting. The teahouse is looking for a new cook!
+# letter|一封老信|An old letter|✉️|grandparent
+: 你在旧书里找到一封信，是五十年前写给爷爷的，没有人回过。|In an old book you find a letter written to Grandpa fifty years ago. Nobody ever answered it.
+: 写信的人叫阿梅。你想找到她。|It was written by a woman called Amei. You want to find her.
+@ letter|信|The letter
+亲爱的朋友：|Dear friend,
+我明天坐船去南方。海边有一个小城，我爸爸在那里开茶馆。|tomorrow I take the boat to the south. There is a little town by the sea where my father has a teahouse.
+如果你想我，就来找我。门口有一棵很大的树。|If you miss me, come and find me. There is a very big tree at the door.
+阿梅，八月十五日|Amei, 15 August
+? 阿梅去了哪儿？|Where did Amei go?
++ 南方的海边|to the seaside in the south
+- 北方的山里|to the mountains in the north
+- 西边的沙漠|to the desert in the west
+@ note|照片后面|On the back of the photo
+阿梅和爸爸，在厦门|Amei and her father, in Xiamen
+茶馆的名字：听海|Name of the teahouse: Listening to the sea
+? 茶馆在哪个城市？|In which city is the teahouse?
++ 厦门|Xiamen
+- 北京|Beijing
+- 成都|Chengdu
+@ poster|网上的文章|An article online
+听海茶馆十年前搬家了。|The teahouse Listening to the Sea moved ten years ago.
+新地址：花园路六十六号，邮局对面。|New address: 66 Huayuan Road, opposite the post office.
+星期一休息。|Closed on Mondays.
+? 现在茶馆在哪儿？|Where is the teahouse now?
++ 邮局对面|opposite the post office
+- 火车站旁边|next to the station
+- 大树下面|under the big tree
+@ ticket|高铁票|High-speed rail ticket
+福州到厦门，星期二|Fuzhou to Xiamen, Tuesday
+上午十点开，十二点到|Leaves at 10 am, arrives at 12
+七车十二号，靠窗|Coach 7, seat 12, by the window
+? 你几点到厦门？|When do you arrive in Xiamen?
++ 十二点|at twelve
+- 十点|at ten
+- 七点|at seven
+@ note|茶馆的门上|On the teahouse door
+老板在楼上，请大声叫。|The owner is upstairs, please call loudly.
+今天的茶：铁观音|Tea of the day: Tieguanyin
+墙上有一张老照片：一男一女，在船旁边。|On the wall is an old photo: a man and a woman next to a boat.
+? 照片上有几个人？|How many people are in the photo?
++ 两个|two
+- 一个|one
+- 三个|three
+! 墙上的照片里是谁？|Who is in the photo on the wall?
++ 爷爷和阿梅|Grandpa and Amei
+- 阿梅和爸爸|Amei and her father
+- 你和奶奶|you and Grandma
+- 两个客人|two guests
+= 一位老人慢慢走下楼。她看着你，说：你跟他长得一样。|An old lady comes slowly down the stairs. She looks at you and says: you look just like him.
+= 她给你倒茶，你把信给她看。她笑了，又哭了。|She pours you tea, and you show her the letter. She smiles, and then she cries.

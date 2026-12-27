@@ -1,4 +1,4 @@
-const V='city-9526ae8b2b',CORE=["./","index.html","manifest.webmanifest","fonts/city.woff2","fonts/brush.woff2","any-192.png","any-512.png","icon-192.png","icon-512.png"];
+const V='city-6fdb6d82f8',CORE=["./","index.html","manifest.webmanifest","fonts/brush.woff2","fonts/city.woff2","fonts/cloth.woff2","fonts/cute.woff2","fonts/neon.woff2","fonts/paper.woff2","fonts/plaque.woff2","fonts/serif.woff2","any-192.png","any-512.png","icon-192.png","icon-512.png"];
 const fill=()=>caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'}))));
 self.addEventListener('install',e=>e.waitUntil(fill().then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('city-')&&x!=V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));

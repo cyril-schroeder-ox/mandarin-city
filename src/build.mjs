@@ -21,7 +21,7 @@ if(process.argv.includes('--dict')){
 const {d:D,c:K}=JSON.parse(rd('data/dict.json'));
 /* The encyclopedia (src/pedia.py): its words come second to the game's own entries. */
 for(const w in D2)if(!D[w])D[w]=D2[w];
-for(const s of [...PED.sets.flatMap(s=>[s.zh,...s.items.flatMap(i=>[i[0],i[3]])]),...PED.texts.flatMap(t=>[t.zh,...t.items.map(i=>i[0])]),...PED.opp.flat(),...PED.notes.flatMap(n=>[n.sh,n.zh,n.q[0],...n.p.map(x=>x[0])]),...PED.talk.flatMap(t=>[t.zh,...t.items.flatMap(i=>[i[0],i[1],i[5]])]),...PED.chats.flatMap(c=>[c.zh,c.who,...c.L.flatMap(l=>[l[0],...l.slice(2).map(x=>x[0])])])])for(const w of s.split(' '))if(/\p{Script=Han}/u.test(w))words.add(w);
+for(const s of [...PED.sets.flatMap(s=>[s.zh,...s.items.flatMap(i=>[i[0],i[3]])]),...PED.texts.flatMap(t=>[t.zh,...t.items.map(i=>i[0])]),...PED.opp.flat(),...PED.notes.flatMap(n=>[n.sh,n.zh,n.q[0],...n.p.map(x=>x[0])]),...PED.talk.flatMap(t=>[t.zh,...t.items.flatMap(i=>[i[0],i[1],i[5]])]),...PED.cases.flatMap(c=>[c.zh,...[...c.intro,...c.end,...c.who,...c.docs.flatMap(d=>[[d.zh],...d.L,...d.q])].map(x=>x[0])]),...PED.day.flatMap(d=>[d.zh,...[...d.L,...d.q].map(x=>x[0])]),...PED.signs.flatMap(s=>[s[0],...s[2].map(x=>x[0])]),...PED.chats.flatMap(c=>[c.zh,c.who,...c.L.flatMap(l=>[l[0],...l.slice(2).map(x=>x[0])])])])for(const w of s.split(' '))if(/\p{Script=Han}/u.test(w))words.add(w);
 for(const [c,v] of Object.entries(JSON.parse(rd('data/chars2.json'))))K[c]??=v;
 for(const c of GC)if(!K[c]){console.error('No character entry:',c);process.exit(1)}
 const lack=[...words].filter(w=>!D[w]&&!DRAWN.has(w));if(lack.length){console.error('Run with --dict. Missing:',lack.join(' '));process.exit(1)}
@@ -37,7 +37,7 @@ fs.writeFileSync(path.join(OUT,'index.html'),html.replace('<title>',()=>head+'<t
 for(const f of fs.readdirSync(path.join(SRC,'assets')))if(f.endsWith('.woff2')){fs.mkdirSync(path.join(OUT,'fonts'),{recursive:true});fs.copyFileSync(path.join(SRC,'assets',f),path.join(OUT,'fonts',f));fs.copyFileSync(path.join(SRC,'assets',f),path.join(OUT,'dist','claude','fonts',f))}else fs.copyFileSync(path.join(SRC,'assets',f),path.join(OUT,f));
 const ic=(n,s,p)=>({src:n,sizes:s,type:'image/png',purpose:p});
 fs.writeFileSync(path.join(OUT,'manifest.webmanifest'),JSON.stringify({id:'/mandarin-city/',name:'Rénshēng',short_name:'Rénshēng',start_url:'./',scope:'./',display:'standalone',orientation:'portrait',background_color:'#c8281f',theme_color:'#c8281f',icons:[ic('any-192.png','192x192','any'),ic('any-512.png','512x512','any'),ic('icon-192.png','192x192','maskable'),ic('icon-512.png','512x512','maskable')]}));
-const files=['index.html','manifest.webmanifest','fonts/city.woff2','fonts/brush.woff2','any-192.png','any-512.png','icon-192.png','icon-512.png'],h=crypto.createHash('sha1');for(const f of files)h.update(fs.readFileSync(path.join(OUT,f)));const V='city-'+h.digest('hex').slice(0,10);
+const files=['index.html','manifest.webmanifest',...fs.readdirSync(path.join(SRC,'assets')).filter(f=>f.endsWith('.woff2')).sort().map(f=>'fonts/'+f),'any-192.png','any-512.png','icon-192.png','icon-512.png'],h=crypto.createHash('sha1');for(const f of files)h.update(fs.readFileSync(path.join(OUT,f)));const V='city-'+h.digest('hex').slice(0,10);
 /* The reader deletes caches it does not know when it updates, so a file missing from the cache is fetched and stored again. */
 fs.writeFileSync(path.join(OUT,'sw.js'),`const V='${V}',CORE=${JSON.stringify(['./',...files])};
 const fill=()=>caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'}))));

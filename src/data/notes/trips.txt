@@ -516,4 +516,365 @@
 + 看病的地方|where you see a doctor
 - 看书的地方|where you read books
 - 买药的地方|where you buy medicine
-% 繁体字 奶茶 电车 港币 菠萝包
+@ 🫖|menu|洗碗喝茶|Rinse, then tea
+: 喝早茶以前，很多人用热茶洗碗和筷子。水倒在大碗里，这个水不喝！|Before dim sum many people rinse their bowl and chopsticks with hot tea. The water goes into the big bowl, and nobody drinks it!
+每位茶钱：十五元|Tea charge per person: 15 dollars|每位茶錢：十五元
+小点二十元|small dim sum dishes: 20 dollars|小點二十元
+大点三十元|large dim sum dishes: 30 dollars|大點三十元
+? 为什么先把热茶倒在碗里？|Why do they pour hot tea into the bowl first?
++ 为了洗碗|to rinse the bowl
+- 为了做汤|to make soup
+- 为了喝茶|to drink it
+@ 🪑|sign|跟别人一起坐|Sharing a table
+: 茶餐厅人很多，不认识的人会坐在你旁边。这很正常，不用聊天。|These cafes are full, and strangers will sit down at your table. That is normal, and you need not chat.
+人多的时候，请一起坐|When it is busy, please share tables|人多的時候，請一起坐
+每人最少四十元|Minimum order 40 dollars per person|每人最少四十元
+? 不认识的人为什么坐在你旁边？|Why does a stranger sit down next to you?
++ 因为人太多|because it is so full
+- 因为他认识你|because he knows you
+- 因为他要请客|because he is paying
+@ ↗️|sign|中环的扶梯|The Central escalators
+: 中环有一条很长的扶梯，有八百米。早上往下走，十点以后往上走。|Central has a very long chain of escalators, 800 metres. In the morning it runs down, after ten it runs up.
+上午六点到十点：往下|6 to 10 am: down|上午六點到十點：往下
+上午十点到晚上十二点：往上|10 am to midnight: up|上午十點到晚上十二點：往上
+? 下午三点，扶梯往哪儿走？|It is three in the afternoon. Which way does the escalator run?
++ 往上|up
+- 往下|down
+- 不开|it is off
+@ 🧧|poster|过年的利是|Lai see at New Year
+: 香港人叫红包“利是”。过年的时候，结婚的人给没结婚的人，大楼的保安也会收到。|People in Hong Kong call red envelopes lai see. At New Year married people give them to unmarried ones, and to the guards of their building.
+恭喜发财|Wishing you wealth|恭喜發財
+身体健康|Good health|身體健康
+大吉大利|Great luck|大吉大利
+? 谁给红包？|Who gives the envelopes?
++ 结婚的人|married people
+- 小孩|children
+- 没结婚的人|unmarried people
+@ 🌀|sign|台风来了|A typhoon is coming
+: 香港用数字说台风有多大。八号的时候，学校、公司和很多商店都关门。|Hong Kong says with a number how strong a typhoon is. At number 8 schools, offices and many shops close.
+八号风球|Typhoon signal number 8|八號風球
+学校停课|No school|學校停課
+巴士很快停开|Buses will stop soon|巴士很快停開
+? 现在是八号，你怎么办？|It is number 8 now. What do you do?
++ 在酒店里等|wait in the hotel
+- 去海边拍照|take photos by the sea
+- 去上课|go to class
+= 唔該|m4 goi1|麻烦你|please; thanks for a small favour|yue|For waiters, drivers and anyone who holds a door. Presents get 多謝 instead.
+= 多謝|do1 ze6|谢谢|thank you, for a present|yue|唔該 is for favours, 多謝 for gifts.
+= 埋單|maai4 daan1|买单|the bill, please|yue|The Mandarin 买单 was borrowed from this.
+= 的士|dik1 si2|出租车|taxi|yue|English "taxi", heard by Cantonese ears. The mainland 打的, to take a taxi, comes from it.
+= 巴士|baa1 si2|公交车|bus|yue|From English "bus".
+= 士多|si6 do1|小卖部|corner shop|yue|From English "store".
+= 士多啤梨|si6 do1 be1 lei2|草莓|strawberry|yue|From English "strawberry", sound by sound.
+= 走冰|zau2 bing1|不加冰|no ice|yue|走 means "leave out" when you order: 走糖 is no sugar.
+= 早晨|zou2 san4|早上好|good morning|yue|In Mandarin 早晨 is only the time of day.
+= 搭枱|daap3 toi2|拼桌|to share a table with strangers|yue|You will hear it as a question in every busy cafe.
+= 幾多錢|gei2 do1 cin2|多少钱|how much is it?|yue|Shops write prices in Hong Kong dollars, 蚊 when spoken.
+= 單車|daan1 ce1|自行车|bicycle|yue|Mainland apps say 共享单车 for shared bikes.
+= 雪糕|syut3 gou1|冰淇淋|ice cream|yue|Literally "snow cake".
+= 靚仔|leng3 zai2|帅哥|handsome (to a young man)|yue|Market sellers call everybody this.
+% 繁体字 奶茶 电车 港币 菠萝包 台风 红包
+
+# 新加坡|four languages, one city|🦁|#c8283c|飞机
+@ ✈️|sign|到新加坡|Arriving
+: 新加坡人说英语、华语、马来语和泰米尔语。这里也写简体字。|Singapore speaks English, Mandarin, Malay and Tamil. Simplified characters are used here too.
+德士站|Taxi stand
+地铁：往市区|MRT: to the city
+巴士站|Bus stop
+? 你想坐出租车，去哪儿？|You want a taxi. Where do you go?
++ 德士站|the taxi stand
+- 地铁站|the MRT station
+- 巴士站|the bus stop
+@ 🍜|menu|小贩中心|The hawker centre
+: 小贩中心有几十个小摊，又便宜又好吃。先找座位，再去点菜。|A hawker centre has dozens of stalls, cheap and good. Find a seat first, then order.
+海南鸡饭|Hainanese chicken rice
+叻沙|laksa, spicy coconut noodle soup
+炒粿条|char kway teow, fried flat noodles
+? 在小贩中心先做什么？|What do you do first at a hawker centre?
++ 找座位|find a seat
+- 点菜|order
+- 付钱|pay
+@ 🧻|sign|桌子上的纸巾|The tissues on the table
+: 桌子上有一包纸巾，意思是“这里有人”。吃完以后，要自己把盘子拿回去，不然会罚款。|A pack of tissues on a table means "taken". After eating you take your tray back yourself, or you may be fined.
+请把盘子拿回这里|Please return trays here
+不还盘子会罚款|Not returning trays may be fined
+? 桌子上有一包纸巾，你能坐吗？|There is a pack of tissues on the table. Can you sit there?
++ 不能，有人了|no, it is taken
+- 能，没有人|yes, nobody is there
+- 能，纸巾是送的|yes, the tissues are free
+@ ☕|menu|点一杯咖啡|Ordering a coffee
+: 老咖啡店里，咖啡有很多名字。这些话有福建话、马来语和广东话。|In an old coffee shop, coffee has many names, a mix of Hokkien, Malay and Cantonese.
+Kopi：加糖和炼奶|Kopi: with sugar and condensed milk
+Kopi O：加糖，不加奶|Kopi O: with sugar, no milk
+Kopi O kosong：不加糖，不加奶|Kopi O kosong: no sugar, no milk
+? 你要糖，不要奶。你点什么？|You want sugar but no milk. What do you order?
++ Kopi O|Kopi O
+- Kopi|Kopi
+- Kopi O kosong|Kopi O kosong
+@ 🏢|sign|组屋|Public housing
+: 大部分新加坡人住在组屋里。楼下是空的，大家在那里聊天、下棋、办婚礼。|Most Singaporeans live in public housing blocks. The open ground floor is for chatting, chess and weddings.
+大牌一百二十三|Block 123
+八楼，十二号|8th floor, number 12
+不要从楼上丢东西|Do not throw things from upstairs
+? 大部分新加坡人住在哪里？|Where do most Singaporeans live?
++ 组屋|in public housing
+- 酒店|in hotels
+- 小贩中心|in the hawker centre
+@ 🚇|sign|地铁的规矩|MRT rules
+: 在地铁里不能吃东西，也不能喝水。榴莲味道很大，也不能带。|No eating and no drinking on the MRT. Durian smells strongly, so it is banned too.
+不能吃东西、喝东西|No eating or drinking
+不能带榴莲|No durians
+请给老人让座|Please give your seat to older people
+? 什么水果不能带上地铁？|Which fruit may not go on the MRT?
++ 榴莲|durian
+- 苹果|apples
+- 香蕉|bananas
+@ 🥢|poster|过年捞鱼生|Tossing the New Year salad
+: 过年的时候，大家站起来，用筷子把鱼生往上捞，越高越好，一边捞一边大声说好话。|At New Year everybody stands up and tosses the raw fish salad with chopsticks, the higher the better, shouting good wishes.
+年年有余|Plenty every year
+大吉大利|Great luck
+步步高升|Rising step by step
+? 鱼生要怎么捞？|How do you toss the salad?
++ 越高越好|the higher the better
+- 越慢越好|the slower the better
+- 一个人捞|all alone
+= 德士|dé shì|出租车|taxi|sg|From English "taxi", by another road than Hong Kong's 的士.
+= 巴刹|bā shā|菜市场|market|sg|From Malay "pasar", which came from Persian "bazaar".
+= 巴士|bā shì|公交车|bus|sg|Shared with Hong Kong.
+= 罗里|luó lǐ|卡车|lorry|sg|From English "lorry".
+= 乐龄|lè líng|老年人|older people|sg|"Happy age": the polite word on every sign.
+= 华语|huá yǔ|普通话|Mandarin|sg|普通话 is what mainlanders call it.
+= 拜一|bài yī|星期一|Monday|sg|拜二, 拜三 and so on; Sunday is 礼拜天.
+= 一个字|yí gè zì|五分钟|five minutes|sg|One number on the clock face. 三个字 is a quarter of an hour.
+= 散钱|sǎn qián|零钱|small change|sg|From the southern dialects.
+= 做工|zuò gōng|上班|to work|sg|On the mainland 做工 sounds like work with your hands.
+= chope|"chohp"|占座位|to keep a seat|en|Singlish. A pack of tissues does it.
+= Can lah!|"can la"|可以啊|Sure you can!|en|Singlish. "lah" makes it friendly.
+= paiseh|"pai-seh"|不好意思|embarrassed; sorry|nan|From Hokkien 歹勢.
+= kiasu|"kya-soo"|怕输|afraid to miss out|nan|From Hokkien 驚輸, "afraid to lose". People say it about themselves.
+= kosong|"ko-song"|不加糖|with nothing in it (coffee: no sugar)|ms|Malay for "empty".
+% 组屋 榴莲 纸巾 罚款 新加坡 小贩 华语
+
+# 台北|night markets and small courtesies|🧋|#2f7a5a|飞机
+@ 🚇|sign|到台北|Arriving
+: 台北的地铁叫捷运，出租车叫计程车。台湾写繁体字。|The metro in Taipei is called jieyun, a taxi jichengche. Taiwan writes traditional characters.
+捷运：往市区|Metro: to the city|捷運：往市區
+计程车|Taxis|計程車
+公车|Buses|公車
+? 你想坐地铁，看哪个？|You want the metro. Which sign is it?
++ 捷运|metro
+- 计程车|taxi
+- 公车|bus
+@ 🚫|sign|捷运的规矩|Metro rules
+: 过了黄线，不能吃东西，不能喝水，也不能吃口香糖。深蓝色的座位叫博爱座，留给老人和孕妇。|Past the yellow line there is no eating, no drinking, not even water, and no chewing gum. The dark blue seats are kept for older people and pregnant women.
+禁止饮食|No food or drink|禁止飲食
+博爱座|Priority seat|博愛座
+请先下后上|Let people off first|請先下後上
+? 在捷运里可以喝水吗？|May you drink water in the metro?
++ 不可以|no
+- 可以|yes
+- 晚上可以|yes, in the evening
+@ 🌙|menu|夜市|The night market
+: 晚上去夜市，每个小摊买一点，一边走一边吃。奶茶可以选甜不甜、冰不冰。|In the evening you go to the night market, buy a little at each stall and eat as you walk. For milk tea you choose how sweet and how cold.
+珍珠奶茶，半糖少冰|bubble tea, half the sugar, little ice|珍珠奶茶，半糖少冰
+臭豆腐|stinky tofu|臭豆腐
+芒果冰|mango ice|芒果冰
+? “半糖”是什么意思？|What does "half sugar" mean?
++ 糖少一半|half as much sugar
+- 没有糖|no sugar
+- 特别甜|extra sweet
+@ 🗑️|note|倒垃圾|Taking out the rubbish
+: 晚上听到音乐，不要买冰淇淋，那是垃圾车！大家拿着垃圾下楼。|If you hear music in the evening, don't go for ice cream: it is the rubbish truck! Everybody comes down with their bags.
+垃圾车：晚上七点半|Rubbish truck: 7.30 pm|垃圾車：晚上七點半
+星期三和星期天不来|Not on Wednesdays and Sundays|星期三和星期天不來
+? 晚上听到这个音乐，大家做什么？|What does everybody do when the music comes?
++ 拿着垃圾下楼|go down with the rubbish
+- 买冰淇淋|buy ice cream
+- 跳舞|dance
+@ 🧾|sign|小票可以中奖|The lucky receipt
+: 台湾的小票上有号码，每两个月开一次奖。便利店门口常常有盒子，你可以把小票送给需要帮助的人。|Receipts in Taiwan carry a number, and every two months there is a draw. Shops have a box where you can give your receipts to charity.
+统一发票|Uniform receipt|統一發票
+今天开奖|Draw today|今天開獎
+? 为什么不要丢小票？|Why should you keep the receipt?
++ 可能中奖|it may win
+- 可以坐车|it is a bus ticket
+- 可以换水果|you can swap it for fruit
+@ 🙏|sign|去龙山寺|Longshan Temple
+: 从右边的门进，从左边的门出。门槛要跨过去，不要踩。|Go in by the door on the right and out by the one on the left. Step over the threshold, never on it.
+入口：右边|Entrance: right|入口：右邊
+出口：左边|Exit: left|出口：左邊
+请不要踩门槛|Please do not step on the threshold|請不要踩門檻
+? 从哪边的门进去？|Which door do you go in by?
++ 右边|the right
+- 左边|the left
+- 中间|the middle
+@ 🙇|note|不好意思|Excuse me, sorry, thanks
+: 台湾人常常说“不好意思”。问路、点菜、请别人让一下，都先说这一句。|People in Taiwan say 不好意思 all the time: to ask the way, to order, to get past somebody.
+不好意思，借过|Excuse me, may I get past|不好意思，借過
+不好意思，请问厕所在哪里|Excuse me, where is the toilet|不好意思，請問廁所在哪裡
+? “借过”是什么意思？|What does 借过 mean?
++ 请让我过去|please let me through
+- 请借我钱|please lend me money
+- 请你过来|please come here
+= 捷運|jié yùn|地铁|metro|tw|"Fast transport".
+= 計程車|jì chéng chē|出租车|taxi|tw|"Car that counts the distance".
+= 公車|gōng chē|公交车|bus|tw|On the mainland 公车 can also be an official's car.
+= 機車|jī chē|摩托车|scooter, motorbike|tw|Taipei runs on them. As slang it means somebody is a pain.
+= 腳踏車|jiǎo tà chē|自行车|bicycle|tw|"Pedal car". The shared yellow ones are called YouBike.
+= 便當|biàn dāng|盒饭|boxed meal|tw|From Japanese "bento". The ones sold on trains are famous.
+= 鳳梨|fèng lí|菠萝|pineapple|tw|Its Hokkien name sounds like "luck comes", so pineapple cakes are the present to bring.
+= 馬鈴薯|mǎ líng shǔ|土豆|potato|tw|Careful: 土豆 means peanuts to many people in Taiwan.
+= 泡麵|pào miàn|方便面|instant noodles|tw|"Soaked noodles". Understood on the mainland too.
+= 早安|zǎo ān|早上好|good morning|tw|Shops greet you with it.
+= 冷氣|lěng qì|空调|air conditioning|tw|"Cold air".
+= 歹勢|pháinn-sè|不好意思|sorry, excuse me|nan|Taiwanese Hokkien. The same word as "paiseh" in Singapore.
+% 捷运 夜市 垃圾车 中奖 台湾 座位 便当
+
+# 澳门|Cantonese, with a Portuguese past|🥧|#2f6fb0|船
+@ ⛴️|sign|到澳门|Arriving
+: 从香港坐船，一个小时就到。这里说广东话，路牌上还有葡萄牙文。|It is an hour by ferry from Hong Kong. People speak Cantonese, and the street signs are in Portuguese too.
+码头|Ferry terminal|碼頭
+往市中心|To the centre|往市中心
+请准备零钱|Exact change, please|請準備零錢
+? 坐巴士以前，你要准备什么？|What do you need before you take the bus?
++ 零钱|small change
+- 照片|a photo
+- 葡萄|grapes
+@ ⛪|sign|大三巴|The Ruins of St Paul's
+: 大三巴以前是一个教堂。1835年着火以后，只有前面的墙还在。|This used to be a church. After a fire in 1835 only the front wall was left.
+大三巴牌坊|Ruins of St Paul's|大三巴牌坊
+免费参观|Free entry|免費參觀
+? 现在还有什么？|What is still there?
++ 前面的墙|the front wall
+- 一个学校|a school
+- 一个机场|an airport
+@ 🥧|menu|葡挞和手信|Egg tarts and presents
+: 葡挞外面脆，里面软，要热的时候吃。手信是带回家送人的点心，很多店可以先尝一块。|Portuguese egg tarts are crisp outside, soft inside, best eaten hot. 手信 are sweets to bring home as presents, and many shops let you try a piece.
+葡挞|Portuguese egg tart|葡撻
+杏仁饼|almond biscuits|杏仁餅
+免费试吃|free tasting|免費試吃
+? “手信”是什么？|What is 手信?
++ 送人的点心|sweets to give away
+- 一封信|a letter
+- 一个手机|a phone
+@ 💵|sign|两种钱|Two kinds of money
+: 澳门有自己的钱，叫澳门元。商店一般也收港币，可是在香港不能用澳门元。|Macau has its own money, the pataca. Shops usually take Hong Kong dollars as well, but in Hong Kong you can't use patacas.
+我们收港币|We take Hong Kong dollars|我們收港幣
+一元港币就是一元澳门元|1 Hong Kong dollar = 1 pataca|一元港幣就是一元澳門元
+? 澳门元在香港能用吗？|Can you use patacas in Hong Kong?
++ 不能|no
+- 能|yes
+- 周末能|at weekends
+@ 🪧|sign|漂亮的路牌|The tiled street signs
+: 澳门的路牌是蓝白色的瓷砖，上面有中文和葡萄牙文。有的名字很可爱。|Macau's street signs are blue and white tiles, in Chinese and Portuguese. Some names are lovely.
+恋爱巷|Love Lane (Travessa da Paixão)|戀愛巷
+大街|Main street (Rua)|大街
+? 路牌上有几种文字？|How many scripts are on the signs?
++ 两种|two
+- 一种|one
+- 五种|five
+@ 🎰|sign|赌场|The casinos
+: 澳门的赌场很有名。二十一岁以上才能进去，里面不能拍照。|Macau is famous for its casinos. You must be 21 to enter, and photos are not allowed inside.
+不到二十一岁不能进|No entry under 21|不到二十一歲不能進
+禁止拍照|No photos|禁止拍照
+? 你二十岁，能进去吗？|You are twenty. May you go in?
++ 不能|no
+- 能|yes
+- 晚上能|yes, at night
+@ 🍛|menu|澳门菜|Macanese food
+: 澳门菜是广东菜和葡萄牙菜在一起。“葡国鸡”是澳门人做出来的，在葡萄牙没有这个菜。|Macanese food is Cantonese and Portuguese cooking in one. "Portuguese chicken" was invented in Macau; Portugal does not know it.
+葡国鸡|"Portuguese chicken" in mild coconut curry|葡國雞
+猪扒包|pork chop bun|豬扒包
+? “葡国鸡”是哪里的菜？|Where does "Portuguese chicken" come from?
++ 澳门|Macau
+- 葡萄牙|Portugal
+- 四川|Sichuan
+= 手信|sau2 seon3|特产|local sweets as a present|yue|Said in Hong Kong too. Coming home without any is bad form.
+= 唔使|m4 sai2|不用|no need|yue|The answer to 唔該: 唔使唔該, "no thanks needed".
+= 飲茶|jam2 caa4|喝早茶|to go for dim sum|yue|Literally "to drink tea", but it is about the food.
+= 食飯|sik6 faan6|吃饭|to eat|yue|Cantonese kept the old word 食; Mandarin has it in 食物.
+= 靚|leng3|漂亮|beautiful|yue|For people, clothes and good vegetables.
+= 而家|ji4 gaa1|现在|now|yue|Often written 依家 in messages.
+= 聽日|ting1 jat6|明天|tomorrow|yue|今天 is 今日, 昨天 is 尋日.
+= 邊度|bin1 dou6|哪里|where|yue|洗手間喺邊度? Where is the toilet?
+= 乜嘢|mat1 je5|什么|what|yue|These characters exist only for Cantonese.
+= 返工|faan1 gung1|上班|to go to work|yue|Coming home from work is 放工.
+= 細路|sai3 lou6|小孩|child|yue|細 is "small" in Cantonese.
+% 澳门 葡挞 零钱 教堂 码头 赌场 瓷砖
+
+# 吉隆坡|three cultures at one table|🏙️|#b8860b|飞机
+@ ✈️|sign|到吉隆坡|Arriving
+: 马来西亚有马来人、华人和印度人。很多华人会说华语、广东话、马来语和英语。这里写简体字。|Malaysia has Malays, Chinese and Indians. Many Chinese Malaysians speak Mandarin, Cantonese, Malay and English. Simplified characters are used here.
+快铁：往市区|Express train: to the city
+换钱：令吉|Money exchange: ringgit
+德士|Taxis
+? 在马来西亚用什么钱？|What money do you use in Malaysia?
++ 令吉|ringgit
+- 人民币|renminbi
+- 港币|Hong Kong dollars
+@ 🏙️|sign|双子塔|The Twin Towers
+: 双子塔有八十八层。两个塔中间有一座桥，在四十一层。|The Twin Towers have 88 floors. A bridge joins them on the 41st.
+天桥：四十一层|Skybridge: level 41
+星期一不开|Closed on Mondays
+? 桥在几层？|Which floor is the bridge on?
++ 四十一层|the 41st
+- 八十八层|the 88th
+- 一层|the first
+@ 🫓|menu|嘛嘛档|The mamak stall
+: 嘛嘛档是印度穆斯林开的小饭馆，常常开到很晚。大家在那里吃饼、喝拉茶、看足球。|A mamak is an eatery run by Indian Muslims, often open very late. People eat flatbread, drink pulled tea and watch football there.
+印度煎饼|roti canai, flaky flatbread
+拉茶|teh tarik, milk tea poured from high up
+没有猪肉，没有酒|no pork, no alcohol
+? 嘛嘛档没有什么？|What will you not find there?
++ 猪肉和酒|pork and alcohol
+- 茶和饼|tea and flatbread
+- 足球|football
+@ 🕌|sign|清真寺|At a mosque
+: 进清真寺以前要脱鞋，衣服要长。女人要戴头巾，门口常常可以借。|Before entering a mosque you take off your shoes, and clothes must be long. Women cover their hair; scarves can often be borrowed at the door.
+请脱鞋|Please take off your shoes
+请穿长衣服|Please wear long clothes
+祈祷的时候不能参观|No visits during prayers
+? 进去以前先做什么？|What do you do before going in?
++ 脱鞋|take off your shoes
+- 买酒|buy wine
+- 洗衣服|wash your clothes
+@ 🤲|note|用右手|The right hand
+: 很多人用手吃饭，只用右手。给别人东西也用右手。不要摸别人的头，指路用大拇指。|Many people eat with their hand, and only the right one. Give things with the right hand too. Never touch anyone's head, and point with your thumb.
+用右手给东西|Give things with the right hand
+用大拇指指路|Point the way with your thumb
+不要摸头|Do not touch heads
+? 给别人东西，用哪只手？|Which hand do you give things with?
++ 右手|the right
+- 左手|the left
+- 都可以|either
+@ 🍲|menu|茶室|The coffee shop
+: 茶室里有好几个小摊，你可以每个都点一点。肉骨茶是用药材煮的排骨汤，里面没有茶。|A coffee shop holds several stalls, and you may order from each. Bak kut teh is a pork rib soup with herbs. There is no tea in it.
+肉骨茶|bak kut teh, "meat bone tea"
+福建面|Hokkien noodles, dark and thick
+白咖啡|white coffee, from Ipoh
+? 肉骨茶里有茶吗？|Is there tea in bak kut teh?
++ 没有|no
+- 有|yes
+- 有一点|a little
+@ 🏮|poster|去别人家过节|Open house
+: 过节的时候，大家开门请客。华人过春节，马来人过开斋节，印度人过屠妖节，朋友都来吃饭。|At festivals people open their doors. The Chinese at Spring Festival, the Malays at Hari Raya, the Indians at Deepavali: friends of all kinds come to eat.
+春节|Spring Festival
+开斋节|Hari Raya, the end of Ramadan
+屠妖节|Deepavali, the festival of lights
+? 过节的时候，朋友请你去做什么？|What do friends invite you for at a festival?
++ 去他家吃饭|to eat at their home
+- 去公司开会|to a meeting at the office
+- 去学校考试|to an exam at school
+= 巴刹|bā shā|菜市场|market|my|From Malay "pasar".
+= 德士|dé shì|出租车|taxi|my|The same word as in Singapore.
+= 罗里|luó lǐ|卡车|lorry|my|From English "lorry".
+= 脚车|jiǎo chē|自行车|bicycle|my|"Foot car".
+= 冷气|lěng qì|空调|air conditioning|my|Bring a jumper: malls are cold.
+= 吃风|chī fēng|去玩|to go on an outing|my|"Eat the wind", word for word from Malay "makan angin".
+= makan|"ma-kan"|吃饭|to eat|ms|Malay. 去 makan? is heard in every office.
+= terima kasih|"te-ri-ma ka-seh"|谢谢|thank you|ms|Malay. The answer is "sama-sama".
+= boleh|"bo-leh"|可以|can, all right|ms|Malay. "Boleh? Boleh!" is a whole conversation.
+= tidak pedas|"tee-da pe-das"|不辣|not spicy|ms|Malay. In speech it is "tak pedas".
+= air kosong|"a-yer ko-song"|白开水|plain water|ms|Malay: "empty water". It has nothing to do with air.
+= tapau|"ta-pow"|打包|takeaway|yue|Cantonese 打包, used in every language of the city.
+% 马来西亚 令吉 清真寺 肉骨茶 拉茶 右手 华人

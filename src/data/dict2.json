@@ -67,10 +67,6 @@
 "yì jiā rén",
 "the whole family"
 ],
-"一层": [
-"yì céng",
-"one layer; one floor"
-],
 "一年四季": [
 "yī nián sì jì",
 "all year round"
@@ -583,6 +579,10 @@
 "zhōng yāng",
 "central; middle; center"
 ],
+"中奖": [
+"zhòng jiǎng",
+"to win a prize"
+],
 "中山陵": [
 "Zhōng shān líng",
 "Sun Yat-sen Mausoleum"
@@ -891,6 +891,10 @@
 "rén shù",
 "number of people"
 ],
+"人民币": [
+"rén mín bì",
+"Renminbi; Chinese Yuan"
+],
 "人民广场": [
 "Rén mín Guǎng chǎng",
 "People's Square, Shanghai"
@@ -974,6 +978,10 @@
 "代收": [
 "dài shōu",
 "to receive something on another's behalf"
+],
+"令吉": [
+"lìng jí",
+"ringgit, the money of Malaysia"
 ],
 "以上": [
 "yǐ shàng",
@@ -1143,6 +1151,10 @@
 "pián yi yì diǎn",
 "a bit cheaper"
 ],
+"便当": [
+"biàn dāng",
+"convenient; handy; easy"
+],
 "俄式": [
 "é shì",
 "Russian style"
@@ -1239,6 +1251,10 @@
 "jià rì",
 "holiday; non-working day"
 ],
+"做出": [
+"zuò chū",
+"to put out; to issue"
+],
 "做客": [
 "zuò kè",
 "to be a guest or visitor"
@@ -1254,6 +1270,10 @@
 "停下来": [
 "tíng xià lái",
 "to stop"
+],
+"停开": [
+"tíng kāi",
+"to stop running"
 ],
 "停止": [
 "tíng zhǐ",
@@ -1386,6 +1406,10 @@
 "公路": [
 "gōng lù",
 "highway; road"
+],
+"公车": [
+"gōng chē",
+"bus; car belonging to an organization and used by its members"
 ],
 "六月": [
 "liù yuè",
@@ -1759,6 +1783,10 @@
 "pàn duàn",
 "to judge; to determine; judgment"
 ],
+"利是": [
+"lì shì",
+"lai see, the Hong Kong word for a red envelope"
+],
 "别闹": [
 "bié nào",
 "Stop it, be serious"
@@ -2027,6 +2055,14 @@
 "bàn táng",
 "half sugar"
 ],
+"华人": [
+"huá rén",
+"ethnic Chinese person or people"
+],
+"华语": [
+"Huá yǔ",
+"Chinese language"
+],
 "单位": [
 "dān wèi",
 "unit; work unit"
@@ -2083,6 +2119,14 @@
 "bó shì",
 "doctor; court academician; Ph.D."
 ],
+"博爱座": [
+"bó ài zuò",
+"priority seat (Taiwan)"
+],
+"占": [
+"zhàn",
+"to take possession of; to occupy; to take up"
+],
 "卡车": [
 "kǎ chē",
 "lorry, truck"
@@ -2110,6 +2154,10 @@
 "印度": [
 "Yìn dù",
 "India"
+],
+"印度人": [
+"Yìn dù rén",
+"Indian; Indian people"
 ],
 "印章": [
 "yìn zhāng",
@@ -2246,6 +2294,10 @@
 "双十一": [
 "shuāng shí yī",
 "Singles' Day sales"
+],
+"双子塔": [
+"shuāng zǐ tǎ",
+"the Twin Towers"
 ],
 "双数": [
 "shuāng shù",
@@ -2455,6 +2507,10 @@
 "tái qiú",
 "billiards"
 ],
+"右手": [
+"yòu shǒu",
+"right hand; right-hand side"
+],
 "右转": [
 "yòu zhuǎn",
 "to turn right"
@@ -2462,6 +2518,10 @@
 "号码": [
 "hào mǎ",
 "number"
+],
+"叻沙": [
+"lè shā",
+"laksa, spicy noodle soup of Southeast Asia"
 ],
 "吃了吗": [
 "chī le ma",
@@ -2514,6 +2574,10 @@
 "吉他": [
 "jí tā",
 "guitar"
+],
+"吉隆坡": [
+"Jí lóng pō",
+"Kuala Lumpur, capital of Malaysia"
 ],
 "同仁堂": [
 "Tóng rén táng",
@@ -2719,6 +2783,10 @@
 "hé shang",
 "Buddhist monk"
 ],
+"咖啡店": [
+"kā fēi diàn",
+"café; coffee shop"
+],
 "咖喱": [
 "gā lí",
 "curry"
@@ -2862,6 +2930,10 @@
 "嘎哈": [
 "gà há",
 "do what? (north-east, = 干啥)"
+],
+"嘛嘛档": [
+"mā ma dàng",
+"mamak stall, Indian Muslim eatery"
 ],
 "嘴": [
 "zuǐ",
@@ -3067,6 +3139,10 @@
 "lā jī dài",
 "bin bag"
 ],
+"垃圾车": [
+"lā jī chē",
+"garbage truck"
+],
 "埃及": [
 "āi jí",
 "Egypt"
@@ -3240,8 +3316,12 @@
 "nighttime; evening or night"
 ],
 "大三巴": [
-"Dà sān bā",
-"Ruins of St. Paul's"
+"dà sān bā",
+"the Ruins of St Paul's"
+],
+"大三巴牌坊": [
+"dà sān bā pái fāng",
+"the Ruins of St Paul's"
 ],
 "大事": [
 "dà shì",
@@ -3266,6 +3346,10 @@
 "大号": [
 "dà hào",
 "large size"
+],
+"大吉大利": [
+"dà jí dà lì",
+"great luck, great profit; everything is thriving"
 ],
 "大城市": [
 "dà chéng shì",
@@ -3327,6 +3411,10 @@
 "dà piàn",
 "wide expanse; large area; vast stretch"
 ],
+"大牌": [
+"dà pái",
+"block number (Singapore)"
+],
 "大王": [
 "dà wáng",
 "king; magnate"
@@ -3366,6 +3454,10 @@
 "大连": [
 "Dà lián",
 "Dalian"
+],
+"大部分": [
+"dà bù fen",
+"in large part; the greater part; the majority"
 ],
 "大闸蟹": [
 "dà zhá xiè",
@@ -3482,6 +3574,10 @@
 "头像": [
 "tóu xiàng",
 "profile picture"
+],
+"头巾": [
+"tóu jīn",
+"cloth head covering worn by men in ancient times; headscarf; kerchief"
 ],
 "头盔": [
 "tóu kuī",
@@ -3658,6 +3754,10 @@
 "孕": [
 "yùn",
 "pregnant"
+],
+"孕妇": [
+"yùn fù",
+"pregnant woman"
 ],
 "字典": [
 "zì diǎn",
@@ -3919,6 +4019,10 @@
 "xiǎo tí qín",
 "violin"
 ],
+"小摊": [
+"xiǎo tān",
+"vendor's stall"
+],
 "小时候": [
 "xiǎo shí hou",
 "in one's childhood"
@@ -3986,6 +4090,14 @@
 "小蛮腰": [
 "xiǎo mán yāo",
 "slim waist; nickname of Canton Tower"
+],
+"小贩": [
+"xiǎo fàn",
+"peddler; hawker"
+],
+"小贩中心": [
+"xiǎo fàn zhōng xīn",
+"hawker centre"
 ],
 "小路": [
 "xiǎo lù",
@@ -4075,6 +4187,10 @@
 "Tú Yōu yōu",
 "Tu Youyou, Nobel Prize winner"
 ],
+"屠妖节": [
+"tú yāo jié",
+"Deepavali"
+],
 "山东": [
 "Shān dōng",
 "Shandong (province)"
@@ -4155,6 +4271,10 @@
 "zuǒ yòu",
 "about; roughly"
 ],
+"左手": [
+"zuǒ shǒu",
+"left hand; left-hand side"
+],
 "左转": [
 "zuǒ zhuǎn",
 "to turn left"
@@ -4178,6 +4298,14 @@
 "已满": [
 "yǐ mǎn",
 "full"
+],
+"巴士": [
+"bā shì",
+"bus; motor coach"
+],
+"巴士站": [
+"bā shì zhàn",
+"bus stop"
 ],
 "巴西": [
 "Bā xī",
@@ -4218,6 +4346,10 @@
 "希望": [
 "xī wàng",
 "to hope; a hope; a wish"
+],
+"带回": [
+"dài huí",
+"to bring back"
 ],
 "带子": [
 "dài zi",
@@ -4299,6 +4431,10 @@
 "nián shòu",
 "the Nian monster"
 ],
+"年年有余": [
+"nián nián yǒu yú",
+"lit. have abundance year after year"
+],
 "年底": [
 "nián dǐ",
 "the end of the year; year-end"
@@ -4379,6 +4515,10 @@
 "kāi yè",
 "to open a business; to open a practice; open"
 ],
+"开奖": [
+"kāi jiǎng",
+"to announce the winners in a lottery"
+],
 "开学": [
 "kāi xué",
 "start of term"
@@ -4394,6 +4534,10 @@
 "开心果": [
 "kāi xīn guǒ",
 "pistachio"
+],
+"开斋节": [
+"kāi zhāi jié",
+"Hari Raya, the end of Ramadan"
 ],
 "开机": [
 "kāi jī",
@@ -4535,6 +4679,14 @@
 "wēi là",
 "slightly spicy"
 ],
+"德士": [
+"dé shì",
+"taxi (Singapore, Malaysia)"
+],
+"德士站": [
+"dé shì zhàn",
+"taxi stand (Singapore)"
+],
 "德语": [
 "Dé yǔ",
 "German"
@@ -4578,6 +4730,10 @@
 "快速": [
 "kuài sù",
 "fast; high-speed; rapid"
+],
+"快铁": [
+"kuài tiě",
+"express train"
 ],
 "快餐": [
 "kuài cān",
@@ -4634,6 +4790,10 @@
 "总结": [
 "zǒng jié",
 "to sum up; to conclude; summary"
+],
+"恋爱巷": [
+"liàn ài xiàng",
+"Love Lane"
 ],
 "恐怕": [
 "kǒng pà",
@@ -4770,6 +4930,10 @@
 "扇贝": [
 "shàn bèi",
 "scallop"
+],
+"手信": [
+"shǒu xìn",
+"local sweets as a present (Cantonese word)"
 ],
 "手划船": [
 "shǒu huá chuán",
@@ -4967,6 +5131,10 @@
 "dàn dàn miàn",
 "dandan noodles"
 ],
+"拉茶": [
+"lā chá",
+"pulled milk tea"
+],
 "拉萨": [
 "Lā sà",
 "Lhasa"
@@ -5027,6 +5195,10 @@
 "quán jī",
 "boxing"
 ],
+"拼桌": [
+"pīn zhuō",
+"to sit at a table with others with whom one is unacquainted"
+],
 "拼音": [
 "pīn yīn",
 "pinyin"
@@ -5071,6 +5243,10 @@
 "zhǐ zhe",
 "pointing at"
 ],
+"指路": [
+"zhǐ lù",
+"to give directions"
+],
 "按": [
 "àn",
 "to press"
@@ -5107,9 +5283,17 @@
 "niē",
 "to hold between the thumb and fingers; to pinch; to mold"
 ],
+"捞": [
+"lāo",
+"to fish up; to dredge up"
+],
 "换钱": [
 "huàn qián",
 "to change money; to sell"
+],
+"捷运": [
+"jié yùn",
+"mass rapid transit; subway"
 ],
 "掉下": [
 "diào xià",
@@ -5391,6 +5575,10 @@
 "Xīn jiā pō",
 "Singapore"
 ],
+"新加坡人": [
+"Xīn jiā pō rén",
+"Singaporean person; Singaporean"
+],
 "新华书店": [
 "Xīn huá Shū diàn",
 "Xinhua Bookstore, China's largest bookstore chain"
@@ -5611,10 +5799,6 @@
 "pǔ tōng",
 "common; ordinary; general"
 ],
-"普通话": [
-"pǔ tōng huà",
-"Mandarin"
-],
 "普遍": [
 "pǔ biàn",
 "universal; general; widespread"
@@ -5678,6 +5862,10 @@
 "最好": [
 "zuì hǎo",
 "best; had better"
+],
+"最少": [
+"zuì shǎo",
+"at least; minimum; lowest"
 ],
 "最终": [
 "zuì zhōng",
@@ -5886,6 +6074,10 @@
 "李小龙": [
 "Lǐ Xiǎo lóng",
 "Bruce Lee"
+],
+"杏仁饼": [
+"xìng rén bǐng",
+"almond biscuit"
 ],
 "杏子": [
 "xìng zi",
@@ -6279,6 +6471,10 @@
 "cǐ lù bù tōng",
 "no through road"
 ],
+"步步高升": [
+"bù bù gāo shēng",
+"to climb step by step; to rise steadily; on the up and up"
+],
 "步行街": [
 "bù xíng jiē",
 "pedestrian street"
@@ -6599,6 +6795,10 @@
 "Tài shān",
 "Mount Tai"
 ],
+"泰米尔语": [
+"Tài mǐ ěr yǔ",
+"Tamil language"
+],
 "泳帽": [
 "yǒng mào",
 "swimming cap"
@@ -6823,6 +7023,10 @@
 "shēn shēn",
 "deep; profound"
 ],
+"深蓝色": [
+"shēn lán sè",
+"dark blue"
+],
 "清仓大甩卖": [
 "qīng cāng dà shuǎi mài",
 "clearance sale; fire sale"
@@ -6834,6 +7038,10 @@
 "清真": [
 "qīng zhēn",
 "halal"
+],
+"清真寺": [
+"qīng zhēn sì",
+"mosque"
 ],
 "清真菜": [
 "qīng zhēn cài",
@@ -6951,6 +7159,14 @@
 "ào mén",
 "Macau"
 ],
+"澳门元": [
+"ào mén yuán",
+"pataca, the money of Macau"
+],
+"澳门菜": [
+"ào mén cài",
+"Macanese food"
+],
 "激动": [
 "jī dòng",
 "excited; moved"
@@ -6994,6 +7210,10 @@
 "灵隐寺": [
 "Líng yǐn sì",
 "Lingyin Temple"
+],
+"炒粿条": [
+"chǎo guǒ tiáo",
+"fried flat rice noodles, char kway teow"
 ],
 "炒菜": [
 "chǎo cài",
@@ -7042,6 +7262,10 @@
 "点餐": [
 "diǎn cān",
 "to order a meal; to take an order"
+],
+"炼奶": [
+"liàn nǎi",
+"condensed milk"
 ],
 "烟": [
 "yān",
@@ -7287,6 +7511,10 @@
 "wù",
 "thing; object; matter"
 ],
+"特产": [
+"tè chǎn",
+"special local product; specialty"
+],
 "特价": [
 "tè jià",
 "special price"
@@ -7318,6 +7546,10 @@
 "猪八戒": [
 "Zhū Bā jiè",
 "Zhu Bajie, the pig"
+],
+"猪扒包": [
+"zhū pá bāo",
+"pork chop bun"
 ],
 "猪肉": [
 "zhū ròu",
@@ -7446,6 +7678,10 @@
 "瓷器": [
 "cí qì",
 "porcelain"
+],
+"瓷砖": [
+"cí zhuān",
+"ceramic tile"
 ],
 "甘蔗": [
 "gān zhe",
@@ -7595,6 +7831,10 @@
 "liú xué shēng",
 "student studying abroad; exchange student"
 ],
+"留给": [
+"liú gěi",
+"to set aside for"
+],
 "番茄酱": [
 "fān qié jiàng",
 "ketchup"
@@ -7630,6 +7870,10 @@
 "白切鸡": [
 "bái qiē jī",
 "white cut chicken"
+],
+"白开水": [
+"bái kāi shuǐ",
+"plain boiled water"
 ],
 "白白": [
 "bái bái",
@@ -7674,6 +7918,10 @@
 "盒": [
 "hé",
 "small box; case"
+],
+"盒饭": [
+"hé fàn",
+"meal in a partitioned box"
 ],
 "盖": [
 "gài",
@@ -7927,6 +8175,10 @@
 "shè sǐ",
 "to die of embarrassment"
 ],
+"祈祷": [
+"qí dǎo",
+"to pray; to say one's prayers; prayer"
+],
 "神武门": [
 "Shén wǔ mén",
 "Gate of Divine Might"
@@ -7942,6 +8194,14 @@
 "福建": [
 "Fú jiàn",
 "Fujian (province)"
+],
+"福建话": [
+"fú jiàn huà",
+"Hokkien"
+],
+"福建面": [
+"fú jiàn miàn",
+"Hokkien noodles"
 ],
 "离": [
 "lí",
@@ -8010,6 +8270,10 @@
 "稍微": [
 "shāo wēi",
 "a little bit"
+],
+"穆斯林": [
+"Mù sī lín",
+"Muslim"
 ],
 "究竟": [
 "jiū jìng",
@@ -8371,6 +8635,10 @@
 "liàn gōng fu",
 "to practise kung fu"
 ],
+"组屋": [
+"zǔ wū",
+"public housing flat (Singapore)"
+],
 "细": [
 "xì",
 "thin; fine"
@@ -8442,6 +8710,10 @@
 "绝了": [
 "jué le",
 "Out of this world"
+],
+"统一发票": [
+"tǒng yī fā piào",
+"receipt with a lottery number (Taiwan)"
 ],
 "绳子": [
 "shéng zi",
@@ -8587,6 +8859,10 @@
 "lǎo nián",
 "elderly; autumn of one's years"
 ],
+"老年人": [
+"lǎo nián rén",
+"old people; the elderly"
+],
 "老是": [
 "lǎo shi",
 "always"
@@ -8646,6 +8922,10 @@
 "肉末": [
 "ròu mò",
 "ground meat"
+],
+"肉骨茶": [
+"ròu gǔ chá",
+"pork rib soup with herbs"
 ],
 "肠粉": [
 "cháng fěn",
@@ -8931,6 +9211,10 @@
 "chá hú",
 "teapot"
 ],
+"茶室": [
+"chá shì",
+"coffee shop (Malaysia)"
+],
 "茶杯": [
 "chá bēi",
 "teacup"
@@ -8942,6 +9226,10 @@
 "茶水": [
 "chá shuǐ",
 "tea"
+],
+"茶钱": [
+"chá qián",
+"payment for tea; tip; gratuity"
 ],
 "茶餐厅": [
 "chá cān tīng",
@@ -8966,6 +9254,10 @@
 "荔枝": [
 "lì zhī",
 "lychee"
+],
+"药材": [
+"yào cái",
+"medicinal ingredient"
 ],
 "药片": [
 "yào piàn",
@@ -9031,6 +9323,14 @@
 "zhù míng",
 "famous; noted; well-known"
 ],
+"葡国鸡": [
+"pú guó jī",
+"Macau's \"Portuguese chicken\""
+],
+"葡挞": [
+"pú tà",
+"Portuguese egg tart"
+],
 "葡萄": [
 "pú tao",
 "grape"
@@ -9038,6 +9338,10 @@
 "葡萄牙": [
 "Pú táo yá",
 "Portugal"
+],
+"葡萄牙文": [
+"Pú táo yá wén",
+"Portuguese"
 ],
 "葡萄酒": [
 "pú tao jiǔ",
@@ -9062,6 +9366,10 @@
 "蓝": [
 "lán",
 "blue; indigo plant"
+],
+"蓝白色": [
+"lán bái sè",
+"blue and white"
 ],
 "蓝莓": [
 "lán méi",
@@ -9363,6 +9671,10 @@
 "jǐng chē",
 "police car"
 ],
+"计程车": [
+"jì chéng chē",
+"taxi; cab"
+],
 "计算器": [
 "jì suàn qì",
 "calculator"
@@ -9426,6 +9738,10 @@
 "试": [
 "shì",
 "to try"
+],
+"试吃": [
+"shì chī",
+"to taste, to try"
 ],
 "试衣间": [
 "shì yī jiān",
@@ -9703,6 +10019,10 @@
 "gēn zhe",
 "to follow after; immediately afterwards"
 ],
+"跨过": [
+"kuà guò",
+"to surmount; to cross over"
+],
 "路上": [
 "lù shang",
 "on the way"
@@ -9710,6 +10030,10 @@
 "路上小心": [
 "lù shàng xiǎo xīn",
 "Get home safely"
+],
+"路牌": [
+"lù pái",
+"street sign"
 ],
 "路由器": [
 "lù yóu qì",
@@ -10651,6 +10975,10 @@
 "fēng shuǐ",
 "feng shui"
 ],
+"风球": [
+"fēng qiú",
+"typhoon signal (Hong Kong)"
+],
 "飞行员": [
 "fēi xíng yuán",
 "pilot"
@@ -10678,6 +11006,10 @@
 "饮水": [
 "yǐn shuǐ",
 "drinking water"
+],
+"饮食": [
+"yǐn shí",
+"eating and drinking; food and drink; diet"
 ],
 "饺子馆": [
 "jiǎo zi guǎn",
@@ -10747,6 +11079,18 @@
 "mǎ lā sōng",
 "marathon"
 ],
+"马来人": [
+"Mǎ lái rén",
+"Malay person or people"
+],
+"马来西亚": [
+"Mǎ lái xī yà",
+"Malaysia"
+],
+"马来语": [
+"Mǎ lái yǔ",
+"Malaysian language"
+],
 "马桶": [
 "mǎ tǒng",
 "toilet bowl"
@@ -10814,6 +11158,10 @@
 "鱼片": [
 "yú piàn",
 "fish fillet; slice of fish meat"
+],
+"鱼生": [
+"yú shēng",
+"raw fish salad for New Year"
 ],
 "鱼缸": [
 "yú gāng",
@@ -11006,6 +11354,10 @@
 "龙井虾仁": [
 "Lóng jǐng xiā rén",
 "Longjing tea prawns"
+],
+"龙山寺": [
+"lóng shān sì",
+"Longshan Temple"
 ],
 "龙眼": [
 "lóng yǎn",

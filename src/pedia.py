@@ -178,9 +178,10 @@ for h,L in block('data/notes/day.txt'):
 TRIPS=[]
 zp3=lambda l:(lambda a:[seg(a[0]),a[1]]+a[2:3])(l.split('|'))
 for h,L in block('data/notes/trips.txt'):
-    t=dict(k=h[0],en=h[1],pic=h[2],col=h[3],by=h[4],S=[],w=[])
+    t=dict(k=h[0],en=h[1],pic=h[2],col=h[3],by=h[4],S=[],w=[],loc=[])
     for l in L:
         a,r=l[:2],l[2:]
+        if a=='= ':p=r.split('|');assert len(p)==6,l;t['loc'].append([p[0],p[1],seg(p[2]),p[3],p[4],p[5]]);continue
         if a=='@ ':p=r.split('|');t['S'].append(dict(pic=p[0],t=p[1],zh=seg(p[2]),en=p[3],say=[],L=[],q=[]))
         elif a==': ':t['S'][-1]['say'].append(zp(r))
         elif a in('? ','+ ','- '):t['S'][-1]['q'].append(zp(r))

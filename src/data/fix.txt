@@ -509,3 +509,187 @@
 地|dì|ground; floor; read de: (how something is done)
 背|bèi|back; read bēi: to carry on the back
 转|zhuǎn|to turn; read zhuàn: to spin
+夹菜|jiā cài|to put food on somebody's plate
+送钟|sòng zhōng|to give a clock
+微辣|wēi là|slightly spicy
+中辣|zhōng là|medium spicy
+特辣|tè là|extra spicy
+半糖|bàn táng|half sugar
+全糖|quán táng|full sugar
+无糖|wú táng|no sugar
+少冰|shǎo bīng|less ice
+听起来|tīng qǐ lái|to sound (like)
+听不到|tīng bú dào|cannot hear
+打不开|dǎ bù kāi|won't open
+简体字|jiǎn tǐ zì|simplified characters
+简体|jiǎn tǐ|simplified (characters)
+繁体|fán tǐ|traditional (characters)
+本命年|běn mìng nián|year of your own zodiac animal
+有缘分|yǒu yuán fèn|to be meant to meet
+网红店|wǎng hóng diàn|shop famous online
+写出来|xiě chū lái|to write down
+广东话|Guǎng dōng huà|Cantonese
+上海话|Shàng hǎi huà|Shanghainese
+哪里哪里|nǎ lǐ nǎ lǐ|not at all (modest answer to praise)
+体重秤|tǐ zhòng chèng|bathroom scales
+下载|xià zài|to download
+内卷|nèi juǎn|rat race
+啥|shá|what (casual)
+咋|zǎ|how; why (casual)
+咋样|zǎ yàng|how is it (casual)
+呀|ya|(softens the tone)
+啦|la|(了 + 啊, lively)
+喽|lou|(lively ending)
+唉|ài|(a sigh) oh dear
+哎呀|āi ya|oh dear
+哈喽|hā lou|hello
+哈|hā|ha
+哥|gē|elder brother
+你哪儿人|nǐ nǎr rén|Where are you from?
+哥们儿|gē menr|buddy, mate
+小哥|xiǎo gē|young man (courier)
+嗯嗯|èn èn|yes, sure
+挣|zhèng|to earn
+插|chā|to stick in; to insert
+散|sàn|to break up; to scatter
+发|fā|to send; to get rich
+苹|píng|(in 苹果) apple
+京|jīng|capital city
+卷|juǎn|to roll; to compete too hard
+送终|sòng zhōng|to be with someone as they die
+坐月子|zuò yuè zi|to rest for a month after giving birth
+月子|yuè zi|the month of rest after a birth
+好朋友|hǎo péng you|good friend
+小球|xiǎo qiú|small ball
+有事|yǒu shì|to have something to deal with
+有缘|yǒu yuán|meant to meet
+有钱|yǒu qián|rich; to have money
+事儿|shìr|thing, matter
+着凉|zháo liáng|to catch a cold
+旗开得胜|qí kāi dé shèng|success at the first try
+规矩|guī ju|rule; custom
+规则|guī zé|rule
+面子|miàn zi|face, reputation
+给面子|gěi miàn zi|to do somebody honour
+股票|gǔ piào|shares, stocks
+聊天儿|liáo tiānr|to chat
+慢走|màn zǒu|take care (goodbye)
+拜拜|bái bái|bye-bye
+糟|zāo|bad; terrible
+糟了|zāo le|Oh no!
+绝|jué|superb; absolutely
+逗|dòu|funny; to tease
+闺蜜|guī mì|best friend (among women)
+靠谱|kào pǔ|reliable
+辛苦了|xīn kǔ le|thanks for your hard work
+看情况|kàn qíng kuàng|it depends
+吃货|chī huò|foodie
+帅哥|shuài gē|handsome; young man
+打工人|dǎ gōng rén|working stiff
+没事儿|méi shìr|it's fine, never mind
+没门儿|méi ménr|no way!
+摸鱼|mō yú|to slack off at work
+种草|zhòng cǎo|to make someone want something
+踩雷|cǎi léi|to pick a dud
+单身狗|dān shēn gǒu|single person (joking)
+搞定|gǎo dìng|to sort out; done!
+大事|dà shì|big event
+地名|dì míng|place name
+插队|chā duì|to jump the queue
+看病|kàn bìng|to see a doctor
+怎么了|zěn me le|what's wrong?; what's up?
+年初一|nián chū yī|New Year's Day (lunar)
+烟火|yān huǒ|smoking and open fire; fireworks
+酒水|jiǔ shuǐ|drinks
+体|tǐ|body; style
+泡|pào|to soak; to steep
+泡脚|pào jiǎo|to soak one's feet
+早餐店|zǎo cān diàn|breakfast place
+规则|guī zé|rule
+小指|xiǎo zhǐ|little finger
+食指|shí zhǐ|index finger
+有点儿贵|yǒu diǎnr guì|a bit pricey
+热水壶|rè shuǐ hú|electric kettle
+贵州|Guì zhōu|Guizhou (province)
+山东|Shān dōng|Shandong (province)
+山西|Shān xī|Shanxi (province)
+湖北|Hú běi|Hubei (province)
+大年初一|dà nián chū yī|Chinese New Year's Day
+666|liù liù liù|brilliant! (online)
+88|bā bā|bye-bye (online)
+520|wǔ èr líng|I love you (online)
+小火锅|xiǎo huǒ guō|small hotpot (one each)
+潮汕|Cháo shàn|Chaoshan (region in Guangdong)
+早点铺|zǎo diǎn pù|breakfast stall
+顺丰|Shùn fēng|SF Express (courier)
+速运|sù yùn|express delivery
+量贩|liàng fàn|sold in bulk, by the hour
+影城|yǐng chéng|cinema (big)
+棋牌室|qí pái shì|chess and cards room
+梨园|lí yuán|Pear Garden (= the opera)
+足疗|zú liáo|foot massage
+大戏院|dà xì yuàn|grand theatre
+麻将馆|má jiàng guǎn|mahjong parlour
+修车铺|xiū chē pù|repair shop for bikes or cars
+旧书店|jiù shū diàn|second-hand bookshop
+快剪|kuài jiǎn|quick cut
+干洗店|gān xǐ diàn|dry cleaner's
+甜品店|tián pǐn diàn|dessert shop
+旗袍店|qí páo diàn|qipao shop
+鲜花店|xiān huā diàn|flower shop
+二手书|èr shǒu shū|used books
+鲜果|xiān guǒ|fresh fruit
+街角|jiē jiǎo|street corner
+酒馆|jiǔ guǎn|tavern
+如家|Rú jiā|Home Inn ("like home")
+素菜馆|sù cài guǎn|vegetable restaurant
+大王|dà wáng|king; magnate
+老地方|lǎo dì fang|the usual place
+棉鞋|mián xié|padded shoes
+啤酒屋|pí jiǔ wū|beer house
+酒吧街|jiǔ bā jiē|bar street
+阿强|Ā Qiáng|A Qiang (a name)
+不醉不归|bú zuì bù guī|nobody goes home sober
+好运|hǎo yùn|good luck
+切到|qiē dào|to cut (by accident)
+小美|Xiǎo měi|Xiaomei (a name)
+小张|Xiǎo Zhāng|Xiao Zhang (a name)
+老陈|Lǎo Chén|Lao Chen (a name)
+小周|Xiǎo Zhōu|Xiao Zhou (a name)
+阿梅|Ā méi|Amei (a name)
+听海|Tīng hǎi|"listening to the sea"
+古玩|gǔ wán|antiques
+亲爱的|qīn ài de|dear
+咪咪|Mī mi|Mimi (a cat's name)
+启事|qǐ shì|notice
+匹|pǐ|(counts horses)
+尾巴|wěi ba|tail
+费|fèi|fee
+厅|tīng|hall; room
+一号|yī hào|number one; the 1st
+二号|èr hào|number two; the 2nd
+五号|wǔ hào|number five; the 5th
+几号|jǐ hào|which number?; which date?
+五毛|wǔ máo|50 cents (half a yuan)
+大号|dà hào|large size
+小号|xiǎo hào|small size
+中号|zhōng hào|medium size
+小林|Xiǎo Lín|Xiao Lin (a name)
+小饭馆|xiǎo fàn guǎn|small restaurant
+绕行|rào xíng|to go round, take a detour
+茶水|chá shuǐ|tea
+退换|tuì huàn|to return or exchange
+停运|tíng yùn|not running
+无线网|wú xiàn wǎng|Wi-Fi
+拿下来|ná xià lái|to take off, take down
+过去|guò qù|to go over; the past
+此路不通|cǐ lù bù tōng|no through road
+东京|Dōng jīng|Tokyo
+锅底|guō dǐ|hotpot broth
+后门|hòu mén|back door
+帽|mào|hat
+桌|zhuō|table
+殿|diàn|(temple, palace) hall
+买票|mǎi piào|to buy tickets
+公交站|gōng jiāo zhàn|bus stop
+全场|quán chǎng|everything in the shop

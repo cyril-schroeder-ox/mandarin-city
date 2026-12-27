@@ -9,7 +9,7 @@ const LOOK=5;
    Tap any Chinese for its card: meaning first, then other senses, what it is made of, a sentence and common expressions.
    Everything on a card opens its own card (expression, word, character, part), with a way back. data/cards.json comes from cards.mjs. */
 const XC=__CARDS__;let trail=[],onCard=null;
-const entry=k=>{if(DICT[k])return {k,py:DICT[k][0],en:DICT[k][1],kind:'word'};const x=G.ex[k];if(x)return {k,py:k.split(' ').map(w=>DICT[w]?.[0]||'').join(' ').trim(),en:x.en,kind:'Expression',ws:k.split(' ').filter(w=>HAN.test(w))};if(XC.p[k])return {k,py:XC.p[k][0].replace(/\u00a0/g,' '),en:XC.p[k][1],kind:'Expression'};
+const entry=k=>{if(CNOTE[k])return {k,py:'',en:CNOTE[k].en,kind:'note'};if(DICT[k])return {k,py:DICT[k][0],en:DICT[k][1],kind:'word'};const x=G.ex[k];if(x)return {k,py:k.split(' ').map(w=>DICT[w]?.[0]||'').join(' ').trim(),en:x.en,kind:'Expression',ws:k.split(' ').filter(w=>HAN.test(w))};if(XC.p[k])return {k,py:XC.p[k][0].replace(/\u00a0/g,' '),en:XC.p[k][1],kind:'Expression'};
  const c=CHARS[k]||XC.c[k];if(c&&c[0])return {k,py:c[0],en:c[1],kind:'char'};return XC.m[k]?{k,py:'',en:XC.m[k],kind:'part'}:null};
 const lead=(t,n=2)=>t.replace(/\s*\([^()]*\)/g,'').split(/; ?/).filter(Boolean).slice(0,n).join('; ')||t;
 /* The character as it is read inside this word: 好 in 爱好 is hào. */
@@ -25,14 +25,15 @@ let SIX=null;function sentOf(w){const own=Object.entries(G.ex).filter(([s])=>s!=
  const e=ENTRY[w];return e&&e[3]&&e[3].split(' ').includes(w)?[e[3],e[4]]:SIX.get(w)}
 const usesOf=(k,skip=[])=>(XC.u[k]||'').split(' ').filter(x=>x&&!skip.includes(x));
 const memory=k=>{const s=G.sk[k];return !s?'New':(s.lv||0)>=4?'Known':s.ok||s.lv?'Learning':'New'};
-function cardHTML(k,up){const e=entry(k),plainK=k.replace(/ /g,''),n=[...plainK].length,f=XC.f[k]||[],lv=XC.lv[k],pic=picOf(k),same=f.find(x=>!x[0]),other=f.filter(x=>x[0]);let made='';
+function cardHTML(k,up){if(CNOTE[k])return noteCard(k,up);const e=entry(k),plainK=k.replace(/ /g,''),n=[...plainK].length,f=XC.f[k]||[],lv=XC.lv[k],pic=picOf(k),same=f.find(x=>!x[0]),other=f.filter(x=>x[0]);let made='';
  if(n>1){const L=e.ws||segs(plainK),L2=L.length>1&&L.some(x=>[...x].length>1)?L:[...plainK];made=[...new Set(L2)].filter(x=>x!=up&&HAN.test(x)).flatMap(x=>{const v=[...x].length>1?entry(x):charIn(x,plainK,e.py);return v?[rowOf(x,v.py,lead(v.en))]:[]}).join('')}
  else if(XC.b[k])made=XC.b[k].split(' ').map(q=>q.split('=')).filter(([q])=>q!=up).map(([q,py])=>rowOf(q,'',py?`lends its sound, ${py}`:XC.m[q]||entry(q)?.en&&lead(entry(q).en)||'')).join('');
  const kin=e.kind=='part'||n==1&&GDATA.rad[k]?kinOf(k):[],u=usesOf(k,[up]).filter(entry),s=e.kind=='Expression'||e.kind=='part'?null:sentOf(k),about=!s&&ENTRY[k]?.[3]?ENTRY[k]:null;
- return `<div class="ctop">${up?`<button class="cback" data-act="back" lang="zh-CN">‹ ${esc(up.replace(/ /g,''))}</button>`:''}<span class="tag">${lv?`HSK ${lv>=7?'7–9':lv} · `:''}${e.kind=='word'?memory(k):e.kind=='char'?'Character':e.kind=='part'?'Character part':e.kind}</span></div>
+ return `<div class="ctop">${up?`<button class="cback" data-act="back" lang="zh-CN">‹ ${esc(cardName(up))}</button>`:''}<span class="tag">${lv?`HSK ${lv>=7?'7–9':lv} · `:''}${e.kind=='word'?memory(k):e.kind=='char'?'Character':e.kind=='part'?'Character part':e.kind}</span></div>
  <div class="ph ${n>4?'long':''}"><b lang="zh-CN">${esc(plainK)}</b>${pic?`<span class="cpic">${pic}</span>`:''}${e.py?`<button class="ic" data-act="say" data-w="${esc(plainK)}" aria-label="Listen">${I.spk}</button>`:''}</div>
  <div class="mean">${e.py?`<div class="py">${pyHTML(e.py)}</div>`:''}<div class="m1">${esc(e.en)}</div>${same?`<div class="m2">${same[1].map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`:''}${other.map(([py,L])=>`<div class="m2"><span class="py">${pyHTML(py)}</span> ${L.map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`).join('')}</div>
  ${made?`<div class="cs">${made}</div>`:''}
+ ${talkPart(plainK)}
  ${kin.length?`<h4>Characters with it</h4><div class="cs">${kin.map(c=>rowOf(c,entry(c).py.split('/')[0],lead(entry(c).en.replace(/, /g,'; ')))).join('')}</div>`:''}
  ${s?`<h4>In a sentence</h4><div class="say"><p>${qz(s[0])}</p><button class="en" data-en="${esc(s[1])}">EN</button></div>`:''}
  ${about?`<h4>About it</h4>${clue(about)}`:''}

@@ -1,0 +1,18 @@
+/* ---------- detective stories ----------
+   PEDIA.cases: a story, documents to read (receipt, note, chat, ticket, poster, list, letter) with a question each, then who, where or what.
+   The documents stay at hand for the last question. */
+const docHTML=d=>`<div class="doc9 ${d.t}"><h5>${qz(d.zh)}</h5>${d.L.map(([z,e])=>{const m=d.t=='chat'&&z.match(/^(\S+) ： (.*)$/);return m?`<div class="dm ${m[1]==(d.L[0][0].split(' ')[0])?'':'me'}"><small lang="zh-CN">${m[1]}</small>${qz(m[2])}</div>`:`<p>${qz(z)}</p>`}).join('')}<button class="en" data-en="${esc(d.L.map(l=>l[1].replace(/([^.!?:,])$/,'$1.')).join(' '))}">EN</button></div>`;
+const plain=z=>z.replace(/ /g,''),askLine=(z,e)=>`<div class="goal9"><p>${qz(z)}</p><button class="en" data-en="${esc(e)}">EN</button></div>`;
+const story=L=>L.map(([z,e])=>lineEn(z,e)).join('');
+const wordsOfCase=c=>{const n={};for(const d of c.docs)for(const l of [...d.L,d.q[1]])for(const w of l[0].split(' '))if(w.length>1&&DICT[w]&&!basic(w)&&!/a name/.test(DICT[w][1]))n[w]=1;return Object.keys(n)};
+async function solve(c){let n=0,of=0;const seen=[];art('desk9',null,c.pic);await tell(`<div class="reveal"><b>${qz(c.zh)}</b><p>${esc(c.en)}</p></div>${story(c.intro)}`);
+ for(const [i,d] of c.docs.entries()){const [q,r,...w]=d.q;art('desk9',null,c.pic+'|'+(i+1)+'/'+c.docs.length);seen.push(d);of++;ANS=r;const a=await ask(docHTML(d)+askLine(...q),shuffle([r,...w]).map(x=>[zt(plain(x[0])),x,'tile']),{cls:'opts zhs'}),ok=a==r;if(ok)n++;await mark(ok,'',docHTML(d)+askLine(...q)+lineEn(...r))}
+ const [q,r,...w]=c.who;art('desk9',null,c.pic+'|?');of+=2;ANS=r;const a=await ask(askLine(...q)+`<details class="ev"><summary>${zt('线索')}</summary>${seen.map(docHTML).join('')}</details>`,shuffle([r,...w]).map(x=>[zt(plain(x[0])),x,'tile']),{cls:'opts zhs'}),ok=a==r;if(ok)n+=2;await mark(ok,'',lineEn(...r));
+ art('desk9',null,c.pic);await tell(story(c.end));const W=wordsOfCase(c);if(ok)for(const w of W)usedP(w);return {n,of,W}}
+ARCADE.case={zh:'小 侦探',en:'Detective stories',pic:'🕵️',async play(){const D=G.cas=G.cas||{},a=ORDER.indexOf(G.stage);art('desk9',null,'🕵️');const least=[...PEDIA.cases].sort((x,y)=>(D[x.k]||0)-(D[y.k]||0)||Math.abs(ORDER.indexOf(x.st)-a)-Math.abs(ORDER.indexOf(y.st)-a))[0];ANS=least.k;
+ const k=await ask('',PEDIA.cases.map(c=>[`<span class="pt mid">${c.pic}</span>${zt(plain(c.zh))}${D[c.k]?'<i class="tick8">✓</i>':''}`,c.k,'tile']),{cls:'pics apps9'}),r=await solve(PEDIA.cases.find(c=>c.k==k));if(r.n>=r.of*.6)D[k]=(D[k]||0)+1;save();
+ return {n:r.n,of:r.of,html:wordList(shuffle(r.W).slice(0,8)).replace(/class="z new"/g,'class="z"')}}};
+/* A desk with a lamp, papers and a magnifying glass. */
+ARTS.desk9=(c,W,H,x='')=>{const [e,n]=x.split('|');c.fillStyle='#2a2f3a';c.fillRect(0,0,W,H);const g=c.createRadialGradient(W/2,H*.35,10,W/2,H*.35,W*.6);g.addColorStop(0,'rgba(255,214,120,.55)');g.addColorStop(1,'rgba(255,214,120,0)');c.fillStyle=g;c.fillRect(0,0,W,H);c.fillStyle='#6b4326';c.fillRect(0,H-52,W,52);c.fillStyle='#85552f';c.fillRect(0,H-56,W,7);
+ for(const [q,y,a,w] of [[.16,H-72,-.25,64],[.3,H-60,.12,54],[.74,H-68,.2,60]]){c.save();c.translate(W*q,y);c.rotate(a);c.fillStyle='#fbf6e6';c.fillRect(-w/2,-38,w,62);c.fillStyle='#b9b09a';for(let i=0;i<5;i++)c.fillRect(-w/2+7,-30+i*10,w-14-(i%2)*12,3);c.restore()}
+ c.save();c.translate(W*.88,H-58);c.rotate(.6);c.fillStyle='#8a5d31';c.fillRect(18,-5,40,10);c.strokeStyle='#d9b45a';c.lineWidth=6;c.fillStyle='rgba(190,225,240,.45)';c.beginPath();c.arc(0,0,20,0,7);c.fill();c.stroke();c.restore();c.textAlign='center';c.textBaseline='middle';c.fillStyle='#000';c.font=`${Math.min(84,H*.36)}px sans-serif`;c.fillText(e,W/2,H*.42);if(n)txt(c,n,30,26,15,'rgba(255,255,255,.85)','center')};

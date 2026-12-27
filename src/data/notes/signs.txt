@@ -1,0 +1,182 @@
+# 你想吃面|You want noodles
+兰州拉面|Lanzhou pulled noodles
+重庆小面|Chongqing noodles
+老王面馆|Lao Wang's noodle shop
+手工刀削面|hand-cut noodles
+正宗牛肉麵|the original beef noodles (麵 = 面)
+# 你想吃饺子或者包子|You want dumplings or steamed buns
+东北饺子馆|North-east dumpling house
+天津包子|Tianjin steamed buns
+手工水饺|hand-made boiled dumplings
+上海小笼包|Shanghai soup dumplings
+# 你想吃火锅|You want hotpot
+四川火锅|Sichuan hotpot
+重庆老火锅|old Chongqing hotpot
+旋转小火锅|hotpot on a conveyor belt
+潮汕牛肉火锅|Chaoshan beef hotpot
+# 你想吃烧烤|You want barbecue
+新疆烤羊肉串|Xinjiang lamb skewers
+深夜烧烤|late-night barbecue
+老地方烧烤|the usual place, barbecue
+东北烤肉|North-eastern grilled meat
+# 你想喝茶|You want to drink tea
+老茶馆|the old teahouse
+福建茶叶|Fujian tea
+茶樓|teahouse (樓 = 楼)
+好茶在这里|good tea is here
+# 你想喝奶茶|You want milk tea
+珍珠奶茶|bubble tea
+鲜果茶|fresh fruit tea
+一杯奶茶|one milk tea
+柠檬茶|lemon tea
+# 你想喝咖啡|You want coffee
+街角咖啡|corner coffee
+现磨咖啡|freshly ground coffee
+猫咪咖啡馆|cat café
+慢时光咖啡|slow time coffee
+# 你想喝酒|You want a drink
+啤酒屋|beer house
+小酒馆|small tavern
+今晚不醉不归|tonight nobody goes home sober
+酒吧街|bar street
+# 你想吃早饭|You want breakfast
+早点铺|breakfast stall
+豆浆油条|soy milk and dough sticks
+煎饼果子|savoury crêpe
+早餐店|breakfast place
+# 你想买面包和蛋糕|You want bread and cake
+面包房|bakery
+生日蛋糕|birthday cakes
+新鲜面包|fresh bread
+甜品店|dessert shop
+# 你不吃肉|You do not eat meat
+素食餐厅|vegetarian restaurant
+素菜馆|vegetable dishes restaurant
+素面|noodles without meat
+# 你头疼，要买药|Your head hurts, you need medicine
+大药房|pharmacy
+同仁堂|Tongrentang (famous old pharmacy)
+药店|pharmacy
+中藥|Chinese medicine (藥 = 药)
+二十四小时药店|24-hour pharmacy
+# 你病了，要看医生|You are ill and need a doctor
+人民医院|People's Hospital
+社区诊所|neighbourhood clinic
+急诊|emergency department
+儿童医院|children's hospital
+# 你牙疼|You have toothache
+口腔诊所|dental clinic
+牙科|dentistry
+微笑牙科|Smile Dental
+# 你要剪头发|You need a haircut
+理发店|hairdresser's
+美发沙龙|hair salon
+快剪十五元|quick cut, 15 yuan
+阿强理发|A Qiang's barber shop
+# 你要取现金|You need to withdraw cash
+中国银行|Bank of China
+自动取款机|cash machine
+工商银行|ICBC
+中國銀行|Bank of China (國 = 国, 銀 = 银)
+# 你要寄包裹|You want to send a parcel
+中国邮政|China Post
+快递服务点|parcel service point
+顺丰速运|SF Express
+代收快递|parcels received here
+# 你要住一晚|You need a place for the night
+如家酒店|Home Inn
+青年旅舍|youth hostel
+平安宾馆|Ping'an guesthouse
+温泉大酒店|hot spring hotel
+今日有房|rooms available today
+# 你要上厕所|You need the toilet
+公共厕所|public toilet
+洗手间|washroom
+卫生间在二楼|toilets on the second floor
+# 你要坐地铁|You want to take the metro
+地铁站|metro station
+地铁二号线|metro line 2
+地铁入口|metro entrance
+# 你要坐火车|You want to take the train
+火车站|railway station
+北京南站|Beijing South station
+高铁售票处|high-speed rail ticket office
+候车大厅|waiting hall
+# 你要买水和零食|You want water and snacks
+便利店|convenience store
+小卖部|kiosk
+超市|supermarket
+烟酒零食|tobacco, alcohol and snacks
+# 你要买水果|You want fruit
+鲜果园|fresh fruit garden
+水果大王|the fruit king
+今日西瓜|today's watermelons
+新鲜水果|fresh fruit
+# 你要买菜做饭|You want vegetables to cook with
+菜市场|food market
+新鲜蔬菜|fresh vegetables
+海鲜市场|seafood market
+农家鸡蛋|farm eggs
+# 你要买衣服|You want clothes
+女装|women's wear
+男装特价|men's wear on sale
+童装|children's wear
+旗袍店|qipao shop
+# 你要修手机|Your phone is broken
+手机维修|phone repairs
+快修手机|quick phone repairs
+换屏幕|screens replaced
+# 你要修自行车|Your bicycle is broken
+修车铺|repair shop
+自行车修理|bicycle repairs
+补胎打气|punctures mended, tyres pumped
+# 你要配钥匙|You need a new key
+配钥匙|keys cut
+开锁换锁|locks opened and changed
+# 你要洗衣服|You need clothes washed
+干洗店|dry cleaner's
+自助洗衣|self-service laundry
+洗衣房|laundry
+# 你要买书|You want to buy books
+新华书店|Xinhua bookshop
+旧书店|second-hand bookshop
+二手书|used books
+# 你想买花|You want flowers
+鲜花店|flower shop
+四季花房|Four Seasons flower house
+玫瑰花开|roses in bloom
+# 你脚累了，想按摩|Your feet are tired, you want a massage
+足疗按摩|foot massage
+盲人按摩|massage by blind masseurs
+足浴|foot bath
+# 你想唱歌|You want to sing
+量贩KTV|KTV sold by the hour
+欢乐唱|happy singing
+好声音|the good voice
+# 你想看电影|You want to see a film
+电影院|cinema
+国际影城|international cinema
+今日上映|now showing
+# 你想看京剧|You want to see Peking opera
+大戏院|grand theatre
+京剧|Peking opera
+梨园剧场|Pear Garden theatre
+# 你想打麻将|You want to play mahjong
+棋牌室|chess and cards room
+麻将馆|mahjong parlour
+# 你想运动|You want to exercise
+健身房|gym
+游泳馆|swimming pool
+羽毛球馆|badminton hall
+# 你找警察|You are looking for the police
+派出所|police station
+公安局|Public Security Bureau
+報警處|police report desk (報 = 报, 處 = 处)
+# 你想拜佛|You want to visit a temple
+灵隐寺|Lingyin temple
+观音庙|Guanyin temple
+少林寺|Shaolin temple
+# 你想给老人买保暖的东西|You want something warm for an old person
+羽绒服|down jackets
+围巾帽子|scarves and hats
+棉鞋|padded shoes

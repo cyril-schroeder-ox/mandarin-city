@@ -52,6 +52,20 @@ def sets(p):
             elif '|' in l:out[-1][1].append(l.split('|'))
     return out
 PED=sets('data/pedia/*.txt');COM=sets('data/common/[!p]*.txt');TXT=sets('data/texts/*.txt')
+# Culture notes, everyday expressions beside their textbook form, chats as people type them.
+def block(f):
+    out=[]
+    for l in open(S+f,encoding='utf-8'):
+        l=l.rstrip('\n')
+        if l.startswith('# '):out.append((l[2:].split('|'),[]))
+        elif l.strip():out[-1][1].append(l)
+    return out
+NOTE=block('data/notes/culture.txt');TALK=block('data/notes/talk.txt');CHAT=block('data/notes/chats.txt')
+for _,L in TALK:
+    for l in L:
+        w,_,e,*_r=l.split('|')
+        if len(w)>1 and HAN.search(w) and w not in FIX and w not in OLD:
+            b=look(w);GL[w]=[b[0] if b else ' '.join(x[0] for x in pypinyin.pinyin(w)),e.replace('?!','?')];EXPL.add(w)
 names={i[0] for _,L in PED+COM for i in L}
 for w in RW:
     if len(w)>1 and RW[w][2]:jieba.add_word(w,max(jieba.get_FREQ(w) or 0,200))
@@ -128,17 +142,51 @@ for k,L in com.items():
         for i in part:used.add(i[0])
         SETS.append(dict(k=k+str(j+1),zh=seg(z)+(f' {j+1}' if n>1 else ''),en=e+(f' {j+1}' if n>1 else ''),pic=p,sh='常用 词',st=st,items=[[w,'',look(w)[1] if look(w) else '?',seg(c,w),ce] for w,c,ce in part]))
 TEXTS=[dict(k='t_'+h[0],zh=seg(h[1]),en=h[2],pic=h[3],items=[[seg(i[0])]+i[1:] for i in L]) for h,L in TXT]
+for w in [w for h,_ in NOTE for w in h[6].split(',')]:
+    if len(w)>1 and not look(w):unk['note '+w]+=1
+used|={'666','88','520'}
+NOTES=[dict(k=h[0],sh=seg(h[1]),zh=seg(h[2]),en=h[3],pic=h[4],st=h[5],w=h[6].split(','),p=[[seg(l.split('|')[0]),l.split('|')[1]] for l in L if l[0]!='?'],q=[(lambda a:[seg(a[0]),a[1],a[2]=='y'])(l[2:].split('|')) for l in L if l[0]=='?'][0]) for h,L in NOTE]
+TALKS=[dict(k=h[0],zh=seg(h[1]),en=h[2],pic=h[3],items=[(lambda a:[seg(a[0]),seg(a[1]),a[2],a[3],a[4],seg(a[5]),a[6]])(l.split('|')) for l in L]) for h,L in TALK]
+CHATS=[]
+for h,L in CHAT:
+    c=dict(zh=seg(h[0]),en=h[1],who=seg(h[2]),st=h[3],L=[])
+    for l in L:
+        z,e=l[2:].split('|')
+        if l[0]=='>':c['L'].append([seg(z),e])
+        else:c['L'][-1].append([seg(z),e])
+    CHATS.append(c)
+TRAD=str.maketrans('麵樓藥國銀報處','面楼药国银报处')
+SIGNS=[[seg(h[0]),h[1],[[seg(z.translate(TRAD)),e]+([z] if z.translate(TRAD)!=z else []) for z,e in (l.split('|') for l in L)]] for h,L in block('data/notes/signs.txt')]
+CASES=[]
+zp=lambda l:(lambda a:[seg(a[0]),a[1]])(l.split('|'))
+for h,L in block('data/notes/cases.txt'):
+    c=dict(k=h[0],zh=seg(h[1]),en=h[2],pic=h[3],st=h[4],intro=[],docs=[],who=None,end=[]);q=None
+    for l in L:
+        t,r=l[:2],l[2:]
+        if t==': ':c['intro'].append(zp(r))
+        elif t=='@ ':a=r.split('|');c['docs'].append(dict(t=a[0],zh=seg(a[1]),en=a[2],L=[]))
+        elif t in('? ','! '):q=[zp(r)];c['docs'][-1].update(q=q) if t=='? ' else c.update(who=q)
+        elif t in('+ ','- '):q.append(zp(r))
+        elif t=='= ':c['end'].append(zp(r))
+        else:c['docs'][-1]['L'].append(zp(l))
+    assert all(len(d['q'])==4 for d in c['docs']) and len(c['who'])==5,h
+    CASES.append(c)
+DAY=[]
+for h,L in block('data/notes/day.txt'):
+    q=[zp(l[2:]) for l in L if l[:2] in('? ','+ ','- ')];assert len(q)==4,h
+    DAY.append(dict(n=int(h[0]),at=h[1],zh=seg(h[2]),pic=h[3],t=h[4],L=[zp(l) for l in L if l[:2] not in('? ','+ ','- ')],q=q))
+HAND=''.join(sorted({ch for d in [*[d for c in CASES for d in c['docs']],*DAY] if d['t'] in('note','letter') for z,_ in [*d['L'],[d['zh'],0]] for ch in z if ord(ch)>0x2000}))
 OPP=[l.split() for l in open(S+'data/common/pairs.txt',encoding='utf-8') if l.strip()]
 for a,b in OPP:used|={a,b}
 D={w:look(w) for w in sorted(used)}
 for w in [w for w in D if not D[w]]:unk['!'+w]+=1
-json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump({w:v for w,v in D.items() if v and (OLD.get(w)!=v or w not in GL and w not in RW)},open(S+'data/dict2.json','w'),ensure_ascii=False,indent=0)
 CH={c[0]:c for c in json.load(open(RD+'data/chars.json'))};old=json.load(open(S+'data/dict.json'))['c']
 json.dump({c:[CH[c][1].split('/')[0],CH[c][2]] for c in sorted({c for w in D if len(w)>1 for c in w}) if c in CH and c not in old},open(S+'data/chars2.json','w'),ensure_ascii=False,indent=0)
 # ---------- report ----------
 plain=lambda p:''.join(c for c in unicodedata.normalize('NFD',p.lower()) if c!=' ')
-print('sets',len(SETS),'entries',sum(len(s['items']) for s in SETS),'texts',sum(len(t['items']) for t in TEXTS),'words',len(D),'no sentence',len(lack))
+print('notes',len(NOTES),'expressions',sum(len(t['items']) for t in TALKS),'chats',len(CHATS),'sets',len(SETS),'entries',sum(len(s['items']) for s in SETS),'texts',sum(len(t['items']) for t in TEXTS),'words',len(D),'no sentence',len(lack))
 if '-v' in sys.argv:
     print('LACK',' '.join(lack));print('UNKNOWN',dict(unk));print('FORCED',force)
     print('NEW GLOSSES',' | '.join(f'{w} {v[0]}: {v[1]}' for w,v in D.items() if v and w not in OLD and w not in names and w not in FIX))

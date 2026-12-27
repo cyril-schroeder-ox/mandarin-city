@@ -1,0 +1,143 @@
+# meet|见面和再见|Meeting and leaving|👋
+早|早上好|Morning!|o|Just the one character, to anyone you know.|早！今天这么早？|Morning! So early today?
+哈喽|你好|Hi!|o|From English "hello". 你好 sounds a bit formal among friends.|哈喽，好久不见！|Hi, long time no see!
+吃了吗|你好吗|How's it going?|o|A greeting among neighbours. Hardly anybody asks 你好吗.|吃了吗？去哪儿啊？|How's it going? Where are you off to?
+最近咋样|你最近怎么样|How have you been?|n|咋 is 怎么 in the north, known everywhere.|最近咋样？忙不忙？|How have you been? Busy?
+拜拜|再见|Bye!|o|The usual goodbye on the phone and among friends.|好，拜拜！|OK, bye!
+先走了|我要走了|I'm off|o|What you say when you leave a group first.|不早了，我先走了啊。|It's getting late, I'm off.
+回头见|再见|See you later|o|回头 means later on, not "turn your head".|行，回头见。|All right, see you later.
+慢走|再见|Take care|o|Said by the one who stays, also in shops.|谢谢，您慢走！|Thank you, take care!
+路上小心|一路平安|Get home safely|o||这么晚了，路上小心。|It's late, get home safely.
+到家说一声|到家以后请告诉我|Text me when you're home|o|Between friends, after an evening out.|到家说一声啊！|Text me when you're home!
+
+# ask|问一问|Asking|❓
+啥|什么|what|n|Northern, but understood and typed everywhere.|你说啥？|What did you say?
+咋了|怎么了|What's up? What's wrong?|n||你咋了？不高兴？|What's wrong? Are you upset?
+干嘛呢|你在做什么|What are you up to?|o|干嘛 can also mean "what for?".|干嘛呢？出来玩！|What are you up to? Come out!
+哪儿|哪里|where|n|Beijing and the north add 儿. The south says 哪里.|厕所在哪儿？|Where's the toilet?
+多大了|你多少岁|How old are you?|o|多少岁 is textbook. To a small child: 几岁.|孩子多大了？|How old is the child?
+你哪儿人|你来自哪里|Where are you from?|n|In full: 你是哪里人.|听口音，你哪儿人啊？|From your accent, where are you from?
+怎么走|请问去那里的路怎么走|How do I get there?|o|Place first, then 怎么走.|师傅，地铁站怎么走？|Excuse me, how do I get to the metro?
+有没有空|你有时间吗|Are you free?|o|有空吗 is just as common.|周末有没有空？|Are you free at the weekend?
+真的假的|这是真的吗|Seriously?|o|Literally "true or false?".|真的假的？你结婚了？|Seriously? You got married?
+怎么卖|这个多少钱|How much is it?|o|In markets, for things sold by weight.|苹果怎么卖？|How much are the apples?
+能便宜点吗|可以便宜一点吗|Can you go lower?|o||能便宜点吗？我买两个。|Can you go lower? I'll take two.
+什么意思|这是什么意思|What does that mean?|o|With an annoyed tone: "what's that supposed to mean?".|这个字什么意思？|What does this character mean?
+
+# yes|好、不好|Yes, no, maybe|👌
+行|可以|OK, fine|n|In the north the most common "OK".|行，就这样吧。|OK, let's do that.
+没问题|可以|No problem|o||没问题，交给我。|No problem, leave it to me.
+嗯嗯|是的|Yes, sure|w|嗯嗯 is friendly. A single 嗯 can look cold in a message.|嗯嗯，我知道了。|Sure, got it.
+好嘞|好的|Sure thing!|n|Cheerful, typical of waiters and drivers.|好嘞，马上来！|Sure thing, coming right up!
+好滴|好的|Okey-dokey|w|A cute spelling of 好的, only in messages.|好滴，明天见。|Okey-dokey, see you tomorrow.
+收到|我知道了|Got it|o|In work chats everybody answers 收到.|收到，谢谢经理。|Got it, thank you.
+随便|都可以|Whatever, I don't mind|o|Can sound uninterested. 都行 is softer.|吃什么？随便。|What shall we eat? I don't mind.
+都行|都可以|Either is fine|n||你定吧，我都行。|You decide, either is fine.
+没事儿|没关系|It's fine, never mind|n|The everyday answer to 对不起.|没事儿，别担心。|It's fine, don't worry.
+不用了|不，谢谢|No thanks|o|Better than a plain 不.|不用了，我吃饱了。|No thanks, I'm full.
+算了|不要了|Forget it|o||算了，太贵了。|Forget it, too expensive.
+再说吧|以后再决定|We'll see|o|Often a polite no.|这个事儿，再说吧。|About that, we'll see.
+看情况|不一定|It depends|o||去不去？看情况。|Are you going? It depends.
+没门儿|不可以|No way!|o|Literally "there is no door".|借钱？没门儿！|Lend you money? No way!
+肯定的|当然|Definitely|o||你来吗？肯定的！|Are you coming? Definitely!
+可不是嘛|你说得对|You can say that again|n||今天真热。可不是嘛！|Hot today. You can say that again!
+
+# thanks|谢谢和对不起|Thanks and sorry|🙏
+谢啦|谢谢你|Thanks!|o||帮我拿一下，谢啦！|Hold this for me, thanks!
+麻烦你了|谢谢你的帮助|Thanks for your trouble|o|Also before a request: 麻烦你帮我看看.|这么晚还来，麻烦你了。|Coming so late, thanks for your trouble.
+辛苦了|谢谢你的工作|Thanks for your hard work|o|To drivers, couriers, colleagues.|师傅，辛苦了！|Thank you for your work!
+不客气|不用谢|You're welcome|o|没事 and 小事 are common answers too.|不客气，小事。|You're welcome, it's nothing.
+不好意思|对不起|Sorry, excuse me|o|For small things. 对不起 is for real mistakes.|不好意思，我来晚了。|Sorry I'm late.
+借过|请让我过去|Excuse me, coming through|o|On the metro or in a crowd.|借过一下，谢谢！|Excuse me, thank you!
+太客气了|谢谢你的礼物|You shouldn't have|o||带这么多东西，太客气了！|So many things, you shouldn't have!
+
+# feel|感觉|Feelings|😮
+累死了|我非常累|I'm dead tired|o|Adjective + 死了 makes anything extreme.|今天累死了。|I'm dead tired today.
+饿死了|我非常饿|I'm starving|o||饿死了，快吃饭吧！|I'm starving, let's eat!
+笑死我了|这很好笑|That's hilarious|o|In messages also 笑死 or 哈哈哈.|笑死我了，再说一次！|Hilarious, say that again!
+太棒了|非常好|Awesome!|o||你考上了？太棒了！|You got in? Awesome!
+牛|很厉害|Impressive!|o|Literally "ox". 牛 is fine, its longer form is rude.|三天看完？你真牛！|Read it in three days? Impressive!
+厉害|很好|Well done, wow|o|Said about people and what they can do.|你会说中文？厉害！|You speak Chinese? Wow!
+绝了|非常好|Out of this world|w||这家的面，绝了！|The noodles here are out of this world!
+无语|我不知道说什么|I'm speechless|w|When something is stupid or annoying.|又停电了，真无语。|Another power cut, I'm speechless.
+烦死了|我很生气|So annoying|o||又下雨，烦死了。|Rain again, so annoying.
+郁闷|我不高兴|Feeling down|o||手机丢了，真郁闷。|I lost my phone, I'm so down.
+崩溃|我受不了了|I'm losing it|w||作业这么多，我要崩溃了。|So much homework, I'm losing it.
+吓我一跳|我很害怕|You scared me!|o||你在这儿？吓我一跳！|You're here? You scared me!
+我的天|真没想到|Oh my!|o|Also 天哪 or 妈呀.|我的天，这么贵！|Oh my, so expensive!
+糟了|有问题了|Oh no!|o||糟了，忘带钥匙了！|Oh no, I forgot my keys!
+没意思|很无聊|Boring|o||这个电影没意思。|This film is boring.
+吃醋|嫉妒|jealous (in love)|o|Literally "to eat vinegar".|他是不是吃醋了？|Is he jealous?
+
+# say|这样说更自然|Said more naturally|💬
+老公|丈夫|husband|o|丈夫 is for forms and the news.|这是我老公。|This is my husband.
+老婆|妻子|wife|o||我老婆做饭很好吃。|My wife is a great cook.
+对象|男朋友或者女朋友|partner, boyfriend or girlfriend|n||你有对象了吗？|Do you have a partner?
+哥们儿|好朋友|buddy, mate|n|Between men. Women say 闺蜜 for a best friend.|他是我哥们儿。|He's a mate of mine.
+闺蜜|最好的女朋友|best friend (among women)|o||我跟闺蜜去逛街。|I'm going shopping with my best friend.
+老板|售货员|boss: to anyone running a shop|o|Works in every small shop and restaurant.|老板，来两碗面！|Two bowls of noodles, please!
+师傅|司机先生|driver, mechanic, craftsman|o|To taxi drivers and anybody with a trade.|师傅，前面停一下。|Stop just up there, please.
+帅哥|先生|young man (literally "handsome")|o|美女 for a woman. Often just "you there" in shops.|帅哥，要点什么？|What would you like, sir?
+打车|坐出租车|to take a taxi|o||太晚了，打车回去吧。|It's late, let's take a taxi home.
+买单|结账|The bill, please|o|From Cantonese, now used everywhere.|老板，买单！|The bill, please!
+打包|把剩下的菜带走|to take the leftovers away|o||吃不完，打包吧。|We can't finish it, let's take it away.
+搞定|做完了|Done, sorted|o||票买好了，搞定！|Tickets bought, sorted!
+靠谱|可以相信|reliable|o|The opposite is 不靠谱.|他很靠谱，放心吧。|He's reliable, don't worry.
+火|很流行|all the rage|o||这首歌最近很火。|This song is all the rage.
+堵车|交通不好|stuck in traffic|o||堵车了，晚十分钟到。|Stuck in traffic, ten minutes late.
+逛街|去商店看看|to go round the shops|o||周末一起去逛街吧。|Let's go round the shops at the weekend.
+聊天儿|谈话|to chat|n||我们聊天儿聊到半夜。|We chatted until midnight.
+上班|去工作|to go to work|o|"I work at…" is 我在…上班.|我明天不上班。|I'm not working tomorrow.
+挺好的|很好|pretty good|o|挺…的 is what people say for "quite".|最近挺好的，你呢？|Pretty good lately, you?
+超好吃|非常好吃|super tasty|o|超 for "very" is young and informal.|那家的饺子超好吃！|Their dumplings are super tasty!
+有点儿贵|太贵了|a bit pricey|n|A mild way to complain.|有点儿贵，再看看吧。|A bit pricey, let's look further.
+差不多|几乎一样|about the same, almost|o||两个差不多，买便宜的。|They're about the same, take the cheaper one.
+来一个|我要一个|I'll have one|o|来 is the natural verb for ordering.|来一个煎饼，不要葱。|One jianbing without onion, please.
+给我来|请给我|Give me …|o||给我来一杯冰的。|A cold one for me, please.
+别闹|请不要开玩笑|Stop it, be serious|o||别闹，我在上班。|Stop it, I'm at work.
+快点儿|请快一点|Hurry up!|n||快点儿，车来了！|Hurry up, the bus is coming!
+等一下|请等我一会儿|Wait a sec|o|Also 等会儿.|等一下，我接个电话。|Wait a sec, I have to take this call.
+我去|真没想到|Whoa!|o|Mild surprise, not "I go". Among friends only.|我去，这么多人！|Whoa, so many people!
+
+# net|网上和微信|Online and in messages|📱
+加个微信|留个电话号码|Let's connect on WeChat|o|People swap WeChat, hardly ever numbers.|加个微信吧，我扫你。|Let's connect on WeChat, I'll scan yours.
+在吗|你有时间吗|Are you there?|w|Many find it annoying. Say what you want at once.|在吗？有个事儿。|Are you there? There's something.
+哈哈哈|很好笑|Hahaha|w|The more 哈, the funnier. 呵呵 is cold, avoid it.|哈哈哈，你太逗了！|Hahaha, you're too funny!
+666|你真厉害|Brilliant!|w|六六六, first used by gamers.|你的中文666！|Your Chinese is brilliant!
+88|再见|Bye-bye|w|八八 sounds like 拜拜. A little old-fashioned now.|我睡了，88。|Off to bed, bye-bye.
+520|我爱你|I love you|w|Read 五二零. Also a day for flowers: 20 May.|520，老婆！|Love you!
+打工人|上班的人|working stiff|w|How office workers joke about themselves.|早安，打工人！|Good morning, fellow workers!
+摸鱼|上班的时候不工作|slacking off at work|w|Literally "to feel for fish". Not to your boss!|他上班老摸鱼。|He's always slacking off at work.
+内卷|竞争太多|rat race|w|Everybody works harder and nobody gains.|现在的学校太卷了。|Schools are such a rat race now.
+躺平|不想努力了|to opt out, lie flat|w|The answer to 内卷.|太累了，我想躺平。|So tired, I just want to lie flat.
+社死|非常尴尬|to die of embarrassment|w|Short for "social death".|叫错老师的名字，社死了。|I got the teacher's name wrong and died of embarrassment.
+社恐|怕跟人说话|shy, socially anxious|w||我社恐，不想打电话。|I'm shy, I don't want to phone.
+吃货|喜欢吃的人|foodie|o||他是个吃货，什么都知道。|He's a foodie, he knows every place.
+种草|让人想买|to make someone want something|w|拔草 is finally buying or trying it.|这家店，我被种草了。|Now I really want to go to that shop.
+踩雷|买了不好的东西|to pick a dud|w|Literally "to step on a mine".|这家别去，踩雷了。|Don't go there, it was a dud.
+给力|很好，很有用|great, it delivers|w|Around since 2010 and still understood.|今天的天气真给力！|The weather is really great today!
+网红|网上有名的人|internet famous|o|People, shops and cakes can all be 网红.|这是一家网红店。|This shop is famous online.
+朋友圈|微信上的照片和文字|WeChat Moments|o|发朋友圈 is to post there.|别发朋友圈啊！|Don't post that on Moments!
+单身狗|没有男朋友或者女朋友的人|single person, jokingly|w|Said about oneself, not about others.|情人节，单身狗在加班。|On Valentine's Day the singles work late.
+
+# sign|牌子上的话|Written style on signs and forms|📋
+请勿|请不要|please do not|s|On every other sign: 请勿 + verb.|请勿拍照。|No photos, please.
+严禁|一定不可以|strictly forbidden|s|Stronger than 禁止.|严禁烟火。|No smoking or open fire.
+入内|进去|to enter|s||非工作人员，禁止入内。|Staff only.
+如需帮助|如果你需要帮助|if you need help|s|如 is 如果, 需 is 需要.|如需帮助，请按铃。|If you need help, please ring.
+即可|就可以|and that's it, will do|s||扫码即可付款。|Just scan the code to pay.
+须|必须|must|s|Spoken: 得 (děi) or 必须.|乘车须出示车票。|Tickets must be shown on board.
+凭票入场|有票才可以进去|entry with ticket only|s|凭 means "by showing".|请排队，凭票入场。|Please queue, entry with ticket only.
+逾期|时间过了以后|after the deadline|s||逾期不取，包裹将退回。|Parcels not collected in time are returned.
+暂停营业|现在不开门|closed for the time being|s||内部装修，暂停营业。|Closed for renovation.
+谢绝|不可以|no … please|s|Literally "decline with thanks".|谢绝自带酒水。|Please don't bring your own drinks.
+均|都|all, each|s||本店商品均为十元。|Everything here costs ten yuan.
+本店|我们的店|this shop, we|s|本 is "this" on notices: 本人, 本站, 本市.|本店可以送货。|We deliver.
+及|和|and|s||老人及儿童免费。|Old people and children free.
+至|到|to, until|s||周一至周五营业。|Open Monday to Friday.
+将|会|will|s||列车将在五分钟后出发。|The train will leave in five minutes.
+已满|没有位子了|full|s||车位已满。|Car park full.
+售罄|卖完了|sold out|s||今日门票已售罄。|Today's tickets are sold out.
+无|没有|no, without|s|无糖, 无烟, 无人: no sugar, no smoke, nobody.|本站无电梯。|No lift at this station.
+勿|别|don't|s||车内勿吸烟。|No smoking in the car.
+敬请谅解|请不要生气|we apologise|s||敬请谅解，谢谢合作。|We apologise, thank you for your cooperation.

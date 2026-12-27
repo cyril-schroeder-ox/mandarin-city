@@ -1099,14 +1099,6 @@
 "tǐ wēn jì",
 "thermometer"
 ],
-"体育场": [
-"tǐ yù chǎng",
-"stadium"
-],
-"体育馆": [
-"tǐ yù guǎn",
-"sports hall"
-],
 "体重秤": [
 "tǐ zhòng chèng",
 "bathroom scales"
@@ -1759,10 +1751,6 @@
 "chū xiàn",
 "to appear; to arise; to emerge"
 ],
-"出示": [
-"chū shì",
-"to show; to take out and show to others; to display"
-],
 "出租": [
 "chū zū",
 "to rent"
@@ -1774,10 +1762,6 @@
 "出门": [
 "chū mén",
 "to go out; to leave home; to go on a journey"
-],
-"出院": [
-"chū yuàn",
-"to leave hospital; to be discharged from hospital"
 ],
 "刀削面": [
 "dāo xiāo miàn",
@@ -1818,10 +1802,6 @@
 "划船": [
 "huá chuán",
 "to row a boat; rowing boat; rowing"
-],
-"列车": [
-"liè chē",
-"train"
 ],
 "刚": [
 "gāng",
@@ -3547,10 +3527,6 @@
 "dà jiē",
 "street; main street"
 ],
-"大衣": [
-"dà yī",
-"coat"
-],
 "大赛": [
 "dà sài",
 "grand contest"
@@ -3678,10 +3654,6 @@
 "头像": [
 "tóu xiàng",
 "profile picture"
-],
-"头发": [
-"tóu fa",
-"hair"
 ],
 "头盔": [
 "tóu kuī",
@@ -4003,10 +3975,6 @@
 "jiā xiāng",
 "hometown; native place"
 ],
-"家庭": [
-"jiā tíng",
-"family; household"
-],
 "家里": [
 "jiā lǐ",
 "home"
@@ -4322,10 +4290,6 @@
 "屋子": [
 "wū zi",
 "house; room"
-],
-"屏幕": [
-"píng mù",
-"screen"
 ],
 "屠呦呦": [
 "Tú Yōu yōu",
@@ -5655,10 +5619,6 @@
 "jiù hù chē",
 "ambulance"
 ],
-"教堂": [
-"jiào táng",
-"church"
-],
 "教学": [
 "jiào xué",
 "teaching"
@@ -6215,10 +6175,6 @@
 "běn lái",
 "original; originally; at first"
 ],
-"机": [
-"jī",
-"machine; mechanism; aircraft"
-],
 "机会": [
 "jī huì",
 "opportunity; chance; occasion"
@@ -6370,10 +6326,6 @@
 "查找": [
 "chá zhǎo",
 "to search for; to look up"
-],
-"查询": [
-"chá xún",
-"to check; to inquire; to consult"
 ],
 "柳树": [
 "liǔ shù",
@@ -7154,10 +7106,6 @@
 "海星": [
 "hǎi xīng",
 "starfish"
-],
-"海洋": [
-"hǎi yáng",
-"ocean"
 ],
 "海浪": [
 "hǎi làng",
@@ -7975,10 +7923,6 @@
 "diàn zǐ yóu xì",
 "video game"
 ],
-"电池": [
-"diàn chí",
-"battery"
-],
 "电视剧": [
 "diàn shì jù",
 "TV series; TV drama"
@@ -8118,10 +8062,6 @@
 "皇帝": [
 "huáng dì",
 "emperor"
-],
-"皮肤": [
-"pí fū",
-"skin"
 ],
 "皮鞋": [
 "pí xié",
@@ -8918,10 +8858,6 @@
 "绳子": [
 "shéng zi",
 "rope"
-],
-"维修": [
-"wéi xiū",
-"maintenance; to protect and maintain"
 ],
 "维多利亚港": [
 "Wéi duō lì yà Gǎng",
@@ -10871,10 +10807,6 @@
 "zhǎng de",
 "to look (like); to grow"
 ],
-"长江": [
-"Cháng Jiāng",
-"the Yangtze"
-],
 "长江三峡": [
 "Cháng jiāng Sān xiá",
 "Three Gorges of the Yangtze"
@@ -11046,6 +10978,10 @@
 "雨衣": [
 "yǔ yī",
 "raincoat"
+],
+"雨鞋": [
+"yǔ xié",
+"rain boots"
 ],
 "雪人": [
 "xuě rén",
@@ -11254,10 +11190,6 @@
 "餐": [
 "cān",
 "meal"
-],
-"餐厅": [
-"cān tīng",
-"dining hall; dining room; restaurant"
 ],
 "饭后服用": [
 "fàn hòu fú yòng",

@@ -369,7 +369,7 @@
 ],
 "米": [
 "mǐ",
-"metre; uncooked rice"
+"uncooked rice; metre"
 ],
 "线": [
 "xiàn",
@@ -2700,8 +2700,8 @@
 "nappy"
 ],
 "屈原": [
-"qū yuán",
-"Qu Yuan, a poet"
+"Qū Yuán",
+"Qu Yuan, a poet of old"
 ],
 "岳父家": [
 "yuè fù jiā",
@@ -4166,5 +4166,301 @@
 "打扮": [
 "dǎ ban",
 "to dress up"
+],
+"中元节": [
+"zhōng yuán jié",
+"Ghost Festival"
+],
+"中秋": [
+"zhōng qiū",
+"Mid-Autumn"
+],
+"光棍": [
+"guāng gùn",
+"bachelor; someone who is single"
+],
+"初五": [
+"chū wǔ",
+"5th day of a lunar month"
+],
+"初七": [
+"chū qī",
+"7th day of a lunar month"
+],
+"初八": [
+"chū bā",
+"8th day of a lunar month"
+],
+"初九": [
+"chū jiǔ",
+"9th day of a lunar month"
+],
+"初一": [
+"chū yī",
+"1st day of a lunar month; first year of middle school"
+],
+"升旗": [
+"shēng qí",
+"to raise a flag; flag raising"
+],
+"圣诞树": [
+"shèng dàn shù",
+"Christmas tree"
+],
+"天河": [
+"tiān hé",
+"the Milky Way"
+],
+"妇女节": [
+"fù nǚ jié",
+"Women's Day"
+],
+"安康": [
+"ān kāng",
+"safe and healthy"
+],
+"小年": [
+"xiǎo nián",
+"Little New Year, a week before New Year"
+],
+"平安夜": [
+"píng ān yè",
+"Christmas Eve"
+],
+"年年": [
+"nián nián",
+"every year"
+],
+"想要": [
+"xiǎng yào",
+"to want"
+],
+"教师节": [
+"jiào shī jié",
+"Teachers' Day"
+],
+"春晚": [
+"chūn wǎn",
+"the New Year's gala on TV"
+],
+"春联": [
+"chūn lián",
+"New Year couplets on the door"
+],
+"有余": [
+"yǒu yú",
+"to have more than enough"
+],
+"河灯": [
+"hé dēng",
+"river lantern"
+],
+"游乐场": [
+"yóu lè chǎng",
+"funfair; amusement park"
+],
+"灯谜": [
+"dēng mí",
+"lantern riddle"
+],
+"灶神": [
+"zào shén",
+"Kitchen God"
+],
+"窗花": [
+"chuāng huā",
+"paper cutting for the window"
+],
+"端午": [
+"duān wǔ",
+"Dragon Boat Festival"
+],
+"红枣": [
+"hóng zǎo",
+"red date; jujube"
+],
+"腊八粥": [
+"là bā zhōu",
+"Laba porridge"
+],
+"腊八节": [
+"là bā jié",
+"Laba Festival"
+],
+"舞龙": [
+"wǔ lóng",
+"dragon dance"
+],
+"艾草": [
+"ài cǎo",
+"mugwort"
+],
+"重阳糕": [
+"chóng yáng gāo",
+"Double Ninth cake"
+],
+"高三": [
+"gāo sān",
+"last year of high school"
+],
+"牛郎": [
+"niú láng",
+"the cowherd of the old tale"
+],
+"织女": [
+"Zhī nǚ",
+"the weaver girl of the old tale"
+],
+"嫦娥": [
+"Cháng é",
+"Chang'e, the lady in the moon"
+],
+"诗人": [
+"shī rén",
+"poet"
+],
+"祖先": [
+"zǔ xiān",
+"ancestors"
+],
+"除夕": [
+"chú xī",
+"lunar New Year's Eve"
+],
+"菊花": [
+"jú huā",
+"chrysanthemum"
+],
+"玻璃": [
+"bō li",
+"glass"
+],
+"国庆节": [
+"guó qìng jié",
+"National Day"
+],
+"机": [
+"jī",
+"machine"
+],
+"凉拌": [
+"liáng bàn",
+"cold with a dressing"
+],
+"切法": [
+"qiē fǎ",
+"way of cutting"
+],
+"吃素": [
+"chī sù",
+"to eat vegetarian food"
+],
+"四季豆": [
+"sì jì dòu",
+"green beans"
+],
+"回锅": [
+"huí guō",
+"cooked twice"
+],
+"宫保": [
+"gōng bǎo",
+"Kung Pao"
+],
+"干煸": [
+"gān biān",
+"dry-fried"
+],
+"干锅": [
+"gān guō",
+"dry pot"
+],
+"拔丝": [
+"bá sī",
+"in hot toffee"
+],
+"柳": [
+"liǔ",
+"willow; (on menus) strips"
+],
+"椒盐": [
+"jiāo yán",
+"pepper and salt"
+],
+"水煮": [
+"shuǐ zhǔ",
+"boiled in water; (on menus) in chilli oil"
+],
+"狮子头": [
+"shī zi tóu",
+"big pork meatballs"
+],
+"瘦肉": [
+"shòu ròu",
+"lean meat"
+],
+"白灼": [
+"bái zhuó",
+"quickly boiled, plain"
+],
+"皮蛋": [
+"pí dàn",
+"century egg"
+],
+"糖醋": [
+"táng cù",
+"sweet and sour"
+],
+"红烧": [
+"hóng shāo",
+"braised in soy sauce"
+],
+"老婆饼": [
+"lǎo po bǐng",
+"sweet winter melon pastry"
+],
+"葱爆": [
+"cōng bào",
+"flash-fried with spring onion"
+],
+"蒜蓉": [
+"suàn róng",
+"minced garlic"
+],
+"虎皮": [
+"hǔ pí",
+"tiger skin"
+],
+"蚂蚁上树": [
+"mǎ yǐ shàng shù",
+"glass noodles with minced pork"
+],
+"里脊": [
+"lǐ ji",
+"pork loin"
+],
+"鱼香": [
+"yú xiāng",
+"\"fish-fragrant\" sauce, without fish"
+],
+"鸭": [
+"yā",
+"duck"
+],
+"麻婆": [
+"má pó",
+"mapo, with numbing chilli sauce"
+],
+"黑椒": [
+"hēi jiāo",
+"black pepper"
+],
+"老醋": [
+"lǎo cù",
+"aged vinegar"
+],
+"番茄": [
+"fān qié",
+"tomato"
 ]
 }

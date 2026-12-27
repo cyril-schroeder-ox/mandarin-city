@@ -61,7 +61,7 @@ const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypo
 function plan(){if(!calm()||G.req||!G.seenIntro)return;G.req=stage().next();hud();save()}
 function done(k){if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req&&(G.req.k==k||!k)){if(!G.req.bad)used(G.req.zh);G.req=null}hud();setTimeout(plan,500*PACE)}
 async function sleep(){const ws=[...new Set(G.newd)].filter(w=>DICT[w]&&(G.sk[w].in||stageWords().includes(w))),p=prog();G.t=21.5*60;await tell(`<h2>${zh('晚安','good night')}</h2><div class="prog"><b>${p.n}</b> of ${p.all} words read without help<i><u style="width:${p.part*100}%"></u></i></div>${ws.length?`<h3>New today</h3>${wordList(ws)}`:''}`,'Sleep');
- G.newd=[];G.fresh=0;G.d++;G.energy=100;G.food=clamp(G.food,45,100);G.t=480;G.todo=null;G.req=null;save();setTimeout(plan,500)}
+ G.newd=[];G.fresh=0;G.d++;G.energy=100;G.food=clamp(G.food,45,100);G.t=480;G.todo=null;G.req=null;save();setTimeout(()=>festTime().then(plan),500)}
 
 /* ---------- growing up ---------- */
 async function grow(k){const S=STAGES[k];G.age.push({k:G.stage,d:G.d-G.since+1});G.since=G.d;Object.assign(G,{stage:k,tasks:[],wish:null,ill:null,wx:'晴',req:null,todo:null,fresh:0,newd:[],energy:100,food:70,mood:80,x:S.at[0],y:S.at[1]});if(S.start)S.start();enterStage();save();

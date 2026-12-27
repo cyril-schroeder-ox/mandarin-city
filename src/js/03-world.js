@@ -50,21 +50,21 @@ function drawPharm(c){const x=28,w=4,h=60;box(c,x,.6,x+w,5,0,h,'#e6e9ea','#fbfbf
 
 /* Sprites that people can walk behind: [x,y,draw]. */
 function tree(x,y,s=1,k=0){return [x,y,c=>{const p=iso(x,y),C=[['#3f7d3a','#57994a','#79b760'],['#c98a2b','#e0a63d','#f0c365'],['#d97f97','#eba0b2','#f7c6d0']][k];c.fillStyle='rgba(20,40,30,.22)';c.beginPath();c.ellipse(p[0]+10,p[1]+2,26*s,11*s,0,0,7);c.fill();c.fillStyle='#6b4a32';c.fillRect(p[0]-3,p[1]-30*s,6,30*s);
-  [[0,-52,22,0],[-13,-42,16,0],[13,-40,17,0],[-4,-58,16,1],[8,-50,13,1],[-9,-62,8,2],[-14,-48,6,2]].forEach(q=>{c.fillStyle=C[q[3]];c.beginPath();c.arc(p[0]+q[0]*s,p[1]+q[1]*s,q[2]*s,0,7);c.fill()})}]}
+  [[0,-52,22,0],[-13,-42,16,0],[13,-40,17,0],[-4,-58,16,1],[8,-50,13,1],[-9,-62,8,2],[-14,-48,6,2]].forEach(q=>{c.fillStyle=C[q[3]];c.beginPath();c.arc(p[0]+q[0]*s,p[1]+q[1]*s,q[2]*s,0,7);c.fill()})},'tree']}
 function lamp(x,y){return [x,y,c=>{const p=iso(x,y);c.fillStyle='#39434a';c.fillRect(p[0]-1.5,p[1]-74,3,74);c.fillRect(p[0]-1,p[1]-74,18,3);c.fillStyle='#fff3c9';c.fillRect(p[0]+10,p[1]-71,9,4)},'lamp']}
-function bench(x,y){return [x,y,c=>{box(c,x-.8,y-.2,x+.8,y+.2,8,11,'#b98552','#996a3d','#7d5530');box(c,x-.8,y-.26,x+.8,y-.2,11,24,'#a8764a','#b98552','#7d5530')}]}
+function bench(x,y){return [x,y,c=>{box(c,x-.8,y-.2,x+.8,y+.2,8,11,'#b98552','#996a3d','#7d5530');box(c,x-.8,y-.26,x+.8,y-.2,11,24,'#a8764a','#b98552','#7d5530')},0,[x-.8,y-.26,x+.8,y+.2]]}
 function plate(x,y,s,bg='#1d5fa8',w=0){return [x,y,c=>{const p=iso(x,y),W=w||s.length*15+12;c.fillStyle='#59636a';c.fillRect(p[0]-1.5,p[1]-58,3,58);rr(c,p[0]-W/2,p[1]-66,W,22,3,'#fff');rr(c,p[0]-W/2+1.5,p[1]-64.5,W-3,19,2,bg);txt(c,s,p[0],p[1]-54.5,14,'#fff')}]}
 const METRO=[7,13.6,c=>{const x=4.8,y=12.6,X=9.2,Y=14.8;tile(c,x,y,X,Y,'#5b666b');for(let i=0;i<8;i++)tile(c,x+.3+i*.42,y+.3,x+.6+i*.42,Y-.3,['#c4ccce','#a8b2b5','#8e999d','#748084','#5d686c','#495357','#363f43','#262d30'][i]);
   const g='rgba(150,215,225,.42)';poly(c,[iso(x,y,0),iso(X,y,0),iso(X,y,52),iso(x,y,40)],g);poly(c,[iso(X,Y,0),iso(X,y,0),iso(X,y,52),iso(X,Y,52)],'rgba(110,185,200,.5)');poly(c,[iso(x,Y,0),iso(X,Y,0),iso(X,Y,52),iso(x,Y,40)],'rgba(180,230,236,.28)');
   poly(c,[iso(x-.4,y-.3,42),iso(X+.3,y-.3,55),iso(X+.3,Y+.3,55),iso(x-.4,Y+.3,42)],'#e8ecec');poly(c,[iso(x-.4,Y+.3,42),iso(X+.3,Y+.3,55),iso(X+.3,Y+.3,49),iso(x-.4,Y+.3,36)],'#c23127');poly(c,[iso(X+.3,Y+.3,55),iso(X+.3,y-.3,55),iso(X+.3,y-.3,49),iso(X+.3,Y+.3,49)],'#972219');
   south(c,x+.8,Y+.31,43,c=>{c.save();c.transform(1,-.09,0,1,0,0);rr(c,0,0,112,20,2,'#c23127');txt(c,'地铁站',56,10.5,16,'#fff');c.restore()});
-  const p=iso(4.2,15);c.fillStyle='#59636a';c.fillRect(p[0]-2,p[1]-78,4,78);rr(c,p[0]-13,p[1]-100,26,26,13,'#fff');rr(c,p[0]-11,p[1]-98,22,22,11,'#c23127');txt(c,'地',p[0],p[1]-86.5,14,'#fff')},'metro'];
+  const p=iso(4.2,15);c.fillStyle='#59636a';c.fillRect(p[0]-2,p[1]-78,4,78);rr(c,p[0]-13,p[1]-100,26,26,13,'#fff');rr(c,p[0]-11,p[1]-98,22,22,11,'#c23127');txt(c,'地',p[0],p[1]-86.5,14,'#fff')},'metro',[4.8,12.6,9.2,14.8]];
 /* The mahjong table in the park, with two regulars. */
 const TABLE=[23.1,14.5,c=>{const seat=(x,y,L,d)=>{person(c,x,y,L,{dir:d})};seat(22.3,13.9,LOOKS.x2,1);seat(23.9,13.9,LOOKS.landlord,-1);box(c,22.5,14,23.7,15,15,19,'#2f7d55','#7a4a2a','#61391f');for(const [a,b] of [[22.6,14.9],[23.6,14.9],[23.6,14.1]])box(c,a-.04,b-.04,a+.06,b+.06,0,15,'#61391f','#7a4a2a','#61391f');
- for(let i=0;i<6;i++){box(c,22.7+i*.13,14.72,22.8+i*.13,14.86,19,25,'#f8f3e2','#fffdf4','#1f8f4e');box(c,22.72+i*.13,14.12,22.82+i*.13,14.2,19,24,'#f8f3e2','#1f8f4e','#1a7a42')}},'table'];
+ for(let i=0;i<6;i++){box(c,22.7+i*.13,14.72,22.8+i*.13,14.86,19,25,'#f8f3e2','#fffdf4','#1f8f4e');box(c,22.72+i*.13,14.12,22.82+i*.13,14.2,19,24,'#f8f3e2','#1f8f4e','#1a7a42')}},'table',[22.5,14,23.7,15]];
 const CITY_PROPS=[METRO,plate(12.8,7,'和平街'),plate(24,6.9,'禁止停车','#c0332a'),plate(17.4,12.3,'请不要走草地','#2f7d43'),TABLE,lamp(3,6.9),lamp(13.6,6.9),lamp(20,6.9),lamp(28,6.9),lamp(34,6.9),lamp(11,10.8),lamp(30,10.8),
  tree(1,6.6),tree(8.2,6.9,.7),tree(16.8,6.9,.75),tree(26.6,6.9,.7,1),tree(32.7,6.9,.75),tree(37.4,6.8,.8,1),tree(2,13.5,1.1),tree(1.2,15,.9,1),tree(12,14.5,1),tree(15,15,1.15),tree(18,14.8,.9,2),tree(25.9,15,1.1,1),tree(27.3,13.4,.9),tree(33.5,14.6,1.15),tree(36.4,13.6,1),tree(38.5,14.9,1,1),bench(21.5,12.7),bench(25,12.7),
- [31,12.6,c=>{box(c,29.6,12.4,32.4,12.5,0,40,'#9ab','rgba(150,205,215,.55)','#789');box(c,29.5,12.2,32.5,13.2,40,55,'#e3e8e8','#2c6db0','#1f5288');south(c,29.5,13.2,55,c=>txt(c,'公交站',60,8,12,'#fff'));box(c,30,12.6,32,12.9,8,11,'#c8ccd0','#9aa','#788')}]];
+ [31,12.6,c=>{box(c,29.6,12.4,32.4,12.5,0,40,'#9ab','rgba(150,205,215,.55)','#789');box(c,29.5,12.2,32.5,13.2,40,55,'#e3e8e8','#2c6db0','#1f5288');south(c,29.5,13.2,55,c=>txt(c,'公交站',60,8,12,'#fff'));box(c,30,12.6,32,12.9,8,11,'#c8ccd0','#9aa','#788')},'stop',[29.6,12.4,32.4,12.9]]];
 
 let bg=null,BS=2;
 function cityBake(c){cityGround(c);tower(c,2,1,'#d98e6a','#b26c4c');drawNoodle(c);tower(c,14,2,'#6fa8a4','#4e8480');drawShop(c);drawPharm(c);tower(c,33,3,'#e3c07a','#bb9750')}
@@ -77,7 +77,7 @@ function cityGround(c){tile(c,0,0,MW,MH,'#cdbfa9');poly(c,[iso(0,MH),iso(MW,MH),
  const q=iso(20.6,15);c.fillStyle='#5e9db0';c.beginPath();c.ellipse(q[0],q[1],58,24,0,0,7);c.fill();c.fillStyle='#86c2cf';c.beginPath();c.ellipse(q[0]-8,q[1]-4,34,11,0,0,7);c.fill();c.fillStyle='#7bb35c';for(const d of [-30,6,30]){c.beginPath();c.ellipse(q[0]+d,q[1]+8,8,3.5,0,0,7);c.fill()}
  // shadows of the buildings on the pavement
  c.globalAlpha=.14;for(const [a,b] of [[2,7],[8,13],[14,19],[20,27],[28,32],[33,38]])tile(c,a+.2,5,b+.7,5.8,'#1c2a3a');c.globalAlpha=1}
-function bake(){BS=Math.min(2.2,Math.max(1.5,(devicePixelRatio||1)*.95));RS=7;LIT=[];bg=document.createElement('canvas');bg.width=BW*BS;bg.height=BH*BS;const c=bg.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);
+function bake(){BS=Math.min(2.2,Math.max(1.5,(devicePixelRatio||1)*.95));RS=7;LIT=[];if(bg)bg.width=0;bg=document.createElement('canvas');bg.addEventListener('contextrestored',()=>setTimeout(repaint,0));bg.width=BW*BS;bg.height=BH*BS;const c=bg.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);
  MAP.ground(c)}
 /* Night: warm windows and signs over the shade. */
 function lights(c,a){c.save();c.globalAlpha=a;for(const l of LIT){if(l[0]===true)south(c,l[1],5,l[4],c=>{c.fillStyle='#ffdf8e';c.fillRect(l[2],l[3],28,15)});else if(l[0]===false)east(c,l[1]+5,5,l[4],c=>{c.fillStyle='#f3c873';c.fillRect(l[2],l[3],28,15)});

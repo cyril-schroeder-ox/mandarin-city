@@ -2,7 +2,7 @@
    PEDIA.cases: a story, documents to read (receipt, note, chat, ticket, poster, list, letter) with a question each, then who, where or what.
    The documents stay at hand for the last question. */
 const docHTML=d=>`<div class="doc9 ${d.t}"><h5>${qz(d.zh)}</h5>${d.L.map(([z,e])=>{const m=d.t=='chat'&&z.match(/^(\S+) ： (.*)$/);return m?`<div class="dm ${m[1]==(d.L[0][0].split(' ')[0])?'':'me'}"><small lang="zh-CN">${m[1]}</small>${qz(m[2])}</div>`:`<p>${qz(z)}</p>`}).join('')}<button class="en" data-en="${esc(d.L.map(l=>l[1].replace(/([^.!?:,])$/,'$1.')).join(' '))}">EN</button></div>`;
-const plain=z=>z.replace(/ /g,''),askLine=(z,e)=>`<div class="goal9"><p>${qz(z)}</p><button class="en" data-en="${esc(e)}">EN</button></div>`;
+const plain=z=>z.replace(/ /g,''),askLine=(z,e)=>`<div class="goal9"><p>${qz(z)}</p>${within(z)?enBtn(e):`<small class="ens">${esc(e)}</small>`}</div>`;
 const story=L=>L.map(([z,e])=>lineEn(z,e)).join('');
 const wordsOfCase=c=>{const n={};for(const d of c.docs)for(const l of [...d.L,d.q[1]])for(const w of l[0].split(' '))if(w.length>1&&DICT[w]&&!basic(w)&&!/a name/.test(DICT[w][1]))n[w]=1;return Object.keys(n)};
 async function solve(c){let n=0,of=0;const seen=[];art('desk9',null,c.pic);await tell(`<div class="reveal"><b>${qz(c.zh)}</b><p>${esc(c.en)}</p></div>${story(c.intro)}`);

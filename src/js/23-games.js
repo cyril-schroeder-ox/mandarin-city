@@ -11,8 +11,8 @@ ARTS.game=(c,W,H,e)=>{const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,'
 /* Words to practise in a game: due first, then new ones of this stage's sets, then any known ones. */
 function gameWords(n,ok=()=>true){const S=Object.entries(G.sk).filter(([w,s])=>DICT[w]&&!basic(w)&&ok(w)&&(s.ok||s.lk||s.in)),due=shuffle(S.filter(([,s])=>isDue(s)).map(x=>x[0])),a=ORDER.indexOf(G.stage),news=shuffle(PEDIA.sets.filter(s=>!isCommon(s)&&ORDER.indexOf(s.st)<=a)).sort((x,y)=>(y.st==G.stage)-(x.st==G.stage)).flatMap(s=>s.items.map(e=>e[0]).filter(w=>ok(w)&&!G.sk[w]).slice(0,3)),rest=shuffle(S.map(x=>x[0]));
  return [...new Set([...due.slice(0,Math.ceil(n*.7)),...news.slice(0,Math.ceil(n*.4)),...rest,...news,...due])].slice(0,n)}
-const qtalk=(who,z,e)=>`<div class="say"><small>${qz(who)}</small><p>${qz(z)}</p>${e?`<button class="en" data-en="${esc(e)}">EN</button>`:''}</div>`;
-const picOf=w=>PIC[w]||PICP[w],lineEn=(z,e,cls='')=>`<div class="say ${cls}"><p>${qz(z)}</p><button class="en" data-en="${esc(e)}">EN</button></div>`;
+const qtalk=(who,z,e)=>`<div class="say"><small>${qz(who)}</small><p>${qz(z)}</p>${enOf(z,e)}</div>`;
+const picOf=w=>PIC[w]||PICP[w],lineEn=(z,e,cls='')=>`<div class="say ${cls}"><p>${qz(z)}</p>${enOf(z,e)}</div>`;
 
 /* ---------- sums ---------- */
 const CN='零 一 二 三 四 五 六 七 八 九'.split(' ');

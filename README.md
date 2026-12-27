@@ -23,6 +23,7 @@ It shares no progress with Dú. It covers many of the same words and sentences, 
       node src/cards.mjs          # after new words: what the word cards show (senses, expressions, parts) from Dú's dictionary
       python3 src/pedia.py        # after changing the encyclopedia; needs jieba, pypinyin and CC-CEDICT
       sh src/assets.sh            # after adding characters: fonts and icons
+      node src/words.mjs w.json && python3 src/audio.py w.json <kokoro-multi-lang-v1_0>   # after new words: the voice for the listen button, into audio/
       npm install playwright && node tests/run.mjs
 
 Fonts: Noto Sans SC and Zhi Mang Xing (SIL Open Font License), subset. Meanings from CC-CEDICT (CC BY-SA 4.0), characters from Make Me a Hanzi. The outline of the map is from Natural Earth (public domain). Stroke data in `src/data/strokes.json` from hanzi-writer-data (Arphic Public License).

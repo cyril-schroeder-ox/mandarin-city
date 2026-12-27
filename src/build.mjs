@@ -47,6 +47,7 @@ const fill=()=>caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:
 self.addEventListener('install',e=>e.waitUntil(fill().then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('city-')&&x!=V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!='GET'||u.origin!=location.origin||!u.href.startsWith(self.registration.scope))return;
+ if(u.pathname.includes('/audio/'))return; // recordings have a cache of their own, 02-words.js
  e.respondWith(caches.open(V).then(async c=>{const hit=await c.match(r,{ignoreSearch:true});if(hit)return hit;if(r.mode=='navigate')e.waitUntil(fill().catch(()=>{}));const x=await fetch(r);if(x.ok)await c.put(r,x.clone());return x}))});
 `);
 console.log('built',V,words.size,'words');

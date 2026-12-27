@@ -111,10 +111,6 @@
 "yī bān",
 "ordinary; same; so-so"
 ],
-"一路平安": [
-"yī lù píng ān",
-"to have a pleasant journey; Bon voyage!"
-],
 "一路顺风": [
 "yī lù shùn fēng",
 "to have a pleasant journey"
@@ -1143,10 +1139,6 @@
 "biàn yú",
 "easy to; convenient for"
 ],
-"便利店": [
-"biàn lì diàn",
-"convenience store"
-],
 "便宜一点": [
 "pián yi yì diǎn",
 "a bit cheaper"
@@ -1186,10 +1178,6 @@
 "保鲜膜": [
 "bǎo xiān mó",
 "cling film"
-],
-"信号": [
-"xìn hào",
-"signal"
 ],
 "信心": [
 "xìn xīn",
@@ -2971,10 +2959,6 @@
 "sì miàn",
 "all sides"
 ],
-"回信": [
-"huí xìn",
-"to reply; to write back; letter written in reply"
-],
 "回南天": [
 "huí nán tiān",
 "the wet days of spring"
@@ -2990,10 +2974,6 @@
 "回民街": [
 "Huí mín jiē",
 "the Muslim Quarter"
-],
-"回答": [
-"huí dá",
-"to reply; to answer; reply"
 ],
 "回锅肉": [
 "huí guō ròu",
@@ -3151,10 +3131,6 @@
 "chéng",
 "city; city wall"
 ],
-"城墙": [
-"chéng qiáng",
-"city wall"
-],
 "城里": [
 "chéng lǐ",
 "in the city"
@@ -3299,9 +3275,9 @@
 "duō yàng",
 "diverse; diversity; manifold"
 ],
-"夜": [
-"yè",
-"night"
+"夜市": [
+"yè shì",
+"night market"
 ],
 "夜晚": [
 "yè wǎn",
@@ -3850,10 +3826,6 @@
 "客房": [
 "kè fáng",
 "guest room; room"
-],
-"客气": [
-"kè qi",
-"polite; courteous; formal"
 ],
 "客满": [
 "kè mǎn",
@@ -4823,10 +4795,6 @@
 "xiǎng fǎ",
 "way of thinking; opinion; notion"
 ],
-"想起": [
-"xiǎng qǐ",
-"to recall; to think of; to call to mind"
-],
 "意大利": [
 "Yì dà lì",
 "Italy"
@@ -5015,10 +4983,6 @@
 "dǎ qiú",
 "to play ball; to play with a ball"
 ],
-"打电话": [
-"dǎ diàn huà",
-"to make a telephone call"
-],
 "打破": [
 "dǎ pò",
 "to break; to smash"
@@ -5206,10 +5170,6 @@
 "拿下来": [
 "ná xià lái",
 "to take off, take down"
-],
-"拿出": [
-"ná chū",
-"to take out; to put out; to provide"
 ],
 "拿到": [
 "ná dào",
@@ -5670,10 +5630,6 @@
 "既然": [
 "jì rán",
 "since; as; this being the case"
-],
-"日子": [
-"rì zi",
-"day; a date; days of one's life"
 ],
 "日常": [
 "rì cháng",
@@ -7251,10 +7207,6 @@
 "diǎn tóu",
 "to nod"
 ],
-"点心": [
-"diǎn xin",
-"dim sum"
-],
 "点菜": [
 "diǎn cài",
 "to order dishes"
@@ -7390,10 +7342,6 @@
 "照常": [
 "zhào cháng",
 "as usual"
-],
-"照相": [
-"zhào xiàng",
-"to take a photograph"
 ],
 "照相机": [
 "zhào xiàng jī",
@@ -7662,10 +7610,6 @@
 "瑞士": [
 "Ruì shì",
 "Switzerland"
-],
-"瓜子": [
-"guā zǐ",
-"sunflower seeds"
 ],
 "瓢虫": [
 "piáo chóng",
@@ -7999,10 +7943,6 @@
 "shěng jí",
 "province-level"
 ],
-"眉毛": [
-"méi mao",
-"eyebrow"
-],
 "看一看": [
 "kàn yī kàn",
 "to have a look"
@@ -8010,10 +7950,6 @@
 "看不见": [
 "kàn bu jiàn",
 "cannot see; cannot be seen; invisible"
-],
-"看到": [
-"kàn dào",
-"to see"
 ],
 "看家": [
 "kān jiā",
@@ -8118,10 +8054,6 @@
 "石榴汁": [
 "shí liu zhī",
 "pomegranate juice"
-],
-"矿泉水": [
-"kuàng quán shuǐ",
-"mineral water"
 ],
 "码": [
 "mǎ",
@@ -8262,10 +8194,6 @@
 "程序员": [
 "chéng xù yuán",
 "programmer"
-],
-"稍": [
-"shāo",
-"somewhat; a little"
 ],
 "稍微": [
 "shāo wēi",
@@ -9351,10 +9279,6 @@
 "Měng gǔ",
 "Mongolia"
 ],
-"蒜": [
-"suàn",
-"garlic"
-],
 "蒲公英": [
 "pú gōng yīng",
 "dandelion"
@@ -10203,17 +10127,9 @@
 "hái hǎo",
 "luckily; not bad"
 ],
-"还有": [
-"hái yǒu",
-"furthermore; in addition; still"
-],
 "这位": [
 "zhè wèi",
 "this person (polite)"
-],
-"这儿": [
-"zhè r",
-"here"
 ],
 "这样": [
 "zhè yàng",
@@ -10799,10 +10715,6 @@
 "Xuě bì",
 "Sprite"
 ],
-"零下": [
-"líng xià",
-"below zero"
-],
 "零花钱": [
 "líng huā qián",
 "pocket money; allowance"
@@ -11011,10 +10923,6 @@
 "yǐn shí",
 "eating and drinking; food and drink; diet"
 ],
-"饺子馆": [
-"jiǎo zi guǎn",
-"dumpling restaurant"
-],
 "饼": [
 "bǐng",
 "flatbread"
@@ -11062,6 +10970,10 @@
 "香港": [
 "Xiāng gǎng",
 "Hong Kong"
+],
+"香肠": [
+"xiāng cháng",
+"sausage"
 ],
 "香菜": [
 "xiāng cài",

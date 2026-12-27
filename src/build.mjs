@@ -6,7 +6,7 @@ let src=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p));
 /* Every run of Chinese in the code, split at spaces: strings, templates and object keys alike. Comments do not count. */
 const js=fs.readdirSync(path.join(SRC,'js')).sort().map(f=>rd('js/'+f)).join('\n').replace(/\/\*[\s\S]*?\*\//g,'').replace(/^const BASE_KNOWN=.*$/m,'');
 const words=new Set((js.match(/\p{Script=Han}[\p{Script=Han} ]*/gu)||[]).flatMap(r=>r.split(' ')).filter(Boolean));
-const GM=JSON.parse(rd('data/games.json')),GC=new Set([...GM.sim.replace(/ /g,''),...GM.rid.join(''),...Object.values(GM.rad).flatMap(r=>r[1].split(' ').map(x=>x[0]))]);for(const w of GM.words.split(' '))words.add(w);   // characters and words the games ask for
+const GM={...JSON.parse(rd('data/games.json')),join:rd('data/build.txt').trim().split('\n').map(l=>l.split('|'))},GC=new Set([...GM.sim.replace(/ /g,''),...GM.rid.join(''),...Object.values(GM.rad).flatMap(r=>r[1].split(' ').map(x=>x[0]))]);for(const w of [...GM.words.split(' '),...GM.join.map(j=>j[0])])words.add(w);   // characters and words the games ask for
 for(const c in JSON.parse(rd('data/strokes.json')))words.add(c);   // characters to trace
 const DRAWN=new Set(['面馆福','面馆超市药店地铁站','号楼','公交站','和平街','禁止停车','请不要走草地']); // painted on walls, never tappable
 /* Words the reader's dictionary lacks, or whose first meaning there is not the one used here. */
@@ -29,7 +29,7 @@ for(const l of rd('data/chars.txt').trim().split(/\||\n/).filter(Boolean)){const
 for(const c of GC)if(!K[c]){console.error('No character entry:',c);process.exit(1)}
 const lack=[...words].filter(w=>!D[w]&&!DRAWN.has(w));if(lack.length){console.error('Run with --dict. Missing:',lack.join(' '));process.exit(1)}
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
-let html=src.replace('__DICT__',()=>lit(D)).replace('__CHARS__',()=>lit(K)).replace('__STROKES__',()=>rd('data/strokes.json').trim()).replace('__CARDS__',()=>rd('data/cards.json').trim().replace(/</g,'\\u003c')).replace('__GAMES__',()=>lit({rad:GM.rad,sim:GM.sim,rid:GM.rid})).replace('__PEDIA__',()=>lit(PED)).replace('__MAP__',()=>rd('data/map.json').trim());html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
+let html=src.replace('__DICT__',()=>lit(D)).replace('__CHARS__',()=>lit(K)).replace('__STROKES__',()=>rd('data/strokes.json').trim()).replace('__CARDS__',()=>rd('data/cards.json').trim().replace(/</g,'\\u003c')).replace('__GAMES__',()=>lit({rad:GM.rad,sim:GM.sim,rid:GM.rid,join:GM.join})).replace('__PEDIA__',()=>lit(PED)).replace('__MAP__',()=>rd('data/map.json').trim());html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
 fs.mkdirSync(path.join(OUT,'dist','claude','fonts'),{recursive:true});fs.writeFileSync(path.join(OUT,'dist','claude','index.html'),html); // Claude artifact version
 const head=`<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#c8281f">\n<link rel="icon" href="life-192.png">\n<link rel="apple-touch-icon" href="life-mask-192.png">\n<meta name="mobile-web-app-capable" content="yes">\n`;
 /* Same update rules as the reader: check on open and on return; reload at once when just opened or hidden, otherwise on the next return. */

@@ -16,24 +16,10 @@ ARCADE.odd={zh:'找 不同',en:'Odd one out',pic:'🔍',async play(){const a=ORD
   await mark(ok,'',`<div class="reveal"><p>${esc(s.en)}</p></div>${wordList(three)}<div class="reveal"><p>${esc(t.en)}</p></div>${wordList([odd])}`.replace(/class="z new"/g,'class="z"'))}
  return {n,of:N}}};
 
-/* ---------- look-alikes ----------
-   Find the one that differs in the grid, then choose the right one of the two for a word. */
+/* ---------- look-alikes: pairs and words that tell them apart ---------- */
 const SIMS=GDATA.sim.split(' ').map(p=>[...p]);
 const gapOf=(a,b)=>any(ALLW.filter(w=>w.length>1&&w.length<4&&w.includes(a)&&!w.includes(b)&&!DICT[w.replace(a,b)]).sort((x,y)=>x.length-y.length||(G.sk[y]?1:0)-(G.sk[x]?1:0)).slice(0,6));
-ARCADE.spot={zh:'火眼金睛',en:'Look-alikes',pic:'👀',async play(){const P=shuffle(SIMS).sort((x,y)=>(G.sim?.[x.join('')]||0)-(G.sim?.[y.join('')]||0)).slice(0,6);let n=0,of=0;G.sim=G.sim||{};
- for(const [i,p0] of P.entries()){const [a,b]=shuffle(p0),N=i<2?12:i<4?16:20,at=rnd(N);let good=1;art('game',null,'👀');ANS=at;of++;let x=await ask(hudline(qz('哪个 不一样 ？','Which one is different?'),`${i+1}/${P.length}`),Array.from({length:N},(_,j)=>[zt(j==at?a:b),j,'tile']),{cls:'by4 grid'});if(x==at)n++;else good=0;
-  await mark(x==at,'',charPair(a,b));
-  const w=gapOf(a,b)&&Math.random()<.5||!gapOf(b,a)?[a,b]:[b,a],q=gapOf(...w);if(!q)continue;of++;ANS=w[0];x=await ask(`<div class="line">${zt(q.replaceAll(w[0],'▢'))}</div><div class="reveal"><div class="py">${pyHTML(DICT[q][0])}</div><p>${esc(DICT[q][1].split(';')[0])}</p></div>`,shuffle(w).map(c=>[zt(c),c,'tile']),{cls:'pics low zhs glyph'});if(x==w[0]){n++;usedP(q)}else{good=0;missP(q)}await mark(x==w[0],'',charPair(...w)+wline(q));if(good)G.sim[p0.join('')]=(G.sim[p0.join('')]||0)+1}
- return {n,of}}};
 const charPair=(a,b)=>`<div class="two2">${[a,b].map(c=>`<div class="reveal"><b class="big1">${zc(c)}</b><div class="py">${pyHTML(CHARS[c][0])}</div><p>${esc(cgl(c))}</p></div>`).join('')}</div>`;
-
-/* ---------- word chain ----------
-   The next word begins with the last character of the one before. */
-const HEADS={};for(const w of ALLW)if(w.length>1&&w.length<5)(HEADS[w[0]]=HEADS[w[0]]||[]).push(w);
-ARCADE.chain={zh:'接龙',en:'Word chain',pic:'🐉',async play(){const N=8,start=shuffle(ALLW.filter(w=>w.length==2&&(HEADS[w[1]]||[]).length>2)),nextOf=(w,used)=>shuffle((HEADS[w.at(-1)]||[]).filter(x=>!used.has(x))).sort((x,y)=>score(y)-score(x)),score=x=>((HEADS[x.at(-1)]||[]).length>2?4:HEADS[x.at(-1)]?2:0)+(G.sk[x]?(isDue(G.sk[x])?2:1):0);
- let w=start.find(x=>G.sk[x])||start[0],n=0;const used=new Set([w]),L=[w];for(let i=0;i<N;i++){let c=nextOf(w,used);if(!c.length){w=start.find(x=>!used.has(x));used.add(w);L.push(w);c=nextOf(w,used)}const r=c[0],k=w.at(-1),same=c.filter(x=>x!=r).slice(0,i<3?0:1),inside=shuffle(ALLW.filter(x=>x.length>1&&x.length<5&&x[0]!=k&&x.includes(k))).slice(0,2),rest=shuffle(ALLW.filter(x=>x.length==2&&!x.includes(k))),o=[...new Set([r,...same,...inside,...rest])].slice(0,4);
-  art('game',null,'🐉');ANS=r;const x=await ask(hudline(qz('接龙'),`${i+1}/${N}`)+`<div class="line">${L.slice(-2,-1).map(y=>`<span class="was">${zt(y)}</span> `).join('')}${zt(w.slice(0,-1))}<u class="hot">${zt(k)}</u></div><div class="reveal"><p>${esc(DICT[r][1].split(';')[0])}</p></div>`,shuffle(o).map(y=>[zt(y)+gloss(y),y,'tile']),{cls:'opts zhs mid'}),ok=x==r;if(ok){n++;usedP(r)}else missP(r);await mark(ok,'',card(r));used.add(r);L.push(r);w=r}
- return {n,of:N,html:wordList(L).replace(/class="z new"/g,'class="z"')}}};
 
 /* ---------- character builder ----------
    Put a character together from its two parts, then guess from a part what characters are about. */

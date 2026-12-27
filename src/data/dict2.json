@@ -527,10 +527,6 @@
 "dōng bù",
 "the east; eastern part"
 ],
-"丝": [
-"sī",
-"silk; thread; trace"
-],
 "丝瓜": [
 "sī guā",
 "loofah"
@@ -638,10 +634,6 @@
 "为": [
 "wèi",
 "for"
-],
-"为了": [
-"wèi le",
-"for; for the purpose of; in order to"
 ],
 "主人": [
 "zhǔ rén",
@@ -895,10 +887,6 @@
 "qīn ài de",
 "dear"
 ],
-"人们": [
-"rén men",
-"people"
-],
 "人口": [
 "rén kǒu",
 "population; people"
@@ -998,10 +986,6 @@
 "代收": [
 "dài shōu",
 "to receive something on another's behalf"
-],
-"代表": [
-"dài biǎo",
-"representative; delegate; to represent"
 ],
 "以上": [
 "yǐ shàng",
@@ -1267,10 +1251,6 @@
 "jià rì",
 "holiday; non-working day"
 ],
-"假期": [
-"jià qī",
-"vacation"
-],
 "做客": [
 "zuò kè",
 "to be a guest or visitor"
@@ -1278,10 +1258,6 @@
 "做梦": [
 "zuò mèng",
 "to dream"
-],
-"做法": [
-"zuò fǎ",
-"way of handling something; method for making; work method"
 ],
 "做菜": [
 "zuò cài",
@@ -1314,10 +1290,6 @@
 "傻": [
 "shǎ",
 "foolish"
-],
-"像": [
-"xiàng",
-"to resemble; to be like; to look as if"
 ],
 "儿": [
 "ér",
@@ -1675,10 +1647,6 @@
 "zhǔn què",
 "accurate; exact; precise"
 ],
-"凉": [
-"liáng",
-"cool; cold"
-],
 "凉快": [
 "liáng kuai",
 "nice and cold; pleasantly cool"
@@ -1759,10 +1727,6 @@
 "chū xíng",
 "to go out somewhere; to set off on a journey"
 ],
-"出门": [
-"chū mén",
-"to go out; to leave home; to go on a journey"
-],
 "刀削面": [
 "dāo xiāo miàn",
 "knife-shaved noodles , a Shanxi specialty"
@@ -1838,10 +1802,6 @@
 "到了": [
 "dào le",
 "arrived; here we are"
-],
-"到处": [
-"dào chù",
-"everywhere"
 ],
 "到家说一声": [
 "dào jiā shuō yī shēng",
@@ -2011,10 +1971,6 @@
 "Běi jīng kǎo yā",
 "Peking duck"
 ],
-"北方": [
-"běi fāng",
-"north; the northern part a country; China north of the Yellow River"
-],
 "北极熊": [
 "běi jí xióng",
 "polar bear"
@@ -2159,17 +2115,9 @@
 "nán běi",
 "north and south; north to south"
 ],
-"南方": [
-"nán fāng",
-"south; the southern part of the country; the South"
-],
 "南极": [
 "nán jí",
 "south pole"
-],
-"南瓜": [
-"nán guā",
-"pumpkin"
 ],
 "南部": [
 "nán bù",
@@ -2182,10 +2130,6 @@
 "博士": [
 "bó shì",
 "doctor; court academician; Ph.D."
-],
-"卡片": [
-"kǎ piàn",
-"card"
 ],
 "卡车": [
 "kǎ chē",
@@ -2390,10 +2334,6 @@
 "发现": [
 "fā xiàn",
 "to notice; to become aware of; to discover"
-],
-"发财": [
-"fā cái",
-"to get rich"
 ],
 "发货": [
 "fā huò",
@@ -2635,10 +2575,6 @@
 "jí tā",
 "guitar"
 ],
-"同": [
-"tóng",
-"like; same; similar"
-],
 "同仁堂": [
 "Tóng rén táng",
 "Tongrentang, Chinese pharmaceutical company"
@@ -2795,10 +2731,6 @@
 "xī yǐn",
 "to attract; to appeal to; to fascinate"
 ],
-"吸烟": [
-"xī yān",
-"to smoke"
-],
 "吸管": [
 "xī guǎn",
 "straw"
@@ -2814,10 +2746,6 @@
 "呀": [
 "ya",
 "(softens the tone)"
-],
-"员工": [
-"yuán gōng",
-"staff; personnel; employee"
 ],
 "周": [
 "zhōu",
@@ -2967,10 +2895,6 @@
 "la",
 "(了 + 啊, lively)"
 ],
-"喇叭": [
-"lǎ ba",
-"horn; loudspeaker; brass wind instrument"
-],
 "喜": [
 "xǐ",
 "to be fond of; to like; to enjoy"
@@ -3099,10 +3023,6 @@
 "guó wài",
 "abroad; external; overseas"
 ],
-"国庆节": [
-"Guó qìng jié",
-"National Day"
-],
 "国旗": [
 "guó qí",
 "flag"
@@ -3138,10 +3058,6 @@
 "土耳其": [
 "Tǔ ěr qí",
 "Turkey"
-],
-"圣诞节": [
-"Shèng dàn jié",
-"Christmas"
 ],
 "在一起": [
 "zài yī qǐ",
@@ -3186,10 +3102,6 @@
 "地球仪": [
 "dì qiú yí",
 "globe"
-],
-"地震": [
-"dì zhèn",
-"earthquake"
 ],
 "均": [
 "jūn",
@@ -3455,10 +3367,6 @@
 "dà jiā tíng",
 "extended family; big family; harmonious group"
 ],
-"大小": [
-"dà xiǎo",
-"dimension; magnitude; size"
-],
 "大年初一": [
 "dà nián chū yī",
 "Chinese New Year's Day"
@@ -3554,10 +3462,6 @@
 "大风": [
 "dà fēng",
 "gale"
-],
-"天上": [
-"tiān shàng",
-"celestial; heavenly"
 ],
 "天坛": [
 "Tiān tán",
@@ -3838,10 +3742,6 @@
 "嫉妒": [
 "jí dù",
 "to be jealous of; to envy"
-],
-"嫦娥": [
-"cháng é",
-"Chang'e"
 ],
 "孔子": [
 "Kǒng zǐ",
@@ -4507,10 +4407,6 @@
 "gàn huó r",
 "to work; to be employed"
 ],
-"平": [
-"píng",
-"flat; level; equal"
-],
 "平台": [
 "píng tái",
 "platform; terrace; flat-roofed building"
@@ -4530,10 +4426,6 @@
 "年兽": [
 "nián shòu",
 "the Nian monster"
-],
-"年夜饭": [
-"nián yè fàn",
-"New Year's Eve family dinner"
 ],
 "年底": [
 "nián dǐ",
@@ -4614,10 +4506,6 @@
 "开业": [
 "kāi yè",
 "to open a business; to open a practice; open"
-],
-"开关": [
-"kāi guān",
-"switch"
 ],
 "开学": [
 "kāi xué",
@@ -4927,10 +4815,6 @@
 "xiǎng qǐ",
 "to recall; to think of; to call to mind"
 ],
-"愉快": [
-"yú kuài",
-"cheerful; cheerily; delightful"
-],
 "意大利": [
 "Yì dà lì",
 "Italy"
@@ -5142,10 +5026,6 @@
 "打麻将": [
 "dǎ má jiāng",
 "playing mahjong"
-],
-"扔": [
-"rēng",
-"to throw; to throw away"
 ],
 "托运": [
 "tuō yùn",
@@ -5519,10 +5399,6 @@
 "bō fàng",
 "to broadcast; to transmit"
 ],
-"擦": [
-"cā",
-"to rub; to scratch; to towel"
-],
 "擦干": [
 "cā gān",
 "to wipe dry"
@@ -5546,10 +5422,6 @@
 "收听": [
 "shōu tīng",
 "to listen to"
-],
-"收拾": [
-"shōu shi",
-"to put in order; to tidy up; to pack"
 ],
 "收据": [
 "shōu jù",
@@ -5579,10 +5451,6 @@
 "gǎi tiān",
 "another day; some other time; to find another day"
 ],
-"放假": [
-"fàng jià",
-"to have a holiday or vacation"
-],
 "放学": [
 "fàng xué",
 "to dismiss students at the end of the school day"
@@ -5590,10 +5458,6 @@
 "放弃": [
 "fàng qì",
 "to renounce; to abandon; to give up"
-],
-"放心": [
-"fàng xīn",
-"to be at ease"
 ],
 "放松": [
 "fàng sōng",
@@ -5614,10 +5478,6 @@
 "效果": [
 "xiào guǒ",
 "result; effect; efficacy"
-],
-"救护车": [
-"jiù hù chē",
-"ambulance"
 ],
 "教学": [
 "jiào xué",
@@ -5795,10 +5655,6 @@
 "jì rán",
 "since; as; this being the case"
 ],
-"日历": [
-"rì lì",
-"calendar"
-],
 "日子": [
 "rì zi",
 "day; a date; days of one's life"
@@ -5970,10 +5826,6 @@
 "暑假": [
 "shǔ jià",
 "summer vacation"
-],
-"暖和": [
-"nuǎn huo",
-"warm; nice and warm"
 ],
 "暖气": [
 "nuǎn qì",
@@ -6543,10 +6395,6 @@
 "yīng huā",
 "cherry blossom"
 ],
-"橘子": [
-"jú zi",
-"tangerine"
-],
 "橙汁": [
 "chéng zhī",
 "orange juice"
@@ -6807,10 +6655,6 @@
 "wū rǎn",
 "to pollute; to contaminate"
 ],
-"汽水": [
-"qì shuǐ",
-"soda pop; carbonated soft drink"
-],
 "汽车站": [
 "qì chē zhàn",
 "bus stop; bus station"
@@ -6935,10 +6779,6 @@
 "zhù cè",
 "to register; to enroll"
 ],
-"注意": [
-"zhù yì",
-"to take note of; to pay attention to"
-],
 "泰国": [
 "Tài guó",
 "Thailand"
@@ -6966,10 +6806,6 @@
 "洗手池": [
 "xǐ shǒu chí",
 "washbasin"
-],
-"洗手间": [
-"xǐ shǒu jiān",
-"toilet; lavatory; washroom"
 ],
 "洗洁精": [
 "xǐ jié jīng",
@@ -7123,10 +6959,6 @@
 "hǎi mǎ",
 "seahorse"
 ],
-"海鲜": [
-"hǎi xiān",
-"seafood"
-],
 "海龟": [
 "hǎi guī",
 "sea turtle"
@@ -7182,10 +7014,6 @@
 "深深": [
 "shēn shēn",
 "deep; profound"
-],
-"清": [
-"qīng",
-"clear; clean; quiet"
 ],
 "清仓大甩卖": [
 "qīng cāng dà shuǎi mài",
@@ -7326,10 +7154,6 @@
 "瀑布": [
 "pù bù",
 "waterfall"
-],
-"火山": [
-"huǒ shān",
-"volcano"
 ],
 "火箭": [
 "huǒ jiàn",
@@ -7623,10 +7447,6 @@
 "yá yī",
 "dentist"
 ],
-"牙膏": [
-"yá gāo",
-"toothpaste"
-],
 "牙齿": [
 "yá chǐ",
 "tooth"
@@ -7650,10 +7470,6 @@
 "牛肚": [
 "niú dù",
 "tripe"
-],
-"牛郎": [
-"niú láng",
-"cowherd boy; male prostitute"
 ],
 "牛郎织女": [
 "niú láng zhī nǚ",
@@ -7699,10 +7515,6 @@
 "mí hóu táo",
 "kiwi"
 ],
-"猜": [
-"cāi",
-"to guess"
-],
 "猪八戒": [
 "Zhū Bā jiè",
 "Zhu Bajie, the pig"
@@ -7739,10 +7551,6 @@
 "wán r",
 "to play; to have fun; to hang out"
 ],
-"玫瑰": [
-"méi guī",
-"rose"
-],
 "玫瑰花": [
 "méi guī huā",
 "rose"
@@ -7762,10 +7570,6 @@
 "现磨": [
 "xiàn mó",
 "freshly ground"
-],
-"玻璃": [
-"bō li",
-"glass"
 ],
 "珊瑚": [
 "shān hú",
@@ -7990,10 +7794,6 @@
 "留学生": [
 "liú xué shēng",
 "student studying abroad; exchange student"
-],
-"番茄": [
-"fān qié",
-"tomato"
 ],
 "番茄酱": [
 "fān qié jiàng",
@@ -8250,10 +8050,6 @@
 "知识": [
 "zhī shi",
 "knowledge; intellectual"
-],
-"短信": [
-"duǎn xìn",
-"text message; SMS"
 ],
 "短袖": [
 "duǎn xiù",
@@ -8595,6 +8391,10 @@
 "guǎn lǐ",
 "to supervise; to manage; to administer"
 ],
+"米": [
+"mǐ",
+"metre; uncooked rice"
+],
 "米粉": [
 "mǐ fěn",
 "rice noodles"
@@ -8723,10 +8523,6 @@
 "hóng cháng",
 "red sausage"
 ],
-"红茶": [
-"hóng chá",
-"black tea"
-],
 "红辣椒": [
 "hóng là jiāo",
 "hot red pepper; chili"
@@ -8794,10 +8590,6 @@
 "细菌": [
 "xì jūn",
 "bacterium; germ"
-],
-"织女": [
-"Zhī nǚ",
-"Vega; Weaving girl of folk tales"
 ],
 "终于": [
 "zhōng yú",
@@ -8891,10 +8683,6 @@
 "guàn tou",
 "tin, canned food"
 ],
-"网上": [
-"wǎng shàng",
-"online"
-],
 "网友": [
 "wǎng yǒu",
 "online friend"
@@ -8902,10 +8690,6 @@
 "网址": [
 "wǎng zhǐ",
 "website; web address; URL"
-],
-"网球": [
-"wǎng qiú",
-"tennis"
 ],
 "网红": [
 "wǎng hóng",
@@ -8966,10 +8750,6 @@
 "羽毛": [
 "yǔ máo",
 "feather; plumage; plume"
-],
-"羽毛球": [
-"yǔ máo qiú",
-"badminton"
 ],
 "羽绒服": [
 "yǔ róng fú",
@@ -9050,14 +8830,6 @@
 "而且": [
 "ér qiě",
 "but also; moreover; in addition"
-],
-"耳机": [
-"ěr jī",
-"headphones"
-],
-"耳环": [
-"ěr huán",
-"earrings"
 ],
 "聊天儿": [
 "liáo tiānr",
@@ -9307,10 +9079,6 @@
 "huā jiāo",
 "Sichuan pepper"
 ],
-"花生": [
-"huā shēng",
-"peanut"
-],
 "花茶": [
 "huā chá",
 "scented tea"
@@ -9434,10 +9202,6 @@
 "获得": [
 "huò dé",
 "to obtain; to receive; to get"
-],
-"菊花": [
-"jú huā",
-"chrysanthemum"
 ],
 "菊花茶": [
 "jú huā chá",
@@ -9811,10 +9575,6 @@
 "jiě shì",
 "explanation; to explain; to interpret"
 ],
-"触摸": [
-"chù mō",
-"to touch"
-],
 "触电": [
 "chù diàn",
 "to get an electric shock; to be electrocuted; electric shock"
@@ -9910,10 +9670,6 @@
 "误会": [
 "wù huì",
 "to misunderstand; to mistake; misunderstanding"
-],
-"说明书": [
-"shuō míng shū",
-"manual; directions; synopsis"
 ],
 "说法": [
 "shuō fa",
@@ -10155,10 +9911,6 @@
 "zú yù",
 "foot bath"
 ],
-"足球": [
-"zú qiú",
-"football"
-],
 "足疗": [
 "zú liáo",
 "foot massage"
@@ -10295,10 +10047,6 @@
 "shū rù",
 "to enter; to type in"
 ],
-"辛苦": [
-"xīn kǔ",
-"exhausting; hard; tough"
-],
 "辛苦了": [
 "xīn kǔ le",
 "thanks for your hard work"
@@ -10310,10 +10058,6 @@
 "辣椒酱": [
 "là jiāo jiàng",
 "chilli sauce"
-],
-"边": [
-"biān",
-"side; edge; margin"
 ],
 "达到": [
 "dá dào",
@@ -10495,10 +10239,6 @@
 "sù yùn",
 "express delivery"
 ],
-"造": [
-"zào",
-"to make; to build; to manufacture"
-],
 "逾期": [
 "yú qī",
 "after the deadline"
@@ -10663,10 +10403,6 @@
 "zhòng shì",
 "to attach importance to something; to value"
 ],
-"重阳节": [
-"Chóng yáng jié",
-"Double Ninth Festival"
-],
 "野生动物": [
 "yě shēng dòng wù",
 "wild animal"
@@ -10790,10 +10526,6 @@
 "锯子": [
 "jù zi",
 "saw"
-],
-"长久": [
-"cháng jiǔ",
-"long time"
 ],
 "长在": [
 "zhǎng zài",
@@ -10919,10 +10651,6 @@
 "chú le",
 "apart from; besides"
 ],
-"除夕": [
-"chú xī",
-"New Year's Eve (lunar)"
-],
 "随意": [
 "suí yì",
 "as one wishes; according to one's wishes; at will"
@@ -10974,14 +10702,6 @@
 "雨天": [
 "yǔ tiān",
 "rainy day; rainy weather"
-],
-"雨衣": [
-"yǔ yī",
-"raincoat"
-],
-"雨鞋": [
-"yǔ xié",
-"rain boots"
 ],
 "雪人": [
 "xuě rén",
@@ -11343,10 +11063,6 @@
 "gāo wēn",
 "high temperature"
 ],
-"高跟鞋": [
-"gāo gēn xié",
-"high heels"
-],
 "鱼片": [
 "yú piàn",
 "fish fillet; slice of fish meat"
@@ -11511,10 +11227,6 @@
 "Huáng hè Lóu",
 "the Yellow Crane Tower"
 ],
-"黑板": [
-"hēi bǎn",
-"blackboard"
-],
 "黑白": [
 "hēi bái",
 "black and white"
@@ -11522,10 +11234,6 @@
 "黑车": [
 "hēi chē",
 "unlicensed or unofficial taxi; unlicensed motor vehicle"
-],
-"鼓": [
-"gǔ",
-"drum"
 ],
 "鼓励": [
 "gǔ lì",

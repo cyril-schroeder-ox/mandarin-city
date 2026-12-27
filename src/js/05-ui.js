@@ -7,7 +7,7 @@ function hud(){if(calm())return lifeHud();const k=[G.d,G.t|0,G.money,G.food|0,G.
  $('clock').innerHTML=`<b>${hhmm(G.t)}</b>${zh(day(G.d))}<span class="wxi">${I[WX[G.wx]]}</span>`;$('money').innerHTML=`<b>${G.money}</b>${zh('元')}`;
  $('needs').innerHTML=[['food',G.food,'Food'],['bolt',G.energy,'Energy'],['heart',G.mood,'Mood']].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0} of 100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join('');
  const un=G.msgs.filter(m=>!m.read).length;$('bph').innerHTML=I.phone+(un?`<em>${un}</em>`:'');$('bbag').innerHTML=I.bag+(Object.keys(G.bag).length?`<em class="q">${Object.values(G.bag).reduce((a,b)=>a+b,0)}</em>`:'');
- const th=[];if(G.ill)th.push(`<div>${zh('我 '+(ILL[G.ill.i][0]=='感冒'?'感冒 了':ILL[G.ill.i][0])+' 。',ILL[G.ill.i][1])}</div>`);for(const t of [...G.tasks].sort((a,b)=>(b.k=='send')-(a.k=='send')))th.push(`<div>${zh(t.zh,t.en)}</div>`);if(G.wish)th.push(`<div class="w">${zh(wishZh(),G.wish.en)}</div>`);$('task').innerHTML=th.join('');$('task').hidden=!th.length}
+ const th=[];if(G.ill)th.push(`<div>${zh('我 '+(ILL[G.ill.i][0]=='感冒'?'感冒 了':ILL[G.ill.i][0])+' 。',ILL[G.ill.i][1])}</div>`);for(const t of [...G.tasks].sort((a,b)=>(b.k=='send')-(a.k=='send')))th.push(`<div>${zh(t.zh,t.en)}</div>`);if(G.wish)th.push(`<div class="w">${zh(wishZh(),G.wish.en)}</div>`);$('task').innerHTML=th.join('');addEN($('task'));$('task').hidden=!th.length}
 const wishZh=()=>`我 想 ${G.wish.v} ${G.wish.w} 。`;
 /* Time passes and needs run down. */
 function pass(m,street){if(calm())return hud();G.t+=m;const h=m/60;G.food=clamp(G.food-6.5*h,0,100);G.energy=clamp(G.energy-(G.food<=0?11:5)*h,0,100);G.mood=clamp(G.mood-(G.food<20||G.ill?4:1)*h,0,100);
@@ -20,19 +20,27 @@ function msg(who,z,e,x={}){G.msgs.push({who,zh:z,en:e,d:G.d,t:G.t|0,...x});if(G.
 
 /* A small panel over the street. */
 let sheetDone=null,sheetUp=null;   // sheetUp: one level up inside the panel
-function sheet(html,cls=''){closeAll();$('sheet').className='on '+cls;$('sheet').innerHTML=`<button class="ic close" data-close aria-label="Close">${I.x}</button>${html}`;paused++;hist(1);return new Promise(r=>sheetDone=r)}
+function sheet(html,cls=''){closeAll();$('sheet').className='on '+cls;$('sheet').innerHTML=`<button class="ic close" data-close aria-label="Close">${I.x}</button>${html}`;addEN($('sheet'));paused++;hist(1);return new Promise(r=>sheetDone=r)}
 function closeSheet(){if(!$('sheet').classList.contains('on'))return;$('sheet').className='';paused=Math.max(0,paused-1);const d=sheetDone;sheetDone=null;sheetUp=null;inBook=false;hud();save();d&&d()}
 function closeAll(){closeWord();closeSheet()}
 
 /* A place: a picture, someone speaking, and rows to choose from. Words can be looked up everywhere; only the round button chooses. */
 const LEFT=Symbol('left');let askRes=null,leftEarly=false;
-async function scene(place,fn){closeAll();paused++;path=[];arrive=null;$('scene').className='on full';hist(1);$('body').innerHTML='';try{await fn()}catch(e){if(e!==LEFT)throw e;leftEarly=true}
+async function scene(place,fn){closeAll();paused++;path=[];arrive=null;artH=0;$('art').style.height='';$('scene').className='on full';hist(1);$('body').innerHTML='';try{await fn()}catch(e){if(e!==LEFT)throw e;leftEarly=true}
  $('scene').className='';askRes=null;paused=Math.max(0,paused-1);last=performance.now();closeWord();save();hud()}
 function art(place,who,extra){curArt=[place,who,extra];paintArt()}
 let curArt=null;
+/* A sentence with a known English gets a button for it, unless it is a choice or has one already. */
+const enBtn=e=>`<button class="en" data-en="${esc(e)}">EN</button>`;
+function addEN(root){for(const s of root.querySelectorAll('.zh[data-tr]')){if(!/[。！？]\s*$/.test(s.textContent)||s.closest('button,.row,.tile,.say,.goal9,.msgs,h1,h2,h3,summary')||s.parentElement.querySelector(':scope>.en,:scope>.hint')||s.closest('.board1,.slip')?.parentElement.querySelector('.en'))continue;s.insertAdjacentHTML('afterend',enBtn(s.dataset.tr))}}
+/* The picture gives way when a screen would not fit: nobody should have to scroll to reach the button. It stays small for the rest of the scene,
+   except when the picture itself is what to tap. */
+let artH=0;
+function fit(tapArt){const S=$('scene'),B=$('body'),a=$('art');if(!S.classList.contains('on')||getComputedStyle(a).display=='none')return;const full=S.clientHeight*(S.classList.contains('close-up')?.56:.38);
+ if(tapArt||!artH)artH=full;a.style.height=artH+'px';const over=B.scrollHeight-B.clientHeight;if(over>0){artH=Math.max(Math.min(96,artH),artH-over-2);a.style.height=artH+'px'}paintArt()}
 function talk(who,z,e){const n=who&&WHO[who];return `<div class="say">${n?`<small>${zh(n)}</small>`:''}<p>${zh(z,e)}</p>${e?`<button class="en" data-en="${esc(e)}">EN</button>`:''}</div>`}
 /* rows: [html, value]. Resolves with the value. */
-function ask(top,rows,{bar='',cls='',leave=true}={}){$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`<button class="tile" data-i="${i}">${r[0]}</button>`:r[2]=='head'?`<h3>${r[0]}</h3>`:`<div class="row ${r[2]||''}"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="Choose">${I.go}</button></div>`).join('')+`</div>`+bar;$('body').scrollTop=0;hud();
+function ask(top,rows,{bar='',cls='',leave=true}={}){$('leave').hidden=!leave;$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`<button class="tile" data-i="${i}">${r[0]}</button>`:r[2]=='head'?`<h3>${r[0]}</h3>`:`<div class="row ${r[2]||''}"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="Choose">${I.go}</button></div>`).join('')+`</div>`+bar;addEN($('body'));$('body').scrollTop=0;hud();fit(!rows.length&&!bar);
  return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label='OK')=>ask(top,[],{bar:`<button class="btn red wide" data-next>${label}</button>`,leave:false});
 function answer(k,v){const a=askRes;if(!a)return;askRes=null;closeWord();a[k](v)}

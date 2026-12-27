@@ -46,4 +46,4 @@ $('bph').addEventListener('click',()=>{const L=[...G.msgs].reverse();const h=L.m
  sheet(`<h2>${zh('手机','phone')}</h2><div class="msgs">${h||'<p class="mute">No messages</p>'}</div>`,'tall')});
 $('bbag').addEventListener('click',()=>{const k=Object.keys(G.bag);sheet(`<h2>${zh('包','bag')}</h2>${k.length?`<div class="rows">${k.map(x=>`<div class="row"><div>${'ed'.includes(ITEMS[x][3])?zh(ITEMS[x][3]=='d'?'喝':'吃')+' ':''}${zh(x,ITEMS[x][7])}<span class="pr">×${G.bag[x]}</span></div>${'ed'.includes(ITEMS[x][3])?`<button class="go" data-eat="${esc(x)}" aria-label="Choose">${I.go}</button>`:''}</div>`).join('')}</div>`:`<p class="mute">Empty</p>`}`)});
 $('sheet').addEventListener('click',e=>{const b=e.target.closest('[data-eat]');if(!b)return;const k=b.dataset.eat;closeSheet();bagTake(k);used(k);scene('hall',async()=>{art('street','me');await eat(k)})});
-$('task').addEventListener('click',e=>{if(!e.target.closest('.z'))$('task').classList.toggle('min')});
+$('task').addEventListener('click',e=>{if(!e.target.closest('.z,.en,.ens')&&e.target.isConnected)$('task').classList.toggle('min')});

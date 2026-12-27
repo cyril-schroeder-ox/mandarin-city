@@ -25,7 +25,7 @@ function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,10
 function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.zh].join();if(k==hudKey)return;hudKey=k;const say=r&&WHO[r.who];
  $('clock').innerHTML=`<b class="face">${stage().pic}</b><div class="grow">${zh(...stage().name)}<i role="img" aria-label="${p.n} of ${p.all} words"><u style="width:${p.part*100}%"></u></i></div>`;$('money').innerHTML='';
  $('needs').innerHTML=[['food',G.food,'Food'],['bolt',G.energy,'Energy'],['heart',G.mood,'Mood']].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0} of 100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join('');
- $('bph').hidden=$('bbag').hidden=true;$('task').hidden=!r;$('task').classList.remove('min');if(r)$('task').innerHTML=`<div>${say?`<small>${zh(say)}</small>`:''}${zh(r.zh,r.en)}</div>`}
+ $('bph').hidden=$('bbag').hidden=true;$('task').hidden=!r;$('task').classList.remove('min');if(r)$('task').innerHTML=`<div>${say?`<small>${zh(say)}</small>`:''}${zh(r.zh,r.en)}</div>`;addEN($('task'))}
 
 /* ---------- learning rounds ---------- */
 let ANS=null,PACE=1;   // the right answer and the speed of pauses, for the tests

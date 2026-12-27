@@ -29,7 +29,11 @@ const setLv=(s,l)=>{s.lv=clamp(l,0,IVL.length-1);s.due=Date.now()+IVL[s.lv]};
 const isDue=s=>(s.due||0)<=Date.now();
 /* Expressions short enough to recall: one clause of up to six characters, no numbers. Longer sentences only stay in the journal. */
 const short=s=>/^[\p{Script=Han} ]+[。！？]?$/u.test(s)&&s.replace(/[^\p{Script=Han}]/gu,'').length<=6;
-const recallable=()=>[...Object.keys(G.sk).filter(w=>DICT[w]&&!basic(w)),...Object.keys(G.ex).filter(short)];
+/* Taught: shown with its meaning, looked up or read right at least once. Having stood somewhere on the screen is not enough. */
+const taught=w=>{const s=G.sk[w];return !!s&&!!(s.ok||s.in||s.lk||s.lv)},readable=w=>basic(w)||taught(w);
+/* Enough of a sentence is known to work it out: at most one word in four is not. */
+const strange=z=>z.split(' ').filter(w=>DICT[w]&&!readable(w)),within=z=>{const n=z.split(' ').filter(w=>DICT[w]).length;return strange(z).length<=n/4};
+const recallable=()=>[...Object.keys(G.sk).filter(w=>DICT[w]&&!basic(w)&&taught(w)),...Object.keys(G.ex).filter(s=>short(s)&&!strange(s).length)];
 const dueNow=()=>recallable().filter(k=>isDue(item(k)));
 function graded(k,right){const s=item(k);if(right){dayMark();if(isDue(s))setLv(s,(s.lv||0)+1)}else{setLv(s,0);if(s.ok>1)s.ok=1}}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState!='visible')save()});

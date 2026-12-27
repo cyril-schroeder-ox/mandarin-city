@@ -1,6 +1,6 @@
 /* ---------- Chinese text and look-ups ---------- */
 /* Text with spaces between words → tappable words. en is the English; expressions with one go into the journal. */
-function zh(s,en){metEx(s,en);return `<span class="zh" lang="zh-CN">`+s.split(' ').map(w=>{if(!DICT[w]){if(HAN.test(w))console.warn('no entry: '+w);return esc(w)}met(w);return `<span class="z ${isNew(w)?'new':''}" data-w="${esc(w)}">${esc(w)}</span>`}).join('')+'</span>'}
+function zh(s,en){metEx(s,en);return `<span class="zh" lang="zh-CN"${en?` data-tr="${esc(en)}"`:''}>`+s.split(' ').map(w=>{if(!DICT[w]){if(HAN.test(w))console.warn('no entry: '+w);return esc(w)}met(w);return `<span class="z ${isNew(w)?'new':''}" data-w="${esc(w)}">${esc(w)}</span>`}).join('')+'</span>'}
 const tone=s=>{const n=s.normalize('NFD');return /\u0304/.test(n)?1:/\u0301/.test(n)?2:/\u030c/.test(n)?3:/\u0300/.test(n)?4:5};
 const pyHTML=p=>p.split(/\s+/).map(s=>`<span class="t${tone(s)}">${esc(s)}</span>`).join(' ');
 const LOOK=5;
@@ -27,7 +27,7 @@ const usesOf=(k,skip=[])=>(XC.u[k]||'').split(' ').filter(x=>x&&!skip.includes(x
 const memory=k=>{const s=G.sk[k];return !s?'New':(s.lv||0)>=4?'Known':s.ok||s.lv?'Learning':'New'};
 function cardHTML(k,up){if(CNOTE[k])return noteCard(k,up);const e=entry(k),plainK=k.replace(/ /g,''),n=[...plainK].length,f=XC.f[k]||[],lv=XC.lv[k],pic=picOf(k),same=f.find(x=>!x[0]),other=f.filter(x=>x[0]);let made='';
  if(n>1){const L=e.ws||segs(plainK),L2=L.length>1&&L.some(x=>[...x].length>1)?L:[...plainK];made=[...new Set(L2)].filter(x=>x!=up&&HAN.test(x)).flatMap(x=>{const v=[...x].length>1?entry(x):charIn(x,plainK,e.py);return v?[rowOf(x,v.py,lead(v.en))]:[]}).join('')}
- else if(XC.b[k])made=XC.b[k].split(' ').map(q=>q.split('=')).filter(([q])=>q!=up).map(([q,py])=>rowOf(q,'',py?`lends its sound, ${py}`:XC.m[q]||entry(q)?.en&&lead(entry(q).en)||'')).join('');
+ else if(XC.b[k])made=XC.b[k].split(' ').map(q=>q.split('=')).filter(([q])=>q!=up).map(([q,py])=>rowOf(q,'',[XC.m[q]||entry(q)?.en&&lead(entry(q).en)||'',py?`lends its sound, ${py}`:''].filter(Boolean).join(' · '))).join('');
  const kin=e.kind=='part'||n==1&&GDATA.rad[k]?kinOf(k):[],u=usesOf(k,[up]).filter(entry),s=e.kind=='Expression'||e.kind=='part'?null:sentOf(k),about=!s&&ENTRY[k]?.[3]?ENTRY[k]:null;
  return `<div class="ctop">${up?`<button class="cback" data-act="back" lang="zh-CN">‹ ${esc(cardName(up))}</button>`:''}<span class="tag">${lv?`HSK ${lv>=7?'7–9':lv} · `:''}${e.kind=='word'?memory(k):e.kind=='char'?'Character':e.kind=='part'?'Character part':e.kind}</span></div>
  <div class="ph ${n>4?'long':''}"><b lang="zh-CN">${esc(plainK)}</b>${pic?`<span class="cpic">${pic}</span>`:''}${e.py?`<button class="ic" data-act="say" data-w="${esc(plainK)}" aria-label="Listen">${I.spk}</button>`:''}</div>

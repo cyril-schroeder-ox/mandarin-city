@@ -291,10 +291,6 @@
 "bù yī dìng",
 "not necessarily; maybe"
 ],
-"不久": [
-"bù jiǔ",
-"not long; before too long; soon"
-],
 "不了": [
 "bù liǎo",
 "(after a verb) unable to"
@@ -1575,10 +1571,6 @@
 "nóng cūn",
 "rural area; village"
 ],
-"农民": [
-"nóng mín",
-"farmer"
-],
 "冠军": [
 "guàn jūn",
 "champion"
@@ -1830,10 +1822,6 @@
 "刷牙": [
 "shuā yá",
 "to brush one's teeth"
-],
-"刺": [
-"cì",
-"thorn; sting; thrust"
 ],
 "刺猬": [
 "cì wei",
@@ -2483,10 +2471,6 @@
 "kě pà",
 "awful; dreadful; fearful"
 ],
-"可惜": [
-"kě xī",
-"it is a pity; what a pity; unfortunately"
-],
 "可爱": [
 "kě ài",
 "adorable; cute; lovely"
@@ -2706,10 +2690,6 @@
 "听海": [
 "Tīng hǎi",
 "\"listening to the sea\""
-],
-"听见": [
-"tīng jiàn",
-"to hear"
 ],
 "听起来": [
 "tīng qǐ lái",
@@ -3703,10 +3683,6 @@
 "Rú jiā",
 "Home Inn (\"like home\")"
 ],
-"如果": [
-"rú guǒ",
-"if; in case; in the event that"
-],
 "如需帮助": [
 "rú xū bāng zhù",
 "if you need help"
@@ -3714,10 +3690,6 @@
 "姐妹": [
 "jiě mèi",
 "sisters; siblings; sister"
-],
-"姑姑": [
-"gū gu",
-"father's sister"
 ],
 "姑娘": [
 "gū niang",
@@ -3799,10 +3771,6 @@
 "xué yuàn",
 "college; academy"
 ],
-"它们": [
-"tā men",
-"they"
-],
 "宇航员": [
 "yǔ háng yuán",
 "astronaut"
@@ -3874,10 +3842,6 @@
 "家乡": [
 "jiā xiāng",
 "hometown; native place"
-],
-"家里": [
-"jiā lǐ",
-"home"
 ],
 "家门": [
 "jiā mén",
@@ -3962,10 +3926,6 @@
 "小伙子": [
 "xiǎo huǒ zi",
 "young man; young guy; lad"
-],
-"小区": [
-"xiǎo qū",
-"residential compound"
 ],
 "小号": [
 "xiǎo hào",
@@ -4343,10 +4303,6 @@
 "dài zi",
 "belt; band; ribbon"
 ],
-"带来": [
-"dài lái",
-"to bring; to bring about; to produce"
-],
 "带走": [
 "dài zǒu",
 "to carry; to take away"
@@ -4559,10 +4515,6 @@
 "shì",
 "type; form; pattern"
 ],
-"弓": [
-"gōng",
-"a bow; to bend; to arch"
-],
 "引起": [
 "yǐn qǐ",
 "to give rise to; to lead to; to cause"
@@ -4743,10 +4695,6 @@
 "zěn me le",
 "what's wrong?; what's up?"
 ],
-"怎么办": [
-"zěn me bàn",
-"what's to be done"
-],
 "怎么卖": [
 "zěn me mài",
 "How much is it?"
@@ -4770,10 +4718,6 @@
 "总": [
 "zǒng",
 "always; total"
-],
-"总是": [
-"zǒng shì",
-"always"
 ],
 "总结": [
 "zǒng jié",
@@ -4887,10 +4831,6 @@
 "Chéng jí sī hán",
 "Genghis Khan"
 ],
-"成语": [
-"chéng yǔ",
-"Chinese set expression, typically of 4 characters, often alluding to a story or historical quotation; idiom; proverb"
-],
 "我去": [
 "wǒ qù",
 "Whoa!"
@@ -4914,10 +4854,6 @@
 "房顶": [
 "fáng dǐng",
 "housetop; roof"
-],
-"所有": [
-"suǒ yǒu",
-"all; to have; to possess"
 ],
 "扇贝": [
 "shàn bèi",
@@ -5107,10 +5043,6 @@
 "chōu",
 "to draw out; to pull out from in between; to remove part of the whole"
 ],
-"抽屉": [
-"chōu ti",
-"drawer"
-],
 "抽油烟机": [
 "chōu yóu yān jī",
 "extractor hood"
@@ -5251,10 +5183,6 @@
 "tiāo",
 "to carry on the shoulder; to choose"
 ],
-"挖": [
-"wā",
-"to dig; to excavate; to scoop out"
-],
 "挣": [
 "zhèng",
 "to earn"
@@ -5370,10 +5298,6 @@
 "搞定": [
 "gǎo dìng",
 "to sort out; done!"
-],
-"搬": [
-"bān",
-"to move; to shift; to copy indiscriminately"
 ],
 "摄氏度": [
 "Shè shì dù",
@@ -5570,10 +5494,6 @@
 "方": [
 "fāng",
 "square; power or involution; upright"
-],
-"方便": [
-"fāng biàn",
-"convenient; suitable; to facilitate"
 ],
 "方向盘": [
 "fāng xiàng pán",
@@ -5894,6 +5814,10 @@
 "有意思": [
 "yǒu yì si",
 "interesting; meaningful; enjoyable"
+],
+"有所": [
+"yǒu suǒ",
+"somewhat; to some extent"
 ],
 "有效": [
 "yǒu xiào",
@@ -6238,10 +6162,6 @@
 "校长": [
 "xiào zhǎng",
 "president; headmaster"
-],
-"样子": [
-"yàng zi",
-"appearance; manner; pattern"
 ],
 "核": [
 "hé",
@@ -6627,10 +6547,6 @@
 "hàn bǎo",
 "hamburger"
 ],
-"汉字": [
-"hàn zì",
-"Chinese character"
-],
 "汉服": [
 "hàn fú",
 "hanfu"
@@ -6830,10 +6746,6 @@
 "洛阳": [
 "Luò yáng",
 "Luoyang"
-],
-"洞": [
-"dòng",
-"cave; hole; zero"
 ],
 "洪崖洞": [
 "Hóng yá dòng",
@@ -8743,10 +8655,6 @@
 "xiàn mù",
 "to envy, admire"
 ],
-"群": [
-"qún",
-"group; crowd; flock, herd, pack"
-],
 "羽毛": [
 "yǔ máo",
 "feather; plumage; plume"
@@ -8842,10 +8750,6 @@
 "聚": [
 "jù",
 "to get together"
-],
-"聚会": [
-"jù huì",
-"party; gathering; to meet"
 ],
 "肉夹馍": [
 "ròu jiā mó",
@@ -9867,10 +9771,6 @@
 "gǎn",
 "to rush; to catch (a train)"
 ],
-"赶上": [
-"gǎn shàng",
-"to keep up with; to catch up with; to overtake"
-],
 "赶快": [
 "gǎn kuài",
 "quickly; at once"
@@ -10091,10 +9991,6 @@
 "yùn dòng yuán",
 "athlete"
 ],
-"运气": [
-"yùn qi",
-"luck"
-],
 "近": [
 "jìn",
 "near; close to; approximately"
@@ -10138,10 +10034,6 @@
 "进城": [
 "jìn chéng",
 "to go to town; to enter a big city"
-],
-"进来": [
-"jìn lái",
-"to come in"
 ],
 "进行": [
 "jìn xíng",
@@ -10470,10 +10362,6 @@
 "铁锹": [
 "tiě qiāo",
 "shovel"
-],
-"铃": [
-"líng",
-"bell"
 ],
 "铜": [
 "tóng",
@@ -10918,10 +10806,6 @@
 "饭菜": [
 "fàn cài",
 "food"
-],
-"饭馆": [
-"fàn guǎn",
-"restaurant"
 ],
 "饮水": [
 "yǐn shuǐ",

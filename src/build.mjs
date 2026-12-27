@@ -26,7 +26,7 @@ for(const [c,v] of Object.entries(JSON.parse(rd('data/chars2.json'))))K[c]??=v;
 for(const c of GC)if(!K[c]){console.error('No character entry:',c);process.exit(1)}
 const lack=[...words].filter(w=>!D[w]&&!DRAWN.has(w));if(lack.length){console.error('Run with --dict. Missing:',lack.join(' '));process.exit(1)}
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
-let html=src.replace('__DICT__',()=>lit(D)).replace('__CHARS__',()=>lit(K)).replace('__STROKES__',()=>rd('data/strokes.json').trim()).replace('__GAMES__',()=>lit({rad:GM.rad,sim:GM.sim,rid:GM.rid})).replace('__PEDIA__',()=>lit(PED)).replace('__MAP__',()=>rd('data/map.json').trim());html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
+let html=src.replace('__DICT__',()=>lit(D)).replace('__CHARS__',()=>lit(K)).replace('__STROKES__',()=>rd('data/strokes.json').trim()).replace('__CARDS__',()=>rd('data/cards.json').trim().replace(/</g,'\\u003c')).replace('__GAMES__',()=>lit({rad:GM.rad,sim:GM.sim,rid:GM.rid})).replace('__PEDIA__',()=>lit(PED)).replace('__MAP__',()=>rd('data/map.json').trim());html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
 fs.mkdirSync(path.join(OUT,'dist','claude','fonts'),{recursive:true});fs.writeFileSync(path.join(OUT,'dist','claude','index.html'),html); // Claude artifact version
 const head=`<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#c8281f">\n<link rel="icon" href="any-192.png">\n<link rel="apple-touch-icon" href="icon-192.png">\n<meta name="mobile-web-app-capable" content="yes">\n`;
 /* Same update rules as the reader: check on open and on return; reload at once when just opened or hidden, otherwise on the next return. */

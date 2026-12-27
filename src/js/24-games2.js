@@ -3,11 +3,11 @@
 const GDATA=__GAMES__;
 /* A character's meaning in short. */
 const cgl=(c,n=2)=>DICT[c]&&!/^\(/.test(DICT[c][1])?DICT[c][1].split(/; ?/).slice(0,n).join('; '):CHARS[c][1].split(/[;,] ?/).slice(0,n).join(', ');
-const zt=(w,n='')=>`<span class="zh ${n}" lang="zh-CN">${w}</span>`,charCard=(c,extra='')=>`<div class="reveal"><b class="big1">${zt(c)}</b><div class="py">${pyHTML(CHARS[c][0])}</div><p>${esc(cgl(c))}</p>${extra}</div>`;
+const zc=w=>`<span class="zh zc" lang="zh-CN" data-chr="${esc(w)}" role="button">${w}</span>`,zt=(w,n='')=>`<span class="zh ${n}" lang="zh-CN">${w}</span>`,charCard=(c,extra='')=>`<div class="reveal"><b class="big1">${zc(c)}</b><div class="py">${pyHTML(CHARS[c][0])}</div><p>${esc(cgl(c))}</p>${extra}</div>`;
 const hudline=(a,b)=>`<div class="score"><span>${a}</span><span>${b}</span></div>`;
 /* Words with a character in them, well known and short ones first. */
 const ALLW=Object.keys(DICT),wordsOf=(c,max=3)=>ALLW.filter(w=>w.length>1&&w.length<=max&&w.includes(c)).sort((a,b)=>(G.sk[b]?.ok?1:0)-(G.sk[a]?.ok?1:0)||a.length-b.length);
-const wline=w=>`<p class="hint">${zt(w)} ${pyHTML(DICT[w][0])} ${esc(DICT[w][1].split(';')[0])}</p>`;
+const wline=w=>`<p class="hint">${zc(w)} ${pyHTML(DICT[w][0])} ${esc(DICT[w][1].split(';')[0])}</p>`;
 
 /* ---------- odd one out ---------- */
 ARCADE.odd={zh:'找 不同',en:'Odd one out',pic:'🔍',async play(){const a=ORDER.indexOf(G.stage),A=PEDIA.sets.filter(s=>!isCommon(s)&&s.items.length>9&&ORDER.indexOf(s.st)<=Math.max(1,a)),know=e=>{const s=G.sk[e[0]];return s?isDue(s)?0:1:2},N=8;let n=0;
@@ -25,7 +25,7 @@ ARCADE.spot={zh:'火眼金睛',en:'Look-alikes',pic:'👀',async play(){const P=
   await mark(x==at,'',charPair(a,b));
   const w=gapOf(a,b)&&Math.random()<.5||!gapOf(b,a)?[a,b]:[b,a],q=gapOf(...w);if(!q)continue;of++;ANS=w[0];x=await ask(`<div class="line">${zt(q.replaceAll(w[0],'▢'))}</div><div class="reveal"><div class="py">${pyHTML(DICT[q][0])}</div><p>${esc(DICT[q][1].split(';')[0])}</p></div>`,shuffle(w).map(c=>[zt(c),c,'tile']),{cls:'pics low zhs glyph'});if(x==w[0]){n++;usedP(q)}else{good=0;missP(q)}await mark(x==w[0],'',charPair(...w)+wline(q));if(good)G.sim[p0.join('')]=(G.sim[p0.join('')]||0)+1}
  return {n,of}}};
-const charPair=(a,b)=>`<div class="two2">${[a,b].map(c=>`<div class="reveal"><b class="big1">${zt(c)}</b><div class="py">${pyHTML(CHARS[c][0])}</div><p>${esc(cgl(c))}</p></div>`).join('')}</div>`;
+const charPair=(a,b)=>`<div class="two2">${[a,b].map(c=>`<div class="reveal"><b class="big1">${zc(c)}</b><div class="py">${pyHTML(CHARS[c][0])}</div><p>${esc(cgl(c))}</p></div>`).join('')}</div>`;
 
 /* ---------- word chain ----------
    The next word begins with the last character of the one before. */
@@ -42,10 +42,10 @@ ARCADE.build={zh:'拼字',en:'Build a character',pic:'🧩',async play(){let n=0
  for(const [i,q] of R0.entries()){const [c,o]=any(q.l),w=wordsOf(c)[0]||c;let good=1;
   const others=shuffle(RADS.filter(x=>x!=q&&!x.l.some(y=>y[1]==o))),parts=shuffle([q.r,o,...others.slice(0,2).map(x=>x.r),...others.slice(2,4).map(x=>any(x.l)[1])].filter((x,j,A)=>A.indexOf(x)==j)),got=[];
   art('game',null,'🧩');let ok=true;while(got.length<2&&ok){ANS=[q.r,o].find(x=>!got.includes(x));const x=await ask(hudline(qz('拼字'),`${i*2+1}/${N}`)+`<div class="reveal"><div class="py">${pyHTML(CHARS[c][0])}</div><p>${esc(cgl(c))}</p></div><div class="line">${[0,1].map(j=>`<span class="slot">${got[j]?zt(got[j]):''}</span>`).join(' + ')}</div>${w!=c?`<div class="line sm">${zt(w.replace(c,'▢'))} <span class="mute">${esc(DICT[w][1].split(';')[0])}</span></div>`:''}`,parts.map(x=>[`<span class="${got.includes(x)?'was':''}">${zt(x)}</span>`,x,'tile']),{cls:'by3 mid zhs glyph'});if(got.includes(x))continue;ok=x==q.r||x==o;if(ok)got.push(x)}
-  const how=`<p class="hint">${zt(q.r)} ${esc(q.en)} + ${zt(o)}</p>${w!=c?wline(w):''}`;if(ok){n++;if(w!=c)usedP(w);await tell(charCard(c,how))}else{good=0;await mark(false,'',charCard(c,how))}
+  const how=`<p class="hint">${zc(q.r)} ${esc(q.en)} + ${zc(o)}</p>${w!=c?wline(w):''}`;if(ok){n++;if(w!=c)usedP(w);await tell(charCard(c,how))}else{good=0;await mark(false,'',charCard(c,how))}
   /* Which of four characters has to do with …? */
   const [a]=any(q.l.filter(x=>x[0]!=c)),has=new Set(q.l.map(x=>x[0])),wr=shuffle(RADS.filter(x=>x.en!=q.en&&!['feelings','feelings and thought'].includes(q.en)||x.en!=q.en&&!/feel/.test(x.en))).slice(0,3).map(x=>any(x.l.filter(y=>!has.has(y[0])))[0]);art('game',null,'🧩');ANS=a;
-  const x=await ask(hudline(`${zt(q.r,'part')} ?`,`${i*2+2}/${N}`)+`<div class="line sm">${esc(`Which one has to do with ${q.en}?`)}</div>`,shuffle([a,...wr]).map(y=>[zt(y),y,'tile']),{cls:'pics low zhs glyph'}),fam=`<div class="reveal"><b class="big1">${zt(q.r)}</b><p>${esc(q.en)}</p></div><div class="kin">${shuffle(q.l).slice(0,6).map(([y])=>`<div>${zt(y)}<small>${pyHTML(CHARS[y][0])}</small><i>${esc(cgl(y,1))}</i></div>`).join('')}</div>`;
+  const x=await ask(hudline(`${zt(q.r,'part')} ?`,`${i*2+2}/${N}`)+`<div class="line sm">${esc(`Which one has to do with ${q.en}?`)}</div>`,shuffle([a,...wr]).map(y=>[zt(y),y,'tile']),{cls:'pics low zhs glyph'}),fam=`<div class="reveal"><b class="big1">${zc(q.r)}</b><p>${esc(q.en)}</p></div><div class="kin">${shuffle(q.l).slice(0,6).map(([y])=>`<div>${zc(y)}<small>${pyHTML(CHARS[y][0])}</small><i>${esc(cgl(y,1))}</i></div>`).join('')}</div>`;
   if(x==a)n++;else good=0;await mark(x==a,'',fam);if(good)G.rad[q.r]=(G.rad[q.r]||0)+1}
  return {n,of:N}}};
 

@@ -4,18 +4,56 @@ function zh(s,en){metEx(s,en);return `<span class="zh" lang="zh-CN">`+s.split(' 
 const tone=s=>{const n=s.normalize('NFD');return /\u0304/.test(n)?1:/\u0301/.test(n)?2:/\u030c/.test(n)?3:/\u0300/.test(n)?4:5};
 const pyHTML=p=>p.split(/\s+/).map(s=>`<span class="t${tone(s)}">${esc(s)}</span>`).join(' ');
 const LOOK=5;
-function openWord(w){const d=DICT[w];if(!d)return;const k=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0,f:Date.now(),...(inBook?{p:1}:{})};const again=k.lk&&k.lk!=G.d||k.lt;let cost=0;
+
+/* ---------- word cards ----------
+   Tap any Chinese for its card: meaning first, then other senses, what it is made of, a sentence and common expressions.
+   Everything on a card opens its own card (expression, word, character, part), with a way back. data/cards.json comes from cards.mjs. */
+const XC=__CARDS__;let trail=[],onCard=null;
+const entry=k=>{if(DICT[k])return {k,py:DICT[k][0],en:DICT[k][1],kind:'word'};const x=G.ex[k];if(x)return {k,py:k.split(' ').map(w=>DICT[w]?.[0]||'').join(' ').trim(),en:x.en,kind:'Expression',ws:k.split(' ').filter(w=>HAN.test(w))};if(XC.p[k])return {k,py:XC.p[k][0].replace(/\u00a0/g,' '),en:XC.p[k][1],kind:'Expression'};
+ const c=CHARS[k]||XC.c[k];if(c&&c[0])return {k,py:c[0],en:c[1],kind:'char'};return XC.m[k]?{k,py:'',en:XC.m[k],kind:'part'}:null};
+const lead=(t,n=2)=>t.replace(/\s*\([^()]*\)/g,'').split(/; ?/).filter(Boolean).slice(0,n).join('; ')||t;
+/* The character as it is read inside this word: 好 in 爱好 is hào. */
+const toneless=s=>s.normalize('NFD').replace(/[\u0300-\u036f\s]/g,'').toLowerCase();
+function charIn(c,w,py){const e=entry(c),i=[...w].indexOf(c),y=py.split(/\s+/)[i]||'';if(!e)return null;if(y&&toneless(y)!='r'&&y.toLowerCase()!=e.py){const o=(XC.f[c]||[]).find(f=>f[0]&&f[0].toLowerCase()==y.toLowerCase());if(o)return {py:o[0],en:o[1].map(x=>x[0]).join('; ')};if(toneless(y)==toneless(e.py))return {py:y.toLowerCase(),en:e.en}}return e};
+function segs(k){const cs=[...k],out=[];for(let i=0;i<cs.length;){let L=Math.min(4,cs.length-i);for(;L>1;L--){const x=cs.slice(i,i+L).join('');if(x!=k&&(DICT[x]||XC.p[x]))break}out.push(cs.slice(i,i+L).join(''));i+=L}return out}
+const rowOf=(k,py,en)=>`<div class="cr" data-chr="${esc(k)}" role="button" tabindex="0"><b lang="zh-CN">${esc(k.replace(/ /g,''))}</b><span>${py?`<span class="py">${pyHTML(py)}</span> `:''}<i>${esc(en)}</i></span>${I.go}</div>`;
+/* Characters with a certain part, those met in words first. */
+const kinOf=q=>{const has=Object.keys(XC.b).filter(c=>c!=q&&XC.b[c].split(' ').some(x=>x.split('=')[0]==q)),n=c=>Object.keys(G.sk).some(w=>w.includes(c))?0:DICT[c]||CHARS[c]?1:2;return has.map((c,i)=>[n(c)*1e4+i,c]).sort((a,b)=>a[0]-b[0]).slice(0,6).map(x=>x[1])};
+/* A sentence with the word in it: from the player's own journal, else from the game, else from the encyclopedia. */
+let SIX=null;function sentOf(w){const own=Object.entries(G.ex).filter(([s])=>s!=w&&s.split(' ').includes(w)&&s.length>w.length+4).sort((a,b)=>Math.abs(a[0].length-22)-Math.abs(b[0].length-22))[0];if(own)return [own[0],own[1].en];if(SENT[w])return SENT[w];
+ if(!SIX){SIX=new Map();const add=(z,e)=>{if(z&&e)for(const x of z.split(' '))if(HAN.test(x)){const o=SIX.get(x);if(!o||Math.abs(z.length-22)<Math.abs(o[0].length-22))SIX.set(x,[z,e])}};for(const v of Object.values(SENT))add(v[0],v[1]);for(const s of PEDIA.sets)for(const i of s.items)add(i[3],i[4])}
+ const e=ENTRY[w];return e&&e[3]&&e[3].split(' ').includes(w)?[e[3],e[4]]:SIX.get(w)}
+const usesOf=(k,skip=[])=>(XC.u[k]||'').split(' ').filter(x=>x&&!skip.includes(x));
+const memory=k=>{const s=G.sk[k];return !s?'New':(s.lv||0)>=4?'Known':s.ok||s.lv?'Learning':'New'};
+function cardHTML(k,up){const e=entry(k),plainK=k.replace(/ /g,''),n=[...plainK].length,f=XC.f[k]||[],lv=XC.lv[k],pic=picOf(k),same=f.find(x=>!x[0]),other=f.filter(x=>x[0]);let made='';
+ if(n>1){const L=e.ws||segs(plainK),L2=L.length>1&&L.some(x=>[...x].length>1)?L:[...plainK];made=[...new Set(L2)].filter(x=>x!=up&&HAN.test(x)).flatMap(x=>{const v=[...x].length>1?entry(x):charIn(x,plainK,e.py);return v?[rowOf(x,v.py,lead(v.en))]:[]}).join('')}
+ else if(XC.b[k])made=XC.b[k].split(' ').map(q=>q.split('=')).filter(([q])=>q!=up).map(([q,py])=>rowOf(q,'',py?`lends its sound, ${py}`:XC.m[q]||entry(q)?.en&&lead(entry(q).en)||'')).join('');
+ const kin=e.kind=='part'||n==1&&GDATA.rad[k]?kinOf(k):[],u=usesOf(k,[up]).filter(entry),s=e.kind=='Expression'||e.kind=='part'?null:sentOf(k),about=!s&&ENTRY[k]?.[3]?ENTRY[k]:null;
+ return `<div class="ctop">${up?`<button class="cback" data-act="back" lang="zh-CN">‹ ${esc(up.replace(/ /g,''))}</button>`:''}<span class="tag">${lv?`HSK ${lv>=7?'7–9':lv} · `:''}${e.kind=='word'?memory(k):e.kind=='char'?'Character':e.kind=='part'?'Character part':e.kind}</span></div>
+ <div class="ph ${n>4?'long':''}"><b lang="zh-CN">${esc(plainK)}</b>${pic?`<span class="cpic">${pic}</span>`:''}${e.py?`<button class="ic" data-act="say" data-w="${esc(plainK)}" aria-label="Listen">${I.spk}</button>`:''}</div>
+ <div class="mean">${e.py?`<div class="py">${pyHTML(e.py)}</div>`:''}<div class="m1">${esc(e.en)}</div>${same?`<div class="m2">${same[1].map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`:''}${other.map(([py,L])=>`<div class="m2"><span class="py">${pyHTML(py)}</span> ${L.map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`).join('')}</div>
+ ${made?`<div class="cs">${made}</div>`:''}
+ ${kin.length?`<h4>Characters with it</h4><div class="cs">${kin.map(c=>rowOf(c,entry(c).py.split('/')[0],lead(entry(c).en.replace(/, /g,'; ')))).join('')}</div>`:''}
+ ${s?`<h4>In a sentence</h4><div class="say"><p>${qz(s[0])}</p><button class="en" data-en="${esc(s[1])}">EN</button></div>`:''}
+ ${about?`<h4>About it</h4>${clue(about)}`:''}
+ ${u.length?`<h4>Used in</h4><div class="cs">${u.map(x=>rowOf(x,entry(x).py,lead(entry(x).en))).join('')}</div>`:''}
+ <div class="cfoot">${e.kind=='word'?`<button class="btn ghost" data-act="again">Practise</button><button class="btn ghost" data-act="known">I know this</button>`:''}</div><button class="cx" data-act="shut" aria-label="Close">${I.x}</button>`}
+function drawCard(k,cost){onCard=k;$('pop').innerHTML=cardHTML(k,trail.at(-1))+(cost?`<div class="cost">+${cost} min</div>`:'');$('pop').classList.add('on');$('pop').scrollTop=0}
+/* Only the word tapped in a text counts as looked up; going deeper on the card is free. */
+function openWord(w){if(!entry(w))return;trail=[];let cost=0;if(DICT[w]){const k=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0,f:Date.now(),...(inBook?{p:1}:{})};const again=k.lk&&k.lk!=G.d||k.lt;
  if(again&&k.lk!=G.d&&!calm()&&!inBook){cost=LOOK;pass(LOOK)}k.lk=G.d;k.lt=1;setLv(k,0);
- if(!inBook&&isNew(w)&&!G.newd.includes(w))G.newd.push(w);save();
- const cs=[...w].length>1?[...w].filter(c=>CHARS[c]).map(c=>`<div class="chr"><b lang="zh-CN">${c}</b><span>${pyHTML(CHARS[c][0])}</span><i>${esc(CHARS[c][1])}</i></div>`).join(''):'';
- $('pop').innerHTML=`<div class="ph"><b lang="zh-CN">${esc(w)}</b><div><div class="py">${pyHTML(d[0])}</div><div>${esc(d[1])}</div></div><button class="ic" data-act="say" data-w="${esc(w)}" aria-label="Listen">${I.spk}</button></div>${cs}
- ${cost?`<div class="cost">+${cost} min</div>`:''}`;
- $('pop').classList.add('on')}
-const closeWord=()=>$('pop').classList.remove('on');
-document.addEventListener('click',e=>{const z=e.target.closest('[data-w].z');
- if(z){e.stopPropagation();e.preventDefault();openWord(z.dataset.w);return}
- const a=e.target.closest('[data-act]');if(a&&a.dataset.act=='say'){speak(a.dataset.w);return}
- if(!e.target.closest('#pop'))closeWord()},true);
+ if(!inBook&&isNew(w)&&!G.newd.includes(w))G.newd.push(w);save()}drawCard(w,cost);hist()}
+function peek(k){if(!entry(k))return;if($('pop').classList.contains('on')&&onCard)trail.push(onCard);else trail=[];drawCard(k);hist()}
+const closeWord=()=>{$('pop').classList.remove('on');onCard=null;trail=[]};
+/* One level up; false when the card is closed by it. */
+const cardUp=()=>{if(!trail.length){closeWord();return}drawCard(trail.pop())};
+document.addEventListener('click',e=>{const pop=e.target.closest('#pop'),c=e.target.closest('[data-chr]'),z=e.target.closest('[data-w].z');
+ if(c){e.stopPropagation();e.preventDefault();if(pop)peek(c.dataset.chr);else{closeWord();peek(c.dataset.chr)}return}
+ if(z){e.stopPropagation();e.preventDefault();if(pop)peek(z.dataset.w);else openWord(z.dataset.w);return}
+ const a=e.target.closest('[data-act]')?.dataset.act;if(a=='say'){speak(e.target.closest('[data-act]').dataset.w);return}
+ if(pop&&a){if(a=='back')cardUp();else if(a=='shut')closeWord();else if(DICT[onCard]){const s=G.sk[onCard]=G.sk[onCard]||{n:1,ok:0,lk:0,f:Date.now(),p:1};if(a=='known')setLv(s,5);else{setLv(s,0);s.due=Date.now()}save();const t=trail;drawCard(onCard);trail=t;const b=$('pop').querySelector(`[data-act="${a}"]`);b.classList.add('on')}return}
+ if(!pop)closeWord()},true);
+{let t0=null;$('pop').addEventListener('touchstart',e=>{t0=e.touches.length==1?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});$('pop').addEventListener('touchend',e=>{if(!t0)return;const t=e.changedTouches[0],dx=t.clientX-t0[0],dy=t.clientY-t0[1];t0=null;if(Math.abs(dx)>70&&Math.abs(dy)<Math.abs(dx)/2)cardUp()},{passive:true})}
 
 /* ---------- speech: the reader's recorded clips when this device has them, else the device voice ---------- */
 const AUR='/mandarin-reader/audio/';let AUI=null,aud=null;const PK={};

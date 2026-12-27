@@ -1,0 +1,32 @@
+/* Builds data/cards.json, what the word cards show beyond the game's own meaning, from the reader's dictionary
+   (../../mandarin-reader): further senses with side notes, HSK level, the most frequent expressions, characters and parts.
+   Run after the dictionary changes: node src/build.mjs --dict; node src/cards.mjs; node src/build.mjs */
+import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
+const SRC=path.dirname(fileURLToPath(import.meta.url)),RD=path.join(SRC,'..','..','mandarin-reader','src','data'),rd=f=>JSON.parse(fs.readFileSync(f)),my=f=>rd(path.join(SRC,'data',f));
+const W=new Map(rd(path.join(RD,'words.json')).map((x,i)=>[x[0],{f:x[1],lv:x[2],r:i}]).reverse()),CH=new Map(rd(path.join(RD,'chars.json')).map(x=>[x[0],x])),USES=rd(path.join(RD,'uses.json')),PARTS=rd(path.join(RD,'parts.json'));
+const {d,c}=my('dict.json'),DICT={...my('dict2.json'),...d},CHARS={...my('chars2.json'),...c},GM=my('games.json');
+/* The reader's cleaning of senses (its 02-word-knowledge.js): brackets become a side note, noise goes. */
+const SKIPS=/^(variant|old variant|surname|abbr\.|CL:|see |also pr|Taiwan pr|also written|used in|\(bound form\)$)/i,NOISE=/^(loanword|bound form|coll\.?|colloquial|literary|dialect|slang|old|archaic|onom\.|(also |Taiwan )pr\..*|abbr\..*)$/i;
+const tidy=t=>t.replace(/\s*\[[^\]]*\]/g,'').replace(/,?\s*\betc\b\.?/g,'').replace(/\bsth\b/g,'something').replace(/\bsb\b/g,'somebody').replace(/\s+/g,' ').replace(/^[\s,;:.]+|[\s,;:]+$/g,'').trim();
+const rich=s=>String(s).split(/;\s*/).map(m=>{m=m.trim();if(SKIPS.test(m)||/[\u4e00-\u9fff]/.test(m))return null;const ns=[];let g=/^\([^()]*\)$/.test(m)?m.slice(1,-1):m.replace(/\s*\(([^()]*)\)/g,(_,x)=>{x=tidy(x);if(x&&!NOISE.test(x))ns.push(x);return ''});g=tidy(g);return g?[g,...ns.length?[ns.join('; ')]:[]]:null}).filter(Boolean);
+const norm=t=>t.toLowerCase().trim().replace(/\([^()]*\)/g,'').replace(/^(to be|to|a|an|the) /,'').replace(/[^a-z ]/g,'').trim(),plain=p=>p.normalize('NFD').replace(/[\u0300-\u036f\s]/g,'').toLowerCase(),flat=p=>p.normalize('NFC').replace(/\s/g,'').toLowerCase();
+const RUDE=/lustful|wanton|breast|penis|vagina|\bsex|testic|prostitut|vulgar|taboo|relieve oneself|erotic|corpse of|semen|genital|damn|fuck|shit|\bass\b|derog|^gay$/i;
+/* Further senses: the game's meaning stands first on the card, so only what it does not say. */
+const senses=w=>{const e=W.get(w);if(!e)return [];const own=DICT[w]||CHARS[w]||['',''],have=new Set(own[1].split(/[;,]/).map(norm));const out=[];let n=0;
+ for(const [py,m] of e.f){const same=own[0]&&flat(py)==flat(own[0]),L=rich(m).filter(x=>!RUDE.test(x.join(' '))&&!(same&&have.has(norm(x[0])))).filter((x,i,A)=>A.findIndex(y=>norm(y[0])==norm(x[0]))==i).slice(0,same?3:2);if(L.length&&n<5){out.push([same?'':py,L]);n+=L.length}}return out};
+const short=m=>(rich(m)[0]?.[0]||String(m).split(';')[0]).slice(0,48),name=w=>{const e=W.get(w);return w.length>1&&e&&!e.lv&&/\((a name|a given name|a pet name)\)|surname/i.test(e.f.map(f=>f[1]).join(';'))};
+const keys=new Set([...Object.keys(DICT),...Object.keys(CHARS)]),okc=s=>[...s].every(x=>CHARS[x]||DICT[x]||CH.has(x));
+/* Frequent words that contain it, then the reader's short written combinations. The game's own words come first among equals. */
+const list=[...W].filter(([w,e])=>w.length>1&&w.length<5&&!name(w)&&okc(w)&&(DICT[w]||e.lv&&e.lv<7)&&!RUDE.test(e.f[0][1])&&rich(e.f[0][1]).length).map(([w,e])=>[w,e.r*(DICT[w]?.5:1)]).concat(Object.keys(DICT).filter(w=>w.length>1&&w.length<6&&!W.has(w)).map(w=>[w,2500])).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);
+const uses={},phr={};for(const w of keys){const dw=[];for(const k of list){if(k.length>w.length&&k.includes(w)){dw.push(k);if(dw.length==5)break}}const ph=(USES[w]||[]).filter(x=>okc(x[0])&&(DICT[x[0]]||!W.has(x[0])||W.get(x[0]).lv<7&&W.get(x[0]).lv)).map(x=>x[0]);
+ const L=[...new Set(w.length>1?[...ph,...dw]:[...dw,...ph])].slice(0,4);if(!L.length)continue;uses[w]=L.join(' ');for(const k of L)if(!DICT[k]){const u=(USES[w]||[]).find(x=>x[0]==k);phr[k]=u&&!W.has(k)?[u[1],u[2]]:[W.get(k).f[0][0],short(W.get(k).f[0][1])]}}
+/* Words inside those expressions that the game has no entry for. */
+for(const k of Object.keys(phr))for(let i=0;i<k.length;i++)for(let L=2;L<k.length;L++){const x=k.slice(i,i+L);if(x.length==L&&!DICT[x]&&!phr[x]&&W.get(x)?.lv&&!RUDE.test(W.get(x).f[0][1]))phr[x]=[W.get(x).f[0][0],short(W.get(x).f[0][1])]}
+const C={};for(const s of [...keys,...Object.keys(phr)])for(const x of s)if(CH.has(x)&&!C[x])C[x]=CH.get(x);
+const PL=Object.fromEntries([...fs.readFileSync(path.join(RD,'..','app/js/27-parts.js'),'utf8').matchAll(/\['(.{1,2})','([^']+)'\]/gu)].map(m=>[m[1],m[2]])),STROKE=/[丶丿乚亅丨乛丷⺀⺈⺍⺌⺊亠冂冖一乂]/u;
+/* What a part does: its meaning if it is a common one, or that it lends its sound. A character cut into bare strokes is not worth showing. */
+const syl=x=>plain((CH.get(x)?.[1]||'').split('/')[0]),alike=(a,b)=>a&&b&&(a==b||a.replace(/^(zh|ch|sh|[^aeiouü])/,'')==b.replace(/^(zh|ch|sh|[^aeiouü])/,''));
+const lack={},parts={},pm={};for(const x in C){if(!CHARS[x])lack[x]=[C[x][1].split('/')[0],C[x][2]];const p=PARTS.p[x];if(p&&p.length>1&&p.length<5&&!p.some(q=>STROKE.test(q))){const L=p.map(q=>{const m=GM.rad[q]?.[0]||PL[q]||(DICT[q]||CHARS[q]?short((DICT[q]||CHARS[q])[1]):'');if(!GM.rad[q]&&alike(syl(q),syl(x)))return q+'='+CH.get(q)[1].split('/')[0];if(m&&!/^\(/.test(m))pm[q]=m;return q});if(L.some(q=>q.includes('=')||pm[q]))parts[x]=L.join(' ')}}
+const J=JSON.stringify,f={},lv={};for(const w of [...keys,...Object.keys(lack)]){const s=senses(w);if(s.length)f[w]=s;const l=W.get(w)?.lv;if(l)lv[w]=l}
+fs.writeFileSync(path.join(SRC,'data/cards.json'),`{"f":${J(f)},\n"lv":${J(lv)},\n"u":${J(uses)},\n"p":${J(phr)},\n"c":${J(lack)},\n"b":${J(parts)},\n"m":${J(pm)}}\n`.replace(/\],"/g,'],\n"'));
+console.log(Object.keys(f).length,'with further senses,',Object.keys(uses).length,'with expressions,',Object.keys(phr).length,'expressions,',Object.keys(lack).length,'more characters,',Object.keys(parts).length,'characters with parts');

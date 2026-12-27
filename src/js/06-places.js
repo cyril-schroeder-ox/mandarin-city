@@ -13,7 +13,8 @@ async function eat(k,hot){const it=ITEMS[k],d=DISH.find(d=>d[0]==k);if(it[3]=='t
 
 function closedSign(k){const [n,e,a,b]=PLACE[k],h=G.t/60;if(!isOpen(k))return sheet(`<div class="plate">${zh(n,e)}</div><p class="big">${zh('还 没有 开门','Not open yet')}</p>`);
  if(a!=null&&(h<a||h>=b))return sheet(`<div class="plate">${zh(n,e)}</div><p class="big">${zh('关门 了','Closed')}</p><p>${zh('营业 时间',"Opening hours")} ${a}:00–${hhmm(b*60)}</p>`);return null}
-const enter=k=>stage().enter(k);
+/* After a visit the place may suggest a game that belongs there (26-hosts.js). */
+const enter=async k=>{const st=G.stage;leftEarly=false;await stage().enter(k);if(!leftEarly&&G.stage==st)suggest(k)};
 function cityEnter(k){if(closedSign(k))return;({b1:()=>block('b1'),b2:()=>block('b2'),b3:()=>block('b3'),noodle,shop:market,pharm:pharmacy,metro:subway,park,table:mahjong})[k]()}
 
 /* ---------- noodle shop ---------- */

@@ -92,10 +92,12 @@ const LOOKS={me:{hair:'#2b211d',top:'#f2b632',leg:'#34506b',skin:'#f0c39c',bag:'
 function person(c,x,y,L,o={}){const [px,py]=iso(x,y);c.save();c.translate(px,py);c.fillStyle='rgba(20,25,35,.25)';c.beginPath();c.ellipse(0,0,L.baby?17:11,5,0,0,7);c.fill();const s=o.walk?Math.sin(o.ph*9):0,b=o.walk?Math.abs(Math.sin(o.ph*9))*2:0;if(o.dir<0)c.scale(-1,1);const back=o.back;if(L.s)c.scale(L.s,L.s);if(L.baby)return crawler(c,L,o,s);
  c.fillStyle=L.leg;rr(c,-6+s*2,-13-Math.max(0,s)*3,5,13,2,L.leg);rr(c,1-s*2,-13-Math.max(0,-s)*3,5,13,2,L.leg);c.translate(0,-b);
  if(L.bag&&!back)rr(c,-11,-29,8,15,3,L.bag);rr(c,-8.5,-31,17,20,6,L.top);if(L.apron&&!back)rr(c,-5,-25,10,14,2,L.apron);if(L.bag&&back)rr(c,-7,-30,14,16,4,L.bag);
+ if(L.ex?.includes('裙子')&&!L.baby)poly(c,[[-8.500,-17],[8.500,-17],[11.500,-6],[-11.500,-6]],L.leg);
  c.save();c.translate(6.5,-28);c.rotate(-s*.5);rr(c,-2,0,5,14,2.5,L.top);c.restore();
- c.fillStyle=L.skin;c.beginPath();c.arc(0,-40,11,0,7);c.fill();c.fillStyle=L.hair;c.beginPath();if(back)c.arc(0,-41,11.5,0,7);else{c.arc(0,-41,11.5,Math.PI*.95,Math.PI*2.02);c.quadraticCurveTo(4,-46,-3,-45);c.quadraticCurveTo(-9,-44,-11,-38)}c.fill();
- if(L.bun){c.beginPath();c.arc(-5,-52,5.5,0,7);c.fill()}if(L.cap){c.fillStyle=L.cap;c.beginPath();c.arc(0,-43,11.8,Math.PI,0);c.fill();if(!back)c.fillRect(4,-45,13,3)}
+ if(L.hs)hairBehind(c,L,back);c.fillStyle=L.skin;c.beginPath();c.arc(0,-40,11,0,7);c.fill();c.fillStyle=L.hs==7?'rgba(255,255,255,0)':L.hs==1?blend(L.hair,L.skin,.35):L.hair;c.beginPath();if(L.hs==1&&!back)c.arc(0,-41,11.300,Math.PI*1.020,Math.PI*1.900);else if(back)c.arc(0,-41,11.5,0,7);else{c.arc(0,-41,11.5,Math.PI*.95,Math.PI*2.02);c.quadraticCurveTo(4,-46,-3,-45);c.quadraticCurveTo(-9,-44,-11,-38)}c.fill();
+ if(L.bun){c.beginPath();c.arc(-5,-52,5.5,0,7);c.fill()}if(L.hs)hairOver(c,L,back);if(L.cap){c.fillStyle=L.cap;c.beginPath();c.arc(0,-43,11.8,Math.PI,0);c.fill();if(!back)c.fillRect(4,-45,13,3)}
  if(!back){c.fillStyle='#2a1d18';c.fillRect(1.5,-40,2.2,3.5);c.fillRect(6.8,-40,2.2,3.5);c.fillStyle='rgba(220,90,70,.35)';c.beginPath();c.arc(-1,-34.5,2.2,0,7);c.arc(9,-34.5,1.8,0,7);c.fill()}
+ if(L.ex)wornSmall(c,L,back);
  if(o.umb){c.fillStyle='#444';c.fillRect(7,-66,1.5,44);c.fillStyle='#c8281f';c.beginPath();c.moveTo(-16,-58);c.quadraticCurveTo(8,-86,32,-58);c.quadraticCurveTo(24,-62,16,-58);c.quadraticCurveTo(8,-62,0,-58);c.quadraticCurveTo(-8,-62,-16,-58);c.fill()}
  c.restore()}
 /* A baby on hands and knees. */

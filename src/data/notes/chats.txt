@@ -88,7 +88,7 @@
 > 有家新开的网红店，去不去？|There's a new place that's famous online. Are you in?
 < 走！别踩雷就行。|Let's go! As long as it's not a dud.
 - 走！别踩我就行。|Let's go! As long as you don't step on me.
-- 走！别下雨就行。|Let's go! As long as it doesn't rain.
+- 走 ！ 别 开门 就 行 。|Let's go! As long as they don't open.
 # 外卖到了|The delivery is here|外卖小哥|job
 > 您好，外卖到了，楼下的门打不开。|Hello, your food is here, but the door downstairs won't open.
 < 不好意思，我马上下来。|Sorry, I'll be right down.

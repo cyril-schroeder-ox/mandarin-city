@@ -31,22 +31,24 @@ const lack=[...words].filter(w=>!D[w]&&!DRAWN.has(w));if(lack.length){console.er
 /* What a dish, place, festival or figure is, in a sentence or two, for its word card (data/about.txt). */
 PED.about=Object.fromEntries(rd('data/about.txt').trim().split('\n').map(l=>l.split('|')));for(const w in PED.about)if(!D[w]){console.error('about.txt: no entry for',w);process.exit(1)}
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
-let html=src.replace('__DICT__',()=>lit(D)).replace('__CHARS__',()=>lit(K)).replace('__STROKES__',()=>rd('data/strokes.json').trim()).replace('__CARDS__',()=>rd('data/cards.json').trim().replace(/</g,'\\u003c')).replace('__GAMES__',()=>lit({rad:GM.rad,sim:GM.sim,rid:GM.rid,join:GM.join})).replace('__PEDIA__',()=>lit(PED)).replace('__MAP__',()=>rd('data/map.json').trim());html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
+let html=src.replace('__DICT__',()=>lit(D)).replace('__CHARS__',()=>lit(K)).replace('__STROKES__',()=>rd('data/strokes.json').trim()).replace('__CARDS__',()=>rd('data/cards.json').trim().replace(/</g,'\\u003c')).replace('__GAMES__',()=>lit({rad:GM.rad,sim:GM.sim,rid:GM.rid,join:GM.join})).replace('__PEDIA__',()=>lit(PED)).replace('__MAP__',()=>rd('data/map.json').trim());const VER=crypto.createHash('sha1').update(html).digest('hex').slice(0,7);html=html.replace('@@VER',VER);
 fs.mkdirSync(path.join(OUT,'dist','claude','fonts'),{recursive:true});fs.writeFileSync(path.join(OUT,'dist','claude','index.html'),html); // Claude artifact version
 const head=`<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#c8281f">\n<link rel="icon" href="life-192.png">\n<link rel="apple-touch-icon" href="life-mask-192.png">\n<meta name="mobile-web-app-capable" content="yes">\n`;
 /* Same update rules as the reader: check on open and on return; reload at once when just opened or hidden, otherwise on the next return. */
 const sw=`<script>if("serviceWorker" in navigator){const sw=navigator.serviceWorker,t0=Date.now(),had=!!sw.controller;let pend=false;const go=()=>{const l=+(sessionStorage.cityup||0);if(Date.now()-l<15000)return;sessionStorage.cityup=Date.now();location.reload()};
-sw.register("sw.js",{updateViaCache:"none"}).then(r=>{const up=()=>r.update().catch(()=>{});setInterval(up,18e5);document.addEventListener("visibilitychange",()=>{if(document.visibilityState!="visible")return;if(pend)go();else up()})}).catch(()=>{});
+sw.register("sw.js",{updateViaCache:"none"}).then(r=>{if(!r)return;const up=()=>r.update().catch(()=>{});setTimeout(up,4000);setInterval(up,18e5);document.addEventListener("visibilitychange",()=>{if(document.visibilityState!="visible")return;if(pend)go();else up()})}).catch(()=>{});
 sw.addEventListener("controllerchange",()=>{if(!had)return;if(Date.now()-t0<20000||document.visibilityState!="visible")go();else pend=true})}</script>\n</body>`;
 fs.writeFileSync(path.join(OUT,'index.html'),html.replace('<title>',()=>head+'<title>').replace('</body>',()=>sw));
 for(const f of fs.readdirSync(path.join(SRC,'assets')))if(f.endsWith('.woff2')){fs.mkdirSync(path.join(OUT,'fonts'),{recursive:true});fs.copyFileSync(path.join(SRC,'assets',f),path.join(OUT,'fonts',f));fs.copyFileSync(path.join(SRC,'assets',f),path.join(OUT,'dist','claude','fonts',f))}else fs.copyFileSync(path.join(SRC,'assets',f),path.join(OUT,f));
 const ic=(n,s,p)=>({src:n,sizes:s,type:'image/png',purpose:p});
 fs.writeFileSync(path.join(OUT,'manifest.webmanifest'),JSON.stringify({id:'/mandarin-city/',name:'Rénshēng',short_name:'Rénshēng',start_url:'./',scope:'./',display:'standalone',orientation:'portrait',background_color:'#c8281f',theme_color:'#c8281f',icons:[ic('life-192.png','192x192','any'),ic('life-512.png','512x512','any'),ic('life-mask-192.png','192x192','maskable'),ic('life-mask-512.png','512x512','maskable')]}));
 const files=['index.html','manifest.webmanifest',...fs.readdirSync(path.join(SRC,'assets')).filter(f=>f.endsWith('.woff2')).sort().map(f=>'fonts/'+f),'life-192.png','life-512.png','life-mask-192.png','life-mask-512.png'],h=crypto.createHash('sha1');for(const f of files)h.update(fs.readFileSync(path.join(OUT,f)));const V='city-'+h.digest('hex').slice(0,10);
-/* The reader deletes caches it does not know when it updates, so a file missing from the cache is fetched and stored again. */
+/* Right after a release the server may still hand out the old page beside the new sw.js. Then this version is not installed yet; the next look for updates tries again.
+   The reader deletes caches it does not know when it updates, so a file missing from the cache is fetched and stored again. */
 fs.writeFileSync(path.join(OUT,'sw.js'),`const V='${V}',CORE=${JSON.stringify(['./',...files])};
 const fill=()=>caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'}))));
-self.addEventListener('install',e=>e.waitUntil(fill().then(()=>self.skipWaiting())));
+const whole=()=>caches.open(V).then(c=>Promise.all(CORE.slice(0,2).map(u=>c.match(u).then(r=>r.text())))).then(L=>{if(!L.every(s=>s.includes('${VER}')))return caches.delete(V).then(()=>{throw 0})});
+self.addEventListener('install',e=>e.waitUntil(fill().then(whole).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('city-')&&x!=V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!='GET'||u.origin!=location.origin||!u.href.startsWith(self.registration.scope))return;
  if(u.pathname.includes('/audio/'))return; // recordings have a cache of their own, 02-words.js

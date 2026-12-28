@@ -12,8 +12,10 @@ const groupOf=w=>Object.values(stage().words).find(g=>g.includes(w))||stageWords
 /* Day plan */
 const needOf=p=>{const w=p.g.flatMap(g=>stage().words[g]);return w.length?w.filter(learned).length/w.length:1};
 function grownReq(k){const S=stage(),H=S.home,p={eat:{at:'home',ask:H.eat},sleep:{at:'home',ask:H.sleep},homework:{at:'home',ask:H.work},mile:S.mile}[k]||{at:S.place[k].at||k,ask:S.place[k].ask};return {k,at:p.at,who:p.ask[0],zh:p.ask[1],en:p.ask[2]}}
+/* Places with games not met yet come earlier. */
+const unmet9=k=>{const L=(HOSTS[G.stage]?.[k]||'').split(' ').filter(g=>ARCADE[g]&&ready(g));return L.length?L.filter(g=>!found1(g)).length/L.length:0};
 function grownNext(){const S=stage();if(prog().ready&&!G.album)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');
- if(!G.todo){G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3,k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('homework')}return grownReq(G.todo[0]||'sleep')}
+ if(!G.todo){G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3-unmet9(k),k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('homework')}return grownReq(G.todo[0]||'sleep')}
 function grownGo(k){if(prog().ready&&!G.album&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();if(k=='home')return grownHome();if(k=='table')return mahjong();return visit(k)}
 let inPlay=false;   // the place's game is running, for the tests
 const visit=k=>scene(k,async()=>{const S=stage(),p=S.place[k],pool=p.g.flatMap(g=>S.words[g]),show=()=>{$('scene').classList.remove('close-up');art(...p.art)};show();if(p.hi)await tell(talk(...p.hi));

@@ -19,7 +19,7 @@ export async function syncTests({ok,b,U}){
  const mac=await device(life({stage:'job',d:9,money:500,home:true,step:9,sk:{苹果:w(2,T0-9e8),药店:w(1,T0-5e8)},days:{[day(1)]:7},tale:{c:2,i:1}}),'good');
  const mine=()=>gists.filter(g=>g.files['mandarin-city.json']);ok('one private gist, and the reader keeps its own',mine().length==1&&mine()[0].public===false&&gists[0].files['reader-progress.json'].content=='{"v":1}');
  const phone=await device(life({stage:'kid',d:3,money:20,sk:{苹果:w(1,T0-2e8),猫:w(3,T0-3e8)},days:{[day(1)]:2,[day(2)]:4},frozen:{},tale:{c:1,i:3}}));ok('without a key nothing is sent',mine().length==1);
- await phone.away();await phone.p.click('#bbk');await phone.p.click('#jsync');const fits=await phone.p.evaluate(()=>document.getElementById('sgo').getBoundingClientRect().bottom<=innerHeight&&document.documentElement.scrollWidth<=innerWidth);ok('the key can be pasted',fits);
+ await phone.away();await phone.p.click('#bbk');await phone.p.click('#jsync');const fits=await phone.p.waitForFunction(()=>document.getElementById('sgo').getBoundingClientRect().bottom<=innerHeight&&document.documentElement.scrollWidth<=innerWidth).then(()=>true,()=>false);ok('the key can be pasted',fits);
  await phone.p.fill('#skey','bad');await phone.p.click('#sgo');await phone.p.waitForFunction(()=>/no longer accepts/.test(document.getElementById('syncline')?.textContent));ok('a wrong key says so',true);
  await phone.away();await phone.p.evaluate(()=>{const T=cityTest;T.SYNC.use('good')}).catch(()=>{});await phone.p.waitForTimeout(1200);await phone.ready();let a=await phone.get();
  ok('the life that got further goes on, whole',a.stage=='job'&&a.d==9&&a.money==500&&a.step==9,`${a.stage} ${a.d} ${a.money}`);

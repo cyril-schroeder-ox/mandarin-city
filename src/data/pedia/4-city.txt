@@ -34,7 +34,7 @@
 停车场|🅿️|car park|很多车停在这里，按小时付钱。|Many cars stand here, you pay by the hour.
 加油站|⛽|petrol station|车没油了，来这里。|You come here when the car is out of petrol.
 广场|⛲|public square|城市中间很大很平的地方，晚上有人跳舞。|A big flat place in the centre where people dance in the evening.
-教堂|⛪|church|星期天有的人去这里唱歌、结婚也在这里。|Some people sing here on Sundays, and marry here.
+教堂|⛪|church|星期天有的人去这里唱歌，也有人在这里结婚。|Some people sing here on Sundays, and marry here.
 寺庙|🛕|temple|里面有和尚和很大的佛像。|With monks and big Buddha statues inside.
 小区|🏘️|residential compound|很多楼在一起，门口有保安。|Many blocks together with a guard at the gate.
 胡同|🏮|hutong, old Beijing lane|北京的老街，很窄，两边是老房子。|An old narrow street in Beijing with old houses on both sides.

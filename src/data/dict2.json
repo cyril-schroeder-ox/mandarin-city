@@ -139,6 +139,10 @@
 "Sān yà",
 "Sanya"
 ],
+"三号": [
+"sān hào",
+"number three; the third (of the month)"
+],
 "三国演义": [
 "Sān guó yǎn yì",
 "Romance of the Three Kingdoms"
@@ -734,10 +738,6 @@
 "乱": [
 "luàn",
 "messy"
-],
-"了解": [
-"liǎo jiě",
-"to understand; to realize; to find out"
 ],
 "事儿": [
 "shìr",
@@ -1375,6 +1375,10 @@
 "Bā dá tōng",
 "Octopus card"
 ],
+"公": [
+"gōng",
+"public; collectively owned; common"
+],
 "公交站": [
 "gōng jiāo zhàn",
 "bus stop"
@@ -1730,10 +1734,6 @@
 "分离": [
 "fēn lí",
 "to separate"
-],
-"分类": [
-"fēn lèi",
-"to classify"
 ],
 "切到": [
 "qiē dào",
@@ -2231,14 +2231,6 @@
 "Xià mén",
 "Xiamen"
 ],
-"厨余": [
-"chú yú",
-"kitchen waste"
-],
-"厨师": [
-"chú shī",
-"cook, chef"
-],
 "参赛": [
 "cān sài",
 "to compete; to take part in a competition"
@@ -2371,10 +2363,6 @@
 "kǒu hóng",
 "lipstick"
 ],
-"口罩": [
-"kǒu zhào",
-"face mask"
-],
 "口腔": [
 "kǒu qiāng",
 "oral cavity"
@@ -2467,10 +2455,6 @@
 "kě bú shì ma",
 "You can say that again"
 ],
-"可回收": [
-"kě huí shōu",
-"recyclable"
-],
 "可怕": [
 "kě pà",
 "awful; dreadful; fearful"
@@ -2506,10 +2490,6 @@
 "右转": [
 "yòu zhuǎn",
 "to turn right"
-],
-"号码": [
-"hào mǎ",
-"number"
 ],
 "叻沙": [
 "lè shā",
@@ -2582,10 +2562,6 @@
 "同时": [
 "tóng shí",
 "at the same time; simultaneously"
-],
-"名": [
-"míng",
-"name; noun; place"
 ],
 "名人": [
 "míng rén",
@@ -3715,10 +3691,6 @@
 "gū niang",
 "girl; young woman; young lady"
 ],
-"姓名": [
-"xìng míng",
-"full name"
-],
 "姚明": [
 "Yáo Míng",
 "Yao Ming"
@@ -4251,10 +4223,6 @@
 "gōng dì",
 "construction site"
 ],
-"工程师": [
-"gōng chéng shī",
-"engineer"
-],
 "左右": [
 "zuǒ yòu",
 "about; roughly"
@@ -4770,10 +4738,6 @@
 "怎样": [
 "zěn yàng",
 "how; what kind"
-],
-"性别": [
-"xìng bié",
-"gender; sex"
 ],
 "怪": [
 "guài",
@@ -5503,10 +5467,6 @@
 "jiào shī",
 "teacher"
 ],
-"教育": [
-"jiào yù",
-"to educate; to teach; education"
-],
 "散": [
 "sàn",
 "to break up; to scatter"
@@ -5682,10 +5642,6 @@
 "日月潭": [
 "Rì yuè Tán",
 "Sun Moon Lake"
-],
-"日语": [
-"Rì yǔ",
-"Japanese"
 ],
 "旧书": [
 "jiù shū",
@@ -6227,10 +6183,6 @@
 "shì zi bǐng",
 "persimmon cake"
 ],
-"标准": [
-"biāo zhǔn",
-"standard; norm; criterion"
-],
 "标志": [
 "biāo zhì",
 "sign; mark; symbol"
@@ -6751,10 +6703,6 @@
 "yóu tiáo",
 "fried dough stick"
 ],
-"油漆": [
-"yóu qī",
-"oil paints; lacquer; to paint"
-],
 "油炸": [
 "yóu zhá",
 "to deep fry"
@@ -6890,10 +6838,6 @@
 "流出": [
 "liú chū",
 "to flow out; to disgorge; to effuse"
-],
-"流利": [
-"liú lì",
-"fluent"
 ],
 "流水": [
 "liú shuǐ",
@@ -7098,10 +7042,6 @@
 "游船": [
 "yóu chuán",
 "pleasure boat; cruise ship"
-],
-"湖": [
-"hú",
-"lake"
 ],
 "湖北": [
 "Hú běi",
@@ -8679,10 +8619,6 @@
 "Shào xīng",
 "Shaoxing, prefecture-level city in Zhejiang"
 ],
-"经历": [
-"jīng lì",
-"experience; to experience; to go through"
-],
 "经常": [
 "jīng cháng",
 "frequently; constantly; regularly"
@@ -8926,10 +8862,6 @@
 "聊天儿": [
 "liáo tiānr",
 "to chat"
-],
-"职业": [
-"zhí yè",
-"occupation; profession; vocation"
 ],
 "聚": [
 "jù",
@@ -9526,10 +9458,6 @@
 "补胎": [
 "bǔ tāi",
 "to repair a tire"
-],
-"表格": [
-"biǎo gé",
-"form; table"
 ],
 "表演": [
 "biǎo yǎn",
@@ -10403,10 +10331,6 @@
 "nà zhǒng",
 "that kind of"
 ],
-"邮箱": [
-"yóu xiāng",
-"mailbox; post office box; email"
-],
 "郁金香": [
 "yù jīn xiāng",
 "tulip"
@@ -11150,10 +11074,6 @@
 "骗": [
 "piàn",
 "to cheat; to swindle; to deceive"
-],
-"高中": [
-"gāo zhōng",
-"senior high school"
 ],
 "高塔": [
 "gāo tǎ",

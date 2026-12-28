@@ -59,7 +59,7 @@
 给礼物的时候用两只手，这样很有礼貌。|Hand it over with both hands: that is polite.
 ? 收到礼物要马上打开。|You should open a present at once.|n
 # nogift|客人和礼物|不能送的东西|Presents to avoid|⏰|married|送钟
-不要送钟，因为“送钟”听起来像“送终”，就是送人最后一次。|Never give a 钟 (clock): 送钟 sounds like 送终, attending someone's death.
+不要送钟，因为“送钟”听起来像“送终”，就是办葬礼的意思。|Never give a 钟 (clock): 送钟 sounds like 送终, attending someone's death.
 不要送伞，“伞”听起来像“散”，就是分开。|No 伞 (umbrella) either: it sounds like 散, to part.
 两个人不要分一个梨，“分梨”听起来像“分离”。|Two people do not share a 梨 (pear): 分梨 sounds like 分离, to separate.
 苹果可以送，“苹”听起来像“平安”的“平”。|An 苹果 (apple) is fine: it sounds like 平安, safe and sound.
@@ -77,7 +77,7 @@
 现在很多人用微信发红包，一秒钟就到了。|Now many people send a 红包 by 微信 (WeChat), there in a second.
 ? 红包里放四百块最好。|Four hundred is the best amount for a red envelope.|n
 # titles|说话|怎么叫别人|What to call people|🙋|kid|叔叔,阿姨,师傅
-中国人不常常叫别人的名字，常常叫关系或者工作。|People in China often use not the name but the relation or the job.
+中国人不常叫别人的名字，常常叫关系或者工作。|People in China often use not the name but the relation or the job.
 孩子叫大人叔叔或者阿姨，叫老人爷爷或者奶奶。|Children call grown-ups 叔叔 (uncle) or 阿姨 (auntie), old people 爷爷 or 奶奶.
 出租车司机、修车的人，都可以叫“师傅”。|You can call a taxi driver or a mechanic 师傅 (master).
 姓王的老师叫王老师，姓李的经理叫李经理。|A teacher named Wang is 王老师, a manager named Li is 李经理.

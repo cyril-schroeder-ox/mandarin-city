@@ -981,7 +981,7 @@
 ],
 "小明": [
 "Xiǎo Míng",
-"Xiao Ming (a name)"
+"Xiao Ming (name)"
 ],
 "得": [
 "de",
@@ -1485,7 +1485,7 @@
 ],
 "小红": [
 "Xiǎo Hóng",
-"Xiao Hong (a name)"
+"Xiao Hong (name)"
 ],
 "路": [
 "lù",
@@ -3977,7 +3977,7 @@
 ],
 "三号": [
 "sān hào",
-"number three; the third"
+"number three; the third (of the month)"
 ],
 "中山": [
 "Zhōng shān",
@@ -4878,5 +4878,105 @@
 "李明": [
 "Lǐ Míng",
 "Li Ming (a name)"
+],
+"投篮": [
+"tóu lán",
+"to shoot a basket"
+],
+"下下周": [
+"xià xià zhōu",
+"the week after next"
+],
+"寻宝": [
+"xún bǎo",
+"treasure hunt"
+],
+"宝藏": [
+"bǎo zàng",
+"treasure"
+],
+"听写": [
+"tīng xiě",
+"dictation"
+],
+"剩饭": [
+"shèng fàn",
+"leftover rice, leftovers"
+],
+"纸箱": [
+"zhǐ xiāng",
+"cardboard box"
+],
+"灯管": [
+"dēng guǎn",
+"fluorescent tube"
+],
+"杀虫剂": [
+"shā chóng jì",
+"insect spray"
+],
+"烟头": [
+"yān tóu",
+"cigarette end"
+],
+"湿垃圾": [
+"shī lā jī",
+"wet rubbish, kitchen waste (Shanghai)"
+],
+"干垃圾": [
+"gān lā jī",
+"dry rubbish, other waste (Shanghai)"
+],
+"居民身份证": [
+"jū mín shēn fèn zhèng",
+"resident identity card"
+],
+"充电电池": [
+"chōng diàn diàn chí",
+"rechargeable battery"
+],
+"苹果核": [
+"píng guǒ hé",
+"apple core"
+],
+"大伟": [
+"Dà Wěi",
+"Dawei (name)"
+],
+"文华": [
+"Wén Huá",
+"Wenhua (name)"
+],
+"春花": [
+"Chūn Huā",
+"Chunhua (name)"
+],
+"王丽": [
+"Wáng Lì",
+"Wang Li (name)"
+],
+"李强": [
+"Lǐ Qiáng",
+"Li Qiang (name)"
+],
+"技能": [
+"jì néng",
+"skill"
+],
+"厨余垃圾": [
+"chú yú lā jī",
+"kitchen waste"
+],
+"可回收物": [
+"kě huí shōu wù",
+"recyclables, things that can be recycled"
+],
+"有害垃圾": [
+"yǒu hài lā jī",
+"harmful waste"
+],
+"其他垃圾": [
+"qí tā lā jī",
+"other waste, everything else"
 ]
 }

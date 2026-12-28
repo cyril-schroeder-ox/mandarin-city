@@ -7,7 +7,7 @@
 @@include style.css
 </style></head><body>
 <div id="load"></div>
-<canvas id="world" aria-label="City street"></canvas>
+<canvas id="ground" aria-hidden="true"></canvas><canvas id="world" aria-label="City street"></canvas><div id="dusk" hidden></div><canvas id="fx" aria-hidden="true" hidden></canvas>
 <div id="top"><div id="clock"></div><div id="money"></div><div id="needs"></div></div>
 <div id="task" hidden></div>
 <div id="dock"><button id="bgm" aria-label="Games"></button><button id="bpd" aria-label="Encyclopedia"></button><button id="bbk" aria-label="Journal"></button><button id="bbag" aria-label="Bag"></button><button id="bph" aria-label="Phone"></button></div>
@@ -79,6 +79,8 @@ return NOTE})();
 @@include js/57-devices.js
 @@include js/58-walk.js
 @@include js/59-ride.js
+@@include js/60-level.js
+@@include js/61-town.js
 @@include js/99-boot.js
 }</script>
 </body></html>

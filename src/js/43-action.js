@@ -1,7 +1,7 @@
 /* ---------- games that move by themselves ----------
    live9 keeps a picture running while the answers below come and go; it stands still while a word card is open. next9 ends the current question from
    inside the picture. */
-function live9(f){let on=true,at=performance.now();const g=now=>{if(!on)return;const dt=Math.min(.06,(now-at)/1000);at=now;if(!$('pop').classList.contains('on')&&!document.hidden)f(dt);requestAnimationFrame(g)};requestAnimationFrame(g);return()=>{on=false}}
+function live9(f){let on=true,at=performance.now();const g=now=>{if(!on)return;const dt=Math.min(.06,(now-at)/1000);at=now;if(!$('pop').classList.contains('on')&&!document.hidden&&!$('body').querySelector('h3.new9'))f(dt);requestAnimationFrame(g)};requestAnimationFrame(g);return()=>{on=false}}
 const next9=()=>answer('next');
 const bits9=(L,x,y,cols,n=18,v=230)=>{for(let i=0;i<n;i++){const a=Math.random()*7,s=v*(.3+Math.random()*.7);L.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-v*.4,r:3+Math.random()*5,t:0,col:any(cols)})}};
 const drawBits9=(c,L,dt)=>{for(let i=L.length;i--;){const p=L[i];p.t+=dt;p.vy+=620*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;if(p.t>1){L.splice(i,1);continue}c.globalAlpha=1-p.t;c.fillStyle=p.col;c.beginPath();c.arc(p.x,p.y,p.r,0,7);c.fill()}c.globalAlpha=1};

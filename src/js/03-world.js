@@ -1,6 +1,6 @@
 /* ---------- the world, drawn in isometric projection ----------
    x runs east, y runs south, z up in pixels. One tile is 64×32. */
-const cv=$('world'),cx=cv.getContext('2d',{alpha:false});
+const cv=$('world'),cx=cv.getContext('2d'),fx=$('fx'),fc=fx.getContext('2d');
 const iso=(x,y,z=0)=>[(x-y)*32,(x+y)*16-z];
 /* MAP is the world of the current stage of life: size, ground, props, doors (where to stand), hit boxes, free(x,y), signs, passers-by, cars. */
 let MAP=null,MW=0,MH=0,OX=0,OY=215,BW=0,BH=0;
@@ -66,7 +66,7 @@ const CITY_PROPS=[METRO,plate(12.8,7,'和平街'),plate(24,6.9,'禁止停车','#
  tree(1,6.6),tree(8.2,6.9,.7),tree(16.8,6.9,.75),tree(26.6,6.9,.7,1),tree(32.7,6.9,.75),tree(37.4,6.8,.8,1),tree(2,13.5,1.1),tree(1.2,15,.9,1),tree(12,14.5,1),tree(15,15,1.15),tree(18,14.8,.9,2),tree(25.9,15,1.1,1),tree(27.3,13.4,.9),tree(33.5,14.6,1.15),tree(36.4,13.6,1),tree(38.5,14.9,1,1),bench(21.5,12.7),bench(25,12.7),
  [31,12.6,c=>{box(c,29.6,12.4,32.4,12.5,0,40,'#9ab','rgba(150,205,215,.55)','#789');box(c,29.5,12.2,32.5,13.2,40,55,'#e3e8e8','#2c6db0','#1f5288');south(c,29.5,13.2,55,c=>txt(c,'公交站',60,8,12,'#fff'));box(c,30,12.6,32,12.9,8,11,'#c8ccd0','#9aa','#788')},'stop',[29.6,12.4,32.4,12.9]]];
 
-let bg=null,BS=2;
+const bg=$('ground');let BS=0;
 function cityBake(c){cityGround(c);tower(c,2,1,'#d98e6a','#b26c4c');drawNoodle(c);tower(c,14,2,'#6fa8a4','#4e8480');drawShop(c);drawPharm(c);tower(c,33,3,'#e3c07a','#bb9750')}
 function cityGround(c){tile(c,0,0,MW,MH,'#cdbfa9');poly(c,[iso(0,MH),iso(MW,MH),iso(MW,MH,-26),iso(0,MH,-26)],'#8a6f55');poly(c,[iso(MW,MH),iso(MW,0),iso(MW,0,-26),iso(MW,MH,-26)],'#6f5744');
  tile(c,0,0,MW,5,'#b9ad99');tile(c,0,5,MW,7,'#d9cdb8');c.strokeStyle='rgba(110,90,65,.16)';c.lineWidth=1;for(let x=0;x<=MW;x+=1)for(const [a,b] of [[5,7],[10.5,12]]){c.beginPath();c.moveTo(...iso(x,a));c.lineTo(...iso(x,b));c.stroke()}for(const y of [5.5,6,6.5,11,11.5]){c.beginPath();c.moveTo(...iso(0,y));c.lineTo(...iso(MW,y));c.stroke()}
@@ -77,10 +77,10 @@ function cityGround(c){tile(c,0,0,MW,MH,'#cdbfa9');poly(c,[iso(0,MH),iso(MW,MH),
  const q=iso(20.6,15);c.fillStyle='#5e9db0';c.beginPath();c.ellipse(q[0],q[1],58,24,0,0,7);c.fill();c.fillStyle='#86c2cf';c.beginPath();c.ellipse(q[0]-8,q[1]-4,34,11,0,0,7);c.fill();c.fillStyle='#7bb35c';for(const d of [-30,6,30]){c.beginPath();c.ellipse(q[0]+d,q[1]+8,8,3.5,0,0,7);c.fill()}
  // shadows of the buildings on the pavement
  c.globalAlpha=.14;for(const [a,b] of [[2,7],[8,13],[14,19],[20,27],[28,32],[33,38]])tile(c,a+.2,5,b+.7,5.8,'#1c2a3a');c.globalAlpha=1}
-/* The ground is painted at the very size it has on the screen, so that every frame only copies it; scaling so large a picture anew each time is what made walking choppy on a big screen. Where that would take too much memory (phones, zoomed in) it is painted smaller and scaled. */
+/* The ground is a picture of its own behind the street: painted once and then only moved, so that walking costs no more on a big screen. It is painted at the very size it has on the screen, unless that would take too much memory (phones, zoomed in): then smaller, and scaled. */
 const DPR=()=>Math.min(devicePixelRatio||1,3);
 const fitBS=()=>{const s=DPR()*cam.z;return BW*s*BH*s<16e6&&Math.max(BW,BH)*s<8000?s:Math.min(2.2,Math.max(1.5,(devicePixelRatio||1)*.95))};
-function bake(){BS=fitBS();RS=7;LIT=[];if(bg)bg.width=0;bg=document.createElement('canvas');bg.addEventListener('contextrestored',()=>setTimeout(repaint,0));bg.width=Math.ceil(BW*BS);bg.height=Math.ceil(BH*BS);const c=bg.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);
+function bake(){BS=fitBS();RS=7;LIT=[];bg.width=Math.ceil(BW*BS);bg.height=Math.ceil(BH*BS);bg.style.width=bg.width/BS+'px';bg.style.height=bg.height/BS+'px';const c=bg.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);
  MAP.ground(c)}
 /* Night: warm windows and signs over the shade. */
 function lights(c,a){c.save();c.globalAlpha=a;for(const l of LIT){if(l[0]===true)south(c,l[1],5,l[4],c=>{c.fillStyle='#ffdf8e';c.fillRect(l[2],l[3],28,15)});else if(l[0]===false)east(c,l[1]+5,5,l[4],c=>{c.fillStyle='#f3c873';c.fillRect(l[2],l[3],28,15)});

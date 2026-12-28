@@ -221,12 +221,25 @@ for l in open(S+'data/notes/story.txt',encoding='utf-8'):
     if k=='?':STORY[-1].update(q=[seg(r[0]),r[1]],a=[seg(x) for x in r[2:]])
     else:STORY[-1]['d' if k=='d' else 'L'].append([seg(r[0]),r[1]])
 assert all(len(c['d'])==6 and len(c['a'])==3 for c in STORY)
+# Grammar and small words: a pattern and its sentences [before, gap, after, English, wrong words, may be built].
+PAT=[]
+for b in open(S+'data/notes/patterns.txt',encoding='utf-8').read().split('\n# ')[1:]:
+    L=b.strip().split('\n');h=L[0].split('|')
+    if len(h)<6 or h[0]=='# key':continue
+    p=dict(k=h[0],st=h[1],t=h[2],z=h[3],n=h[4],x='|'.join(h[5:]),s=[])
+    for l in L[1:]:
+        z,e,w=l.lstrip('+').split('|');a,g=z.split('[');g,c=g.split(']');w=w.split();assert len(w)==2 and g not in w,l
+        for x in [g,*w]:used.add(x)
+        p['s'].append([seg(a) if a else '',g,seg(c) if c else '',e,w,*([1] if l[0]=='+' else [])])
+    assert len(p['s'])>7 and p['t'] in 'glpsm',h
+    PAT.append(p)
+assert len({p['k'] for p in PAT})==len(PAT)
 HAND=''.join(sorted({ch for d in [*[d for c in CASES for d in c['docs']],*DAY,*[x for t in TRIPS for x in t['S']]] if d['t'] in('note','letter') for z in [*[x[0] for x in d['L']],d['zh']] for ch in z if ord(ch)>0x2000}))
 OPP=[l.split() for l in open(S+'data/common/pairs.txt',encoding='utf-8') if l.strip()]
 for a,b in OPP:used|={a,b}
 D={w:look(w) for w in sorted(used)}
 for w in [w for w in D if not D[w]]:unk['!'+w]+=1
-json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,story=STORY,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,story=STORY,pat=PAT,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump({w:v for w,v in D.items() if v and (OLD.get(w)!=v or w not in GL and w not in RW)},open(S+'data/dict2.json','w'),ensure_ascii=False,indent=0)
 CH={c[0]:c for c in json.load(open(RD+'data/chars.json'))};old=json.load(open(S+'data/dict.json'))['c']
 json.dump({c:[CH[c][1].split('/')[0],CH[c][2]] for c in sorted({c for w in D if len(w)>1 for c in w}) if c in CH and c not in old},open(S+'data/chars2.json','w'),ensure_ascii=False,indent=0)

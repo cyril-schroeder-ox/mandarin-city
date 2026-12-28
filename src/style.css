@@ -217,3 +217,8 @@ svg.em{width:1.12em;height:1.12em;vertical-align:-.16em;display:inline-block;fil
 .noart #body:has(.tale9,.rec9,.mail9){padding-top:16px}#body:has(.tale9,.mail9) .score{padding-right:52px;min-height:36px;align-items:center}
 .paste9{display:flex;gap:8px;margin:12px 0}.paste9 input{flex:1;min-width:0}.paste9 .btn{margin:0}.paste9 input,#nname,#ntext,#nparts textarea{width:100%;box-sizing:border-box;font:400 19px/1.4 system-ui;padding:11px 13px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin:0 0 10px}#nsend[disabled]{opacity:.4}#nmsg:empty{display:none}.mail9 p{overflow-wrap:anywhere}
 .nb9{white-space:nowrap}.tabs[data-w]{grid-template-columns:repeat(3,1fr)}#nmsg .btn{display:block;text-align:center;text-decoration:none;color:var(--ink);margin:10px 0 0}
+
+/* the joystick, and the buttons on the other side of it */
+#stick{position:fixed;right:16px;bottom:calc(20px + var(--sb));width:124px;height:124px;border-radius:50%;background:rgba(255,253,248,.42);border:3px solid rgba(255,253,248,.75);box-shadow:0 3px 10px rgba(0,0,0,.18);display:grid;place-items:center;touch-action:none;user-select:none;-webkit-user-select:none}#stick[hidden]{display:none}#stick i{width:56px;height:56px;border-radius:50%;background:#fffdf8;box-shadow:0 3px 0 rgba(0,0,0,.22);pointer-events:none}
+body:not(.stickr) #stick{right:auto;left:16px}body.stickr #dock{right:auto;left:14px}
+.stk9{gap:12px}.stk9>span{font-size:22px;padding-left:8px}.stk9 .tabs{display:grid;flex:1;margin:0;grid-template-columns:repeat(3,1fr);font-size:16px}.stk9 .tabs button{font-size:16px;min-height:38px;padding:0 4px;width:auto;display:grid;place-items:center}

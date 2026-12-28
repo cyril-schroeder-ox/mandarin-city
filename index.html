@@ -4643,7 +4643,7 @@ function ask(top,rows,o={}){if(isQuiz(rows,o)){const W=unmetIn(top,rows);if(W.le
 function askNow(top,rows,{bar='',cls='',leave=true}={}){$('leave').hidden=!leave;$('body').classList.remove('enl');$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`<button class="tile" data-i="${i}">${r[0]}</button>`:r[2]=='head'?`<h3>${r[0]}</h3>`:`<div class="row ${r[2]||''}"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="Choose">${I.go}</button></div>`).join('')+`</div>`+bar;addEN($('body'));$('body').scrollTop=0;hud();fit(!rows.length&&!bar);
  return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label='OK')=>ask(top,[],{bar:`<button class="btn red wide" data-next>${label}</button>`,leave:false});
-function answer(k,v){const a=askRes;if(!a)return;if(k=='pick'){chosen9();if(ANS!=null&&(v===ANS||ANS=='ok'&&v?.ok))right9()}askRes=null;closeWord();a[k](v)}
+function answer(k,v){const a=askRes;if(!a)return;if(k=='pick'){chosen9();const r=a.rows?.[v]?.[1];if(ANS!=null&&(r===ANS||ANS=='ok'&&r?.ok))right9()}askRes=null;closeWord();a[k](v)}
 $('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)b.classList.add('hit');if(b)answer('pick',+b.dataset.i);else if(e.target.closest('[data-next]'))answer('next')});
 $('leave').addEventListener('click',()=>answer('leave'));
 document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){const s=b.nextElementSibling;if(b.classList.toggle('on')){if(s?.classList.contains('ens'))s.hidden=false;else{const free=calm()||inBook;if(!free)pass(10);b.insertAdjacentHTML('afterend',`<span class="ens">${esc(b.dataset.en)}${free?'':' <i class="cost">+10 min</i>'}</span>`)}if($('body').contains(b)&&!artHit)fit(false)}else if(s)s.hidden=true;return}
@@ -4855,7 +4855,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 59101e2</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 6d7eb72</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 

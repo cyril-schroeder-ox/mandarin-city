@@ -5,7 +5,7 @@ export async function windowTests({ok,b,U}){const c=await b.newContext({viewport
  const open=async()=>{const p=await c.newPage();p.setDefaultTimeout(6000);p.on('pageerror',e=>errs.push(e.message));await p.goto(U);await ready(p);await p.evaluate(()=>cityTest.closeAll());return p},ready=p=>p.waitForFunction(()=>window.cityTest&&!document.getElementById('load')),get=p=>p.evaluate(()=>JSON.parse(localStorage.life1));
  const old=await open(),now=await open();for(const p of [old,now])for(let i=0;i<4&&await p.evaluate(()=>{const s=document.getElementById('scene').classList.contains('on');if(s)document.getElementById('leave').click();else cityTest.closeAll();return cityTest.paused>0});i++)await p.waitForTimeout(80);
  await old.evaluate(()=>cityTest.save());await now.evaluate(()=>cityTest.save());
- for(const p of [old,now]){await p.evaluate(()=>window.dispatchEvent(new Event('focus')));await p.waitForTimeout(700);await ready(p);await p.evaluate(()=>cityTest.closeAll())}
+ for(const p of [old,now]){await p.evaluate(()=>window.dispatchEvent(new Event('focus')));await p.waitForTimeout(700);/* it may load itself again */for(let i=0;;i++)try{await ready(p);await p.evaluate(()=>cityTest.closeAll());break}catch(e){if(i>5||!/navigation/.test(e.message))throw e;await p.waitForTimeout(300)}}
  /* the newer window plays on; the older one is in a game and answers there */
  await old.evaluate(()=>{cityTest.playGame('pairs')});await old.waitForTimeout(200);
  await now.evaluate(d=>{const G=cityTest.G;Object.assign(G,{d:6,money:777});G.sk['猫']={n:1,ok:2,lk:0,in:1,lv:1,f:1,due:9e12};G.days[d]=8;cityTest.save()},D);

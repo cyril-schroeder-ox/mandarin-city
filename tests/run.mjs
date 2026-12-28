@@ -1,5 +1,6 @@
 // End-to-end checks for the game. Run after `node src/build.mjs`: node tests/run.mjs
 import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import {createRequire} from 'node:module';import {fileURLToPath} from 'node:url';
+import {syncTests} from './sync.mjs';
 const {chromium,devices}=createRequire(import.meta.url)('playwright');
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),T={'.html':'text/html','.js':'text/javascript','.woff2':'font/woff2','.png':'image/png','.webmanifest':'application/manifest+json'};
 let up=true;const srv=http.createServer((q,r)=>{let p=new URL(q.url,'http://x').pathname;if(p.endsWith('/'))p+='index.html';const f=path.join(ROOT,p.replace('/city',''));if(!up||!f.startsWith(ROOT)||!fs.existsSync(f)){r.writeHead(up?404:503);r.end();return}r.writeHead(200,{'Content-Type':T[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
@@ -69,6 +70,7 @@ const LIVES=[['teen','student'],['student','travel'],['travel','job'],['career',
 await closePages();
 /* The stages of life, after the city so that a small machine is not overloaded. */
 await Promise.all([
+ syncTests({ok,b,U}),
  (async()=>{const p=await open();await p.click('.intro .btn');await p.click('#sheet>.btn');await p.waitForFunction(()=>cityTest.G.req);ok('every character to trace has an entry',await p.evaluate(()=>Object.keys(cityTest.strokes).every(c=>cityTest.dict[c])));ok('the family speaks first',await g(p,"G.stage=='baby'&&!!G.req&&!document.getElementById('task').hidden"));
   await p.evaluate(()=>{const T=cityTest;T.G.req={kind:'find',k:'word',w:'球',who:'mama',zh:'球 在 哪里 ？',en:'x'};T.touch(T.things().find(o=>o.w=='灯'))});await p.click('#sheet .close');await p.evaluate(()=>cityTest.touch(cityTest.things().find(o=>o.w=='球')));ok('no credit after touching the wrong thing',await g(p,"!G.sk['球'].ok"));
   const ear=await p.evaluate(()=>{const T=cityTest,S=T.G.sk,ask=o=>{T.closeAll();T.G.req={kind:'find',k:'word',w:'灯',who:'papa',ear:1,zh:'灯 在 哪里 ？',en:'x',...o};T.plan();document.getElementById('task').innerHTML='';T.hud()},t=()=>document.getElementById('task').textContent,go=()=>T.touch(T.things().find(o=>o.w=='灯'));S['灯']={n:1,ok:0,lk:0,in:1};ask();const a=t();go();const b=[S['灯'].hr,S['灯'].ok];ask({open:true});const c=t();go();return [!a.includes('灯')&&a.includes('Text'),b.join(),c.includes('灯'),S['灯'].ok].join('|')});ok('a baby first hears a word, and may see what was said',ear=='true|1,0|true|1',ear);

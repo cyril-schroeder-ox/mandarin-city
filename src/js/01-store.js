@@ -13,7 +13,8 @@ const fresh=()=>({v:1,stage:'baby',age:[],since:1,d:1,t:9*60,money:200,food:38,e
   days:null,frozen:{},frz:0,rev:null,rset:{by:'n',n:20,min:10,blk:0}});   // real days: words read right on each, days saved by a freeze, freezes in hand, the last day of revision, its size
 let G=fresh();
 try{const j=JSON.parse(localStorage.getItem(GKEY));if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
-function save(){try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}}
+let afterSave=()=>{},hold9=false;   // hold9: progress of another device was stored and the page is about to open again
+function save(){if(hold9)return;try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}afterSave()}
 
 /* ---------- word knowledge ----------
    A word counts as known when it was read unaided on three days, recalled at three spaced intervals, or when all its characters are basic ones. */

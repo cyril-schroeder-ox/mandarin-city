@@ -339,7 +339,8 @@ const fresh=()=>({v:1,stage:'baby',age:[],since:1,d:1,t:9*60,money:200,food:38,e
   days:null,frozen:{},frz:0,rev:null,rset:{by:'n',n:20,min:10,blk:0}});   // real days: words read right on each, days saved by a freeze, freezes in hand, the last day of revision, its size
 let G=fresh();
 try{const j=JSON.parse(localStorage.getItem(GKEY));if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
-function save(){try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}}
+let afterSave=()=>{},hold9=false;   // hold9: progress of another device was stored and the page is about to open again
+function save(){if(hold9)return;try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}afterSave()}
 
 /* ---------- word knowledge ----------
    A word counts as known when it was read unaided on three days, recalled at three spaced intervals, or when all its characters are basic ones. */
@@ -4666,7 +4667,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version b313716</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 16a1462</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
@@ -5849,7 +5850,7 @@ for(const s in HOSTS)HOSTS[s]=new Proxy(HOSTS[s],{set(o,p,k){o[p]=o[p]?`${o[p]} 
 const hosted=place=>{const L=shuffle((HOSTS[G.stage]?.[place]||'').split(' ').filter(k=>ARCADE[k]&&ready(k)));return L.find(k=>!found1(k))||L.find(k=>gameDue(k)&&G.fday?.[k]!=G.d)||L[0]};
 const found1=k=>!!G.fun?.[k],gameDue=k=>(G.best?.[k]?.due||0)<=Date.now(),gameRow=k=>`${ARCADE[k].pic} ${qz(ARCADE[k].zh,ARCADE[k].en)}`;
 const ready=k=>!ARCADE[k].ready||ARCADE[k].ready();
-function suggest(place){if(recapDue())return recap();const k=hosted(place);if(!k||window.noSuggest||$('scene').classList.contains('on')||$('sheet').classList.contains('on')||G.fday?.[k]==G.d||found1(k)&&!gameDue(k))return noteTime(place);G.fday=G.fday||{};G.fday[k]=G.d;G.fun=G.fun||{};G.fun[k]=1;save();dockGames();let go=false;
+function suggest(place){const k=hosted(place);if(!k||window.noSuggest||$('scene').classList.contains('on')||$('sheet').classList.contains('on')||G.fday?.[k]==G.d||found1(k)&&!gameDue(k))return recapDue()?recap():noteTime(place);G.fday=G.fday||{};G.fday[k]=G.d;G.fun=G.fun||{};G.fun[k]=1;save();dockGames();let go=false;
  return scene('game',async()=>{art('game',null,ARCADE[k].pic);ANS=false;go=await ask(`<div class="reveal"><b>${qz(ARCADE[k].zh)}</b><p>${esc(ARCADE[k].en)}</p></div>`,[[qz('玩 一 次 。','Play it once.'),true],[qz('下次 吧 。','Another time.'),false]])}).then(()=>{if(go)return playGame(k)})}
 /* The day's recall: the usual tiles, or a game met before that is due. */
 const mahjong=async()=>{const L=dueNow().length<4?[]:Object.keys(ARCADE).filter(k=>found1(k)&&ready(k)&&gameDue(k)).sort((a,b)=>(G.best?.[a]?.due||0)-(G.best?.[b]?.due||0)).slice(0,3);if(!L.length)return wallGame();let pick=null;
@@ -7430,14 +7431,112 @@ $('body').addEventListener('click',e=>{if(e.target.closest('[data-reply]')){answ
 /* A link with a note opens it. The part after # never leaves the device. */
 function hashNote(){if(!/note-/.test(location.hash))return;const h=decodeURIComponent(location.hash);history.replaceState(history.state,'',location.pathname+location.search);gotNote(h)}
 addEventListener('hashchange',hashNote);
+/* ---- the same progress on several devices ----
+   Shared by the games. Progress goes to a private GitHub gist of the player's own, one gist and one file for each game, and comes back merged.
+   The key is the one the reader keeps (all apps live at one address), so it is pasted once for each device. It is only ever sent to api.github.com.
+
+     makeSync({name:'mss1',             prefix of what is kept here: mss1sync, mss1before
+               file:'mexican-spanish-stories.json', title:'Mexican Spanish Stories progress',
+               get:()=>G, set:x=>{…},   the progress as plain data, and how to put merged progress in its place and store it
+               busy:()=>deep,           true while a game holds parts of the progress: merging waits, sending does not
+               rules:{'days.*':'sum'},  how to merge what both devices changed, see below
+               fix:x=>{…},              puts merged progress in order, if needed
+               show:changed=>{…}})      after every attempt; changed is true when the progress on this device is new
+
+   Merging compares both sides with the last state they shared. What only one side changed is taken from that side, removals too.
+   What both changed: objects key by key, lists as sets, numbers the larger one, anything else from the side that changed last, unless a rule for
+   the path (* stands for any key) says 'sum', 'max', 'newer', 'local' or is a function (here,there,before). Without a shared state nothing is removed.
+   The file counts the times each device wrote it. When a write of this device was overwritten by another one, that shows, and the shared state is not trusted. */
+const mergeState=(()=>{const obj=x=>x&&typeof x=='object'&&!Array.isArray(x);
+ const eq=(a,b)=>{if(a===b)return true;if(!a||!b||typeof a!='object'||typeof b!='object'||Array.isArray(a)!=Array.isArray(b))return false;const A=Object.keys(a).filter(k=>a[k]!==undefined),B=Object.keys(b).filter(k=>b[k]!==undefined);return A.length==B.length&&A.every(k=>eq(a[k],b[k]))};
+ const merge=(here,there,before,{rules={},newer='there'}={})=>{const has=before!=null,R=Object.entries(rules).map(([k,v])=>[k.split('.'),v]);
+  const go=(l,r,b,path)=>{if(eq(l,r))return l;if(has){if(eq(l,b))return r;if(eq(r,b))return l}if(l===undefined)return r;if(r===undefined)return l;
+   const rule=R.find(([p])=>p.length==path.length&&p.every((x,i)=>x=='*'||x==path[i]))?.[1];
+   if(typeof rule=='function')return rule(l,r,b);if(rule=='local')return l;if(rule=='newer')return newer=='here'?l:r;
+   if(typeof l=='number'&&typeof r=='number')return rule=='sum'&&has?Math.max(l,r,l+r-(+b||0)):Math.max(l,r);
+   if(obj(l)&&obj(r)){const o={};for(const k of new Set([...Object.keys(l),...Object.keys(r)])){if(k=='__proto__')continue;const v=go(l[k],r[k],obj(b)?b[k]:undefined,[...path,k]);if(v!==undefined)o[k]=v}return o}
+   if(Array.isArray(l)&&Array.isArray(r)){const J=x=>JSON.stringify(x),L=new Set(l.map(J)),N=new Set(r.map(J)),B=new Set((Array.isArray(b)?b:[]).map(J));return [...new Set([...L,...N])].filter(x=>L.has(x)&&N.has(x)||!B.has(x)).map(x=>JSON.parse(x))}
+   return newer=='here'?l:r};
+  return go(here,there,has?before:undefined,[])};
+ return Object.assign(merge,{eq})})();
+const SYNCKEY='mgr1tok';
+function makeSync(o){const API='https://api.github.com',SK=o.name+'sync',copy=x=>JSON.parse(JSON.stringify(x));let st={},busy=false,again=false,timer=0;
+ try{st=JSON.parse(localStorage.getItem(SK)||'{}')}catch{}
+ const keep=()=>{try{localStorage.setItem(SK,JSON.stringify(st));return true}catch{return false}},key=()=>{try{return localStorage.getItem(SYNCKEY)||''}catch{return ''}};
+ const can=!window.claude&&/^http/.test(location.protocol),on=()=>can&&!!key()&&!st.off;
+ if(!st.dev){st.dev=[...crypto.getRandomValues(new Uint8Array(6))].map(x=>x.toString(36)).join('');keep()}
+ const call=async(path,opt={})=>{const r=await fetch(API+path,{cache:'no-store',...opt,headers:{Authorization:'Bearer '+key(),Accept:'application/vnd.github+json',...(opt.body?{'Content-Type':'application/json'}:{})}});if(!r.ok)throw {status:r.status};return r.json()};
+ /* the oldest gist with this file, so that two devices that both made one end up in the same place */
+ const find=async()=>{let F=[];for(let p=1;p<=10;p++){const a=await call(`/gists?per_page=100&page=${p}`);F.push(...a.filter(g=>g.files&&g.files[o.file]));if(a.length<100)break}return F.sort((a,b)=>a.created_at<b.created_at?-1:1)[0]?.id};
+ const pack=(s,v)=>JSON.stringify({app:o.name,v,at:st.at||Date.now(),s});
+ async function run(){if(!on())return;if(navigator.onLine===false)return done('offline');if(busy){again=true;return}busy=true;clearTimeout(timer);timer=0;let changed=false,res='ok';
+  try{if(!st.gist)st.gist=await find();
+   if(!st.gist){await call('/gists',{method:'POST',body:JSON.stringify({description:o.title,public:false,files:{[o.file]:{content:JSON.stringify({app:o.name,v:{},at:0,s:null})}}})});st.gist=await find();if(!st.gist)throw {status:0}}
+   let g;try{g=await call('/gists/'+st.gist)}catch(e){if(e.status==404){delete st.gist;keep();if(!run.retry){run.retry=true;again=true}}throw e}run.retry=false;
+   const f=g.files?.[o.file];let txt=f?.content||'';if(f?.truncated)txt=await(await fetch(f.raw_url,{cache:'no-store'})).text();
+   let R=null;try{R=JSON.parse(txt)}catch{}if(R&&(R.app!=o.name||typeof R.v!='object'))R=null;const v={...(R?.v||{})},mine=v[st.dev]||0;
+   if(st.pend){if(mine==st.pend.n){st.base=st.pend.s;st.n=st.pend.n}delete st.pend}
+   const base=st.base&&mine>=(st.n||0)?st.base:null,there=R?.s||null,here=copy(o.get()),same=mergeState.eq;
+   let out=here;
+   if(there){const merged=mergeState(here,there,base,{rules:o.rules,newer:base&&(st.at||0)>(R.at||0)?'here':'there'});if(o.fix)o.fix(merged);changed=!same(here,merged);
+    if(changed){if(o.busy?.()){const only=base&&same(base,there);if(!only){changed=false;st.wait=1;throw {status:-1}}changed=false}
+     else{if(!st.seen){try{localStorage.setItem(o.name+'before',JSON.stringify(here))}catch{throw {status:-2}}}o.set(copy(merged));out=merged}}}
+   st.seen=1;delete st.wait;
+   if(!there||!same(there,out)){const n=(st.n||0)>mine?st.n+1:mine+1;v[st.dev]=n;st.pend={n,s:out};keep();await call('/gists/'+st.gist,{method:'PATCH',body:JSON.stringify({files:{[o.file]:{content:pack(out,v)}}})});st.n=n;delete st.pend}else st.n=mine;
+   st.base=out;st.t=Date.now();delete st.bad}
+  catch(e){const s=e?.status;res=s==401?'key':s==403||s==404&&!st.gist?'refused':s==-1?'later':s==-2?'full':'offline';if(res=='key'||res=='refused')st.bad=res}
+  busy=false;keep();done(res,changed);if(again){again=false;timer=setTimeout(run,1500)}}
+ const done=(res,changed)=>{api.last=res;o.show?.(!!changed)};
+ const api={last:'',run,can,on,key:()=>!!key(),bad:()=>st.bad||'',time:()=>st.t||0,off:()=>!!st.off,
+  /* call after every change of the progress: it is sent a little later, several changes at once */
+  touch(){st.at=Date.now();if(on()&&!timer)timer=setTimeout(()=>{timer=0;run()},20000)},
+  use(k){try{localStorage.setItem(SYNCKEY,k.trim())}catch{}delete st.bad;delete st.gist;delete st.off;keep();return run()},
+  turn(x){if(x)delete st.off;else st.off=1;keep();return x?run():undefined},
+  /* progress was replaced by hand: compare with nothing, so that no other device loses anything */
+  forget(){delete st.base;delete st.pend;keep()},
+  before(){try{return JSON.parse(localStorage.getItem(o.name+'before')||'null')}catch{return null}},
+  start(){if(!can)return;addEventListener('online',run);document.addEventListener('visibilitychange',()=>run());setInterval(run,3e5);run()}};
+ return api}
+/* ---------- the same life on several devices ----------
+   How this game's progress is merged, and its sheet; the helper is 56-sync.js, the same file in every game.
+   A life is one thing: its day, street, errands and money come whole from the copy that got further. What was learned is merged word by word. */
+const LIFE9='stage age since d t money food energy mood x y bag home room tasks msgs step job sent wx wx2 wish ill med friends newd lastReq lastMeet req todo fest fday fd fresh opened ate wait turn album farewell fate offer join lastW lastGame nday block cal9 lok base lives seenIntro look'.split(' ');
+const split9=g=>{const o={life:{}};for(const k in g)(LIFE9.includes(k)?o.life:o)[k]=g[k];return o},whole9=({life,...o})=>({...fresh(),...o,...life});
+const later9=(f)=>(l,r)=>{const a=f(l),b=f(r);for(const i in a)if(a[i]!=b[i])return a[i]>b[i]?l:r;return l};
+/* A word or expression: what the later answer said about it, and the sum of all right answers. */
+const card9=(l,r,b)=>{const at=s=>(s.due||0)-(IVL[s.lv||0]||0),[a,z]=at(l)<at(r)?[l,r]:[r,l],o={...a,...z,r:b?Math.max(0,(l.r||0)+(r.r||0)-(b.r||0)):Math.max(l.r||0,r.r||0)};
+ if(z.lv)o.ok=Math.max(l.ok||0,r.ok||0);if(l.f&&r.f)o.f=Math.min(l.f,r.f);if(!l.p||!r.p)delete o.p;return o};
+const SYNC=makeSync({name:'life1',file:'mandarin-city.json',title:'Rénshēng progress',get:()=>split9(G),
+ set:x=>{hold9=true;G=whole9(x);try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}if(!$('load'))document.body.insertAdjacentHTML('beforeend','<div id="load"></div>');setTimeout(()=>location.reload(),6000)},
+ busy:()=>paused>0||$('scene').classList.contains('on')||$('sheet').classList.contains('on')||moving,
+ rules:{life:later9(l=>[l.lives||1,ORDER.indexOf(l.stage),l.d||0,l.t||0]),'sk.*':card9,'ex.*':card9,'days.*':'sum',five:later9(x=>[x.d,x.s]),tale:later9(x=>[x.c||0,x.i||0]),rset:'newer',
+  mail:(l,r)=>{const M=new Map();for(const m of [...l,...r]){const k=JSON.stringify(m.n);M.set(k,{...M.get(k),...m,...(M.get(k)?.done||m.done?{done:m.done||M.get(k).done}:{})})}return [...M.values()].slice(-50)}},
+ /* A day practised on the other device needs no freeze. */
+ fix:x=>{for(const d of Object.keys(x.frozen||{}))if(x.days?.[d]){delete x.frozen[d];x.frz=Math.min(FREEZES,(x.frz||0)+1)}},
+ show:changed=>{if(changed&&hold9)return location.reload();const e=$('syncline');if(e)e.textContent=syncText()}});
+/* The clock of the day runs all the time, so progress is sent every few minutes and whenever the app is left. */
+let sent9=Date.now();
+afterSave=()=>{if(Date.now()-sent9>18e4){sent9=Date.now();SYNC.touch()}};
+setInterval(()=>{if(SYNC.last=='later'&&document.visibilityState=='visible'&&!paused&&!moving){SYNC.last='';SYNC.run()}},4000);
+const syncText=()=>{const t=SYNC.time(),d=new Date(t),b=SYNC.bad();if(b=='key')return 'GitHub no longer accepts this key. Paste a new one.';if(b)return 'This key may not store progress. Make one with the box gist ticked.';if(SYNC.last=='full')return 'This device is out of storage, so nothing was merged.';if(!t)return navigator.onLine===false?'Starts when you are online.':'Connecting…';
+ return `Synced ${d.toDateString()==new Date().toDateString()?'at '+d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}):d.toLocaleDateString([],{day:'numeric',month:'long'})}`};
+function openSync(){const need=!SYNC.key()||SYNC.bad(),again=p=>Promise.resolve(p).then(()=>$('sync9')&&openSync());
+ sheet(`<div id="sync9"><h2>Same progress on your devices</h2>${need?`<p>${SYNC.key()?`<span id="syncline">${syncText()}</span>`:'Make a GitHub key with the box gist ticked and paste it here, once on each device.'} <a href="https://github.com/settings/tokens/new?scopes=gist&description=Language%20games" target="_blank" rel="noopener">Get a key</a></p><div class="paste9"><input id="skey" type="password" autocomplete="off" placeholder="GitHub key" aria-label="GitHub key"><button class="btn red" id="sgo">Connect</button></div>`
+  :`<div class="tabs" id="sy"><button data-k="1" aria-pressed="${!SYNC.off()}">On</button><button data-k="" aria-pressed="${SYNC.off()}">Off</button></div>${SYNC.off()?'':`<p class="mute" id="syncline">${syncText()}</p>`}`}${SYNC.before()?'<button class="btn ghost" id="sback">Undo the first sync</button>':''}</div>`);
+ $('sgo')?.addEventListener('click',()=>{const k=$('skey').value.trim();if(!k)return $('skey').focus();$('sgo').textContent='Connecting…';again(SYNC.use(k))});
+ $('sy')?.addEventListener('click',e=>{const k=e.target.dataset.k;if(k!=null)again(SYNC.turn(!!k))});
+ $('sback')?.addEventListener('click',()=>{const x=SYNC.before();SYNC.turn(false);SYNC.forget();G=whole9(x);save();location.reload()})}
+$('bbk').addEventListener('click',()=>{if(!SYNC.can)return;$('over').insertAdjacentHTML('afterend','<button class="btn ghost" id="jsync">Sync</button>');$('jsync').addEventListener('click',openSync)});
 /* ---------- start ---------- */
 async function boot(){size();for(const m of G.msgs)metEx(m.zh,m.en);
  try{await Promise.all([document.fonts.load('700 20px "City Sans"','面馆超市药店地铁站'),document.fonts.load('700 20px "City Brush"','面馆福')])}catch(e){}
+ /* What another device did comes in before the day starts; a slow line does not hold it up. */
+ SYNC.start();if(SYNC.on()&&navigator.onLine!==false)await Promise.race([wait(2500),new Promise(r=>{const i=setInterval(()=>{if(SYNC.last&&!hold9){clearInterval(i);r()}},40)})]);if(hold9)return;
  enterStage();$('load').remove();requestAnimationFrame(loop);
  if(!G.seenIntro){sheet(`<div class="intro"><div class="logo" lang="zh-CN">人生</div><h2>You are a baby, and everyone around you speaks Chinese.</h2><p>Do what the note at the top says. Tap any Chinese word to look it up. Learn enough and you grow up.</p><button class="btn red wide" data-close>Start</button></div>`).then(()=>{G.seenIntro=true;G.hi=dkey(0);save();return firstLook()}).then(()=>{plan();tick();save()})}else if(!G.look)firstLook().then(()=>{plan();dayStart()});else{plan();dayStart()}
  setInterval(()=>{if(!paused)save()},8000)}
 hashNote();
-if(location.hostname=='localhost')window.cityTest={HOSTS,PARTNER,five,fiveDone,recapDue,recapped,newSince,tale,openNotes,gotNote,seg9,hud,SAID9,get byEar(){return byEar},plan,SENTS,SENT9,PHR9,DLG9,LINES,soundAlike,RATE,typeReady,typeShare,get ord(){return ORD},get aud(){return aud},get ime(){return IME},typeCands,typeRight,RADIO9,swipeTone,openLook,festTime,LOOKS,bodyHit,entry,clip,SPY:{things:SPY,room:spyRoom,clue:spyClue,fits:spyFits,draw:spyDraw,en:SPYEN},get ground(){return bg},dayStart,streak,dkey,revDone,revMax,CNOTE,SPOKEN,APPS,noteScene,noteTime,peek,closeWord,cardHTML,XC,ARCADE,CHARS,GDATA,playGame,openGames,cn,SUMS,likeSum,wayTo,COOK,openBook,findSet,playP,review,ENTRY,PEDIA,findList,foundIt,interview,skillN,face:()=>[mback,mdir],moving:()=>moving,dueNow,item,dict:DICT,strokes:STROKES,CITY5,GOAL,SKYAT,PIC,ORDER,deal,pinyinAnswers,englishAnswers,enter,grow:k=>scene('grow',()=>grow(k)),plan,pass,things,touch,prog,stageWords,stage,closeAll,get inPlay(){return inPlay},get map(){return MAP},get ans(){return ANS},set pace(v){PACE=v},get art(){return artHit},get rows(){return askRes&&askRes.rows},trace:()=>!!traceNow&&(traceNow(),true),SPOTS,BODY,RIDDLE,tick,morning,walkTo,night:()=>scene('hall',night),get G(){return G},get paused(){return paused},iso,cam};
+if(location.hostname=='localhost')window.cityTest={SYNC,save,HOSTS,PARTNER,five,fiveDone,recapDue,recapped,newSince,tale,openNotes,gotNote,seg9,hud,SAID9,get byEar(){return byEar},plan,SENTS,SENT9,PHR9,DLG9,LINES,soundAlike,RATE,typeReady,typeShare,get ord(){return ORD},get aud(){return aud},get ime(){return IME},typeCands,typeRight,RADIO9,swipeTone,openLook,festTime,LOOKS,bodyHit,entry,clip,SPY:{things:SPY,room:spyRoom,clue:spyClue,fits:spyFits,draw:spyDraw,en:SPYEN},get ground(){return bg},dayStart,streak,dkey,revDone,revMax,CNOTE,SPOKEN,APPS,noteScene,noteTime,peek,closeWord,cardHTML,XC,ARCADE,CHARS,GDATA,playGame,openGames,cn,SUMS,likeSum,wayTo,COOK,openBook,findSet,playP,review,ENTRY,PEDIA,findList,foundIt,interview,skillN,face:()=>[mback,mdir],moving:()=>moving,dueNow,item,dict:DICT,strokes:STROKES,CITY5,GOAL,SKYAT,PIC,ORDER,deal,pinyinAnswers,englishAnswers,enter,grow:k=>scene('grow',()=>grow(k)),plan,pass,things,touch,prog,stageWords,stage,closeAll,get inPlay(){return inPlay},get map(){return MAP},get ans(){return ANS},set pace(v){PACE=v},get art(){return artHit},get rows(){return askRes&&askRes.rows},trace:()=>!!traceNow&&(traceNow(),true),SPOTS,BODY,RIDDLE,tick,morning,walkTo,night:()=>scene('hall',night),get G(){return G},get paused(){return paused},iso,cam};
 boot();
 }</script>
 <script>if("serviceWorker" in navigator){const sw=navigator.serviceWorker,t0=Date.now(),had=!!sw.controller;let pend=false;const go=()=>{const l=+(sessionStorage.cityup||0);if(Date.now()-l<15000)return;sessionStorage.cityup=Date.now();location.reload()};

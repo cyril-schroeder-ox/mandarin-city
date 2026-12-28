@@ -36,7 +36,7 @@ const airBtns=z=>`<div class="air9"><button class="btn" data-air="${z}">${I.spk}
 ARCADE.radio={zh:'车站 广播',en:'Station announcements',pic:'📢',async play(){await meetHelp();const D=G.air=G.air||{},ks=shuffle(Object.keys(RPLACE)),L=ks.flatMap(k=>shuffle(RADIO.filter(r=>r.k==k)).sort((a,b)=>(D[bare(a.q)]||0)-(D[bare(b.q)]||0)).slice(0,2));let n=0;const S={k:'rail',t:0,on:0,go:0,line:''},stop=live9(dt=>{S.t+=dt;S.on=aud&&!aud.paused&&!aud.ended?1:0;if(S.run)S.go=Math.min(1,S.go+dt*.8);art('radio',null,S)});
  try{for(const [i,r] of L.entries()){const v=rnd(3),z=radioText(r,v);Object.assign(S,{k:r.k,go:0,run:0,line:''});artH=0;speak(z);ANS=v;const x=await ask(hudline(qz(...RPLACE[r.k]),`${i+1}/${L.length}`)+airBtns(z)+`<div class="line sm">${qz(r.q,r.qe)}</div>`,shuffle([0,1,2]).map(j=>[zt(bare(fill9(r.A,r.V[j][0]))),j,'tile']),{cls:'opts zhs mid one9 air3'}),ok=x==v;
    S.line=bare(r.V[v][0]);for(const w of new Set(fill9(r.z,r.V[v][0]).split(' ')))if(DICT[w]&&HAN.test(w)&&(G.sk[w]||w==r.V[v][0]))ok?usedP(w):w==r.V[v][0]&&missP(w);if(ok){n++;D[bare(r.q)]=(D[bare(r.q)]||0)+1;S.run=1}else speak(z);
-   const txt9=`<div class="tl9">${lineEn(fill9(r.z,r.V[v][0]),fill9(r.en,r.V[v][1]))}</div>`,res=mark(ok,'',airBtns(z)+txt9);await res;if(ok)await tell(airBtns(z)+txt9,'Next')}}finally{stop();aud?.pause()}
+   const txt9=`<div class="tl9">${lineEn(fill9(r.z,r.V[v][0]),fill9(r.en,r.V[v][1]))}</div>`,res=mark(ok,'',airBtns(z)+txt9,1);await res;if(ok)await tell(airBtns(z)+txt9,'Next')}}finally{stop();aud?.pause()}
  return {n,of:L.length}}};
 Object.assign(HOSTS.travel,{air:'radio'});Object.assign(HOSTS.career,{metro:'radio'});Object.assign(HOSTS.parent,{mall:'radio'});
 

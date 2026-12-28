@@ -12,7 +12,7 @@ const sayAs=(who,z)=>sayLine(z,VOICE9[who]||'');
 function earTalk(who,z,e,w){const top=()=>who?talk(who,z,e):big(z,e);byEar=null;if(!hearNow(w))return top();const me=byEar={w,z,who,top};setTimeout(()=>{if(byEar==me)sayAs(who,z)},200*PACE);
  return `<div class="hear9">${who?`<small>${zh(WHO[who])}</small>`:''}<button class="h9" data-h9 aria-label="Listen">${I.spk}</button><button class="en" data-t9>Text</button></div>`}
 /* After a right answer by ear: the word as it is written. */
-async function writtenNow(w){$('leave').hidden=true;$('body').innerHTML=`<div class="cue">${face(w,'ok')}<div class="py">${pyHTML(DICT[w][0])}</div></div>`;await dwell(4+w.length)}
+async function writtenNow(w){$('leave').hidden=true;$('body').innerHTML=`<div class="cue">${face(w,'ok')}<div class="py">${pyHTML(DICT[w][0])}</div></div>`;await dwell(w)}
 const sayReq=()=>{const r=G.req;if(r&&G.stage=='baby'&&!G.mute&&!$('scene').classList.contains('on'))sayAs(r.who,r.zh)};
 document.addEventListener('click',e=>{const h=e.target.closest?.('[data-h9]'),t=e.target.closest?.('[data-t9]');if(!h&&!t)return;if((h||t).closest('#task')){const r=G.req;if(!r)return;if(h)sayAs(r.who,r.zh);else{r.open=true;hudKey='';hud()}return}
  const b=byEar;if(!b)return;if(h)sayAs(b.who,b.z);else{byEar=null;t.closest('.hear9').outerHTML=b.top();addEN($('body'));fit(!askRes?.rows?.length)}});

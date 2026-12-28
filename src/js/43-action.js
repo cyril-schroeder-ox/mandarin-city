@@ -39,7 +39,7 @@ ARCADE.tones={zh:'声调 高手',en:'Tone catcher',pic:'🍉',async play(){const
    while(F.i<cs.length){ANS=tones[F.i];const x=await ask(`<div class="say9">${w.length>1?zt(cs[F.i]):''}<button class="btn" data-act="say" data-w="${esc(w)}" aria-label="Listen again">${I.spk}</button></div>`,pads(),{cls:'four4'}),good=x==tones[F.i];
     if(!good){ok=false;F.over=.001;for(let i=F.i;i<cs.length;i++)F.cut[i]={t:0,ok:false,tone:tones[i],y:S.at[1]};break}
     F.cut[F.i]={t:0,ok:true,tone:x,y:S.at[1]};bits9(S.bits,S.at[0]+(F.i-(cs.length-1)/2)*70,S.at[1],FRUIT9[k%5]);S.score+=10*Math.max(1,S.combo);F.i++}
-   seen.push(w);F.over=F.over||.001;if(ok){n++;S.combo++;usedP(w)}else{S.combo=0;S.left--;missP(w);speak(w)}await wait(ok?1000:2300);if(!S.left)break}
+   seen.push(w);F.over=F.over||.001;if(ok){n++;S.combo++;usedP(w)}else{S.combo=0;S.left--;missP(w);speak(w)}await wait(ok?650:2300);if(!S.left)break}
   S.word=null}finally{stop();swipe9=null;$('scene').classList.remove('close-up','live9');artH=0}
  return {n,of,html:wordList(seen).replace(/class="z new"/g,'class="z"')}}};
 

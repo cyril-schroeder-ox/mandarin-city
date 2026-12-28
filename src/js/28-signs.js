@@ -22,7 +22,7 @@ ARTS.street9=(c,W,H)=>{const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,
 const PB=[];const pb=(html,v,cls='')=>{PB.push([html,v,'tile']);return `<button class="tile ap ${cls}" data-i="${PB.length-1}">${html}</button>`};
 const appBar=(t,col)=>`<div class="apbar" style="background:${col}">${zt(t.replace(/ /g,''))}</div>`,z0=s=>zt(s.replace(/ /g,''));
 async function tapOn(goal,en,draw,right,info=''){PB.length=0;const h=draw(),rows=[...PB];ANS=right;const v=await askOwn(`<div class="say goal"><p>${qz(goal)}</p><button class="en" data-en="${esc(en)}">EN</button></div>${info}<div class="phone9">${h}</div>`,rows),ok=v===right,B=$('body').querySelectorAll('.phone9 [data-i]');
- B.forEach((b,i)=>{if(rows[i][1]===right)b.classList.add('good');else if(rows[i][1]===v)b.classList.add('bad');b.disabled=true});await wait(ok?1100:1900);return ok}
+ B.forEach((b,i)=>{if(rows[i][1]===right)b.classList.add('good');else if(rows[i][1]===v)b.classList.add('bad');b.disabled=true});await (ok?dwell(''):wait(1900));return ok}
 function askOwn(top,rows){$('leave').hidden=false;$('body').innerHTML=top;$('body').scrollTop=0;hud();fit(false);return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const line9=(a,b='',c='')=>`<span class="l9"><b>${a}</b>${b?`<i>${b}</i>`:''}</span>${c?`<em>${c}</em>`:''}`;
 const APPS={

@@ -228,12 +228,18 @@ svg.em{width:1.12em;height:1.12em;vertical-align:-.16em;display:inline-block;fil
 .noart #body:has(.tale9,.rec9,.mail9){padding-top:16px}#body:has(.tale9,.mail9) .score{padding-right:52px;min-height:36px;align-items:center}
 .paste9{display:flex;gap:8px;margin:12px 0}.paste9 input{flex:1;min-width:0}.paste9 .btn{margin:0}.paste9 input,#nname,#ntext,#nparts textarea{width:100%;box-sizing:border-box;font:400 19px/1.4 system-ui;padding:11px 13px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin:0 0 10px}#nsend[disabled]{opacity:.4}#nmsg:empty{display:none}.mail9 p{overflow-wrap:anywhere}
 .nb9{white-space:nowrap}.tabs[data-w]{grid-template-columns:repeat(3,1fr)}#nmsg .btn{display:block;text-align:center;text-decoration:none;color:var(--ink);margin:10px 0 0}
+
+/* the joystick, and the buttons on the other side of it */
+#stick{position:fixed;right:16px;bottom:calc(20px + var(--sb));width:124px;height:124px;border-radius:50%;background:rgba(255,253,248,.42);border:3px solid rgba(255,253,248,.75);box-shadow:0 3px 10px rgba(0,0,0,.18);display:grid;place-items:center;touch-action:none;user-select:none;-webkit-user-select:none}#stick[hidden]{display:none}#stick i{width:56px;height:56px;border-radius:50%;background:#fffdf8;box-shadow:0 3px 0 rgba(0,0,0,.22);pointer-events:none}
+body:not(.stickr) #stick{right:auto;left:16px}body.stickr #dock{right:auto;left:14px}
+.stk9{gap:12px}.stk9>span{font-size:22px;padding-left:8px}.stk9 .tabs{display:grid;flex:1;margin:0;grid-template-columns:repeat(3,1fr);font-size:16px}.stk9 .tabs button{font-size:16px;min-height:38px;padding:0 4px;width:auto;display:grid;place-items:center}
 </style></head><body>
 <div id="load"></div>
 <canvas id="world" aria-label="City street"></canvas>
 <div id="top"><div id="clock"></div><div id="money"></div><div id="needs"></div></div>
 <div id="task" hidden></div>
 <div id="dock"><button id="bgm" aria-label="Games"></button><button id="bpd" aria-label="Encyclopedia"></button><button id="bbk" aria-label="Journal"></button><button id="bbag" aria-label="Bag"></button><button id="bph" aria-label="Phone"></button></div>
+<div id="stick" aria-hidden="true" hidden><i></i></div>
 <div id="scene"><canvas id="art" aria-hidden="true"></canvas><button id="leave" class="ic close" aria-label="Leave"></button><div id="body"></div></div>
 <div id="dim"></div><div id="sheet" role="dialog"></div><div id="pop" role="dialog"></div><div id="toasts" role="status"></div>
 <script>{
@@ -4392,17 +4398,17 @@ function turn(dx,dy,dt){const d=Math.hypot(dx,dy);if(!d)return;const sx=(dx-dy)/
 /* How far in front someone at x, y stands. Beside a wide thing its middle is no guide: b holds the ground it covers. */
 function depth(x,y,list){let k=x+y;for(const [z,,b] of list)if(b&&x>b[0]-1.3&&x<b[2]+1.3&&y>b[1]-1.3&&y<b[3]+1.3){if(x>=b[0]&&y>=b[1])k=Math.max(k,z+.01);else if(x<=b[2]&&y<=b[3])k=Math.min(k,z-.01)}return k}
 function step(dt){ph+=dt;moving=false;
- if(!paused){if(path.length){let s=(G.energy<15?2.3:3.9)*dt;const fx=G.x,fy=G.y;while(s>0&&path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy);if(d<=s){G.x=tx;G.y=ty;path.shift();s-=d}else{G.x+=dx/d*s;G.y+=dy/d*s;s=0}}moving=true;turn(G.x-fx,G.y-fy,dt);if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}
-  if(!calm())acc+=dt;while(acc>=1.2){acc-=1.2;pass(1,true)}}
+ if(!walk9(dt)&&!paused){if(path.length){let s=(G.energy<15?2.3:3.9)*dt;const fx=G.x,fy=G.y;while(s>0&&path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy);if(d<=s){G.x=tx;G.y=ty;path.shift();s-=d}else{G.x+=dx/d*s;G.y+=dy/d*s;s=0}}moving=true;turn(G.x-fx,G.y-fy,dt);if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}}
+ if(!paused){if(!calm())acc+=dt;while(acc>=1.2){acc-=1.2;pass(1,true)}}
  for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;n.y+=clamp(aside(n)-n.y,-dt*Math.abs(n.v),dt*Math.abs(n.v));if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
- const L=!path.length&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(inView(q[1])-cam.y)*k}}
+ const L=!path.length&&!moving&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(inView(q[1])-cam.y)*k}}
 function draw(){const dpr=Math.min(devicePixelRatio||1,3);if(cv.width!=VW*dpr||cv.height!=VH*dpr){cv.width=VW*dpr;cv.height=VH*dpr}
  const h=G.t/60,sky=h<6||h>19.5?'#1d2b4a':h<7.5?'#e2a48c':h>17.8?'#d98a6b':G.wx=='晴'?'#8cc8cf':'#9fb3b6';cx.setTransform(1,0,0,1,0,0);cx.fillStyle=sky;cx.fillRect(0,0,cv.width,cv.height);
  cx.setTransform(dpr*cam.z,0,0,dpr*cam.z,(VW/2-cam.x*cam.z)*dpr,(VH/2-cam.y*cam.z)*dpr);cx.imageSmoothingQuality='high';if(bg)cx.drawImage(bg,-OX,-OY,BW,BH);
  const Z=[...MAP.props.map(p=>[p[0]+p[1],p[2],p[4]]),...(MAP.things?MAP.things():[])],at=(x,y)=>depth(x,y,wide),wide=Z.filter(z=>z[2]);const rain=G.wx=='下雨';for(const n of MAP.npc)if(h>6&&h<23)Z.push([at(n.x,n.y),c=>person(c,n.x,n.y,n.L,{walk:1,ph:n.ph,dir:n.v>0?1:-1,umb:rain})]);for(const v of MAP.cars)if(v.x>-.5&&v.x<MW+.5)Z.push([v.x+v.y,c=>scooter(c,v)]);
  Z.push([at(G.x,G.y),c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain&&G.bag['伞']})]);if(MAP.sprites)Z.push(...MAP.sprites(at));Z.push(...findSprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[1](cx);
  const [a,k]=shade();if(a>.01){cx.save();cx.setTransform(1,0,0,1,0,0);cx.globalCompositeOperation='multiply';const m=k.split(',').map(v=>255-(255-v)*a|0);cx.fillStyle=`rgb(${m})`;cx.fillRect(0,0,cv.width,cv.height);cx.restore();if(MAP==CITY&&(h<6.5||h>18))lights(cx,clamp(h<6.5?6.5-h:(h-18)/1.5,0,1))}
- if(MAP.over)MAP.over(cx);
+ if(MAP.over)MAP.over(cx);mark9(cx);
  if(G.wish&&!paused&&!moving){const p=iso(G.x,G.y,72);rr(cx,p[0]-14,p[1]-14,28,18,9,'#fff');cx.fillStyle='#2a211c';for(const d of [-6,0,6]){cx.beginPath();cx.arc(p[0]+d,p[1]-5,1.9,0,7);cx.fill()}}
  if(rain){cx.setTransform(dpr,0,0,dpr,0,0);cx.strokeStyle='rgba(220,235,245,.4)';cx.lineWidth=1.2;cx.beginPath();for(let i=0;i<90;i++){const x=(i*97+ph*60)%VW,y=(i*53+ph*900*(1+i%3*.2))%VH;cx.moveTo(x,y);cx.lineTo(x-3,y+13)}cx.stroke()}}
 function loop(t){const dt=Math.min(.05,(t-last)/1000||0);last=t;if(!$('scene').classList.contains('full')){step(dt);draw()}requestAnimationFrame(loop)}
@@ -4667,7 +4673,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version a23f515</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 05a42e5</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
@@ -7527,6 +7533,42 @@ function openSync(){const need=!SYNC.key()||SYNC.bad(),again=p=>Promise.resolve(
  $('sy')?.addEventListener('click',e=>{const k=e.target.dataset.k;if(k!=null)again(SYNC.turn(!!k))});
  $('sback')?.addEventListener('click',()=>{const x=SYNC.before();SYNC.turn(false);SYNC.forget();G=whole9(x);save();location.reload()})}
 $('bbk').addEventListener('click',()=>{if(!SYNC.can)return;$('over').insertAdjacentHTML('afterend','<button class="btn ghost" id="jsync">Sync</button>');$('jsync').addEventListener('click',openSync)});
+/* ---------- walking with keys or a joystick ----------
+   Arrows and WASD on a computer, a joystick on a touch screen (right, left or off, G.stick). Up is up on the screen; two arrows at once follow the streets.
+   Walking on against a building beside its door goes in. With keys, the thing or door in reach gets a mark, and Enter or the space bar uses it. Tapping stays as it was. */
+const KEYS9={KeyW:[0,-1],ArrowUp:[0,-1],KeyS:[0,1],ArrowDown:[0,1],KeyA:[-1,0],ArrowLeft:[-1,0],KeyD:[1,0],ArrowRight:[1,0]},down9=new Set();
+let pull9=null,wait9=false,push9=0,keyed9=false;   // the joystick's pull, whether it must be let go first, how long someone has pushed against a wall
+const idle9=()=>!paused&&!$('pop').classList.contains('on')&&!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName);
+/* The direction on the ground, of length one or less. */
+function dir9(){if(paused||$('pop').classList.contains('on')){down9.clear();if(pull9){pull9=null;wait9=true;knob9()}return null}
+ if(down9.size){let a=0,b=0;for(const k of down9){a+=KEYS9[k][0];b+=KEYS9[k][1]}const x=a+b,y=b-a,d=Math.hypot(x,y);return d?[x/d,y/d,1]:null}
+ if(!pull9)return null;const [x,y]=unIso(...pull9),d=Math.hypot(x,y);return d?[x/d,y/d,Math.min(1,Math.hypot(...pull9))]:null}
+/* What is in reach: [distance, x, y, height of the mark, what it does]. */
+function reach9(){const L=findList().map(f=>[Math.hypot(f[0]-G.x,f[1]-G.y)-.3,f[0],f[1],48,()=>foundIt(f)]);
+ if(MAP==HOME)for(const o of things()){const n=o.near||[o.x,o.y+.6];L.push([Math.min(Math.hypot(o.x-G.x,o.y-G.y),Math.hypot(n[0]-G.x,n[1]-G.y)),o.x,o.y,(o.z||0)+o.r*.7+12,()=>touch(o)])}else for(const k in MAP.door){const d=MAP.door[k];L.push([Math.hypot(d[0]-G.x,d[1]-G.y),d[0],d[1],70,()=>enter(k)])}
+ return L.filter(l=>l[0]<1.3).sort((a,b)=>a[0]-b[0])[0]}
+/* The door beside which someone pushes against its building. */
+function pushed9(x,y){for(const h of MAP.hit){const d=MAP.door[h[0]];if(d&&Math.hypot(d[0]-G.x,d[1]-G.y)<1.9&&x>h[1]-.2&&x<h[3]+.2&&y>h[2]-.2&&y<h[4]+1)return h[0]}}
+function walk9(dt){const d=dir9();if(!d){push9=0;return false}path=[];arrive=null;cam.free=0;const s=(G.energy<15?2.3:3.9)*dt*d[2],fx=G.x,fy=G.y,go=(x,y)=>{if(!free(x,y))return false;G.x=x;G.y=y;return true};
+ if(!free(fx,fy)){/* in a doorway: out to the nearest free spot first */let b=null,m=9;for(let i=-8;i<9;i++)for(let j=-8;j<9;j++){const e=Math.hypot(i,j)/4;if(e<m&&free(fx+i/4,fy+j/4)){m=e;b=[fx+i/4,fy+j/4]}}if(b){const k=Math.min(1,s/(m||1));G.x+=(b[0]-fx)*k;G.y+=(b[1]-fy)*k}}
+ else if(!go(fx+d[0]*s,fy+d[1]*s)){const X=Math.abs(d[0])>.3&&go(fx+d[0]*s,fy),Y=!X&&Math.abs(d[1])>.3&&go(fx,fy+d[1]*s),k=pushed9(fx+(X?0:d[0]),fy+(Y?0:d[1]));
+  if(k&&(push9+=dt)>.18){push9=0;wait9=!!pull9;pull9=null;knob9();down9.clear();enter(k);return true}}
+ else push9=0;
+ if(G.x!=fx||G.y!=fy){moving=true;turn(G.x-fx,G.y-fy,dt)}return true}
+function mark9(c){if(!keyed9||paused||moving)return;const r=reach9();if(!r)return;const p=iso(r[1],r[2],r[3]),y=p[1]+Math.sin(ph*5)*3;rr(c,p[0]-15,y-30,30,28,8,'#fffdf8');poly(c,[[p[0]-6,y-3],[p[0]+6,y-3],[p[0],y+6]],'#fffdf8');c.strokeStyle='#c8281f';c.lineWidth=2.6;c.lineCap=c.lineJoin='round';c.beginPath();c.moveTo(p[0]+7,y-22);c.lineTo(p[0]+7,y-14);c.lineTo(p[0]-7,y-14);c.moveTo(p[0]-3,y-18.5);c.lineTo(p[0]-7.5,y-14);c.lineTo(p[0]-3,y-9.5);c.stroke()}
+addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||!idle9())return;if(KEYS9[e.code]){e.preventDefault();keyed9=true;if(!e.repeat)down9.add(e.code)}
+ else if((e.code=='Enter'||e.code=='Space')&&keyed9&&!e.repeat){const r=reach9();if(r){e.preventDefault();document.activeElement?.blur();path=[];arrive=null;r[4]()}}});
+addEventListener('keyup',e=>down9.delete(e.code));addEventListener('blur',()=>{down9.clear();pull9=null;knob9()});
+/* the joystick */
+const TOUCH9=matchMedia('(pointer:coarse)');
+function knob9(){$('stick').firstChild.style.transform=pull9?`translate(${pull9[0]*36}px,${pull9[1]*36}px)`:''}
+function stick9(){const s=TOUCH9.matches?G.stick||'r':'';$('stick').hidden=!s||s=='0';document.body.classList.toggle('stickr',s=='r')}
+{const S=$('stick');let id=null;const at=e=>{const b=S.getBoundingClientRect(),x=(e.clientX-b.left-b.width/2)/40,y=(e.clientY-b.top-b.height/2)/40,d=Math.hypot(x,y),k=d>1?1/d:1;if(!wait9){pull9=d<.18?null:[x*k,y*k];knob9()}};
+ S.addEventListener('pointerdown',e=>{if(id!=null)return;id=e.pointerId;S.setPointerCapture(id);wait9=false;keyed9=false;at(e)});S.addEventListener('pointermove',e=>{if(e.pointerId==id)at(e)});
+ const up=e=>{if(e.pointerId==id){id=null;pull9=null;wait9=false;knob9()}};S.addEventListener('pointerup',up);S.addEventListener('pointercancel',up);S.addEventListener('contextmenu',e=>e.preventDefault())}
+TOUCH9.addEventListener('change',stick9);stick9();
+$('bbk').addEventListener('click',()=>{if(!TOUCH9.matches)return;$('sheet').querySelector('.voice9').insertAdjacentHTML('afterend',`<div class="row stk9"><span aria-hidden="true">🕹️</span><div class="tabs" id="jstk" role="group" aria-label="Joystick">${[['l','Left'],['0','Off'],['r','Right']].map(([k,n])=>`<button data-sk="${k}" aria-pressed="${(G.stick||'r')==k}">${n}</button>`).join('')}</div></div>`);
+ $('jstk').addEventListener('click',e=>{const k=e.target.dataset.sk;if(!k)return;G.stick=k;save();stick9();for(const b of $('jstk').children)b.setAttribute('aria-pressed',b.dataset.sk==k)})});
 /* ---------- start ---------- */
 async function boot(){size();for(const m of G.msgs)metEx(m.zh,m.en);
  try{await Promise.all([document.fonts.load('700 20px "City Sans"','面馆超市药店地铁站'),document.fonts.load('700 20px "City Brush"','面馆福')])}catch(e){}
@@ -7536,7 +7578,7 @@ async function boot(){size();for(const m of G.msgs)metEx(m.zh,m.en);
  if(!G.seenIntro){sheet(`<div class="intro"><div class="logo" lang="zh-CN">人生</div><h2>You are a baby, and everyone around you speaks Chinese.</h2><p>Do what the note at the top says. Tap any Chinese word to look it up. Learn enough and you grow up.</p><button class="btn red wide" data-close>Start</button></div>`).then(()=>{G.seenIntro=true;G.hi=dkey(0);save();return firstLook()}).then(()=>{plan();tick();save()})}else if(!G.look)firstLook().then(()=>{plan();dayStart()});else{plan();dayStart()}
  setInterval(()=>{if(!paused)save()},8000)}
 hashNote();
-if(location.hostname=='localhost')window.cityTest={SYNC,save,HOSTS,PARTNER,five,fiveDone,recapDue,recapped,newSince,tale,openNotes,gotNote,seg9,hud,SAID9,get byEar(){return byEar},plan,SENTS,SENT9,PHR9,DLG9,LINES,soundAlike,RATE,typeReady,typeShare,get ord(){return ORD},get aud(){return aud},get ime(){return IME},typeCands,typeRight,RADIO9,swipeTone,openLook,festTime,LOOKS,bodyHit,entry,clip,SPY:{things:SPY,room:spyRoom,clue:spyClue,fits:spyFits,draw:spyDraw,en:SPYEN},get ground(){return bg},dayStart,streak,dkey,revDone,revMax,CNOTE,SPOKEN,APPS,noteScene,noteTime,peek,closeWord,cardHTML,XC,ARCADE,CHARS,GDATA,playGame,openGames,cn,SUMS,likeSum,wayTo,COOK,openBook,findSet,playP,review,ENTRY,PEDIA,findList,foundIt,interview,skillN,face:()=>[mback,mdir],moving:()=>moving,dueNow,item,dict:DICT,strokes:STROKES,CITY5,GOAL,SKYAT,PIC,ORDER,deal,pinyinAnswers,englishAnswers,enter,grow:k=>scene('grow',()=>grow(k)),plan,pass,things,touch,prog,stageWords,stage,closeAll,get inPlay(){return inPlay},get map(){return MAP},get ans(){return ANS},set pace(v){PACE=v},get art(){return artHit},get rows(){return askRes&&askRes.rows},trace:()=>!!traceNow&&(traceNow(),true),SPOTS,BODY,RIDDLE,tick,morning,walkTo,night:()=>scene('hall',night),get G(){return G},get paused(){return paused},iso,cam};
+if(location.hostname=='localhost')window.cityTest={reach9,SYNC,save,HOSTS,PARTNER,five,fiveDone,recapDue,recapped,newSince,tale,openNotes,gotNote,seg9,hud,SAID9,get byEar(){return byEar},plan,SENTS,SENT9,PHR9,DLG9,LINES,soundAlike,RATE,typeReady,typeShare,get ord(){return ORD},get aud(){return aud},get ime(){return IME},typeCands,typeRight,RADIO9,swipeTone,openLook,festTime,LOOKS,bodyHit,entry,clip,SPY:{things:SPY,room:spyRoom,clue:spyClue,fits:spyFits,draw:spyDraw,en:SPYEN},get ground(){return bg},dayStart,streak,dkey,revDone,revMax,CNOTE,SPOKEN,APPS,noteScene,noteTime,peek,closeWord,cardHTML,XC,ARCADE,CHARS,GDATA,playGame,openGames,cn,SUMS,likeSum,wayTo,COOK,openBook,findSet,playP,review,ENTRY,PEDIA,findList,foundIt,interview,skillN,face:()=>[mback,mdir],moving:()=>moving,dueNow,item,dict:DICT,strokes:STROKES,CITY5,GOAL,SKYAT,PIC,ORDER,deal,pinyinAnswers,englishAnswers,enter,grow:k=>scene('grow',()=>grow(k)),plan,pass,things,touch,prog,stageWords,stage,closeAll,get inPlay(){return inPlay},get map(){return MAP},get ans(){return ANS},set pace(v){PACE=v},get art(){return artHit},get rows(){return askRes&&askRes.rows},trace:()=>!!traceNow&&(traceNow(),true),SPOTS,BODY,RIDDLE,tick,morning,walkTo,night:()=>scene('hall',night),get G(){return G},get paused(){return paused},iso,cam};
 boot();
 }</script>
 <script>if("serviceWorker" in navigator){const sw=navigator.serviceWorker,t0=Date.now(),had=!!sw.controller;let pend=false;const go=()=>{const l=+(sessionStorage.cityup||0);if(Date.now()-l<15000)return;sessionStorage.cityup=Date.now();location.reload()};

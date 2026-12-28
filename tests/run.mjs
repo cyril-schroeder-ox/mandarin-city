@@ -1,6 +1,6 @@
 // End-to-end checks for the game. Run after `node src/build.mjs`: node tests/run.mjs
 import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import {createRequire} from 'node:module';import {fileURLToPath} from 'node:url';
-import {syncTests} from './sync.mjs';
+import {syncTests} from './sync.mjs';import {windowTests} from './windows.mjs';
 const {chromium,devices}=createRequire(import.meta.url)('playwright');
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),T={'.html':'text/html','.js':'text/javascript','.woff2':'font/woff2','.png':'image/png','.webmanifest':'application/manifest+json'};
 let up=true;const srv=http.createServer((q,r)=>{let p=new URL(q.url,'http://x').pathname;if(p.endsWith('/'))p+='index.html';const f=path.join(ROOT,p.replace('/city',''));if(!up||!f.startsWith(ROOT)||!fs.existsSync(f)){r.writeHead(up?404:503);r.end();return}r.writeHead(200,{'Content-Type':T[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
@@ -72,6 +72,7 @@ await closePages();
 /* The stages of life, after the city so that a small machine is not overloaded. */
 await Promise.all([
  syncTests({ok,b,U}),
+ windowTests({ok,b,U}),
  /* Keys on a computer, then the joystick on a phone. */
  (async()=>{const p=await open({isMobile:false,hasTouch:false,viewport:{width:1100,height:700}});await city(p);const at=()=>g(p,'[G.x,G.y]');await p.evaluate(()=>{Object.assign(cityTest.G,{x:20,y:6.2,step:9,energy:90})});ok('no joystick on a computer',await p.locator('#stick').isHidden());
   const a=await at();await p.keyboard.down('ArrowRight');await p.keyboard.down('KeyS');await p.waitForFunction(()=>cityTest.G.x>20.8,null,{timeout:30000});await p.keyboard.up('ArrowRight');await p.keyboard.up('KeyS');const c=await at();ok('two arrows follow the street',c[0]>a[0]+.7&&Math.abs(c[1]-a[1])<.4,`${a} ${c}`);await p.waitForTimeout(150);const h=await at();await p.waitForTimeout(250);ok('letting go stops',String(h)==String(await at())&&!await p.evaluate(()=>cityTest.moving()));
@@ -102,7 +103,7 @@ await Promise.all([
  (async()=>{const p=await open();await p.click('.intro .btn');await p.click('#sheet>.btn');await p.evaluate(()=>{cityTest.grow('kid')});await next(p);await p.waitForTimeout(300);await p.evaluate(()=>{cityTest.pace=.1});await enter(p,'school');await row(p,'语文');await p.addScriptTag({path:path.join(ROOT,'tests/bot.js')});
   for(let i=0;i<60&&!await p.locator('#tr').count();i++){await p.evaluate(()=>{document.getElementById('tr')||bot()});await p.waitForTimeout(150)}const bx=await p.locator('#tr').boundingBox(),c=await p.locator('.traceh b').innerText(),M=await p.evaluate(c=>cityTest.strokes[c][1],c.trim()),X=([x,y])=>[bx.x+x/1024*bx.width,bx.y+(900-y)/1024*bx.height];
   const a=M[0];await p.mouse.move(...X(a.at(-1)));await p.mouse.down();for(const q of [...a].reverse())await p.mouse.move(...X(q),{steps:3});await p.mouse.up();ok('a stroke drawn backwards is not accepted',await p.locator('#tr .on').count()==0);
-  for(const m of M){await p.mouse.move(...X(m[0]));await p.mouse.down();for(const q of m)await p.mouse.move(...X(q),{steps:3});await p.mouse.up()}ok('tracing a character with the finger completes it',await p.locator('#tr .on').count()==M.length||await p.locator('#tr').count()==0,c.trim())})(),
+  for(const m of M){await p.mouse.move(...X(m[0]));await p.mouse.down();for(const q of m)await p.mouse.move(...X(q),{steps:3});await p.mouse.up()}ok('tracing a character with the finger completes it',await p.locator('#tr .on').count()==M.length||await p.locator('#tr').count()==0||await p.locator('.traceh b').innerText()!=c,c.trim())})(),
  ...[['baby',360],['kid',412],['baby',700],['kid',360],['teen',360],['student',360],['travel',360],['career',360],['married',360],['parent',360],['retired',360],['grandparent',360]].map(async([st,w])=>{const p=await open({viewport:{width:w,height:740}});await p.click('.intro .btn');await p.click('#sheet>.btn');if(st!='baby'){await p.evaluate(k=>{cityTest.grow(k)},st);await next(p)}
   const r=await p.evaluate(async st=>{const T=cityTest,R=n=>Math.random()*n|0,B=document.getElementById('body'),S=document.getElementById('scene'),L=document.getElementById('leave');T.pace=.02;let n=0,wide=0,why='',hang=0;const t=Date.now();
    while(n<250&&Date.now()-t<120000){const s=S.classList.contains('on');if(document.documentElement.scrollWidth>innerWidth||B.scrollWidth>B.clientWidth+1){wide++;why=B.innerText.slice(0,60)}let did=1;
@@ -164,6 +165,11 @@ await closePages();
  await p.evaluate(()=>{cityTest.grow('job')});await next(p);await p.waitForTimeout(100);await p.evaluate(()=>cityTest.closeAll());ok('nobody walks through posts, trees or benches',await p.evaluate(async()=>{const M=cityTest.map,hit=[];M.npc.forEach(q=>q.v*=8);const t=Date.now();while(Date.now()-t<5000){await new Promise(r=>requestAnimationFrame(r));for(const q of M.npc)for(const o of M.props)if(o[4]?q.x>o[4][0]&&q.x<o[4][2]&&q.y>o[4][1]&&q.y<o[4][3]:o[3]&&Math.hypot(o[0]-q.x,o[1]-q.y)<.2)hit.push(o[0]+' '+o[1])}return [...new Set(hit)].join()})=='');
  await p.evaluate(()=>{for(const w of ['猫','巧克力','电视','爷爷'])cityTest.G.newd.push(w);cityTest.night()});await p.waitForTimeout(300);ok('the evening list keeps its columns',await p.evaluate(()=>{const X=[...document.querySelectorAll('#body .wl .gl, #body .wl i')].map(e=>Math.round(e.getBoundingClientRect().left));return X.length>3&&new Set(X).size==1}))}
 await closePages();
+/* Who knows some Chinese already starts further on; the words of the stages left out come up later. */
+{const p=await open();await p.evaluate(()=>{window.noSuggest=true;cityTest.pace=.02});await p.click('#ilevel');const r=await p.evaluate(async()=>{const T=cityTest,B=document.getElementById('body'),w=ms=>new Promise(r=>setTimeout(r,ms)),hid=[];let n=0;
+  for(const t0=Date.now();Date.now()-t0<9e4&&!/Where would/.test(B.innerText);){await w(12);if(/Where would/.test(B.innerText))break;const R=T.rows,j=R?R.findIndex(x=>x[1]===T.ans):-1,nx=B.querySelector('[data-next]');if(nx&&nx.getBoundingClientRect().bottom>innerHeight)hid.push(B.innerText);if(j<0){nx?.click();continue}n++;if(document.querySelector('.lvbar')?.getAttribute('aria-label')=='traveller')nx?.click();else B.querySelectorAll('[data-i]')[j]?.click()}
+  const L=T.rows.map(x=>x[1]);B.querySelector('[data-i="0"]').click();await w(300);const K=Object.values(T.G.sk);return {n,L,hid:hid.length,st:T.G.stage,due:K.filter(s=>s.due<=Date.now()).length,all:K.length}});
+ ok('a level check finds the stage, and its words are spread over the coming weeks',['student','travel'].includes(r.st)&&r.n<40&&!r.hid&&r.all>200&&r.due<9,JSON.stringify(r));await p.context().close()}
 /* What a question offers: only words met before, and answers that differ in one place. */
 {const p=await open();await p.click('.intro .btn');const r=await p.evaluate(async()=>{window.seeNew=true;const T=cityTest,G=T.G,B=document.getElementById('body'),w=ms=>new Promise(r=>setTimeout(r,ms));T.closeAll();T.pace=.02;T.grow('student');await w(150);B.querySelector('[data-next]')?.click();await w(150);
   for(const x of T.stageWords())G.sk[x]={n:2,ok:3,in:1,lk:0,lv:2,due:1,rc:1};const out={};

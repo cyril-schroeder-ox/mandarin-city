@@ -240,6 +240,7 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .cab9{display:flex;align-items:center;justify-content:space-between;gap:8px}.cab9 p{flex:1}.cab9 .nb9{flex:none;white-space:nowrap}.tail9{text-align:center;font-size:22px;margin:4px 0 12px}.tail9 b{font-size:30px;letter-spacing:3px}.yen9{font-size:26px}
 #body h3.new9{margin:14px 0 8px;font-size:17px}#body .cs.new9 .cr{min-height:52px}
 .cue .x9{opacity:.6;margin-top:6px}
+.lvbar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:2px 0 14px}.lvbar u{display:block;height:100%;background:var(--red)}.foot{flex-wrap:wrap}.intro~.btn+.btn{margin-top:10px}
 </style></head><body>
 <div id="load"></div>
 <canvas id="world" aria-label="City street"></canvas>
@@ -353,7 +354,10 @@ const fresh=()=>({v:1,stage:'baby',age:[],since:1,d:1,t:9*60,money:200,food:38,e
 let G=fresh();
 try{const j=JSON.parse(localStorage.getItem(GKEY));if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
 let afterSave=()=>{},hold9=false;   // hold9: progress of another device was stored and the page is about to open again
-function save(){if(hold9)return;try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}afterSave()}
+/* What this window last read or stored. When something else is found there, another window of this browser has played on: meet9 puts both together. */
+let wrote9=null,behind9=false,meet9=s=>s;   // behind9: what is stored is ahead of what this window shows
+try{wrote9=localStorage.getItem(GKEY)}catch(e){}
+function save(){if(hold9)return;try{const there=localStorage.getItem(GKEY);let s=JSON.stringify(G);if(there!=null&&(behind9||there!==wrote9))s=meet9(there);localStorage.setItem(GKEY,s);wrote9=s}catch(e){}afterSave()}
 
 /* ---------- word knowledge ----------
    A word counts as known when it was read unaided on three days, recalled at three spaced intervals, or when all its characters are basic ones. */
@@ -4421,7 +4425,7 @@ function turn(dx,dy,dt){const d=Math.hypot(dx,dy);if(!d)return;const sx=(dx-dy)/
 function depth(x,y,list){let k=x+y;for(const [z,,b] of list)if(b&&x>b[0]-1.3&&x<b[2]+1.3&&y>b[1]-1.3&&y<b[3]+1.3){if(x>=b[0]&&y>=b[1])k=Math.max(k,z+.01);else if(x<=b[2]&&y<=b[3])k=Math.min(k,z-.01)}return k}
 function step(dt){ph+=dt;moving=false;
  if(!walk9(dt)&&!paused){if(path.length){let s=(G.energy<15?2.3:3.9)*dt;const fx=G.x,fy=G.y;while(s>0&&path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy);if(d<=s){G.x=tx;G.y=ty;path.shift();s-=d}else{G.x+=dx/d*s;G.y+=dy/d*s;s=0}}moving=true;turn(G.x-fx,G.y-fy,dt);if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}}
- if(!paused){if(!calm())acc+=dt;while(acc>=1.2){acc-=1.2;pass(1,true)}}
+ if(!paused){if(!calm()&&document.hasFocus())acc+=dt;while(acc>=1.2){acc-=1.2;pass(1,true)}}
  for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;n.y+=clamp(aside(n)-n.y,-dt*Math.abs(n.v),dt*Math.abs(n.v));if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
  const L=!path.length&&!moving&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(inView(q[1])-cam.y)*k}}
 /* After zooming, once the hand rests, the ground is painted again for the new size. */
@@ -4719,9 +4723,9 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 88e7c07</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 9432b6a</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
- $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
+ $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
 /* ---------- spaced recall: mahjong in the city, homework at school age, building blocks for the baby ----------
    Each tile is a word or short expression from the journal. A right answer puts it in the hand; a missed one goes back into the wall until it is right.
@@ -4820,9 +4824,9 @@ async function intro(w){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1;if(calm()&&!G
 async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){const w=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,w);if(unmet(w)){await intro(w);again();continue}
   byEar=null;const ok=await test(w),ear=byEar?.w==w;byEar=null;if(ok){if(ear){heardRight(w);if(!bad.has(w))need('mood',2);await writtenNow(w)}else if(!bad.has(w)){used(w);need('mood',2)}}else{bad.add(w);miss(w);again()}save();hud()}return ws.length-bad.size}
 /* Marks the chosen answer; a wrong one shows what the word was. */
-/* A right answer stays for a while, longer for longer Chinese; a tap goes on at once. */
+/* A right answer stays for a while, longer for longer Chinese, and as long as a word card is open; a tap goes on at once. */
 const chars9=t=>(String(t||'').match(/\p{Script=Han}/gu)||[]).length;
-const dwell=t=>new Promise(r=>{const n=typeof t=='number'?t:chars9(t),B=$('scene'),go=()=>{clearTimeout(a);clearTimeout(b);B.removeEventListener('click',go);r()},a=setTimeout(go,Math.min(4200,1300+n*170)*PACE),b=setTimeout(()=>B.addEventListener('click',go),450*PACE)});
+const dwell=t=>new Promise(r=>{const n=typeof t=='number'?t:chars9(t),B=$('scene'),go=e=>{if(e&&e.target.closest('.z,.en,.ic,[data-chr],[data-en]'))return;clearInterval(a);clearTimeout(b);B.removeEventListener('click',go);r()},all=Math.min(4200,1300+n*170)*PACE,each=Math.min(40,all),a=setInterval(()=>{if(!$('pop').classList.contains('on')&&(left-=each)<=0)go()},each),b=setTimeout(()=>B.addEventListener('click',go),450*PACE);let left=all});
 async function mark(ok,w,extra=''){const b=document.querySelector('#body .hit');b?.classList.add(ok?'good':'bad');const line=[...$('body').querySelectorAll('.cue,.line,.say,.q9')].pop();if(ok)await dwell(Math.min(16,Math.max(chars9(w),chars9(b?.textContent),chars9(line?.textContent))));else await wait(260);if(!ok)await tell(extra||card(w));return ok}
 /* Three wrong answers beside w, words already met before others. */
 const three=(w,pool,key=x=>x)=>{const seen=new Set([key(w)]),old=x=>typeof x!='string'||!DICT[x]||readable(x)?0:1;return shuffle(pool).sort((a,b)=>old(a)-old(b)).filter(x=>{const k=key(x);if(!k||seen.has(k))return false;seen.add(k);return true}).slice(0,3)};
@@ -4839,7 +4843,7 @@ ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRe
 const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
 
 /* ---------- days in the calm stages ---------- */
-function plan(){if(!calm()||G.req||!G.seenIntro)return;if(recapDue()){recap().then(plan);return}G.req=stage().next();hud();save();sayReq()}
+function plan(){if(!calm()||G.req||!G.seenIntro)return;if(recapDue()){if(paused)return void setTimeout(plan,1500);recap().then(plan);return}G.req=stage().next();hud();save();sayReq()}
 function done(k){if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req&&(G.req.k==k||!k)){if(!G.req.bad)used(G.req.zh);G.req=null}hud();setTimeout(plan,500*PACE)}
 async function sleep(){const ws=[...new Set(G.newd)].filter(w=>DICT[w]&&!G.sk[w]?.rc&&(G.sk[w].in||stageWords().includes(w))),p=prog();G.t=21.5*60;await tell(`<h2>${zh('晚安','good night')}</h2><div class="prog"><b>${p.n}</b> of ${p.all} words read without help<i><u style="width:${p.part*100}%"></u></i></div>${ws.length?`<h3>New today</h3>${wordList(ws)}`:''}`,'Sleep');
  G.newd=[];G.fresh=0;G.d++;G.energy=100;G.food=clamp(G.food,45,100);G.t=480;G.todo=null;G.req=null;save();setTimeout(()=>festTime().then(plan),500)}
@@ -5235,8 +5239,10 @@ const groupOf=w=>Object.values(stage().words).find(g=>g.includes(w))||stageWords
 /* Day plan */
 const needOf=p=>{const w=p.g.flatMap(g=>stage().words[g]);return w.length?w.filter(learned).length/w.length:1};
 function grownReq(k){const S=stage(),H=S.home,p={eat:{at:'home',ask:H.eat},sleep:{at:'home',ask:H.sleep},homework:{at:'home',ask:H.work},mile:S.mile}[k]||{at:S.place[k].at||k,ask:S.place[k].ask};return {k,at:p.at,who:p.ask[0],zh:p.ask[1],en:p.ask[2]}}
+/* Places with games not met yet come earlier. */
+const unmet9=k=>{const L=(HOSTS[G.stage]?.[k]||'').split(' ').filter(g=>ARCADE[g]&&ready(g));return L.length?L.filter(g=>!found1(g)).length/L.length:0};
 function grownNext(){const S=stage();if(prog().ready&&!G.album)return grownReq('mile');if(G.energy<14)return grownReq('sleep');if(G.food<30)return grownReq('eat');
- if(!G.todo){G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3,k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('homework')}return grownReq(G.todo[0]||'sleep')}
+ if(!G.todo){G.todo=Object.keys(S.place).map(k=>[needOf(S.place[k])+Math.random()*.3-unmet9(k),k]).sort((a,b)=>a[0]-b[0]).slice(0,4).map(x=>x[1]);if(dueNow().length>=4)G.todo.push('homework')}return grownReq(G.todo[0]||'sleep')}
 function grownGo(k){if(prog().ready&&!G.album&&k==stage().mile.at&&(k!='home'||G.req?.k=='mile'))return milestone();if(k=='home')return grownHome();if(k=='table')return mahjong();return visit(k)}
 let inPlay=false;   // the place's game is running, for the tests
 const visit=k=>scene(k,async()=>{const S=stage(),p=S.place[k],pool=p.g.flatMap(g=>S.words[g]),show=()=>{$('scene').classList.remove('close-up');art(...p.art)};show();if(p.hi)await tell(talk(...p.hi));
@@ -6796,7 +6802,7 @@ Object.assign(HOSTS.grandparent,{books:'tales'});Object.assign(HOSTS.retired,{un
 /* ---------- games that move by themselves ----------
    live9 keeps a picture running while the answers below come and go; it stands still while a word card is open. next9 ends the current question from
    inside the picture. */
-function live9(f){let on=true,at=performance.now();const g=now=>{if(!on)return;const dt=Math.min(.06,(now-at)/1000);at=now;if(!$('pop').classList.contains('on')&&!document.hidden)f(dt);requestAnimationFrame(g)};requestAnimationFrame(g);return()=>{on=false}}
+function live9(f){let on=true,at=performance.now();const g=now=>{if(!on)return;const dt=Math.min(.06,(now-at)/1000);at=now;if(!$('pop').classList.contains('on')&&!document.hidden&&!$('body').querySelector('h3.new9'))f(dt);requestAnimationFrame(g)};requestAnimationFrame(g);return()=>{on=false}}
 const next9=()=>answer('next');
 const bits9=(L,x,y,cols,n=18,v=230)=>{for(let i=0;i<n;i++){const a=Math.random()*7,s=v*(.3+Math.random()*.7);L.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-v*.4,r:3+Math.random()*5,t:0,col:any(cols)})}};
 const drawBits9=(c,L,dt)=>{for(let i=L.length;i--;){const p=L[i];p.t+=dt;p.vy+=620*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;if(p.t>1){L.splice(i,1);continue}c.globalAlpha=1-p.t;c.fillStyle=p.col;c.beginPath();c.arc(p.x,p.y,p.r,0,7);c.fill()}c.globalAlpha=1};
@@ -7535,12 +7541,15 @@ function makeSync(o){const API='https://api.github.com',SK=o.name+'sync',copy=x=
  try{st=JSON.parse(localStorage.getItem(SK)||'{}')}catch{}
  const keep=()=>{try{localStorage.setItem(SK,JSON.stringify(st));return true}catch{return false}},key=()=>{try{return localStorage.getItem(SYNCKEY)||''}catch{return ''}};
  const can=!window.claude&&/^http/.test(location.protocol),on=()=>can&&!!key()&&!st.off;
+ if(st.seen&&!st.first){st.first=Date.now();keep()}
  if(!st.dev){st.dev=[...crypto.getRandomValues(new Uint8Array(6))].map(x=>x.toString(36)).join('');keep()}
  const call=async(path,opt={})=>{const r=await fetch(API+path,{cache:'no-store',...opt,headers:{Authorization:'Bearer '+key(),Accept:'application/vnd.github+json',...(opt.body?{'Content-Type':'application/json'}:{})}});if(!r.ok)throw {status:r.status};return r.json()};
  /* the oldest gist with this file, so that two devices that both made one end up in the same place */
  const find=async()=>{let F=[];for(let p=1;p<=10;p++){const a=await call(`/gists?per_page=100&page=${p}`);F.push(...a.filter(g=>g.files&&g.files[o.file]));if(a.length<100)break}return F.sort((a,b)=>a.created_at<b.created_at?-1:1)[0]?.id};
  const pack=(s,v)=>JSON.stringify({app:o.name,v,at:st.at||Date.now(),s});
- async function run(){if(!on())return;if(navigator.onLine===false)return done('offline');if(busy){again=true;return}busy=true;clearTimeout(timer);timer=0;let changed=false,res='ok';
+ /* one window at a time; what another window of this browser has shared since is read first */
+ const run=()=>navigator.locks?navigator.locks.request(SK,once):once();
+ async function once(){if(!on())return;if(navigator.onLine===false)return done('offline');if(busy){again=true;return}busy=true;try{st={...JSON.parse(localStorage.getItem(SK)||JSON.stringify(st)),at:st.at}}catch{}clearTimeout(timer);timer=0;let changed=false,res='ok';
   try{if(!st.gist)st.gist=await find();
    if(!st.gist){await call('/gists',{method:'POST',body:JSON.stringify({description:o.title,public:false,files:{[o.file]:{content:JSON.stringify({app:o.name,v:{},at:0,s:null})}}})});st.gist=await find();if(!st.gist)throw {status:0}}
    let g;try{g=await call('/gists/'+st.gist)}catch(e){if(e.status==404){delete st.gist;keep();if(!run.retry){run.retry=true;again=true}}throw e}run.retry=false;
@@ -7551,7 +7560,7 @@ function makeSync(o){const API='https://api.github.com',SK=o.name+'sync',copy=x=
    let out=here;
    if(there){const merged=mergeState(here,there,base,{rules:o.rules,newer:base&&(st.at||0)>(R.at||0)?'here':'there'});if(o.fix)o.fix(merged);changed=!same(here,merged);
     if(changed){if(o.busy?.()){const only=base&&same(base,there);if(!only){changed=false;st.wait=1;throw {status:-1}}changed=false}
-     else{if(!st.seen){try{localStorage.setItem(o.name+'before',JSON.stringify(here))}catch{throw {status:-2}}}o.set(copy(merged));out=merged}}}
+     else{if(!st.seen){st.first=Date.now();try{localStorage.setItem(o.name+'before',JSON.stringify(here))}catch{throw {status:-2}}}o.set(copy(merged));out=merged}}}
    st.seen=1;delete st.wait;
    if(!there||!same(there,out)){const n=(st.n||0)>mine?st.n+1:mine+1;v[st.dev]=n;st.pend={n,s:out};keep();await call('/gists/'+st.gist,{method:'PATCH',body:JSON.stringify({files:{[o.file]:{content:pack(out,v)}}})});st.n=n;delete st.pend}else st.n=mine;
    st.base=out;st.t=Date.now();delete st.bad}
@@ -7565,7 +7574,8 @@ function makeSync(o){const API='https://api.github.com',SK=o.name+'sync',copy=x=
   turn(x){if(x)delete st.off;else st.off=1;keep();return x?run():undefined},
   /* progress was replaced by hand: compare with nothing, so that no other device loses anything */
   forget(){delete st.base;delete st.pend;keep()},
-  before(){try{return JSON.parse(localStorage.getItem(o.name+'before')||'null')}catch{return null}},
+  /* the copy from before the first merge, for a week: later it would only throw away what came since */
+  before(){try{if(!(Date.now()-st.first<6048e5))return null;return JSON.parse(localStorage.getItem(o.name+'before')||'null')}catch{return null}},
   start(){if(!can)return;addEventListener('online',run);document.addEventListener('visibilitychange',()=>run());setInterval(run,3e5);run()}};
  return api}
 /* ---------- the same life on several devices ----------
@@ -7577,14 +7587,23 @@ const later9=(f)=>(l,r)=>{const a=f(l),b=f(r);for(const i in a)if(a[i]!=b[i])ret
 /* A word or expression: what the later answer said about it, and the sum of all right answers. */
 const card9=(l,r,b)=>{const at=s=>(s.due||0)-(IVL[s.lv||0]||0),[a,z]=at(l)<at(r)?[l,r]:[r,l],o={...a,...z,r:b?Math.max(0,(l.r||0)+(r.r||0)-(b.r||0)):Math.max(l.r||0,r.r||0)};
  if(z.lv)o.ok=Math.max(l.ok||0,r.ok||0);if(l.f&&r.f)o.f=Math.min(l.f,r.f);if(!l.p||!r.p)delete o.p;return o};
-const SYNC=makeSync({name:'life1',file:'mandarin-city.json',title:'Rénshēng progress',get:()=>split9(G),
+const RULES9={life:later9(l=>[l.lives||1,ORDER.indexOf(l.stage),l.d||0,l.t||0]),'sk.*':card9,'ex.*':card9,'days.*':'sum',five:later9(x=>[x.d,x.s]),tale:later9(x=>[x.c||0,x.i||0]),rset:'newer',
+  mail:(l,r)=>{const M=new Map();for(const m of [...l,...r]){const k=JSON.stringify(m.n);M.set(k,{...M.get(k),...m,...(M.get(k)?.done||m.done?{done:m.done||M.get(k).done}:{})})}return [...M.values()].slice(-50)}};
+/* A day practised on the other device needs no freeze. */
+const fix9=x=>{for(const d of Object.keys(x.frozen||{}))if(x.days?.[d]){delete x.frozen[d];x.frz=Math.min(FREEZES,(x.frz||0)+1)}};
+const SYNC=makeSync({name:'life1',file:'mandarin-city.json',title:'Rénshēng progress',get:()=>{save();return split9(JSON.parse(localStorage.getItem(GKEY))||G)},
  set:x=>{hold9=true;G=whole9(x);try{localStorage.setItem(GKEY,JSON.stringify(G))}catch(e){}if(!$('load'))document.body.insertAdjacentHTML('beforeend','<div id="load"></div>');setTimeout(()=>location.reload(),6000)},
  busy:()=>paused>0||$('scene').classList.contains('on')||$('sheet').classList.contains('on')||moving,
- rules:{life:later9(l=>[l.lives||1,ORDER.indexOf(l.stage),l.d||0,l.t||0]),'sk.*':card9,'ex.*':card9,'days.*':'sum',five:later9(x=>[x.d,x.s]),tale:later9(x=>[x.c||0,x.i||0]),rset:'newer',
-  mail:(l,r)=>{const M=new Map();for(const m of [...l,...r]){const k=JSON.stringify(m.n);M.set(k,{...M.get(k),...m,...(M.get(k)?.done||m.done?{done:m.done||M.get(k).done}:{})})}return [...M.values()].slice(-50)}},
- /* A day practised on the other device needs no freeze. */
- fix:x=>{for(const d of Object.keys(x.frozen||{}))if(x.days?.[d]){delete x.frozen[d];x.frz=Math.min(FREEZES,(x.frz||0)+1)}},
+ rules:RULES9,fix:fix9,
  show:changed=>{if(changed&&hold9)return location.reload();const e=$('syncline');if(e)e.textContent=syncText()}});
+/* Two windows of one browser, such as a tab beside the installed app, share what is stored. The one in front plays; what it finds changed is merged
+   as between devices, and the page opens again when that is safe. */
+let ours9=null,life9=false;   // life9: the life in the other window got further, so it is not touched from here
+meet9=there=>{let t,b=null;try{t=JSON.parse(there);b=JSON.parse(behind9?ours9:wrote9)}catch(e){}if(!t?.v)return JSON.stringify(G);const here=split9(JSON.parse(JSON.stringify(G))),m=mergeState(here,split9(t),b?.v?split9(b):null,{rules:RULES9,newer:'here'});fix9(m);
+ if(life9)m.life=split9(t).life;else if(!mergeState.eq(m.life,here.life))life9=true;if(!mergeState.eq(m,here))behind9=true;ours9=JSON.stringify(G);return JSON.stringify(whole9(m))};
+const open9=()=>{if(hold9||$('load')||paused||$('scene').classList.contains('on')||$('sheet').classList.contains('on'))return;let s;try{s=localStorage.getItem(GKEY)}catch(e){return}if(s!=null&&s!==wrote9)save();if(behind9){hold9=true;location.reload()}};
+addEventListener('focus',open9);addEventListener('blur',()=>{if(!$('load'))save()});document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='visible')open9()});setInterval(()=>{if(document.hasFocus())open9()},4000);
+navigator.storage?.persist?.().catch(()=>{});
 /* The clock of the day runs all the time, so progress is sent every few minutes and whenever the app is left. */
 let sent9=Date.now();
 afterSave=()=>{if(Date.now()-sent9>18e4){sent9=Date.now();SYNC.touch()}};
@@ -7596,7 +7615,7 @@ function openSync(){const need=!SYNC.key()||SYNC.bad(),again=p=>Promise.resolve(
   :`<div class="tabs" id="sy"><button data-k="1" aria-pressed="${!SYNC.off()}">On</button><button data-k="" aria-pressed="${SYNC.off()}">Off</button></div>${SYNC.off()?'':`<p class="mute" id="syncline">${syncText()}</p>`}`}${SYNC.before()?'<button class="btn ghost" id="sback">Undo the first sync</button>':''}</div>`);
  $('sgo')?.addEventListener('click',()=>{const k=$('skey').value.trim();if(!k)return $('skey').focus();$('sgo').textContent='Connecting…';again(SYNC.use(k))});
  $('sy')?.addEventListener('click',e=>{const k=e.target.dataset.k;if(k!=null)again(SYNC.turn(!!k))});
- $('sback')?.addEventListener('click',()=>{const x=SYNC.before();SYNC.turn(false);SYNC.forget();G=whole9(x);save();location.reload()})}
+ $('sback')?.addEventListener('click',()=>{const x=SYNC.before();SYNC.turn(false);SYNC.forget();G=whole9(x);wrote9=localStorage.getItem(GKEY);behind9=false;save();location.reload()})}
 $('bbk').addEventListener('click',()=>{if(!SYNC.can)return;$('over').insertAdjacentHTML('afterend','<button class="btn ghost" id="jsync">Sync</button>');$('jsync').addEventListener('click',openSync)});
 /* ---------- walking with keys or a joystick ----------
    Arrows and WASD on a computer, a joystick on a touch screen (right, left or off, G.stick). Up is up on the screen; two arrows at once follow the streets.
@@ -7735,13 +7754,34 @@ ARCADE.ride={zh:'坐 出租车',en:'A taxi ride',pic:'🚖',async play(){const D
   if(n>=of-1)D.lv=lv+1;return {n,of}}
  finally{stop();until=null;hush();$('scene').classList.remove('close-up','live9');artH=0}}};
 for(const [s,p] of [['travel','rail'],['job','metro'],['career','date'],['married','kin'],['parent','mall'],['retired','tour']])Object.assign(HOSTS[s],{[p]:'ride'});
+/* ---------- starting further on ----------
+   A few words of each stage of life, by meaning, by sound and by picture of the word. One mistake is allowed; who makes none skips a stage of questions.
+   The words of the stages left out count as met, but come up in the daily revision over the next weeks, so that gaps show. */
+async function levelAsk(top,right,wrong,html,cls){ANS=right;const a=await ask(top,shuffle([right,...wrong]).map(x=>[html(x),x,'tile']),{cls,menu:1,bar:'<button class="btn wide" data-next>I don’t know</button>'});if(a===undefined)return false;return mark(a==right,right,card(right))}
+/* 0: not known, 1: known, 2: known without a mistake. The words that were wrong go into bad. */
+async function levelStage(k,n,bad,top){const P=stageWords(k).filter(w=>!basic(w)),L=shuffle(P).sort((a,b)=>learned(a)-learned(b)).slice(0,n);let wrong=0;
+ const others9=(w,key)=>three(w,shuffle(P.filter(x=>x!=w)).sort((a,b)=>Math.abs(a.length-w.length)-Math.abs(b.length-w.length)).slice(0,9),key);
+ for(const [i,w] of L.entries()){const big9=`<div class="cue">${face(w)}</div>`,ok=i%2?await levelAsk(top()+`<div class="cue sm9"><p>${esc(meaning(w))}</p></div>`,w,others9(w,x=>x),x=>han(x),'pics words'):await levelAsk(top()+big9,w,others9(w,meaning),x=>esc(meaning(x)),'opts');
+  if(!ok){bad.add(w);if(++wrong>1)return 0}}
+ return wrong?1:2}
+/* Every word of the stages before k that was not learned yet, twenty a day. */
+function levelSkip(k,bad){const now=Date.now(),old=ORDER.slice(0,ORDER.indexOf(k)).flatMap(s=>stageWords(s));
+ shuffle([...new Set(old)].filter(w=>!learned(w)&&!bad.has(w))).forEach((w,i)=>{G.sk[w]={lk:0,f:now,...G.sk[w],n:G.sk[w]?.n||1,in:1,rc:1,ok:2,lv:2,due:now+DAY*(1+i/20)}});
+ for(const w of bad)if(old.includes(w))G.sk[w]={f:now,...G.sk[w],n:G.sk[w]?.n||1,in:1,rc:1,ok:0,lv:0,lk:G.sk[w]?.lk||0,due:now}}
+const levelCheck=()=>scene('level',async()=>{const from=ORDER.indexOf(G.stage),end=ORDER.length-1,bad=new Set(),known={};let i=from;art('out','me');
+ const top=()=>`<div class="lvbar" role="progressbar" aria-label="${esc(STAGES[ORDER[i]].name[1])}"><u style="width:${Math.max(4,i/end*100)}%"></u></div>`,test=async j=>known[j]=await levelStage(ORDER[j],5,bad,top);
+ while(i<end){if(!stageWords(ORDER[i]).length){i++;continue}const r=await test(i);if(!r){if(i>from&&!(i-1 in known)&&stageWords(ORDER[i-1]).length&&!await test(i-1))i--;break}i=Math.min(end,i+r)}
+ if(i==from)return tell(`<div class="reveal"><span class="pic">${stage().pic}</span><p>This stage is the right one for you.</p></div>`);
+ const L=[...new Set([i,i-1,from])].filter(x=>x>=from).map(x=>ORDER[x]);ANS=L[0];const k=await ask('<h2>Where would you like to go on?</h2>',L.map(k=>[`${STAGES[k].pic} ${zt(STAGES[k].name[0].replace(/ /g,''))} <small class="mute">${esc(STAGES[k].name[1])}</small>`,k]),{leave:false,menu:1});
+ if(k!=G.stage){levelSkip(k,bad);await grow(k)}}).then(()=>setTimeout(plan,300));
+$('bbk').addEventListener('click',()=>{if(ORDER.indexOf(G.stage)>=ORDER.length-1)return;$('over').insertAdjacentHTML('beforebegin','<button class="btn ghost" id="jlevel">Level check</button>');$('jlevel').addEventListener('click',()=>{closeAll();levelCheck()})});
 /* ---------- start ---------- */
 async function boot(){size();for(const m of G.msgs)metEx(m.zh,m.en);
  try{await Promise.all([document.fonts.load('700 20px "City Sans"','面馆超市药店地铁站'),document.fonts.load('700 20px "City Brush"','面馆福')])}catch(e){}
  /* What another device did comes in before the day starts; a slow line does not hold it up. */
  SYNC.start();if(SYNC.on()&&navigator.onLine!==false)await Promise.race([wait(2500),new Promise(r=>{const i=setInterval(()=>{if(SYNC.last&&!hold9){clearInterval(i);r()}},40)})]);if(hold9)return;
  enterStage();$('load').remove();requestAnimationFrame(loop);
- if(!G.seenIntro){sheet(`<div class="intro"><div class="logo" lang="zh-CN">人生</div><h2>You are a baby, and everyone around you speaks Chinese.</h2><p>Do what the note at the top says. Tap any Chinese word to look it up. Learn enough and you grow up.</p><button class="btn red wide" data-close>Start</button></div>`).then(()=>{G.seenIntro=true;G.hi=dkey(0);save();return firstLook()}).then(()=>{plan();tick();save()})}else if(!G.look)firstLook().then(()=>{plan();dayStart()});else{plan();dayStart()}
+ let further=false;if(!G.seenIntro){sheet(`<div class="intro"><div class="logo" lang="zh-CN">人生</div><h2>You are a baby, and everyone around you speaks Chinese.</h2><p>Do what the note at the top says. Tap any Chinese word to look it up. Learn enough and you grow up.</p><button class="btn red wide" data-close>Start</button><button class="btn wide" id="ilevel">I already know some Chinese</button></div>`).then(()=>{G.seenIntro=true;G.hi=dkey(0);save();return firstLook()}).then(()=>{if(further)return levelCheck();plan();tick();save()});$('ilevel').onclick=()=>{further=true;closeSheet()}}else if(!G.look)firstLook().then(()=>{plan();dayStart()});else{plan();dayStart()}
  setInterval(()=>{if(!paused)save()},8000)}
 hashNote();
 if(location.hostname=='localhost')window.cityTest={taught,ask,sceneNow:fn=>{scene('game',fn)},setAns:v=>{ANS=v},reach9,SYNC,save,HOSTS,PARTNER,five,fiveDone,recapDue,recapped,newSince,tale,openNotes,gotNote,seg9,hud,SAID9,get byEar(){return byEar},plan,SENTS,SENT9,PHR9,DLG9,LINES,soundAlike,RATE,typeReady,typeShare,get ord(){return ORD},get aud(){return aud},get ime(){return IME},typeCands,typeRight,RADIO9,swipeTone,openLook,festTime,LOOKS,bodyHit,entry,clip,SPY:{things:SPY,room:spyRoom,clue:spyClue,fits:spyFits,draw:spyDraw,en:SPYEN},get ground(){return bg},dayStart,streak,dkey,revDone,revMax,CNOTE,SPOKEN,APPS,noteScene,noteTime,peek,closeWord,cardHTML,XC,ARCADE,CHARS,GDATA,playGame,openGames,cn,SUMS,likeSum,wayTo,COOK,openBook,findSet,playP,review,ENTRY,PEDIA,findList,foundIt,interview,skillN,face:()=>[mback,mdir],moving:()=>moving,dueNow,item,dict:DICT,strokes:STROKES,CITY5,GOAL,SKYAT,PIC,ORDER,deal,pinyinAnswers,englishAnswers,enter,grow:k=>scene('grow',()=>grow(k)),plan,pass,things,touch,prog,stageWords,stage,closeAll,get inPlay(){return inPlay},get map(){return MAP},get ans(){return ANS},set pace(v){PACE=v},get art(){return artHit},get rows(){return askRes&&askRes.rows},trace:()=>!!traceNow&&(traceNow(),true),SPOTS,BODY,RIDDLE,tick,morning,walkTo,night:()=>scene('hall',night),get G(){return G},get paused(){return paused},iso,cam};

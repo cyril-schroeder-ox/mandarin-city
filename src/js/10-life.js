@@ -43,9 +43,9 @@ async function intro(w){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1;if(calm()&&!G
 async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){const w=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,w);if(unmet(w)){await intro(w);again();continue}
   byEar=null;const ok=await test(w),ear=byEar?.w==w;byEar=null;if(ok){if(ear){heardRight(w);if(!bad.has(w))need('mood',2);await writtenNow(w)}else if(!bad.has(w)){used(w);need('mood',2)}}else{bad.add(w);miss(w);again()}save();hud()}return ws.length-bad.size}
 /* Marks the chosen answer; a wrong one shows what the word was. */
-/* A right answer stays for a while, longer for longer Chinese; a tap goes on at once. */
+/* A right answer stays for a while, longer for longer Chinese, and as long as a word card is open; a tap goes on at once. */
 const chars9=t=>(String(t||'').match(/\p{Script=Han}/gu)||[]).length;
-const dwell=t=>new Promise(r=>{const n=typeof t=='number'?t:chars9(t),B=$('scene'),go=()=>{clearTimeout(a);clearTimeout(b);B.removeEventListener('click',go);r()},a=setTimeout(go,Math.min(4200,1300+n*170)*PACE),b=setTimeout(()=>B.addEventListener('click',go),450*PACE)});
+const dwell=t=>new Promise(r=>{const n=typeof t=='number'?t:chars9(t),B=$('scene'),go=e=>{if(e&&e.target.closest('.z,.en,.ic,[data-chr],[data-en]'))return;clearInterval(a);clearTimeout(b);B.removeEventListener('click',go);r()},all=Math.min(4200,1300+n*170)*PACE,each=Math.min(40,all),a=setInterval(()=>{if(!$('pop').classList.contains('on')&&(left-=each)<=0)go()},each),b=setTimeout(()=>B.addEventListener('click',go),450*PACE);let left=all});
 async function mark(ok,w,extra=''){const b=document.querySelector('#body .hit');b?.classList.add(ok?'good':'bad');const line=[...$('body').querySelectorAll('.cue,.line,.say,.q9')].pop();if(ok)await dwell(Math.min(16,Math.max(chars9(w),chars9(b?.textContent),chars9(line?.textContent))));else await wait(260);if(!ok)await tell(extra||card(w));return ok}
 /* Three wrong answers beside w, words already met before others. */
 const three=(w,pool,key=x=>x)=>{const seen=new Set([key(w)]),old=x=>typeof x!='string'||!DICT[x]||readable(x)?0:1;return shuffle(pool).sort((a,b)=>old(a)-old(b)).filter(x=>{const k=key(x);if(!k||seen.has(k))return false;seen.add(k);return true}).slice(0,3)};
@@ -62,7 +62,7 @@ ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRe
 const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
 
 /* ---------- days in the calm stages ---------- */
-function plan(){if(!calm()||G.req||!G.seenIntro)return;if(recapDue()){recap().then(plan);return}G.req=stage().next();hud();save();sayReq()}
+function plan(){if(!calm()||G.req||!G.seenIntro)return;if(recapDue()){if(paused)return void setTimeout(plan,1500);recap().then(plan);return}G.req=stage().next();hud();save();sayReq()}
 function done(k){if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req&&(G.req.k==k||!k)){if(!G.req.bad)used(G.req.zh);G.req=null}hud();setTimeout(plan,500*PACE)}
 async function sleep(){const ws=[...new Set(G.newd)].filter(w=>DICT[w]&&!G.sk[w]?.rc&&(G.sk[w].in||stageWords().includes(w))),p=prog();G.t=21.5*60;await tell(`<h2>${zh('晚安','good night')}</h2><div class="prog"><b>${p.n}</b> of ${p.all} words read without help<i><u style="width:${p.part*100}%"></u></i></div>${ws.length?`<h3>New today</h3>${wordList(ws)}`:''}`,'Sleep');
  G.newd=[];G.fresh=0;G.d++;G.energy=100;G.food=clamp(G.food,45,100);G.t=480;G.todo=null;G.req=null;save();setTimeout(()=>festTime().then(plan),500)}

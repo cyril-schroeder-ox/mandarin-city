@@ -53,7 +53,7 @@ function turn(dx,dy,dt){const d=Math.hypot(dx,dy);if(!d)return;const sx=(dx-dy)/
 function depth(x,y,list){let k=x+y;for(const [z,,b] of list)if(b&&x>b[0]-1.3&&x<b[2]+1.3&&y>b[1]-1.3&&y<b[3]+1.3){if(x>=b[0]&&y>=b[1])k=Math.max(k,z+.01);else if(x<=b[2]&&y<=b[3])k=Math.min(k,z-.01)}return k}
 function step(dt){ph+=dt;moving=false;
  if(!walk9(dt)&&!paused){if(path.length){let s=(G.energy<15?2.3:3.9)*dt;const fx=G.x,fy=G.y;while(s>0&&path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy);if(d<=s){G.x=tx;G.y=ty;path.shift();s-=d}else{G.x+=dx/d*s;G.y+=dy/d*s;s=0}}moving=true;turn(G.x-fx,G.y-fy,dt);if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}}
- if(!paused){if(!calm())acc+=dt;while(acc>=1.2){acc-=1.2;pass(1,true)}}
+ if(!paused){if(!calm()&&document.hasFocus())acc+=dt;while(acc>=1.2){acc-=1.2;pass(1,true)}}
  for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;n.y+=clamp(aside(n)-n.y,-dt*Math.abs(n.v),dt*Math.abs(n.v));if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
  const L=!path.length&&!moving&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(inView(q[1])-cam.y)*k}}
 /* After zooming, once the hand rests, the ground is painted again for the new size. */

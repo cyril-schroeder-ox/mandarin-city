@@ -1,0 +1,147 @@
+# The office in eight episodes.
+
+# office1|🪪|第一天上班|First day at the office
+bild 📎 🖥️ | zhang9
+zhang9: 欢迎来到我们公司！我们做雨伞，最好的雨伞。|Welcome to our company! We make umbrellas, the best umbrellas.
+zhang9: 你的部门有三个人。人不多，事情不少。|There are three people in your department. Not many people, but plenty to do.
+> 老赵：在公司二十年了，什么都知道。话少，茶多。|Lao Zhao: twenty years with the company, knows everything. Few words, a lot of tea.
+> 小林：做设计的，想法很多，桌子很乱。|Xiao Lin: designer, full of ideas, messy desk.
+> 小吴：来实习的，什么都想学，也什么都怕。|Xiao Wu: a trainee who wants to learn everything and is afraid of everything.
+? 你想知道以前的事，应该问谁？|You want to know about the past. Whom should you ask?|老赵|Lao Zhao|小林|Xiao Lin|小吴|Xiao Wu
+bild 📎 🍵 | zhao9
+zhao9: 坐这儿吧。窗户关不上，打印机也不听话。别的都好。|Sit here. The window won't shut and the printer does as it likes. Everything else is fine.
+! 你怎么回答老赵？|How do you answer Lao Zhao?
+- 没关系，我帮您看看打印机。|Never mind, let me have a look at the printer.|zhao+2 tm+3|哦？好了！二十年来第一次。|Oh? It works! The first time in twenty years.
+- 谢谢。能给我也来一 杯 茶吗？|Thank you. Could I have a cup of tea too?|zhao+2 tm+2|能。喝茶的人都不坏。|You can. People who drink tea are never bad.
+= mail 2
+
+# office2|🕒|没用的会|A useless meeting
+bild 📎 🕒 | zhang9
+zhang9: 每天早上开会，一次一个小时。大家觉得怎么样？|We have a meeting every morning, an hour each time. What does everybody think?
+* 没有人说话。小林在画雨伞，小吴在看你。|Nobody says anything. Xiao Lin is drawing umbrellas, and Xiao Wu is looking at you.
+> 星期一的会：说了星期天的天气|Monday's meeting: we talked about Sunday's weather
+> 星期二的会：说了星期一的会|Tuesday's meeting: we talked about Monday's meeting
+> 星期三的会：决定星期四再开会|Wednesday's meeting: we decided to meet again on Thursday
+? 这些会有什么问题？|What's wrong with these meetings?|没有决定重要的事|Nothing important was decided|时间太短|They're too short|来的人太少|Too few people come
+? 怎么说你不同意，又不让人生气？|How do you disagree without making anyone angry?|您说得有道理，不过一 个 星期 一 次可能就够了。|You have a point, but once a week might be enough.|您说得没道理，一 个 星期 一 次就够了。|You have no point, once a week is enough.|您说得有道理，一天两次可能更好。|You have a point, twice a day might be better.
+zhang9: 一 个 星期 一 次？……行，试一个月。那今天的会就到这儿！|Once a week? ...All right, let's try for a month. That's the end of today's meeting, then!
+bild 📎 🖥️ | lin9
+lin9: 你救了我们！每个星期多出来四个小时。|You've saved us! Four more hours every week.
+= termin 2
+
+# office3|🔢|多了一个零|One zero too many
+bild 📎 📦 | wu9
+wu9: 糟糕了！客人订了一百把伞，我写成了一千把。车已经出发了！|Oh no! The customer ordered 100 umbrellas and I wrote 1,000. The lorry has already left!
+> 订单：雨伞，黑色，一百把|Order: umbrellas, black, 100
+> 送货单：雨伞，黑色，一千把|Delivery note: umbrellas, black, 1,000
+? 多送了多少把？|How many too many were sent?|九百把|900|一千把|1,000|一百把|100
+? 先做什么？|What do you do first?|给司机打电话|Phone the driver|给小吴写一封信|Write Xiao Wu a letter|再送一千把|Send another 1,000
+bild 🚚 ☎️ | fix
+fix: 我已经到了。客人说，下星期有音乐节，天气预报说会下雨。他想都留下！|I'm already there. The customer says there's a music festival next week and the forecast says rain. He wants to keep them all!
+bild 📎 📦 | zhang9
+zhang9: 一千把都卖了？这是谁的主意？|All thousand sold? Whose idea was that?
+! 你怎么回答？|What do you answer?
+- 是小吴的错误，也是小吴的运气。|It was Xiao Wu's mistake, and Xiao Wu's luck.|wu+2 tm+4 said|哈哈！下次先 看 清楚，再有运气。|Haha! Next time look carefully first, then be lucky.
+- 是我们部门的主意。|It was our department's idea.|wu+3 tm+3|不错。下个月再 来 一 个。|Not bad. Have another one next month.
+bild 📎 📦 | wu9
+wu9: 谢谢你。从今天起，每个数字我都看三遍。|Thank you. From today I'll check every number three times.
+= mail 2
+
+# office4|🎤|第一次介绍|The first presentation
+bild 📊 🎤 | lin9
+lin9: 明天你要给客人介绍我们的新伞。你紧张吗？我帮你准备。|Tomorrow you'll present our new umbrella to the customers. Are you nervous? I'll help you prepare.
+> 这把伞比手机还轻，可以放进衣服里。|This umbrella is lighter than a phone and fits inside your coat.
+> 风再大也吹不坏。|However strong the wind, it won't break.
+> 要是您把它忘在车上，它会给您的手机发一条短信。|If you leave it on the bus, it sends your phone a message.
+? 忘了带伞会怎么样？|What happens if you leave the umbrella behind?|手机 会 收到短信|Your phone gets a message|伞会自己回家|The umbrella comes home by itself|客人要付钱|The customer has to pay
+? 介绍的时候，第一句话说什么最好？|What's the best first sentence for a presentation?|大家好，谢谢各位今天过来。|Hello everyone, thank you for coming today.|大家好，请各位现在回去。|Hello everyone, please go home now.|好了，我说完了，谢谢。|Right, I'm finished, thank you.
+bild 📊 🎤 | qian9
+qian9: 一把两百块？别的公司只要八十。|Two hundred yuan each? Other companies ask only eighty.
+? 你怎么回答？|How do you answer?|贵是贵，可是能用十年。|It is expensive, but it lasts ten years.|便宜是便宜，可是只能用一年。|It is cheap, but it only lasts a year.|那您去买别的吧。|Then go and buy another one.
+qian9: 十年……那一年才二十块。好，先来五百把！|Ten years... that's only twenty a year. All right, five hundred to begin with!
+! 会后，大家说你讲得真好。你怎么说？|After the meeting everybody says you spoke really well. What do you say?
+- 都是小林帮我准备的。|Xiao Lin prepared it all with me.|lin+3 tm+4|哪里哪里，是你自己讲得好！|Not at all, it was you who spoke well!
+- 谢谢！我昨天对着猫练了十遍。|Thank you! I practised ten times in front of the cat yesterday.|tm+2|猫买了几把？|And how many did the cat buy?
+
+# office5|🌩️|两个人不说话|Two people not speaking
+bild 📎 🌩️ | wu9
+wu9: 老赵和小林三天没说话了。他们让我一个人传话，我快累死了。|Lao Zhao and Xiao Lin haven't spoken for three days. They make me carry their messages, and I'm worn out.
+bild 📎 🍵 | zhao9
+zhao9: 她把我的老图纸都扔了！二十年的东西！|She threw away my old drawings! Twenty years of work!
+bild 📎 🎨 | lin9
+lin9: 我没扔！桌子太乱，我把它们放进了那个蓝色的柜子里。他也 不 问 我 一 句。|I didn't throw them away! The desk was such a mess that I put them in that blue cupboard. He never even asked me.
+? 老图纸在哪儿？|Where are the old drawings?|在蓝柜子里|In the blue cupboard|被 扔掉 了|Thrown away|在小吴家|At Xiao Wu's
+? 为什么会这样？|How did it come to this?|他们没有直接问对方|They didn't ask each other directly|他们都喜欢蓝色|They both like blue|小吴说错了话|Xiao Wu said something wrong
+! 你怎么办？|What do you do?
+- 请两个人一起喝茶，把话说开。|Invite them both to tea and talk it over.|zhao+2 lin+2 tm+6|……是我不好，应该先问你。|...I was wrong. I should have asked you first.
+- 打开蓝柜子，什么也不说。|Open the blue cupboard and say nothing.|zhao+1 lin+1 tm+4|这是……我的图纸？哎，我真是老了。|Are these... my drawings? Oh dear, I really am getting old.
+bild 📎 🎨 | lin9
+lin9: 赵老师，这张旧图真漂亮。我们一起把它做成新伞，好不好？|Mr Zhao, this old drawing is beautiful. Shall we turn it into a new umbrella together?
+= termin 2
+
+# office6|🎂|加班还是生日|Overtime or a birthday
+bild 📎 🌆 | zhang9
+zhang9: 今天晚上能不能加班？明天早上客人要看报告。|Can you work late tonight? The customer wants to see the report tomorrow morning.
+* 今天是你 家里人的生日。你答应过，七点一定到家。|Today is a birthday in your family. You promised to be home at seven for certain.
+> 报告还要做：|Still to do for the report:
+> 一、检查数字：一个小时|1. Check the figures: one hour
+> 二、换新的图片：半个小时|2. Put in the new pictures: half an hour
+> 三、写最后一页：半个小时|3. Write the last page: half an hour
+? 一个人做，要多久？|How long does it take one person?|两个小时|Two hours|一个小时|One hour|三个小时|Three hours
+? 现在五点。三个人一起做，几点能做完？|It's five now. If three people do it together, when can it be finished?|六点|Six|七点|Seven|八点|Eight
+! 你怎么跟经理说？|What do you tell the manager?
+- 今天家里有事，我六点半得走。不过报告一定能做完。|I have something on at home and must leave at half past six. But the report will be finished.|tm+3 home|行，说到做到。替我说一声生日快乐！|Fine, keep your word. And say happy birthday from me!
+- 我可以加班，不过明天想晚点儿来。|I can stay, but I'd like to come in later tomorrow.|tm+1 late|没问题。……等等，今天不是有人过生日吗？快回家！|No problem. ...Wait, isn't it somebody's birthday today? Go home!
+bild 📎 🌆 | wu9
+wu9: 数字我来检查，三遍！你快走吧，蛋糕 不 等 人。|I'll check the figures, three times! Off you go, cake doesn't wait.
+= mail 2
+
+# office7|📉|公司有困难|The company is in trouble
+bild 📉 ☀️ | zhang9
+zhang9: 我不想骗大家。今年一直没下雨，伞卖不出去。|I don't want to deceive you. It hasn't rained all year, and the umbrellas aren't selling.
+> 各位同事：|Dear colleagues,
+> 今年上半年，我们卖出的伞只有去年的一半。如果到年底还没有变化，公司只能关掉一个部门。|In the first half of this year we sold only half as many umbrellas as last year. If nothing changes by the end of the year, the company will have to close a department.
+> 我知道大家都很担心，我也一样。所以我想请每个部门在月底以前交一个新的想法。想法不用完美，可是要真的能做。|I know you are all worried, and so am I. So I'd like every department to hand in a new idea by the end of the month. It needn't be perfect, but it must really be possible.
+> 不管结果怎么样，我都谢谢大家。　张|However it turns out, I thank you all. Zhang
+? 为什么伞卖不出去？|Why aren't the umbrellas selling?|今年没下雨|It hasn't rained this year|伞太重了|The umbrellas are too heavy|部门太多了|There are too many departments
+? 每个部门要交什么？|What must each department hand in?|一个能做的想法|An idea that can be carried out|一个完美的想法|A perfect idea|一把新伞|A new umbrella
+bild 📉 ☀️ | lin9
+lin9: 不下雨，太阳就大。伞能不能也挡太阳？|If it doesn't rain, the sun is strong. Couldn't an umbrella keep off the sun as well?
+bild 📉 ☀️ | zhao9
+zhao9: 我二十年前画过一把太阳伞。那时候没有人要。|Twenty years ago I drew a parasol. Nobody wanted it then.
+! 你们做哪 一 种？|Which kind do you make?
+- 老赵的太阳伞，小林的新颜色|Lao Zhao's parasol in Xiao Lin's new colours|sun zhao+3 lin+3 tm+6|二十年，终于有人要了。|Twenty years, and at last somebody wants it.
+- 一把又 挡 雨 又挡太阳的伞|One umbrella against both rain and sun|both zhao+2 lin+2 tm+6|一把伞，两种天气。我喜欢！|One umbrella for two kinds of weather. I like it!
+= termin 2
+
+# office8|🌂|满街都是我们的伞|Our umbrellas all over town
+bild 🌂 🏙️ | wu9
+wu9: 快看窗户外面！一、二、三……我数不过来了！|Look out of the window! One, two, three... I can't count them all!
+( sun
+* 街上到处都是太阳伞，红的、黄的、蓝的，像花一样。|Parasols everywhere in the street, red, yellow and blue, like flowers.
+)
+( both
+* 刚才还是大太阳，现在下雨了。街上没有一个人换伞。|A moment ago the sun was blazing, now it's raining. Not one person in the street has to change umbrellas.
+)
+bild 🌂 🏙️ | zhang9
+zhang9: 公司没事了，谢谢你们。我明年退休，我想让你来当经理。|The company is safe, thanks to you. I'm retiring next year, and I'd like you to become the manager.
+? 张经理明年要做什么？|What is Manager Zhang doing next year?|退休|Retiring|换公司|Changing companies|再开一家店|Opening another shop
+! 你怎么回答？|What do you answer?
+- 谢谢您，我愿意试试。|Thank you, I'd like to try.|boss tm+4|好！第一件事：把那个窗户修好。|Good! First thing: get that window mended.
+- 谢谢您，可是我更喜欢跟大家一起做事。|Thank you, but I prefer working alongside everyone.|mate9 tm+4|我明白。那你说，谁合适？|I understand. Then tell me, who would be right?
+( mate9
+? 你觉得小林合适。你怎么说？|You think Xiao Lin would be right. How do you put it?|她不但有想法，而且会听 别人 的 话。|Not only does she have ideas, she also listens to others.|她虽然有想法，但是不听 别人 的 话。|Although she has ideas, she doesn't listen to others.|她不但没想法，而且不听 别人 的 话。|Not only does she have no ideas, she doesn't listen either.
+)
+bild 🌂 🍵 | zhao9
+zhao9: 不管谁当经理，茶还是我来泡。|Whoever is manager, I'll still be making the tea.
+
+# mem_office|🌂|旧同事|Old colleagues
+bild 🌂 🍵 | wu9
+wu9: 好久不见！我现在是经理了。每个数字，我还是看三遍。|Long time no see! I'm the manager now. I still check every number three times.
+bild 🌂 🎨 | lin9
+lin9: 老赵的图纸现在在博物馆里，就在门口，第一张。|Lao Zhao's drawings are in the museum now, right by the entrance, the very first.
+? 谁的图纸在博物馆里？|Whose drawings are in the museum?|老赵的|Lao Zhao's|小林的|Xiao Lin's|小吴的|Xiao Wu's
+* 你们一起 走 出 门。天上一块云也没有，可是四个人都带了伞。|You all go out together. There isn't a cloud in the sky, but all of you have brought an umbrella.
+! 你说什么？|What do you say?
+- 办公室的窗户修好了吗？|Has the office window been mended?||没有。现在大家都舍不得修了。|No. By now nobody has the heart to mend it.
+- 走，我请大家喝茶。|Come on, tea is on me.||老赵说得对，喝茶的人都不坏。|Lao Zhao was right, people who drink tea are never bad.

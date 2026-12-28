@@ -7,10 +7,10 @@ const tv=x=>TMAN.has(x.who)?'B':'A',tline=(x,z)=>`<button class="ic" data-line="
 for(const x of TRB9){for(const t of x.S){for(const z of [t.z,...t.a.map(a=>a[2])])SAID9.push(tv(x)=='A'?[z]:['B',z]);for(const a of t.a)SAID9.push([a[0]])}for(const z of cut9(x.tell[2]))SAID9.push([z])}
 /* What was just said, by them or by the player. */
 const tsay=(x,z,e)=>`<div class="say tr9"><small>${qz(WHO[TWHO[x.who]])}</small><p>${qz(z)}</p><span class="nb9">${tline(x,z)}${enBtn(e)}</span></div>`,tme=(z,e,cls='')=>`<div class="bub me tm9 ${cls}">${qz(z)}<button class="ic" data-line="${plain(z)}" data-who="A" aria-label="Listen">${I.spk}</button>${enBtn(e)}</div>`;
-async function trouble(x){let mood=2,n=0;const S=$('scene'),head=()=>hudline(qz(x.zh),`<b class="fc9">${FACE9[mood]}</b>`),pic=()=>{artH=0;x.tel?art('phone'):art('room',TWHO[x.who],{w:'#e7dcc6',f:'#a98a63',e:[x.pic]})};
+async function trouble(x){await meetHelp();let mood=2,n=0;const S=$('scene'),head=()=>hudline(qz(x.zh),`<b class="fc9">${FACE9[mood]}</b>`),pic=()=>{artH=0;x.tel?art('phone'):art('room',TWHO[x.who],{w:'#e7dcc6',f:'#a98a63',e:[x.pic]})};
  try{pic();ANS=null;await tell(`<div class="reveal"><b>${qz(x.zh)}</b></div><div class="say"><p>${qz(x.sit[0])}</p>${enBtn(x.sit[1])}</div>`,'Next');
   for(const t of x.S){const rows=shuffle([0,1,2]).map(j=>[zt(plain(t.a[j][0])),j,'tile']),o={cls:'opts zhs mid one9'};let a;
-   if(x.tel)a=(await heard([[t.z,tv(x)]],()=>{ANS=0;return ask(head()+earBox(),rows,o)})).r;else{pic();ANS=0;a=await ask(head()+tsay(x,t.z,t.e),rows,o)}
+   if(x.tel)a=(await heard([[t.z,tv(x)]],()=>{ANS=0;return ask(head()+earBox(),rows,o)})).r;else{pic();ANS=0;a=await ask(head()+tsay(x,t.z,t.e)+helpRow(t.z,tv(x)),rows,o)}
    const [z,e,b,be,why]=t.a[a],ok=a===0;if(ok)n++;mood=Math.max(0,Math.min(4,mood+(ok?1:-1)));if(ok)for(const w of new Set(z.split(' ')))if(DICT[w]&&G.sk[w])usedP(w);save();
    S.classList.add('noart');speak(plain(b),tv(x)=='A'?'':'B');ANS=null;await tell(`${head()}${tme(z,e)}${tsay(x,b,be)}${ok?'':`<p class="why9">${mixed(why)}</p><div class="line sm">✓ ${qz(t.a[0][0])}</div>`}`,'Next');S.classList.remove('noart')}
   const D=G.trb=G.trb||{};D[x.k]=(D[x.k]||0)+(n>1?1:.5);save();await meetIn9(x.tell[4]);await ownWords(x.tell,{top:hudline(qz(x.zh),'')})}

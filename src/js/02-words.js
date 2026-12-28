@@ -79,8 +79,9 @@ async function getAudio(){if(!navigator.serviceWorker||!window.caches||!navigato
  for(const p of x.packs)if(!await c.match(dir+p.f)){const q=await fetch(dir+p.f);if(!q.ok)return;await c.put(dir+p.f,q)}await c.put(dir+'index.json',r);AUX[dir]=x;for(const k of await c.keys())if(!k.url.endsWith('index.json')&&!x.packs.some(p=>k.url.endsWith(p.f)))await c.delete(k);navigator.storage?.persist?.()}catch(e){}}
 setTimeout(getAudio,4000);addEventListener('online',()=>setTimeout(getAudio,2000));
 /* The player's own speed, for everything that is said. The pitch, and with it the tones, stays the same. */
-const RATE=()=>G.rate||.8;
-const dial=()=>`<label class="dial9">🐢<input type="range" min=".5" max="1.3" step=".05" value="${RATE()}" aria-label="Speed"><b>${RATE()}×</b></label>`;
+let slow9=1;   // below 1 while a line is said again more slowly
+const RATE=()=>(G.rate||.8)*slow9;
+const dial=()=>`<label class="dial9">🐢<input type="range" min=".5" max="1.3" step=".05" value="${G.rate||.8}" aria-label="Speed"><b>${G.rate||.8}×</b></label>`;
 document.addEventListener('input',e=>{if(!e.target.closest?.('.dial9'))return;G.rate=Math.round(e.target.value*20)/20;for(const d of document.querySelectorAll('.dial9')){d.lastChild.textContent=G.rate+'×';if(d.children[0]!=e.target)d.children[0].value=G.rate}if(aud)aud.playbackRate=G.rate;save()});
 async function speak(t,who=''){const b=await clip(t,who)||who&&await clip(t);if(b){aud=aud||new Audio();aud.preservesPitch=true;aud.defaultPlaybackRate=RATE();if(aud.src)URL.revokeObjectURL(aud.src);aud.src=URL.createObjectURL(b);aud.playbackRate=RATE();await aud.play().catch(()=>{});return}
  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='zh-CN';u.rate=RATE();const v=speechSynthesis.getVoices().find(v=>/^zh[-_]CN/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}

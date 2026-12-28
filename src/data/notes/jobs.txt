@@ -1,0 +1,435 @@
+# Careers in episodes. The heading: key|picture|title|English. taster: a day of work as a teenager. doc: the doctor.
+# bild 🏥 💊 | who         a room with these things and this person
+# who: sentence|English    (* nobody speaks, it is told)
+# > a paper to read|English, several lines make one paper
+# ? question|English|right|English|wrong|English|wrong|English
+# ! free choice|English, then - answer|English|what it changes|what the other one says|English
+# = a special part         ( condition … )
+
+# taster_doc|🩺|在医院的一天|A day at the hospital
+bild 🩺 💊 | gao9
+gao9: 欢迎！今天你跟着我。第一件事：先洗手。|Welcome! Today you follow me. The first thing: wash your hands.
+gao9: 当医生，最重要的不是说话，是听。|For a doctor the most important thing isn't talking, it's listening.
+? 高医生觉得什么最重要？|What does Dr Gao think matters most?|听病人说话|Listening to patients|说话说得快|Talking fast|穿白衣服|Wearing a white coat
+bild 🧸 🤒 | tot
+tot: 我不要打针！我没有病！|I don't want an injection! I'm not ill!
+? 你怎么跟她说？|What do you say to her?|不打针，我只看看你的嘴。|No injection, I only want to look at your mouth.|不看嘴，我只给你打针。|I won't look at your mouth, I'll only give you an injection.|没有病，那你回家吧。|You're not ill? Then go home.
+tot: 啊——好了吗？不疼！|Aah... Is it over? It doesn't hurt!
+gao9: 你很会跟孩子说话。以后想当医生吗？|You're good at talking to children. Would you like to be a doctor one day?
+! 你想当医生吗？|Would you like to be a doctor?
+- 很想！我想帮助别人。|Very much! I want to help people.|like_doc+2|那要好好学习，我等你。|Then study hard. I'll be waiting for you.
+- 可能吧，我还不知道。|Maybe, I don't know yet.|like_doc+1|不着急，慢慢想。|No hurry, take your time.
+- 不想，我怕血。|No, I'm afraid of blood.|like_doc-1|没关系，很多人都怕。|That's all right, many people are.
+
+# taster_teach|🍎|当一天老师|A day as a teacher
+bild 🍎 📐 | mate
+mate: 今天小学老师病了，我们去帮忙，好不好？|The primary school teacher is ill today. Shall we go and help?
+* 教室里有三十个孩子，声音大得不得了。|There are thirty children in the classroom, and it's incredibly loud.
+? 你先做什么？|What do you do first?|站在前面，安静地等|Stand in front and wait quietly|声音比他们更大|Be louder than they are|自己先回家|Go home first yourself
+* 你不说话，只看着他们。一分钟以后，教室安静了。|You say nothing and just look at them. After a minute the classroom is quiet.
+bild 🍎 📐 | son
+son: 老师，三个苹果加两个苹果，为什么是五个？|Teacher, why are three apples and two apples five?
+? 你怎么教他？|How do you teach him?|用真的苹果给他看|Show him with real apples|说你应该知道|Say he ought to know|把苹果都吃了|Eat all the apples
+son: 一，二，三，四，五！我懂了！|One, two, three, four, five! I get it!
+! 你想当老师吗？|Would you like to be a teacher?
+- 想！他说“我懂了”的时候，我真高兴。|Yes! I was so happy when he said "I get it".|like_teach+2|
+- 有时候想，有时候不想。|Sometimes yes, sometimes no.|like_teach+1|
+- 不想，太吵了。|No, it's too noisy.|like_teach-1|
+
+# taster_cafe|☕|在咖啡馆帮忙|Helping in a café
+bild ☕ 🍰 | cafe
+cafe: 今天人特别多，你来帮我，好吗？|It's really busy today. Will you help me?
+cafe: 二号桌要一杯热茶、一块蛋糕；五号桌要两杯咖啡，不要糖。|Table two wants a hot tea and a piece of cake; table five wants two coffees without sugar.
+? 五号桌要什么？|What does table five want?|两杯没有糖的咖啡|Two coffees without sugar|两杯有糖的咖啡|Two coffees with sugar|一杯热茶和蛋糕|A hot tea and cake
+* 一个客人站起来，不太高兴。|A customer gets up, not very happy.
+? 客人说：“我等了二十分钟！”你说什么？|"I've waited twenty minutes!" What do you say?|对不起，我马上给您拿来。|I'm sorry, I'll bring it right away.|对不起，我明天给您拿来。|I'm sorry, I'll bring it tomorrow.|二十分钟不长。|Twenty minutes isn't long.
+cafe: 做得好！这二十块钱给你，还有这块蛋糕。|Well done! Here's twenty yuan, and this piece of cake.
+! 你想自己开咖啡馆吗？|Would you like to open a café of your own?
+- 想，我已经想好名字了！|Yes, I've already thought of a name!|like_cafe+2|真的？那我以后去你那儿喝。|Really? Then I'll come and drink at yours.
+- 也许吧，可是很累。|Maybe, but it's tiring.|like_cafe+1|累是累，可是很有意思。|Tiring it is, but great fun.
+- 不想，我喜欢坐着喝咖啡。|No, I prefer to sit and drink coffee.|like_cafe-1|哈哈，客人也很重要！|Haha, customers matter too!
+
+# taster_news|📰|学校的报纸|The school newspaper
+bild 📰 📷 | mate
+mate: 学校的猫不见了！我们写一条新闻吧。|The school cat is gone! Let's write a news story.
+bild 📰 🐈 | cook
+cook: 猫？昨天中午它还在这儿吃鱼。后来下雨了，我就没看见它。|The cat? It was still eating fish here yesterday at noon. Then it rained, and I didn't see it any more.
+? 最后一次看见猫是什么时候？|When was the cat last seen?|昨天中午|Yesterday at noon|今天中午|Today at noon|昨天晚上|Yesterday evening
+bild 📰 🔬 | teacher
+teacher: 昨天下雨的时候，我把楼下的小门关上了。|When it rained yesterday I closed the small door downstairs.
+? 猫可能在哪儿？|Where might the cat be?|在小门里面|Behind the small door|在鱼店里|In the fish shop|在老师家|At the teacher's home
+* 你打开小门。猫坐在一个旧箱子里，旁边有四只小猫。|You open the small door. The cat is sitting in an old box with four kittens beside it.
+mate: 这才是大新闻！|Now that's big news!
+! 你想当记者吗？|Would you like to be a journalist?
+- 想！我喜欢问问题。|Yes! I like asking questions.|like_news+2|你问得真多！|You certainly ask a lot!
+- 要是每次都有小猫，我就当。|I would, if there were kittens every time.|like_news+1|哈哈，那不可能！|Haha, impossible!
+- 不想，我不喜欢写东西。|No, I don't like writing.|like_news-1|那你 拍 照片，我来写。|Then you take the photos and I'll write.
+
+# taster_arch|📐|画一座房子|Drawing a house
+bild 📐 🏗️ | prof
+prof: 这里要建一个新的图书馆。你看，这张图上少了什么？|A new library is going to be built here. Look, what's missing in this drawing?
+> 一楼：门、桌子、三个书架|Ground floor: door, tables, three bookshelves
+> 二楼：六个书架、两张桌子、洗手间|First floor: six bookshelves, two tables, toilets
+? 图上少了什么？|What is missing in the drawing?|从一楼到二楼的楼梯|Stairs from the ground floor to the first|放书的架子|Shelves for books|一楼的门|The door on the ground floor
+prof: 对了！没有楼梯，谁上得去呢？你的眼睛很好。|Right! Without stairs, who could get up there? You have a good eye.
+prof: 可是坐轮椅的人怎么办？|But what about people in wheelchairs?
+? 还需要什么？|What else is needed?|一个电梯|A lift|一个更大的窗户|A bigger window|更多的楼梯|More stairs
+! 你想当建筑师吗？|Would you like to be an architect?
+- 想！我要画一座最高的楼。|Yes! I want to draw the tallest building of all.|like_arch+2|先画一座好用的吧。|Draw a useful one first.
+- 也许，我喜欢画画。|Maybe, I like drawing.|like_arch+1|那就多画。|Then draw a lot.
+- 不想，数学太多了。|No, too much maths.|like_arch-1|没错，数学不少。|True, there's quite a bit of maths.
+
+# taster_office|📎|去爸爸的公司|At Dad's office
+bild 📎 🖨️ | papa
+papa: 今天你当我的同事。先把这份文件复印三份。|Today you're my colleague. First make three copies of this document.
+papa: 一份给王经理，一份给我，一份放在桌子上。|One for Manager Wang, one for me, and one on the desk.
+? 王经理有几份？|How many copies does Manager Wang get?|一份|One|两份|Two|三份|Three
+bild 📎 ☎️ | chief
+chief: 你好，你 爸爸 在 吗？客户三点到，不是四点。请你告诉他。|Hello, is your father here? The client arrives at three, not four. Please tell him.
+? 你怎么告诉爸爸？|What do you tell Dad?|客户三点到，早了一个小时。|The client comes at three, an hour earlier.|客户四点到，晚了一个小时。|The client comes at four, an hour later.|客户三点走，早了一个小时。|The client leaves at three, an hour earlier.
+papa: 三点？还有十分钟！谢谢你，同事！|Three? That's in ten minutes! Thank you, colleague!
+! 你想在公司工作吗？|Would you like to work in an office?
+- 想，我喜欢安排事情。|Yes, I like organising things.|like_office+2|那我的桌子以后给你。|Then you'll get my desk one day.
+- 可以，如果同事都很好。|Fine, if the colleagues are nice.|like_office+1|同事确实很重要。|Colleagues do matter.
+- 不想，坐一天太无聊了。|No, sitting all day is too boring.|like_office-1|我也这样想过，哈哈。|I once thought so too, haha.
+
+# doc1|🏥|第一天穿白大褂|First day in the white coat
+bild 🏥 📋 | gao9
+gao9: 又见面了！欢迎来到社区医院。这里不大，可是每个病人你都会记住。|We meet again! Welcome to the community hospital. It isn't big, but you'll remember every patient.
+gao9: 记住三句话：先问，再查，最后才开药。|Remember three things: first ask, then examine, and only then prescribe.
+? 看病的时候，最后做什么？|What comes last when seeing a patient?|开药|Prescribing|问问题|Asking questions|检查身体|Examining
+= patient 2
+bild 🏥 📋 | lan9
+lan9: 你是新来的医生吧？我是护士小兰。你渴了吗？茶在那边。|You're the new doctor, aren't you? I'm Xiaolan, the nurse. Thirsty? There's tea over there.
+! 你怎么回答她？|How do you answer her?
+- 谢谢！以后请多帮助我。|Thank you! I'll be glad of your help.|lan+2 trust+3|没问题！有事就叫我。|No problem! Just call me.
+- 谢谢，我自己带了咖啡。|Thanks, I've brought my own coffee.|lan+1|好吧，咖啡喝多了睡不着啊。|All right. Too much coffee keeps you awake, you know.
+gao9: 第一天，不错。明天会 来 一个 特别的病人。|Not bad for a first day. Tomorrow a special patient is coming.
+
+# doc2|🎒|小雪的肚子疼|Xiaoxue's stomach ache
+bild 🎒 🏥 | mil
+mil: 医生，我女儿小雪每天早上肚子疼。吃了三种药，都没有用。|Doctor, my daughter Xiaoxue has a stomach ache every morning. She's taken three medicines, and none of them helped.
+bild 🎒 🏥 | snow9
+snow9: 今天……好一点儿了。|Today... it's a bit better.
+> 星期一：早上疼，中午不疼|Monday: hurts in the morning, not at noon
+> 星期三：早上疼，中午不疼|Wednesday: hurts in the morning, not at noon
+> 星期五：早上很疼，有考试|Friday: hurts a lot in the morning, there was a test
+> 星期六、星期天：一点儿也不疼|Saturday, Sunday: doesn't hurt at all
+? 你发现了什么？|What do you notice?|不上学的时候不疼|It doesn't hurt when there's no school|吃了药就不疼|It doesn't hurt after medicine|周末疼得最厉害|It hurts most at the weekend
+! 你想先跟谁谈？|Whom do you want to talk to first?
+- 我想跟小雪一个人谈谈。|I'd like to talk to Xiaoxue alone.|snow+2 alone|好，我在外面等。|All right, I'll wait outside.
+- 我想再给她做一个检查。|I'd like to do another test on her.|money-1|又要检查？好吧……|Another test? Oh well...
+( alone
+snow9: 医生，你不会告诉妈妈吧？班里有人笑我，说我说话太慢。|You won't tell Mum, will you, Doctor? Some people in class laugh at me because I speak so slowly.
+? 你怎么说？|What do you say?|你愿意的话，我们一起告诉她。|If you like, we'll tell her together.|你不愿意，我也要告诉她。|I'll tell her even if you don't want me to.|说话太慢，就 别 说 了。|If you speak too slowly, don't speak.
+snow9: 好……你陪着我，我就说。|All right... If you stay with me, I'll say it.
+)
+( !alone
+* 检查结果都正常。小雪看着你，好像想说什么，又没说。|All the results are normal. Xiaoxue looks at you as if she wanted to say something, but doesn't.
+)
+gao9: 有时候，身体疼，是因为心里疼。这个书上没写。|Sometimes the body hurts because the heart does. That isn't in the books.
+
+# doc3|🌙|夜班|The night shift
+bild 🌙 🏥 | lan9
+lan9: 今天晚上只有我们两个人。外面下大雨，可能会很忙。|Tonight it's just the two of us. It's pouring outside, it may get busy.
+= patient 2 night
+* 夜里两点，一个男人跑进来，全身都是水。|At two in the morning a man runs in, dripping wet.
+bild 🌙 🚑 | fix
+fix: 医生！我爱人要生孩子了！车坏在路上，离这儿五百米！|Doctor! My wife is having a baby! The car has broken down five hundred metres from here!
+? 先做什么？|What do you do first?|带着小兰和药箱去找她|Go to her with Xiaolan and the medical bag|请他先坐下填表|Ask him to sit down and fill in a form|等到天亮再去|Wait until daylight
+fix: 就在前面，红色的那辆！|Just ahead, the red one!
+? 病人说：“我很冷，也很怕。”你怎么说？|"I'm cold and scared." What do you say?|别怕，我们在这儿。慢慢呼吸。|Don't be afraid, we're here. Breathe slowly.|别冷，我们在这儿。快快呼吸。|Don't be cold, we're here. Breathe fast.|我也很冷，也很怕。|I'm cold and scared too.
+* 三点十分，雨停了，车里传来孩子的哭声。|At ten past three the rain has stopped, and a baby's cry comes from the car.
+fix: 是个女儿！医生，您贵姓？我们想用您的名字！|It's a girl! What's your name, Doctor? We'd like to name her after you!
+! 你怎么回答？|What do you answer?
+- 叫她雨晴吧，雨停了，天要晴了。|Call her Yuqing, "clear after rain". The rain has stopped and the sky is clearing.|babyrain trust+5|雨晴！真好听！|Yuqing! How lovely!
+- 也谢谢小兰，她帮了很多忙。|Thank Xiaolan too, she helped a lot.|babylan lan+3 trust+3|那就叫小兰！|Then we'll call her Xiaolan!
+
+# doc4|⚠️|一个错误|A mistake
+bild ⚠️ 💊 | lan9
+lan9: 早上来的李先生又回来了。他的脸又红又肿。|Mr Li from this morning is back. His face is red and swollen.
+> 病人：李明，四十六岁|Patient: Li Ming, 46
+> 问题：发烧，嗓子疼|Problem: fever, sore throat
+> 过敏：对青霉素过敏|Allergies: penicillin
+> 医生开的药：青霉素|Medicine prescribed: penicillin
+? 哪里错了？|What went wrong?|他对这种药过敏|He's allergic to this medicine|他吃得太少|He took too little|他没有发烧|He had no fever
+* 是你开的药。你没有看第三行。|It was you who prescribed it. You didn't read the third line.
+? 现在先做什么？|What do you do first now?|马上停药，给他治过敏|Stop the medicine at once and treat the allergy|马上再给他一片|Give him another tablet at once|先找一个理由|Find an excuse first
+bild ⚠️ 🏥 | pal
+pal: 医生，我这是怎么了？早上还没有这么严重。|What's happening to me, Doctor? It wasn't this bad this morning.
+! 你怎么跟他说？|What do you tell him?
+- 是我的错。我没 看 清楚您的病历，对不起。|It was my mistake. I didn't read your file properly. I'm sorry.|honest trust+8|……谢谢你说实话。下次小心一点儿。|...Thank you for telling the truth. Be more careful next time.
+- 可能是您吃了别的东西。|Perhaps it's something you ate.|liar trust-10|我什么也没吃啊。真奇怪。|I haven't eaten anything. How strange.
+bild ⚠️ 🏥 | gao9
+( honest
+gao9: 我都听说了。说“对不起”比开药难多了。我年轻的时候也 错 过 一次。|I've heard it all. Saying sorry is much harder than writing a prescription. I made a mistake once too when I was young.
+)
+( liar
+gao9: 我看了病历。明天早上，你自己去跟他说清楚。这也是医生的工作。|I've read the file. Tomorrow morning you'll go and tell him yourself. That's a doctor's work too.
+)
+? 以后开药以前，你一定要问什么？|What will you always ask before prescribing from now on?|您对什么药过敏吗？|Are you allergic to any medicine?|您对什么药感兴趣？|Which medicine interests you?|您喜欢什么颜色的药？|What colour of medicine do you like?
+
+# doc5|🏔️|山里的医生|The doctor in the mountains
+bild 🏔️ 🚌 | gao9
+gao9: 山里有一个村子，三年没有医生了。这个星期你和小兰去，怎么样？|There's a village in the mountains that hasn't had a doctor for three years. How about you and Xiaolan going there this week?
+> 村里人的信：|A letter from the village:
+> 医生，您好！我们村有八十 多 个 人，大部分是老人和孩子。年轻人都在城里工作。|Hello, Doctor! There are over eighty of us in the village, mostly old people and children. The young ones all work in the city.
+> 从这里到县医院要走四个小时。去年冬天，我爷爷半夜生病，等我们把他送到，已经太晚了。|From here it's four hours on foot to the county hospital. Last winter my grandfather fell ill in the middle of the night, and by the time we got him there it was too late.
+> 我们没有很多钱，可是有很 好 的 茶和鸡蛋。如果您能来看看，大家会非常高兴。|We don't have much money, but we have very good tea and eggs. If you could come and see us, everybody would be very happy.
+> 十二岁的学生 杨小山|Yang Xiaoshan, pupil, aged twelve
+? 他们为什么需要医生？|Why do they need a doctor?|去医院太远了|The hospital is too far away|他们都是年轻人|They're all young|茶喝得太多|They drink too much tea
+= patient 3 village
+bild 🏔️ 🍵 | son
+son: 医生，这是我家的鸡蛋。我长大以后也想当医生，就在这儿。|Doctor, these are eggs from my family. When I grow up I want to be a doctor too, right here.
+! 你给他什么？|What do you give him?
+- 把你的听诊器送给他|Give him your stethoscope|shan+3 gift|真的给我吗？我每天都会用 它 听 奶奶 的 心！|Really, for me? I'll listen to Grandma's heart with it every day!
+- 告诉他每个月给你写一封信|Tell him to write to you every month|shan+2 letters|我一定写！我的字不太好看。|I will! My writing isn't very pretty.
+
+# doc6|🩻|高医生病了|Dr Gao is ill
+bild 🩻 🏥 | lan9
+lan9: 你看见高医生了吗？他今天忘了两个病人的名字，手也在抖。|Have you seen Dr Gao? He forgot two patients' names today, and his hands are shaking.
+bild 🩻 🏥 | gao9
+gao9: 我没事，就是昨天没睡好。你去忙吧。|I'm fine, I just slept badly. Go on with your work.
+! 你怎么办？|What do you do?
+- 您教过我：先问，再查。请坐。|You taught me: first ask, then examine. Please sit down.|told trust+3|……你学得太 好 了 。 好 吧 ， 我 坐。|...You've learned too well. All right, I'll sit.
+- 好，那您早点儿回家休息。|All right, then go home early and rest.|waited|谢谢。明天就好了。|Thank you. I'll be fine tomorrow.
+( waited
+* 三天以后，高医生在楼梯上摔倒了。这次他坐下来，让你检查。|Three days later Dr Gao falls on the stairs. This time he sits down and lets you examine him.
+)
+> 姓名：高文山，六十八岁|Name: Gao Wenshan, 68
+> 血压太高，心跳太快|Blood pressure too high, heart beating too fast
+> 每天工作十二个小时，已经三个月没休息了|Works twelve hours a day, no day off for three months
+> 意见：马上休息，至少一个月|Advice: rest at once, for at least a month
+? 高医生最需要什么？|What does Dr Gao need most?|休息|Rest|更多病人|More patients|新的楼梯|New stairs
+gao9: 一个月？那我的病人怎么办？|A month? And what about my patients?
+? 你怎么说？|What do you say?|您放心，我来照顾他们。|Don't worry, I'll look after them.|您放心，他们来照顾我。|Don't worry, they'll look after me.|您担心吧，没有人照顾他们。|Do worry, nobody will look after them.
+gao9: 当了四十年医生，今天第一次当病人。原来，等着医生说话的时候，这么害怕。|Forty years a doctor, and today a patient for the first time. So that's how frightening it is to wait for the doctor to speak.
+
+# doc7|📨|两封信|Two letters
+bild 📨 🏥 | lan9
+lan9: 有你的信，两封！|Letters for you, two of them!
+> 尊敬的医生：|Dear Doctor,
+> 我们是市中心的大医院。很多病人说您又认真又耐心，所以我们想请您来工作。|We are the big hospital in the city centre. Many patients say that you're both careful and patient, so we'd like to invite you to work here.
+> 这里有最新的机器，工资是您现在的两倍，不用上夜班。不过每个病人只有八分钟，因为来的人实在太多了。|We have the newest machines, the pay is twice what you get now, and there are no night shifts. But there are only eight minutes for each patient, because so many people come.
+> 请您在月底以前告诉我们您的决定。|Please let us know your decision before the end of the month.
+? 大医院有什么不好？|What is not good about the big hospital?|看一个病人的时间很短|There's little time for each patient|要常常上夜班|There are many night shifts|机器很旧|The machines are old
+> 医生：|Doctor,
+> 我是高文山。我休息了一个月，每天看书、种花、陪孙子玩，才发现外面的树已经绿了。|This is Gao Wenshan. I've rested for a month, read, grown flowers and played with my grandson every day, and only now noticed that the trees outside have turned green.
+> 我决定退休了。社区医院需要一个新院长，我想到的第一个人就是你。|I've decided to retire. The community hospital needs a new director, and the first person I thought of was you.
+> 工资不高，房子很旧，屋顶下雨的时候还漏水。可是你知道每个病人的名字，他们也知道你的。|The pay isn't high, the building is old, and the roof leaks when it rains. But you know every patient's name, and they know yours.
+> 不用马上回答。你怎么决定，我都会为你高兴。|You needn't answer at once. Whatever you decide, I'll be happy for you.
+? 高医生希望什么？|What does Dr Gao hope for?|你来当院长|That you become director|你来修屋顶|That you repair the roof|你跟他一起种花|That you grow flowers with him
+! 你选哪一个？|Which do you choose?
+- 我留在社区医院，当院长。|I'll stay at the community hospital as director.|stay trust+6|太好了！我先去买一个桶，屋顶又漏了。|Great! I'll go and buy a bucket first, the roof is leaking again.
+- 我 去 大 医院，学新的东西。|I'll go to the big hospital and learn new things.|bigh|我会想你的。别忘了我们啊。|I'll miss you. Don't forget us.
+
+# doc8|🌱|十年以后|Ten years later
+bild 🌱 🏥 | lan9
+( stay
+lan9: 院长，新来的实习医生到了，两个人！|Director, the new junior doctors are here, two of them!
+)
+( bigh
+lan9: 猜猜我是谁！我也来大医院工作了。对了，新来的实习医生到了，两个人！|Guess who! I work at the big hospital now too. By the way, the new junior doctors are here, two of them!
+)
+bild 🌱 🏥 | snow9
+snow9: 您还记得我吗？我是小雪。我说话还是有点儿慢，不过病人说，他们听得更清楚。|Do you remember me? I'm Xiaoxue. I still speak a bit slowly, but patients say they understand me better.
+? 小雪说话慢，有什么好处？|What's good about Xiaoxue speaking slowly?|病人听得更清楚|Patients understand her better|她可以早点儿下班|She can go home earlier|她不用跟病人说话|She needn't talk to patients
+bild 🌱 🏔️ | shan9
+( gift
+shan9: 我是杨小山。这个听诊器，您认识吗？我用了十年。|I'm Yang Xiaoshan. Do you recognise this stethoscope? I've used it for ten years.
+)
+( letters
+shan9: 我是杨小山。我给您写了一百二十封信，今天终于自己来了！|I'm Yang Xiaoshan. I've written you a hundred and twenty letters, and today I've finally come myself!
+)
+shan9: 学完以后，我要回山里去。现在有路了，车一个小时就到。|When I've finished I'm going back to the mountains. There's a road now, it takes an hour by car.
+= patient 2
+bild 🌱 🏥 | gao9
+gao9: 我只是来量血压的，院里的事我不管！……他们学得怎么样？|I've only come to have my blood pressure taken, hospital matters are no longer my business! ...How are they doing?
+! 你告诉两个年轻人什么？|What do you tell the two young doctors?
+- 先问，再查，最后才开药。|First ask, then examine, and only then prescribe.|end1|这句话我好像在哪儿听过。|I seem to have heard that somewhere.
+- 错了就说错了。|If you've made a mistake, say so.|end2|这个最难，也最重要。|That's the hardest and the most important.
+
+# mem_doc|🩺|老医生的客人|The old doctor's visitors
+bild 🩺 🍵 | lan9
+lan9: 好久不见！你退休了，我们可没忘了你。|Long time no see! You're retired, but we haven't forgotten you.
+( stay
+lan9: 医院的屋顶终于不漏水了，可是大家还留着你买的那个桶。|The hospital roof has finally stopped leaking, but everyone has kept the bucket you bought.
+)
+( bigh
+lan9: 你的名字还在大医院的墙上，就在电梯旁边。|Your name is still on the wall of the big hospital, right beside the lift.
+)
+bild 🩺 🍵 | shan9
+shan9: 我从山里来，带了茶和鸡蛋。村里现在有三个医生了！|I've come from the mountains and brought tea and eggs. The village has three doctors now!
+? 村里现在怎么样？|How are things in the village now?|医生比以前多了|There are more doctors than before|医生比以前少了|There are fewer doctors than before|一个医生也没有|There isn't a single doctor
+bild 🩺 📷 | snow9
+( babyrain
+snow9: 还 有 一个 人 想 见您：雨晴！她今年要上大学了。|There's someone else who wants to see you: Yuqing! She's starting university this year.
+)
+( babylan
+snow9: 还 有 一个 人 想 见您：在车里出生的那个小兰！她今年要上大学了。|There's someone else who wants to see you: the little Xiaolan who was born in the car! She's starting university this year.
+)
+snow9: 她想学什么？您一定猜得到。|What does she want to study? I'm sure you can guess.
+! 你对他们说什么？|What do you say to them?
+- 当医生很累，可是我从来没有后悔过。|Being a doctor is tiring, but I've never regretted it.||我们也是。|Neither have we.
+- 大家先坐下。谁最近没睡好？|Everybody sit down first. Who hasn't been sleeping well?||你还是医生！一点儿也没变。|Still a doctor! You haven't changed a bit.
+
+# teach1|🍎|三年二班|Class 3-2
+bild 🍎 🏫 | xz9
+xz9: 欢迎！三年二班一共三十个孩子。有的很吵，有的很安静，都很可爱。|Welcome! Class 3-2 has thirty children. Some are noisy, some are quiet, all are lovely.
+> 王乐：爱说话，爱笑，作业常常忘在家里|Wang Le: loves talking and laughing, often leaves his homework at home
+> 陈静：很少说话，字写得最漂亮|Chen Jing: rarely speaks, has the prettiest writing
+> 马小龙：每天迟到十分钟，数学很好|Ma Xiaolong: ten minutes late every day, very good at maths
+? 谁的数学好，可是总是迟到？|Who's good at maths but always late?|马小龙|Ma Xiaolong|王乐|Wang Le|陈静|Chen Jing
+bild 🍎 🏫 | le9
+le9: 老师老师！您会踢足球吗？您有狗吗？您几岁？|Teacher, teacher! Can you play football? Have you got a dog? How old are you?
+! 你怎么回答王乐？|How do you answer Wang Le?
+- 一个一个问，我慢慢回答。|One question at a time, and I'll answer them all.|le+1 cls+3|好！第一个问题：您会踢足球吗？|Good! First question: can you play football?
+- 下课以后再问，现在上课。|Ask me after class. The lesson is starting.|cls+2|哦……下课以后我有十个问题！|Oh... After class I'll have ten questions!
+= lesson 3
+
+# teach2|⏰|迟到的马小龙|Ma Xiaolong is late
+bild ⏰ 🏫 | xiaolong9
+* 八点十分，门轻轻地开了。马小龙又迟到了，鞋上都是泥。|Ten past eight, the door opens softly. Ma Xiaolong is late again, his shoes covered in mud.
+xiaolong9: 对不起，老师……我睡过头了。|Sorry, Teacher... I overslept.
+! 你怎么办？|What do you do?
+- 下课以后，一个人跟他谈谈。|Talk to him alone after class.|long+2 asked|老师，其实……我每天先送妹妹去幼儿园。|Teacher, the truth is... I take my little sister to nursery first every day.
+- 让他先坐下，然后给他家里打电话。|Let him sit down, then phone his home.|long+1 called|
+( called
+bild ⏰ ☎️ | nai
+nai: 喂？我是小龙的奶奶。他爸爸妈妈在外地工作，每天是小龙送妹妹去幼儿园。|Hello? I'm Xiaolong's grandmother. His parents work in another city, and it's Xiaolong who takes his sister to nursery every day.
+)
+? 小龙为什么迟到？|Why is Xiaolong late?|他先送妹妹去幼儿园|He takes his sister to nursery first|他晚上睡得太晚|He goes to bed too late|他不喜欢上学|He doesn't like school
+> 小龙的早上：|Xiaolong's morning:
+> 六点半：起床，给妹妹做早饭|Half past six: gets up, makes breakfast for his sister
+> 七点十分：两个人一起出门|Ten past seven: both leave the house
+> 七点五十：到幼儿园，八点才开门|Ten to eight: at the nursery, which only opens at eight
+> 八点十分：到学校|Ten past eight: at school
+? 怎么样他才不会迟到？|What would keep him from being late?|幼儿园早十分钟开门|The nursery opens ten minutes earlier|妹妹晚十分钟起床|His sister gets up ten minutes later|小龙不吃早饭|Xiaolong skips breakfast
+xz9: 我给幼儿园打了电话。从明天起，他们七点五十就开门。|I've phoned the nursery. From tomorrow they'll open at ten to eight.
+= lesson 2
+
+# teach3|📓|一样的错误|The same mistake
+bild 📓 🖍️ | xz9
+xz9: 昨天的作业在这里。慢慢改，不着急。|Here is yesterday's homework. Take your time marking it.
+= homework 4
+> 王乐：星期天我和爸爸去公园，看见了三只鱼。|Wang Le: On Sunday I went to the park with Dad and saw three fish. (wrong measure word)
+> 马小龙：星期天我和妹妹去公园，看见了一只猫。|Ma Xiaolong: On Sunday I went to the park with my sister and saw a cat.
+> 林雨：星期天我和爸爸去公园，看见了三只鱼。|Lin Yu: On Sunday I went to the park with Dad and saw three fish. (wrong measure word)
+? 你觉得哪里奇怪？|What strikes you as odd?|两个人的句子一样，错误也一样|Two sentences are the same, and so is the mistake|两个人都有妹妹|Two of them have a sister|三个人都看见了猫|All three saw a cat
+? “三只鱼”应该怎么写？|How should it be written?|三 条 鱼|three fish|三张鱼|three fish, with the word for flat things|三本鱼|three fish, with the word for books
+bild 📓 🖍️ | le9
+le9: 老师，是我的错！我的作业忘在家里了，所以我请林雨让我看看她的……|Teacher, it's my fault! I'd left my homework at home, so I asked Lin Yu to let me look at hers...
+! 你怎么说？|What do you say?
+- 谢谢你告诉我。今天自己再写一次，好吗？|Thank you for telling me. Write it again by yourself today, will you?|le+2 cls+4|好！我真的去公园了，我写我自己的！|Yes! I really did go to the park, I'll write my own!
+- 你要写十次：“我不看别人的作业。”|Write "I don't look at other people's homework" ten times.|cls-3 strict|十次？……知道了。|Ten times? ...All right.
+( strict
+* 第二天，他真的写了十次。最后一行写着：“我写完了，手好疼。”|The next day he really has written it ten times. The last line says: "I'm finished, my hand hurts."
+)
+
+# teach4|👪|家长会|Parents' evening
+bild 👪 🏫 | xz9
+xz9: 今天晚上开家长会。说孩子的问题以前，先说一件好事。|Tonight is parents' evening. Before you talk about a child's problem, mention something good.
+bild 👪 ☕ | fix
+fix: 老师您好，我是王乐的爸爸。他是不是又惹麻烦了？|Hello, I'm Wang Le's father. Is he in trouble again?
+? 你先说什么？|What do you say first?|他很热情，大家都喜欢他。|He's warm-hearted, everybody likes him.|他太吵，没有人喜欢他。|He's too loud, nobody likes him.|他很热情，可是您不热情。|He's warm-hearted, but you aren't.
+fix: 真的吗？他在家总是 说 您 好 。那……作业呢？|Really? At home he's always saying how nice you are. And... his homework?
+? 怎么说作业的问题才客气？|What's a polite way to raise the homework problem?|要是他每天检查书包，就更好了。|It'd be even better if he checked his bag every day.|要是他每天忘了书包，就更好了。|It'd be even better if he forgot his bag every day.|您怎么从来不检查书包？|Why do you never check his bag?
+bild 👪 ☕ | mil
+mil: 我是陈静的妈妈。她在家话很多，为什么在学校不说话？|I'm Chen Jing's mother. She talks a lot at home, why doesn't she speak at school?
+! 你怎么回答？|What do you answer?
+- 她在听，也在想。我们给她一点儿时间。|She's listening and thinking. Let's give her a little time.|jing+2 cls+2|您这么说，我就放心了。|I'm relieved to hear you say that.
+- 我可以请她先跟一个朋友说。|I could let her speak to just one friend first.|jing+2 pair|这个办法好！她喜欢林雨。|That's a good idea! She likes Lin Yu.
+bild 👪 ☕ | nai
+nai: 老师，我是小龙的奶奶。我不认识字，您能给我念一下成绩单吗？|Teacher, I'm Xiaolong's grandmother. I can't read. Could you read me his report?
+> 马小龙　数学：九十八分　语文：八十五分|Ma Xiaolong. Maths: 98. Chinese: 85.
+> 老师的话：小龙又聪明又懂事。他每天照顾妹妹，从来不说累。我们都应该向他学习。|From the teacher: Xiaolong is clever and considerate. He looks after his sister every day and never says he's tired. We should all learn from him.
+? 哪句话是对的？|Which is true?|小龙数学比语文好|Xiaolong is better at maths than at Chinese|小龙语文比数学好|Xiaolong is better at Chinese than at maths|小龙常常说自己很累|Xiaolong often says he's tired
+nai: 念得真好听。能不能……再念一遍？|How lovely it sounds. Could you... read it once more?
+
+# teach5|🚌|春游|The spring outing
+bild 🚌 🌳 | xz9
+xz9: 明天去动物园春游。请把通知发给家长。|Tomorrow is the spring outing to the zoo. Please send the notice to the parents.
+> 通知：|Notice:
+> 明天早上七点半在学校门口集合，八点出发。请带水、午饭和帽子，不要带手机和太多零食。下午四点回到学校。如果下雨，春游改 到 下个 星期一。|We meet at the school gate at half past seven tomorrow and leave at eight. Please bring water, lunch and a hat, but no phones and not too many snacks. We're back at school at four. If it rains, the outing moves to next Monday.
+? 孩子们几点要到？|When must the children be there?|七点半|Half past seven|八点|Eight|四点|Four
+? 要是下雨呢？|And if it rains?|下个 星期一 再 去|They go next Monday|带着雨伞去|They go with umbrellas|四点就回来|They come back at four
+* 中午，你在熊猫馆前面数孩子：二十七、二十八、二十九……少了一个！|At noon you count the children in front of the panda house: 27, 28, 29... one is missing!
+? 先问什么？|What do you ask first?|你们最后在哪儿看见她？|Where did you last see her?|你们最喜欢什么动物？|What's your favourite animal?|午饭好吃吗？|Was lunch good?
+bild 🚌 🐼 | le9
+le9: 陈静不见了！她穿黄色的衣服，背着蓝色的书包。刚才她还在看大象。|Chen Jing is gone! She's wearing yellow and has a blue schoolbag. She was still looking at the elephants just now.
+? 你怎么告诉工作人员？|How do you tell the staff?|她穿黄衣服，背蓝书包。|She's in yellow with a blue bag.|她穿蓝衣服，背黄书包。|She's in blue with a yellow bag.|她穿黄衣服，没背书包。|She's in yellow without a bag.
+bild 🐘 📓 | jing9
+* 大象馆后面，陈静坐在地上，正在写什么。|Behind the elephant house Chen Jing is sitting on the ground, writing something.
+jing9: 老师，您看。这头小象跟着妈妈走，妈妈停，它也停。我想把 它 写 下来。|Teacher, look. The little elephant follows its mother, and when she stops, it stops too. I wanted to write it down.
+! 你怎么说？|What do you say?
+- 写得真好。下次先告诉我，好吗？|That's beautifully written. Next time tell me first, all right?|jing+3 cls+2|好……老师，这是给您的。|All right... Teacher, this is for you.
+- 我们都很担心。先回去，再慢慢写。|We were all worried. Let's go back first, then you can go on writing.|jing+1|对不起。我不会再一个人走了。|I'm sorry. I won't go off alone again.
+
+# teach6|🐘|小象的故事|The story of the little elephant
+bild 🐘 📓 | jing9
+jing9: 老师，我写完了。请您一个人看，不要念给别人听。|Teacher, I've finished it. Please read it by yourself, don't read it to the others.
+> 小象不说话。别的动物都说：“它是不是 不 会 说？”小象听见了，可是没有回答。|The little elephant didn't speak. The other animals all said, "Can't it talk?" The little elephant heard them, but gave no answer.
+> 有一天，河水突然涨起来了。大家都在吵，谁也没注意。小象站起来，大声说：“快跑！”|One day the river suddenly began to rise. Everybody was arguing and nobody noticed. The little elephant stood up and said in a loud voice, "Run!"
+> 所有的动物都 跑 到 了 山上。后来，它们常常问小象：“你为什么以前不说话？”小象说：“因为以前没有重要的事。”|All the animals ran up the hill. Later they often asked the little elephant, "Why did you never speak before?" It said, "Because there was nothing important before."
+? 小象为什么以前不说话？|Why didn't the little elephant speak before?|它觉得没有重要的事|It felt there was nothing important|它不会说话|It couldn't speak|它听不见别人|It couldn't hear the others
+? 这个故事可能在写谁？|Who might this story be about?|陈静自己|Chen Jing herself|王乐|Wang Le|动物园的人|The zoo staff
+! 市里有一个作文比赛。你怎么办？|There's a writing competition in the city. What do you do?
+- 先问陈静愿意不愿意参加。|First ask Chen Jing whether she'd like to enter.|jing+3 askj|……可以。可是不要写我的名字，写“小象”。|...All right. But don't put my name, put "Little Elephant".
+- 告诉她比赛的事，让她自己决定。|Tell her about it and let her decide herself.|jing+3 askj|我想一想……好，我参加！|Let me think... Yes, I'll enter!
+bild 🏆 🏫 | xz9
+* 三个星期以后。|Three weeks later.
+xz9: 第一名！全市第一名！可是谁是“小象”？|First prize! First in the whole city! But who is "Little Elephant"?
+bild 🏆 🏫 | jing9
+* 教室里很安静。陈静慢慢站起来。|The classroom is silent. Slowly Chen Jing gets up.
+jing9: 是我。我想把故事念给大家听。|It's me. I'd like to read the story to everyone.
+= lesson 2
+
+# teach7|📨|两个学校|Two schools
+bild 📨 🍎 | xz9
+xz9: 有人给你写了信。我没看，可是我知道是谁写的。|Someone has written to you. I haven't read it, but I know who it's from.
+> 尊敬的老师：|Dear Teacher,
+> 我们学校很新，每个班只有十五个学生，每个教室都有电脑和空调。您的工资会比现在高一半。|Our school is new, there are only fifteen pupils in a class, and every classroom has computers and air conditioning. Your pay would be half as much again as now.
+> 我们的学生成绩都很好，因为他们考试以后才能进来。我们希望您九月开始上班。|Our pupils all have very good marks, because they must pass a test to get in. We'd like you to start in September.
+? 这个学校的学生为什么成绩好？|Why do this school's pupils have good marks?|考得好才能进来|Only those who do well in the test get in|教室里有空调|The classrooms have air conditioning|九月才开始上课|Lessons only start in September
+bild 📨 🍎 | xiaolong9
+xiaolong9: 老师，大家说您要走了。是真的吗？|Teacher, everyone says you're leaving. Is it true?
+! 你怎么决定？|What do you decide?
+- 我不走。我想看着你们毕业。|I'm not leaving. I want to see you finish school.|staying long+2 cls+6|太好了！王乐，老师不走！|Great! Wang Le, our teacher is staying!
+- 我九月走。可是我会常常回来看你们。|I'm leaving in September. But I'll come back often to see you.|leaving|您说话要算数啊。|You must keep your word.
+= homework 4
+
+# teach8|🎓|毕业|Finishing school
+bild 🎓 🌸 | xz9
+( leaving
+xz9: 你真的来了！孩子们等了你一个早上。|You really came! The children have been waiting for you all morning.
+)
+( staying
+xz9: 三年过得真快。今天你的班要毕业了。|Three years went by so fast. Today your class is finishing.
+)
+bild 🎓 🌸 | le9
+le9: 老师，我把作业带来了！三年来第一次没忘！|Teacher, I've brought my homework! The first time in three years that I haven't forgotten it!
+bild 🎓 🌸 | xiaolong9
+xiaolong9: 妹妹明年也来这个学校。她说，她不会迟到的。|My sister is coming to this school next year. She says she won't be late.
+> 给老师的信：|A letter to our teacher:
+> 您说过，不懂不可怕，不 问 才 可怕。所以我们问了很多问题，有些问题您也不知道答案。您没有生气，您说：“我们一起找吧。”|You once said that not understanding isn't terrible, only not asking is. So we asked a great many questions, and to some of them you didn't know the answer either. You weren't angry. You said, "Let's find out together."
+> 我们会忘记很多东西，可是不会忘记这句话。|We'll forget many things, but not that sentence.
+> 三年二班　三十个人|Class 3-2, all thirty of us
+? 老师不知道答案的时候，说了什么？|What did the teacher say when not knowing the answer?|我们一起找吧|Let's find out together|你们不应该问|You shouldn't ask|我明天告诉你们|I'll tell you tomorrow
+bild 🎓 🌸 | jing9
+jing9: 老师，这封信是我写的。大家都帮忙了。|Teacher, I wrote this letter. Everybody helped.
+! 你最后说什么？|What do you say at the end?
+- 今天没有作业。|There's no homework today.|end1|耶！！！|Yay!!!
+- 有空的时候，回来看看。|Come back and see us when you have time.|end2|一定！说话算数！|We will! We promise!
+
+# mem_teach|🍎|一封新书的请帖|An invitation to a new book
+bild 📖 🍵 | lebig9
+lebig9: 老师！还认识我吗？我是王乐。我现在也当老师，我的学生比我还吵！|Teacher! Do you still know me? I'm Wang Le. I'm a teacher too now, and my pupils are even noisier than I was!
+? 王乐现在做什么工作？|What's Wang Le's job now?|老师|Teacher|作家|Writer|医生|Doctor
+> 请帖|Invitation
+> 我的新书《小象不说话》星期六下午三点在书店开始卖。这本书是写给一位老师的。|My new book "The Little Elephant Doesn't Speak" goes on sale at the bookshop on Saturday at three. This book is written for a teacher.
+> 请您一定来。第一本是您的。　陈静|Please do come. The first copy is yours. Chen Jing
+? 这本书是写给谁的？|For whom is the book written?|你|You|王乐|Wang Le|书店的老板|The owner of the bookshop
+lebig9: 小龙开车来接我们。放心，他现在从来不迟到。|Xiaolong is picking us up by car. Don't worry, he's never late these days.
+! 你怎么回答？|What do you answer?
+- 走吧！我要坐在第一排。|Let's go! I want to sit in the front row.||您坐第一排，我坐您旁边。|You in the front row, and me next to you.
+- 等一下，我找一支红笔。|Wait a moment, I'll get a red pen.||老师！书已经改好了！|Teacher! The book has already been corrected!

@@ -1,0 +1,237 @@
+# The café in ten episodes, after the German game (same rules: 70-cafe.js). Money in the effects is in units of ten yuan.
+
+# cafe1|🔑|自己的店|A place of your own
+bild ☕ 📰 | pal
+* 你存了三万块钱。不算多，可是够开始了。|You have saved 30,000 yuan. That's not much, but it's enough for a start.
+pal: 我帮你找了三个广告。看仔细一点儿，不然会很贵！|I've found three ads for you. Read them carefully, or it will get expensive!
+> 一、大学旁边的店，每个月租金九千六。学生很多，可是他们没什么钱。|1. Shop by the university, rent 9,600 a month. Lots of students, but they don't have much money.
+> 二、广场上的店，每个月租金一万五。人人都从这里经过，还有游客。|2. Shop on the square, rent 15,000 a month. Everybody comes past here, tourists too.
+> 三、公园旁边的小店，每个月租金六千四。又安静又漂亮，可是位子很少。|3. Small shop by the park, rent 6,400 a month. Quiet and pretty, but only a few seats.
+? 哪个店的租金最便宜？|Which shop has the lowest rent?|公园旁边的|the one by the park|广场上的|the one on the square|大学旁边的|the one by the university
+? 在哪儿咖啡不能卖得太贵？|Where mustn't the coffee be too expensive?|在大学旁边|by the university|在广场上|on the square|在公园旁边|by the park
+! 你租哪个店？|Which shop do you rent?
+- 大学旁边的店|the shop by the university|ort:uni|好主意，学生一天到晚喝咖啡。|Good idea, students drink coffee from morning till night.
+- 广场上的店|the shop on the square|ort:markt|胆子真大！那就得有很多客人。|Brave! But then you'll need a lot of customers.
+- 公园旁边的店|the shop by the park|ort:park|不错！从小店开始，慢慢来。|Nice! Start small and take your time.
+bild 🗝️ 📋 | fang9
+fang9: 你好，我是房东，姓马。签合同以前，请 你 好好 看 一 遍。|Hello, I'm the landlady, my name is Ma. Please read the contract carefully before you sign.
+> 每个月一号交房租。|The rent is paid on the first of every month.
+> 晚上十点以后，外面不能放音乐。|No music outside after ten at night.
+> 不想租了，要提前三个月告诉房东。|Anyone who wants to leave must tell the landlady three months in advance.
+> 修东西，一千块以下由租客自己付。|Repairs under 1,000 yuan are paid by the tenant.
+? 水龙头坏了，要花六百块。谁付钱？|The tap is broken and costs 600 yuan. Who pays?|你自己|you yourself|马阿姨|Mrs Ma|谁也不用付|nobody
+? 你想十二月搬走，什么时候要告诉房东？|You want to leave in December. When must you tell the landlady?|九月|in September|十一月|in November|十二月|in December
+fang9: 你都看懂了，我很放心。给，这是钥匙！|You've understood it all, that puts my mind at rest. Here are the keys!
+! 墙都是灰色的。你怎么办？|The walls are all grey. What do you do?
+- 我自己刷。|I'll paint them myself.|geld-80 farbe|自己刷？小心地板啊！|Yourself? Mind the floor!
+- 我请人来刷。|I'll get somebody to paint them.|geld-400 farbe|那明天晚上就能弄好。|Then it'll be done by tomorrow evening.
+- 我买几 盆 花就行。|I'll just buy a few potted plants.|geld-60 pflanze|有花就是好看。|Flowers always look nice.
+= name
+
+# cafe2|📋|菜单|The menu
+bild ☕ 📋 | pal
+pal: 咖啡馆要有一张好菜单。可是什么东西配什么地方，要想清楚。|A café needs a good menu. But you have to think about what suits which place.
+> 夏天，冷饮和冰淇淋卖得最好。|In summer, cold drinks and ice cream sell best.
+> 外面又冷又下雨的时候，大家想喝汤、喝热茶。|When it's cold and rainy outside, people want soup and hot tea.
+> 蛋糕、汤和沙拉放不了多久，卖不完只好扔掉。|Cake, soup and salad don't keep. What isn't sold has to be thrown away.
+> 咖啡、茶、汽水和冰淇淋可以留到下个星期。|Coffee, tea, fizzy drinks and ice cream can be kept until next week.
+? 什么东西下个星期还能卖？|What can still be sold next week?|汽水|the fizzy drinks|蛋糕|the cake|沙拉|the salad
+? 下雪了，客人想要什么？|It's snowing. What do customers want?|一 碗 热 汤|a bowl of hot soup|一盘冷沙拉|a plate of cold salad|一个大冰淇淋|a big ice cream
+= karte
+( ort=uni
+pal: 别忘了，学生先看价格，再看别的。|Don't forget, students look at the price first.
+)
+( ort=markt
+pal: 在广场上可以卖得贵一点儿，不过东西也要好。|On the square you can charge a bit more, but it has to be good too.
+)
+( ort=park
+pal: 公园里有很多带孩子的人。甜的东西一定卖得好。|There are lots of people with children in the park. Sweet things are sure to sell.
+)
+> 新店星期一开门！第一杯咖啡不要钱。|New café, opening on Monday! The first coffee is free.
+? 你的海报上写了什么？|What does your poster say?|第一杯咖啡免费|the first coffee is free|第一杯咖啡更贵|the first coffee costs more|星期一不开门|closed on Monday
+! 你把海报贴在哪儿？|Where do you put up the poster?
+- 整条街都贴|all along the street|geld-40 ruf+6|现在没有人不知道了。|Now there's nobody who doesn't know.
+- 只贴在我的门上|only on my door|ruf+1|希望有人从这儿经过。|Let's hope somebody comes past.
+
+# cafe3|🎈|开门了|The opening
+bild ☕ 🎈 | pal
+pal: 今天开门！我请了一天假来帮你。|Opening day! I've taken a day off to help you.
+pal: 先听天气，再订东西。别订得太多！|First listen to the weather, then order. Don't order too much!
+= woche warm normal
+pal: 你一个人忙不过来。得找人帮忙。|You can't manage all this alone. You need to find help.
+
+# cafe4|🙋|找人帮忙|Finding staff
+bild ☕ 📄 | pal
+pal: 有三个人想 来 工作。先看看他们写了什么。|Three people would like to work here. Read what they wrote first.
+> 小陈：我在酒店工作过八年。可惜周末我没有时间。|Xiao Chen: I worked in a hotel for eight years. Unfortunately I have no time at weekends.
+> 阿明：我是大学生，想找个工作。没有经验，可是我天天都很开心。|Ah Ming: I'm a student looking for a job. I have no experience, but I'm cheerful every day.
+> 老周：我会做面包和蛋糕。我不太爱跟人说话。|Lao Zhou: I can bake bread and cakes. I don't much like talking to people.
+? 谁已经有经验了？|Who already has experience?|小陈|Xiao Chen|阿明|Ah Ming|老周|Lao Zhou
+? 谁星期六不能来？|Who can't come on Saturdays?|小陈|Xiao Chen|阿明|Ah Ming|老周|Lao Zhou
+? 谁更喜欢待在厨房里？|Who would rather stay in the kitchen?|老周|Lao Zhou|阿明|Ah Ming|小陈|Xiao Chen
+! 你选谁？|Whom do you choose?
+- 小陈|Xiao Chen|team:chen9 ruf+4|选得好。怎么照顾客人，她都知道。|Good choice. She knows all about looking after customers.
+- 阿明|Ah Ming|team:ming9 ruf+2|他真有意思！可是他会 不 会 迟到？|He's fun! But will he be late?
+- 老周|Lao Zhou|team:zhou9 ruf+3|以后店里都是面包的香味了。|From now on the place will smell of fresh bread.
+( team=chen9
+bild ☕ 📄 | chen9
+chen9: 我很高兴能来这儿工作！请问，一个小时多少钱？|I'm very happy to work here! May I ask, how much is it an hour?
+)
+( team=ming9
+bild ☕ 📄 | ming9
+ming9: 太棒了！我只晚了十分钟，对吧？一个小时多少钱？|Great! I'm only ten minutes late, right? How much is it an hour?
+)
+( team=zhou9
+bild ☕ 📄 | zhou9
+zhou9: 谢谢。我五点来，八点就都做好了。一个小时多少钱？|Thank you. I'll come at five and everything will be ready by eight. How much is it an hour?
+)
+! 你怎么回答？|What do you answer?
+- 三十块|thirty yuan|ruf+3 fair|很合理。明天见！|That's fair. See you tomorrow!
+- 二十五块，中午管饭|twenty-five yuan, lunch included|ruf+2 fair|有饭吃，好啊！明天见！|Lunch included, good! See you tomorrow!
+- 这个以后再说。|We'll talk about that later.|ruf-3 geizig|这样啊……我还是想早点儿知道。|I see... I'd still like to know soon.
+= woche regen normal
+
+# cafe5|🌡️|太热了|The heatwave
+bild ☕ 🌡️ | pal
+pal: 最近谁见面都说天气。你的冷饮够吗？|Everybody talks about nothing but the weather. Have you got enough cold drinks?
+( geizig
+pal: 对了，你的人还在等你说工资的事呢。|By the way, your people are still waiting to hear about their pay.
+! 你怎么跟他们说？|What do you tell them?
+- 三十块，从今天开始。|Thirty yuan, starting today.|ruf+3 fair|终于说了！|At last!
+- 现在没有钱。|There's no money right now.|ruf-4|这话谁都不爱听。|Nobody likes hearing that.
+)
+= woche heiss normal
+pal: 天太热，四号桌的老爷爷睡着了。怎么办？|It's so hot that the old gentleman at table four has fallen asleep. What shall we do?
+! 你怎么做？|What do you do?
+- 给他倒 一 杯 水。|Pour him a glass of water.|ruf+4 opahe|你看，他笑了！他姓何，说明天还来。|Look, he's smiling! His name is He, and he says he'll come again tomorrow.
+- 让他睡吧。|Let him sleep.|ruf+2 opahe|他醒了，说这儿的椅子比家里的还舒服。他姓何。|He woke up and says the chairs here are even more comfortable than at home. His name is He.
+- 叫醒他，我们需要桌子。|Wake him up, we need the table.|ruf-3|他一句话也没说就走了。|He left without a single word.
+
+# cafe6|🔍|检查员来了|The inspector is here
+bild ☕ 🔍 | cha9
+cha9: 早上好，我来检查食品安全。请让我看看厨房。|Good morning, I'm here to check food safety. Please show me the kitchen.
+> 冰箱里不能超过五度。|The fridge must not be over five degrees.
+> 做饭以前一定要洗手。|Hands must be washed before cooking.
+> 每个盒子上都要写日期。|Every box must have a date on it.
+> 动物不能进厨房。|No animals in the kitchen.
+? 你的冰箱是九度。怎么办？|Your fridge is at nine degrees. What do you do?|把它调冷一点儿|turn it colder|把它调热一点儿|turn it warmer|把它搬到外面|move it outside
+? 盒子里有汤，可是上面什么也没写。少了什么？|There's soup in a box, but nothing is written on it. What is missing?|日期|the date|价格|the price|勺子|the spoon
+? 一只猫坐在桌子上。你怎么说？|A cat is sitting on the table. What do you say?|猫得马上出去。|The cat must go out at once.|猫得马上做饭。|The cat must cook at once.|猫可以留在这儿。|The cat may stay here.
+cha9: 很好。可是这儿的地上有面粉。|Very good. But there's flour on the floor here.
+! 你怎么回答？|What do you answer?
+- 您说得对，我马上擦干净。|You're right, I'll clean it up right away.|ruf+4 sauber|这样才对。这张笑脸，请贴在门上。|That's how it should be. Please put this smiley on your door.
+- 那不是面粉，是雪。|That isn't flour, it's snow.|ruf-2|真幽默。我下个月再来。|Very funny. I'll be back next month.
+- 您要不要来 一 块 蛋糕？|Would you like a piece of cake?|ruf-5|工作的时候我不能收东西。这个我要记下来！|I'm not allowed to take anything at work. I'm writing that down!
+= woche warm baustelle
+
+# cafe7|🔧|咖啡机坏了|The coffee machine is broken
+bild ☕ 🔧 | pal
+* 星期一早上七点，咖啡机响了一声，就停了。|Monday, seven in the morning. The coffee machine makes one noise and stops.
+( team=ming9
+bild ☕ 🔧 | ming9
+ming9: 我得告诉你一件事。我忘了加水。真的对不起。|I have to tell you something. I forgot to add water. I'm really sorry.
+! 你怎么跟阿明说？|What do you say to Ah Ming?
+- 没事，谁都会忘。|It's all right, anybody can forget.|ruf+3 nett|谢谢！今天我晚点儿下班。|Thank you! I'll stay longer today.
+- 我要从你的工资里扣。|I'll take it out of your wages.|geld+30 ruf-4|哦……好吧。|Oh... All right.
+)
+( !team=ming9
+pal: 星期一没有咖啡！这可不得了。|No coffee on a Monday! That's a disaster.
+)
+bild 📞 🔧 | fix
+fix: 喂，修咖啡机的。哪儿坏了？|Hello, coffee machine repairs. What's broken?
+? 你在电话里怎么说？|What do you say on the phone?|机器开着，可是不出水。|The machine is on, but no water comes out.|机器开着，可是不出门。|The machine is on, but it doesn't go out.|机器关着，可是一直出水。|The machine is off, but water keeps coming out.
+fix: 我今天来，一千八；明天来，只要一千二。|If I come today it's 1,800; tomorrow only 1,200.
+> 新机器，快一倍，只要七千块！两年内坏了，免费修。|New machine, twice as fast, only 7,000 yuan! If it breaks within two years, we repair it for free.
+? 新机器好在哪儿？|What's good about the new machine?|比以前快|It's faster than before|比以前安静|It's quieter than before|不要钱|It costs nothing
+! 你怎么决定？|What do you decide?
+- 请您今天来修！|Please come and repair it today!|geld-180 ok7|一个小时以后到。|I'll be there in an hour.
+- 明天来也行。|Tomorrow is fine too.|geld-120 ruf-4 ok7|好，那今天只有茶了。|Fine, then there's only tea today.
+- 我买新的。|I'll buy the new one.|geld-700 ruf+5 neu7|您一定会喜欢！|You're going to love it!
+= woche kalt normal
+
+# cafe8|🕵️|神秘的客人|The secret guest
+bild ☕ 🕵️ | pal
+pal: 你听说了吗？报纸的苏记者正在偷偷地试城里的每 一 家 咖啡馆！|Have you heard? Su from the newspaper is secretly trying every café in town!
+> 她总是一个人来。|She always comes alone.
+> 她每样东西都点一点儿。|She orders a little of everything.
+> 有人看着的时候，她从来不写字。|She never writes while somebody is watching.
+bild ☕ 🕵️ |
+> 一号桌：一个女人带着两个孩子。|Table one: a woman with two children.
+> 二号桌：一个年轻人在大本子上写字。|Table two: a young man writing in a big notebook.
+> 三号桌：一个女人先吃蛋糕，再喝汤，最后喝茶。|Table three: a woman who has the cake first, then the soup, and finally the tea.
+? 苏记者坐在哪儿？|Where is the journalist sitting?|三号桌|at table three|二号桌|at table two|一号桌|at table one
+? 为什么不是那个年轻人？|Why isn't it the young man?|因为他当着大家的面写字|because he writes in front of everybody|因为他带着两个孩子|because he has two children with him|因为他什么都点了一点儿|because he ordered a little of everything
+! 你现在怎么做？|What do you do now?
+- 跟对别的客人一样|treat her like any other guest|ruf+6 echt|这就对了。真的东西不怕别人看。|That's right. What's genuine needn't fear being looked at.
+- 送她一个大蛋糕|give her a big cake|ruf-2 geld-30|哎呀，现在她知道你知道了。|Oh dear, now she knows that you know.
+bild ☕ 🕵️ | su9
+su9: 你认出我了，对不对？明天请看报纸。|You recognised me, didn't you? Have a look at the paper tomorrow.
+( ruf>59
+> 一走进这家咖啡馆，就像回到了家。四颗星！|Walking into this café is like coming home. Four stars!
+? 苏记者觉得怎么样？|What did the journalist think?|她很喜欢|She liked it a lot|她不喜欢|She didn't like it|她只喜欢茶|She only liked the tea
+)
+( ruf<60
+> 想法不错，可是有些地方还要努力。两颗星。|A nice idea, but some things still need work. Two stars.
+? 苏记者觉得怎么样？|What did the journalist think?|还有一些问题|There are still some problems|一点儿问题也没有|There are no problems at all|她没喝到咖啡|She didn't get any coffee
+)
+= woche regen messe
+
+# cafe9|💐|一个大订单|A big order
+bild ☕ 💐 | pal
+pal: 有你的邮件！有人想在我们店里办婚礼。|An e-mail for you! Somebody wants to hold a wedding at our place.
+> 您好！我们五月十二号结婚，想请四十个客人到您的店里来。|Hello! We're getting married on the twelfth of May and would like to invite forty guests to your café.
+> 有六个客人不吃肉，我姐姐不能吃花生。|Six of them don't eat meat, and my sister can't eat peanuts.
+> 我们想从下午两点用到晚上八点。|We'd like to have it from two in the afternoon till eight in the evening.
+? 新郎新娘也要坐。你要准备多少个位子？|The bride and groom want to sit too. How many seats do you prepare?|四十二 个|forty-two|四十个|forty|三十六个|thirty-six
+? 姐姐可以吃什么蛋糕？|Which cake can the sister eat?|没有花生的苹果蛋糕|the apple cake without peanuts|有苹果的花生蛋糕|the peanut cake with apple|有花生的苹果蛋糕|the apple cake with peanuts
+? 婚礼一共几个小时？|How many hours does the wedding last?|六个小时|six hours|八个小时|eight hours|四个小时|four hours
+! 你要多少钱？|How much do you ask?
+- 六千块|6,000 yuan|geld+600 ruf+5 hoch|这个价格很好，他们马上就同意了！|A good price, they agreed at once!
+- 九千块|9,000 yuan|geld+900 ruf-2 hoch|他们想了很久，最后还是同意了。|They thought about it for a long time, but agreed in the end.
+- 不要钱，算我送的。|Nothing, it's my present.|geld-200 ruf+12 hoch|不要钱？你疯了！不过现在大家都 在 说 你 好。|Nothing? You're mad! But now everybody has good things to say about you.
+( opahe
+* 婚礼那天，何爷爷站在门口。新娘是他的孙女。|On the day of the wedding old Mr He is standing at the door. The bride is his granddaughter.
+? 何爷爷是谁？|Who is old Mr He?|新娘的爷爷|the bride's grandfather|新娘的爸爸|the bride's father|新娘的弟弟|the bride's brother
+)
+= woche warm fest
+
+# cafe10|🏆|有人要买你的店|Somebody wants to buy your café
+bild 💼 🧾 | qian9
+qian9: 你好，我姓钱，是“快快咖啡”的经理。我们想买你的店。|Hello, my name is Qian, I'm the manager of "Fast Fast Coffee". We'd like to buy your café.
+> 我们付给你十万块。|We pay you 100,000 yuan.
+> 店 要 改 名字，以后用机器，不用人。|The café gets a new name, and from then on there will be machines instead of people.
+> 五年内，你不能在这条街上再开咖啡馆。|For five years you may not open another café in this street.
+? 在你店里工作的人会怎么样？|What will happen to the people working for you?|他们会没有工作|They'll lose their jobs|他们的工资会更高|They'll be paid more|他们会得到新机器|They'll get new machines
+? 你能不能在旁边再 开 一 家？|Can you open another one next door?|五年以后才能|only after five years|五个星期以后就能|after just five weeks|马上就能|right away
+( team=chen9
+bild 💼 🧾 | chen9
+chen9: 我听说了。不管你怎么决定，这都是我最喜欢的一个工作。|I heard. Whatever you decide, this is the job I've liked best.
+)
+( team=ming9
+bild 💼 🧾 | ming9
+ming9: 这个星期我一次也没迟到。别把 我们 卖 了，好不好？|I haven't been late once this week. Don't sell us, please?
+)
+( team=zhou9
+bild 💼 🧾 | zhou9
+zhou9: 你知道，我话不多。可是你不在，我也不在这儿做面包了。|You know I don't talk much. But if you're not here, I won't be baking here either.
+)
+! 你卖不卖？|Do you sell?
+- 不卖，多少钱都不卖！|No, not for any money!|ruf+10 keep|我就知道！今天大家都有蛋糕吃。|I knew it! Cake for everyone today.
+- 我想自己买第二家店。|I'd rather buy a second shop myself.|ruf+6 keep zwei|第二家？那我们得多找几个人了！|A second one? Then we'll have to find a few more people!
+- 卖吧。我想休息一下。|Yes, sell. I'd like a rest.|sold|我明白。那我们最后一起喝 一 杯 咖啡吧。|I understand. Then let's have one last coffee together.
+
+# mem_cafe|☕|老地方|The old place
+bild ☕ 📷 | pal
+pal: 你还记得第一天吗？你把盐放进了咖啡里！|Do you remember the first day? You put salt in the coffee!
+( keep
+* 你的店还在。墙上有一张照片，是开门那天拍的。|Your café is still there. On the wall is a photo taken on the opening day.
+)
+( sold
+* “快快咖啡”两年就关门了。现在，那儿又 是 一 家 小咖啡馆，老板很年轻。|"Fast Fast Coffee" closed after two years. Now it's a little café again, and the owner is very young.
+)
+bild ☕ 📷 | ming9
+ming9: 老板！这里有一个位子，一直给你留着。|Boss! There's a seat here that has always been kept for you.
+? 这个位子是给谁的？|For whom is the seat?|给你的|for you|给阿明的|for Ah Ming|给猫的|for the cat
+! 你点什么？|What do you order?
+- 一杯咖啡，不要盐。|A coffee, no salt.||哈哈哈，老板还是老板！|Hahaha, once a boss, always a boss!
+- 跟以前一样，一杯热茶。|A hot tea, same as ever.||马上来！今天不收你的钱。|Coming right up! It's on the house today.

@@ -285,7 +285,7 @@
 ],
 "打包": [
 "dǎ bāo",
-"to take food away; to pack"
+"to pack up food to take away"
 ],
 "找": [
 "zhǎo",
@@ -2165,7 +2165,7 @@
 ],
 "消息": [
 "xiāo xi",
-"message; news"
+"news"
 ],
 "认识": [
 "rèn shi",
@@ -2189,7 +2189,7 @@
 ],
 "买单": [
 "mǎi dān",
-"the bill please; to pay the bill"
+"to pay the bill"
 ],
 "二等座": [
 "èr děng zuò",
@@ -2589,7 +2589,7 @@
 ],
 "停水": [
 "tíng shuǐ",
-"water supply cut off"
+"to cut off the water"
 ],
 "儿童公园": [
 "ér tóng gōng yuán",
@@ -2681,7 +2681,7 @@
 ],
 "家长会": [
 "jiā zhǎng huì",
-"parents' evening"
+"parents’ evening"
 ],
 "对牛弹琴": [
 "duì niú tán qín",
@@ -3345,7 +3345,7 @@
 ],
 "大巴": [
 "dà bā",
-"coach; big bus"
+"coach (bus)"
 ],
 "不用": [
 "bù yòng",
@@ -5226,5 +5226,833 @@
 "出事": [
 "chū shì",
 "to have an accident, to get into trouble"
+],
+"小雪": [
+"Xiǎo xuě",
+"Xiaoxue (a name)"
+],
+"小兰": [
+"Xiǎo lán",
+"Xiaolan (a name)"
+],
+"小山": [
+"Xiǎo shān",
+"Xiaoshan (a name); little hill"
+],
+"高文山": [
+"Gāo Wén shān",
+"Gao Wenshan (a name)"
+],
+"白大褂": [
+"bái dà guà",
+"white coat of a doctor"
+],
+"算账": [
+"suàn zhàng",
+"to do the accounts"
+],
+"三十七": [
+"sān shí qī",
+"thirty-seven"
+],
+"高烧": [
+"gāo shāo",
+"high fever"
+],
+"肠胃": [
+"cháng wèi",
+"stomach and intestines"
+],
+"红点": [
+"hóng diǎn",
+"red spot"
+],
+"安神": [
+"ān shén",
+"calming"
+],
+"胃病": [
+"wèi bìng",
+"stomach complaint"
+],
+"胃药": [
+"wèi yào",
+"stomach medicine"
+],
+"扭伤": [
+"niǔ shāng",
+"sprain; to sprain"
+],
+"止疼药": [
+"zhǐ téng yào",
+"painkiller"
+],
+"中毒": [
+"zhòng dú",
+"to be poisoned"
+],
+"病历": [
+"bìng lì",
+"medical record"
+],
+"青霉素": [
+"qīng méi sù",
+"penicillin"
+],
+"药箱": [
+"yào xiāng",
+"medicine box"
+],
+"感冒药": [
+"gǎn mào yào",
+"cold medicine"
+],
+"中药": [
+"zhōng yào",
+"Chinese herbal medicine"
+],
+"建筑师": [
+"jiàn zhù shī",
+"architect"
+],
+"职员": [
+"zhí yuán",
+"office worker, employee"
+],
+"热茶": [
+"rè chá",
+"hot tea"
+],
+"夜班": [
+"yè bān",
+"night shift"
+],
+"实习": [
+"shí xí",
+"to do practical training"
+],
+"院长": [
+"yuàn zhǎng",
+"director of a hospital"
+],
+"屋顶": [
+"wū dǐng",
+"roof"
+],
+"王乐": [
+"Wáng Lè",
+"Wang Le (a name)"
+],
+"陈静": [
+"Chén Jìng",
+"Chen Jing (a name)"
+],
+"马小龙": [
+"Mǎ Xiǎo lóng",
+"Ma Xiaolong (a name)"
+],
+"小龙": [
+"Xiǎo lóng",
+"Xiaolong (a name); little dragon"
+],
+"林雨": [
+"Lín Yǔ",
+"Lin Yu (a name)"
+],
+"孩子们": [
+"hái zi men",
+"the children"
+],
+"快快": [
+"kuài kuài",
+"quickly"
+],
+"晚点儿": [
+"wǎn diǎnr",
+"a bit later"
+],
+"第十二": [
+"dì shí èr",
+"twelfth"
+],
+"第二十": [
+"dì èr shí",
+"twentieth"
+],
+"小象": [
+"xiǎo xiàng",
+"little elephant"
+],
+"熊猫馆": [
+"xióng māo guǎn",
+"panda house"
+],
+"大象馆": [
+"dà xiàng guǎn",
+"elephant house"
+],
+"成绩单": [
+"chéng jì dān",
+"school report"
+],
+"春游": [
+"chūn yóu",
+"spring outing"
+],
+"请帖": [
+"qǐng tiě",
+"invitation card"
+],
+"作文": [
+"zuò wén",
+"essay, composition"
+],
+"工作人员": [
+"gōng zuò rén yuán",
+"staff"
+],
+"校长": [
+"xiào zhǎng",
+"head teacher, principal"
+],
+"小陈": [
+"Xiǎo Chén",
+"Xiao Chen (a name)"
+],
+"阿明": [
+"Ā Míng",
+"Ah Ming (a name)"
+],
+"老周": [
+"Lǎo Zhōu",
+"Lao Zhou (a name)"
+],
+"检查员": [
+"jiǎn chá yuán",
+"inspector"
+],
+"三明治": [
+"sān míng zhì",
+"sandwich"
+],
+"美食节": [
+"měi shí jié",
+"food festival"
+],
+"马戏团": [
+"mǎ xì tuán",
+"circus"
+],
+"修路": [
+"xiū lù",
+"to mend the road"
+],
+"书展": [
+"shū zhǎn",
+"book fair"
+],
+"老地方": [
+"lǎo dì fang",
+"the usual place, the old place"
+],
+"咖啡机": [
+"kā fēi jī",
+"coffee machine"
+],
+"租客": [
+"zū kè",
+"tenant"
+],
+"冷饮": [
+"lěng yǐn",
+"cold drink"
+],
+"名声": [
+"míng shēng",
+"reputation"
+],
+"朋友们": [
+"péng you men",
+"friends"
+],
+"不得了": [
+"bù dé liǎo",
+"extremely; terrible"
+],
+"月底": [
+"yuè dǐ",
+"end of the month"
+],
+"新娘": [
+"xīn niáng",
+"bride"
+],
+"新郎": [
+"xīn láng",
+"groom"
+],
+"预报": [
+"yù bào",
+"forecast"
+],
+"特意": [
+"tè yì",
+"specially"
+],
+"牵": [
+"qiān",
+"to lead by the hand or on a leash"
+],
+"亏": [
+"kuī",
+"to lose money"
+],
+"小林": [
+"Xiǎo Lín",
+"Xiao Lin (a name)"
+],
+"老赵": [
+"Lǎo Zhào",
+"Lao Zhao (a name)"
+],
+"小吴": [
+"Xiǎo Wú",
+"Xiao Wu (a name)"
+],
+"太阳伞": [
+"tài yáng sǎn",
+"parasol"
+],
+"送货单": [
+"sòng huò dān",
+"delivery note"
+],
+"音乐节": [
+"yīn yuè jié",
+"music festival"
+],
+"图纸": [
+"tú zhǐ",
+"drawing, plan"
+],
+"推荐信": [
+"tuī jiàn xìn",
+"letter of recommendation"
+],
+"回复": [
+"huí fù",
+"to reply; reply"
+],
+"团队": [
+"tuán duì",
+"team"
+],
+"退掉": [
+"tuì diào",
+"to send back"
+],
+"去掉": [
+"qù diào",
+"to take out"
+],
+"急事": [
+"jí shì",
+"urgent matter"
+],
+"早日": [
+"zǎo rì",
+"soon"
+],
+"康复": [
+"kāng fù",
+"to recover"
+],
+"数字": [
+"shù zì",
+"number, figure"
+],
+"传话": [
+"chuán huà",
+"to pass on a message"
+],
+"挡": [
+"dǎng",
+"to keep off, to block"
+],
+"泡": [
+"pào",
+"to brew (tea); to soak"
+],
+"舍不得": [
+"shě bu de",
+"not to have the heart to, to be loath to part with"
+],
+"雨伞": [
+"yǔ sǎn",
+"umbrella"
+],
+"表": [
+"biǎo",
+"form; table; watch"
+],
+"家里人": [
+"jiā lǐ rén",
+"family members"
+],
+"尽快": [
+"jìn kuài",
+"as soon as possible"
+],
+"水印": [
+"shuǐ yìn",
+"water stain, water mark"
+],
+"随时": [
+"suí shí",
+"at any time"
+],
+"周家": [
+"Zhōu jiā",
+"the Zhou family"
+],
+"签名": [
+"qiān míng",
+"to sign; signature"
+],
+"第一条": [
+"dì yī tiáo",
+"first clause"
+],
+"回信": [
+"huí xìn",
+"letter of reply"
+],
+"六楼": [
+"liù lóu",
+"sixth floor (fifth in Britain)"
+],
+"布置": [
+"bù zhì",
+"to furnish, to arrange"
+],
+"商量": [
+"shāng liang",
+"to talk over"
+],
+"最远": [
+"zuì yuǎn",
+"furthest"
+],
+"角落": [
+"jiǎo luò",
+"corner"
+],
+"没办法": [
+"méi bàn fǎ",
+"there's nothing to be done"
+],
+"怎么回事": [
+"zěn me huí shì",
+"what's going on?"
+],
+"慢慢来": [
+"màn màn lái",
+"take your time"
+],
+"祝你好运": [
+"zhù nǐ hǎo yùn",
+"good luck"
+],
+"真倒霉": [
+"zhēn dǎo méi",
+"what rotten luck"
+],
+"我也是": [
+"wǒ yě shì",
+"me too"
+],
+"无所谓": [
+"wú suǒ wèi",
+"I don't mind; it doesn't matter"
+],
+"别提了": [
+"bié tí le",
+"don't even ask"
+],
+"说来话长": [
+"shuō lái huà cháng",
+"it's a long story"
+],
+"你说呢": [
+"nǐ shuō ne",
+"what do you think?"
+],
+"来得及": [
+"lái de jí",
+"there's still time"
+],
+"来不及了": [
+"lái bu jí le",
+"it's too late, there's no time left"
+],
+"我请客": [
+"wǒ qǐng kè",
+"it's on me"
+],
+"各付各的": [
+"gè fù gè de",
+"everybody pays for themselves"
+],
+"别开玩笑了": [
+"bié kāi wán xiào le",
+"stop joking"
+],
+"听你的": [
+"tīng nǐ de",
+"as you say, you decide"
+],
+"一言为定": [
+"yì yán wéi dìng",
+"it's a deal"
+],
+"不见不散": [
+"bú jiàn bú sàn",
+"I'll be there, see you there"
+],
+"包在我身上": [
+"bāo zài wǒ shēn shang",
+"leave it to me"
+],
+"说曹操曹操到": [
+"shuō Cáo Cāo Cáo Cāo dào",
+"speak of the devil"
+],
+"不一定": [
+"bù yí dìng",
+"not necessarily"
+],
+"看你的了": [
+"kàn nǐ de le",
+"it's up to you now"
+],
+"劳驾": [
+"láo jià",
+"excuse me, would you mind"
+],
+"哪里哪里": [
+"nǎ li nǎ li",
+"not at all, you're too kind"
+],
+"一路顺风": [
+"yí lù shùn fēng",
+"have a good trip"
+],
+"多多关照": [
+"duō duō guān zhào",
+"I look forward to working with you"
+],
+"算我一个": [
+"suàn wǒ yí gè",
+"count me in"
+],
+"不虚此行": [
+"bù xū cǐ xíng",
+"well worth the trip"
+],
+"入乡随俗": [
+"rù xiāng suí sú",
+"when in Rome, do as the Romans do"
+],
+"百闻不如一见": [
+"bǎi wén bù rú yí jiàn",
+"seeing is believing"
+],
+"该我了": [
+"gāi wǒ le",
+"it's my turn"
+],
+"不好说": [
+"bù hǎo shuō",
+"hard to say"
+],
+"赶时间": [
+"gǎn shí jiān",
+"to be in a hurry"
+],
+"说实话": [
+"shuō shí huà",
+"to be honest"
+],
+"小事一桩": [
+"xiǎo shì yì zhuāng",
+"it's nothing, a piece of cake"
+],
+"有两下子": [
+"yǒu liǎng xià zi",
+"to really know one's stuff"
+],
+"有话直说": [
+"yǒu huà zhí shuō",
+"say it straight out"
+],
+"下不为例": [
+"xià bù wéi lì",
+"just this once"
+],
+"一分钱一分货": [
+"yì fēn qián yì fēn huò",
+"you get what you pay for"
+],
+"熟能生巧": [
+"shú néng shēng qiǎo",
+"practice makes perfect"
+],
+"心里有数": [
+"xīn li yǒu shù",
+"to know exactly where one stands"
+],
+"伤脑筋": [
+"shāng nǎo jīn",
+"a real headache"
+],
+"打交道": [
+"dǎ jiāo dào",
+"to deal with (people)"
+],
+"走后门": [
+"zǒu hòu mén",
+"to pull strings"
+],
+"炒鱿鱼": [
+"chǎo yóu yú",
+"to give somebody the sack"
+],
+"开夜车": [
+"kāi yè chē",
+"to work late into the night"
+],
+"你拿主意": [
+"nǐ ná zhǔ yi",
+"you decide"
+],
+"吃一堑长一智": [
+"chī yí qiàn zhǎng yí zhì",
+"you learn from your mistakes"
+],
+"失败是成功之母": [
+"shī bài shì chéng gōng zhī mǔ",
+"failure is the mother of success"
+],
+"心急吃不了热豆腐": [
+"xīn jí chī bu liǎo rè dòu fu",
+"haste makes waste"
+],
+"将就": [
+"jiāng jiu",
+"to make do"
+],
+"过日子": [
+"guò rì zi",
+"to live one's daily life"
+],
+"别往心里去": [
+"bié wǎng xīn li qù",
+"don't take it to heart"
+],
+"左右为难": [
+"zuǒ yòu wéi nán",
+"to be torn, to be in a dilemma"
+],
+"说漏嘴了": [
+"shuō lòu zuǐ le",
+"to let something slip"
+],
+"甜言蜜语": [
+"tián yán mì yǔ",
+"sweet talk"
+],
+"情人眼里出西施": [
+"qíng rén yǎn li chū Xī Shī",
+"beauty is in the eye of the beholder"
+],
+"远亲不如近邻": [
+"yuǎn qīn bù rú jìn lín",
+"a good neighbour is better than a distant relative"
+],
+"家家有本难念的经": [
+"jiā jiā yǒu běn nán niàn de jīng",
+"every family has its troubles"
+],
+"礼轻情意重": [
+"lǐ qīng qíng yì zhòng",
+"it's the thought that counts"
+],
+"不像话": [
+"bú xiàng huà",
+"outrageous, that's no way to behave"
+],
+"操心": [
+"cāo xīn",
+"to worry and take trouble over"
+],
+"有出息": [
+"yǒu chū xi",
+"to make something of oneself"
+],
+"惯坏了": [
+"guàn huài le",
+"spoiled"
+],
+"没大没小": [
+"méi dà méi xiǎo",
+"cheeky, no respect for elders"
+],
+"望子成龙": [
+"wàng zǐ chéng lóng",
+"to have high hopes for one's child"
+],
+"可怜天下父母心": [
+"kě lián tiān xià fù mǔ xīn",
+"what parents won't do for their children"
+],
+"有其父必有其子": [
+"yǒu qí fù bì yǒu qí zǐ",
+"like father, like son"
+],
+"三天打鱼两天晒网": [
+"sān tiān dǎ yú liǎng tiān shài wǎng",
+"to work by fits and starts"
+],
+"有志者事竟成": [
+"yǒu zhì zhě shì jìng chéng",
+"where there's a will, there's a way"
+],
+"闲不住": [
+"xián bu zhù",
+"can't sit still, always busy"
+],
+"想开点儿": [
+"xiǎng kāi diǎnr",
+"try not to let it get you down"
+],
+"老样子": [
+"lǎo yàng zi",
+"same as ever"
+],
+"不服老": [
+"bù fú lǎo",
+"to refuse to feel old"
+],
+"活到老学到老": [
+"huó dào lǎo xué dào lǎo",
+"you're never too old to learn"
+],
+"笑一笑十年少": [
+"xiào yi xiào shí nián shào",
+"laughter is the best medicine"
+],
+"饭后百步走": [
+"fàn hòu bǎi bù zǒu",
+"a walk after dinner does you good"
+],
+"车到山前必有路": [
+"chē dào shān qián bì yǒu lù",
+"we'll cross that bridge when we come to it"
+],
+"知足常乐": [
+"zhī zú cháng lè",
+"contentment is happiness"
+],
+"姜还是老的辣": [
+"jiāng hái shi lǎo de là",
+"there's no substitute for experience"
+],
+"托你的福": [
+"tuō nǐ de fú",
+"thanks to you, fine"
+],
+"过来人": [
+"guò lái rén",
+"someone who has been through it"
+],
+"说到底": [
+"shuō dào dǐ",
+"when all is said and done"
+],
+"细水长流": [
+"xì shuǐ cháng liú",
+"slow and steady lasts longest"
+],
+"落叶归根": [
+"luò yè guī gēn",
+"to return to one's roots"
+],
+"桃李满天下": [
+"táo lǐ mǎn tiān xià",
+"to have pupils everywhere"
+],
+"一寸光阴一寸金": [
+"yí cùn guāng yīn yí cùn jīn",
+"time is gold"
+],
+"前人栽树后人乘凉": [
+"qián rén zāi shù hòu rén chéng liáng",
+"we enjoy what others built before us"
+],
+"天下没有不散的筵席": [
+"tiān xià méi yǒu bú sàn de yán xí",
+"all good things come to an end"
+],
+"少壮不努力老大徒伤悲": [
+"shào zhuàng bù nǔ lì lǎo dà tú shāng bēi",
+"work while you're young, or regret it when you're old"
+],
+"请再说一遍": [
+"qǐng zài shuō yí biàn",
+"please say that again"
+],
+"请说慢一点": [
+"qǐng shuō màn yì diǎn",
+"please speak more slowly"
+],
+"我听不懂": [
+"wǒ tīng bu dǒng",
+"I don't understand"
+],
+"我没听清楚": [
+"wǒ méi tīng qīng chu",
+"I didn't catch that"
+],
+"这是什么意思": [
+"zhè shì shén me yì si",
+"what does this mean?"
+],
+"用中文怎么说": [
+"yòng zhōng wén zěn me shuō",
+"how do you say it in Chinese?"
+],
+"请写下来": [
+"qǐng xiě xià lai",
+"please write it down"
+],
+"你会说英语吗": [
+"nǐ huì shuō yīng yǔ ma",
+"do you speak English?"
+],
+"我的中文不太好": [
+"wǒ de zhōng wén bú tài hǎo",
+"my Chinese isn't very good"
+],
+"等一下": [
+"děng yí xià",
+"wait a moment"
+],
+"免提": [
+"miǎn tí",
+"hands-free"
+],
+"凉": [
+"liáng",
+"cool; cold"
 ]
 }

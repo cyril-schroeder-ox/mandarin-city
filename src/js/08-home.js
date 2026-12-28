@@ -25,7 +25,7 @@ function morning(){G.d++;G.t=7*60;G.food=clamp(G.food-18,5,100);G.wx=G.wx2;G.wx2
  const e={晴:'sunny',阴:'cloudy',下雨:'rain',刮风:'windy'};G.msgs=G.msgs.filter(m=>m.who!='wx');msg('wx',`${day(G.d)} ， ${G.wx} 。 明天 ${G.wx2} 。${G.wx2=='下雨'?' 带 伞 ！':''}`,`Today: ${e[G.wx]}. Tomorrow: ${e[G.wx2]}.${G.wx2=='下雨'?' Take an umbrella!':''}`);newWish();checkOpen()}
 function newWish(){const eatW=menuNow().map(d=>['e'==d[5]?'吃':'喝',d[0],d[8]]),o=choose([...eatW,['去','公园','the park']],1,x=>x[1])[0];G.wish={v:o[0],w:o[1],en:`I want to ${o[0]=='去'?'go to':o[0]=='吃'?'eat':'drink'} ${o[2]}.`}}
 /* End of the day: the words met for the first time. */
-async function night(){const late=G.t>=24*60,ws=[...new Set(G.newd)].slice(0,24),n=Object.values(G.sk).filter(s=>s.od==G.d).length;art('flat');
+async function night(){const late=G.t>=24*60,ws=[...new Set(G.newd)].filter(w=>!G.sk[w]?.rc).slice(0,24),n=Object.values(G.sk).filter(s=>s.od==G.d).length;art('flat');
  if(ws.length||n)await tell(`<h2>${zh(day(G.d))}</h2><p class="mute">${n} words read without help today</p>${ws.length?`<h3>New today</h3>${wordList(ws)}`:''}`,'Sleep');
  G.newd=[];G.energy=late?75:100;if(G.food>30)need('mood',4+G.room.length*2);morning();G.x=16.5;G.y=6;save();tick(true);setTimeout(festTime,900)}
 async function faint(){if(paused)return;G.energy=Math.max(G.energy,5);need('mood',-15);const c=Math.min(G.money,30);G.money-=c;if(!G.home){G.home=true;doneTask('home')}

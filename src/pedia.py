@@ -211,12 +211,22 @@ for l in open(S+'data/notes/sentences.txt',encoding='utf-8'):
     elif k in 'ABC':st['d'][-1]['L'].append([k,seg(r[0]),r[1]])
     elif k=='?':st['d'][-1].update(q=[seg(r[0]),r[1]],a=[seg(x) for x in r[2:]])
 assert all(len(d['a'])==3 for v in SENT.values() for d in v['d'])
+# The bonus story: a line for each day of a week in a row, then a chapter with a question, now and then something to wear.
+STORY=[]
+for l in open(S+'data/notes/story.txt',encoding='utf-8'):
+    l=l.strip()
+    if not l or l[:2]=='# ':continue
+    if l[0]=='#':n,z,e,p,*w=l[1:].split('|');STORY.append(dict(zh=seg(z),en=e,pic=p,d=[],L=[]));w and STORY[-1].update(wear=w[0]);used.update(w);continue
+    k,r=l[0],l[2:].split('|')
+    if k=='?':STORY[-1].update(q=[seg(r[0]),r[1]],a=[seg(x) for x in r[2:]])
+    else:STORY[-1]['d' if k=='d' else 'L'].append([seg(r[0]),r[1]])
+assert all(len(c['d'])==6 and len(c['a'])==3 for c in STORY)
 HAND=''.join(sorted({ch for d in [*[d for c in CASES for d in c['docs']],*DAY,*[x for t in TRIPS for x in t['S']]] if d['t'] in('note','letter') for z in [*[x[0] for x in d['L']],d['zh']] for ch in z if ord(ch)>0x2000}))
 OPP=[l.split() for l in open(S+'data/common/pairs.txt',encoding='utf-8') if l.strip()]
 for a,b in OPP:used|={a,b}
 D={w:look(w) for w in sorted(used)}
 for w in [w for w in D if not D[w]]:unk['!'+w]+=1
-json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,story=STORY,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump({w:v for w,v in D.items() if v and (OLD.get(w)!=v or w not in GL and w not in RW)},open(S+'data/dict2.json','w'),ensure_ascii=False,indent=0)
 CH={c[0]:c for c in json.load(open(RD+'data/chars.json'))};old=json.load(open(S+'data/dict.json'))['c']
 json.dump({c:[CH[c][1].split('/')[0],CH[c][2]] for c in sorted({c for w in D if len(w)>1 for c in w}) if c in CH and c not in old},open(S+'data/chars2.json','w'),ensure_ascii=False,indent=0)

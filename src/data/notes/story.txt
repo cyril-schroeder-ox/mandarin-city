@@ -1,0 +1,366 @@
+# 九号的灯, the bonus story. One line a day, and with every seventh day in a row a chapter.
+# "# number|title|English|picture|something to wear", then d a line for a day (six of them, before the chapter), - the chapter, ? question|English|right|wrong|wrong
+#1|晚上九点|Nine in the evening|🏠
+d 我家对面有一个老房子，九号。|Across from my home there is an old house, number nine.
+d 九号没有人住。|Nobody lives at number nine.
+d 门是旧的，窗户也是旧的。|The door is old, and the windows are old too.
+d 今天晚上，我在家喝茶。|This evening I am at home drinking tea.
+d 九点了。我看见一个灯。|It is nine o'clock. I see a light.
+d 灯在九号！可是那里没有人。|The light is at number nine! But there is nobody there.
+- 我看着九号的窗户。|I look at the window of number nine.
+- 三楼有灯，很小，很黄。|There is a light on the third floor, very small and very yellow.
+- 我等了十分钟。没有人。|I wait for ten minutes. Nobody.
+- 九点十分，灯没有了。|At ten past nine the light goes out.
+- 明天我要去问问林奶奶。|Tomorrow I will ask Grandma Lin.
+- 她住在我家楼下，她什么都知道。|She lives downstairs from me, and she knows everything.
+? 灯在几楼？|Which floor is the light on?|三楼|一楼|九楼
+#2|小白|Little White|🐈
+d 林奶奶说：“九号？没有人！”|Grandma Lin says: "Number nine? There's nobody!"
+d 她不看我，她看她的手。|She doesn't look at me, she looks at her hands.
+d 晚上九点，灯又来了。|At nine in the evening the light is there again.
+d 早上，九号的门前有一只猫。|In the morning there is a cat in front of number nine.
+d 猫是白色的，我叫它 小白 。|The cat is white. I call it Xiaobai, Little White.
+d 小白 的脖子上有一个东西……|There is something on Xiaobai's neck…
+- 我给 小白 一点儿鱼。|I give Xiaobai a little fish.
+- 它吃了鱼，坐在我的脚上。|It eats the fish and sits on my foot.
+- 现在我看见了：那是一把钥匙！|Now I see it: it is a key!
+- 钥匙很小，也很旧。|The key is very small, and very old.
+- “ 小白 ，这是谁的钥匙？”|"Xiaobai, whose key is this?"
+- 小白 看着九号的门。|Xiaobai looks at the door of number nine.
+? 小白 的脖子上有什么？|What is on Xiaobai's neck?|一把钥匙|一条鱼|一朵花
+#3|门|The door|🚪|铃铛
+d 我给朋友 李明 打电话。|I ring my friend Li Ming.
+d 李明 说：“我喜欢这个！我来！”|Li Ming says: "I like this! I'm coming!"
+d 他带了一个手电筒和两个面包。|He brings a torch and two buns.
+d “为什么带面包？”“我饿了。”|"Why the buns?" "I'm hungry."
+d 我们站在九号门前。 小白 也在。|We stand in front of number nine. Xiaobai is there too.
+d 我拿出钥匙。我的手很冷。|I take out the key. My hand is cold.
+- 钥匙太小了，开不了门。|The key is too small, it can't open the door.
+- 李明 说：“这不是门的钥匙。”|Li Ming says: "This isn't the key to a door."
+- “那是什么的钥匙？”|"Then what is it the key to?"
+- 小白 走到门前，用头推门。|Xiaobai walks up to the door and pushes it with its head.
+- 门开了。|The door opens.
+- 门一直是开着的！|The door has been open all along!
+? 谁开了门？|Who opened the door?|小白|李明|林奶奶
+#4|两杯茶|Two cups of tea|🍵
+d 九号里面很黑。|It is very dark inside number nine.
+d 李明 说：“你先走。”|Li Ming says: "You go first."
+d 我说：“不，你先走。”|I say: "No, you go first."
+d 小白 先 走 了。|Xiaobai went first.
+d 一楼有很多旧东西，上面有白布。|On the first floor there are many old things under white cloth.
+d 三楼有声音！|There is a sound on the third floor!
+- 我们慢慢走上三楼。|We walk slowly up to the third floor.
+- 房间里没有人，只有一张桌子。|There is nobody in the room, only a table.
+- 桌子上有两杯茶。|On the table there are two cups of tea.
+- 我用手摸了一下杯子。|I touch a cup with my hand.
+- “ 李明 ，茶还是热的！”|"Li Ming, the tea is still hot!"
+- 楼下，门关上了。|Downstairs, the door closes.
+? 茶怎么样？|How is the tea?|还是热的|已经冷了|没有了
+#5|九点十分|Ten past nine|🕰️
+d 我们跑到窗户那儿，外面没有人。|We run to the window. There is nobody outside.
+d 为什么是两杯茶？他在等谁？|Why two cups of tea? Who is he waiting for?
+d 李明 说：“你看这些钟！”|Li Ming says: "Look at these clocks!"
+d 房间里有七个钟，都不走了。|There are seven clocks in the room, and all of them have stopped.
+d 每个钟都是九点十分。|Every clock shows ten past nine.
+d 最大的钟上有一个小门……|On the biggest clock there is a little door…
+- 小门是锁着的。|The little door is locked.
+- 李明 看着我，我看着 小白 的钥匙。|Li Ming looks at me, and I look at Xiaobai's key.
+- 钥匙不大也不小，正好。|The key is neither too big nor too small, just right.
+- 钟的里面有一张照片。|Inside the clock there is a photo.
+- 可是照片只有一半。|But it is only half a photo.
+- 是谁把它撕开的？|Who tore it in two?
+? 照片在哪儿？|Where is the photo?|在钟里面|在桌子上|在门后面
+#6|半张照片|Half a photo|🖼️|领带
+d 照片很旧，是黑白的。|The photo is very old, in black and white.
+d 照片上有一个男孩，七八岁。|In the photo there is a boy, seven or eight years old.
+d 他拉着一个人的手。|He is holding somebody's hand.
+d 可是那个人在另外一半上。|But that person is on the other half.
+d 男孩在笑，可是他的眼睛不高兴。|The boy is smiling, but his eyes are not happy.
+d 李明 说：“看看后面！”|Li Ming says: "Look at the back!"
+- 照片后面有字。|There is writing on the back of the photo.
+- “一九六五年，火车站。”|"1965, the railway station."
+- 下面还有半句话：“我每天晚上……”|Below it there is half a sentence: "Every evening I…"
+- 后面的字也在另外一半上。|The rest of the words are on the other half too.
+- 六十多年了！这个男孩现在是老人了。|More than sixty years! This boy is an old man now.
+- 谁会认识他呢？林奶奶！|Who might know him? Grandma Lin!
+? 照片是在哪儿拍的？|Where was the photo taken?|火车站|学校|九号
+#7|林奶奶|Grandma Lin|👵
+d 我买了一点儿水果，去看林奶奶。|I buy some fruit and go to see Grandma Lin.
+d 她说：“坐，坐！吃饺子！”|She says: "Sit, sit! Have some dumplings!"
+d 我吃了十五个饺子，没问问题。|I eat fifteen dumplings and ask nothing.
+d 她又给我十个。|She gives me ten more.
+d 我拿出照片。|I take out the photo.
+d 林奶奶的筷子掉在地上了。|Grandma Lin's chopsticks fall to the floor.
+- “这张照片，你是从哪儿拿来的？”|"This photo, where did you get it?"
+- “从九号。奶奶，他是谁？”|"From number nine. Grandma, who is he?"
+- 她看了很久，没有说话。|She looks at it for a long time and says nothing.
+- “孩子，有的事不要问。”|"Child, there are things you shouldn't ask about."
+- 她站起来，去洗碗了。|She stands up and goes to wash the dishes.
+- 可是我看见了：她在哭。|But I saw it: she is crying.
+? 林奶奶看见照片以后怎么了？|What does Grandma Lin do after seeing the photo?|她哭了|她笑了|她睡觉了
+#8|下雨的晚上|A rainy evening|🌧️
+d 林奶奶这几天不出门。|Grandma Lin hasn't left the house these days.
+d 我和 李明 想了一个办法。|Li Ming and I have an idea.
+d 今天晚上，我们在九号里面等。|This evening we will wait inside number nine.
+d 外面在下大雨。|It is raining hard outside.
+d 八点五十， 小白 站起来了。|At ten to nine Xiaobai gets up.
+d 有人在开楼下的门。|Someone is opening the door downstairs.
+- 一个人 慢慢 走 上来，一步，一步。|Someone comes up slowly, step by step.
+- 我们在门后面，不敢说话。|We are behind the door and don't dare to speak.
+- 灯亮了。是一位老人！|The light goes on. It is an old man!
+- 他拿出两个杯子，开始做茶。|He takes out two cups and starts to make tea.
+- 这时候， 李明 打了一个喷嚏：“阿嚏！”|At that moment Li Ming sneezes: "Achoo!"
+- 老人跑下楼，跑到雨里去了。|The old man runs downstairs and out into the rain.
+? 老人为什么跑了？|Why does the old man run away?|他听见 李明 的声音|他看见 小白|茶太热了
+#9|一把伞|An umbrella|☂️|草帽
+d “对不起，” 李明 说，“我的鼻子……”|"Sorry," says Li Ming, "my nose…"
+d 老人走了，没有带伞。|The old man left without his umbrella.
+d 他会感冒的。我有点儿难过。|He'll catch a cold. I feel a little sad.
+d 他不是坏人，他只是在等一个人。|He isn't a bad man, he is only waiting for someone.
+d 那把黑色的伞还在门后面。|The black umbrella is still behind the door.
+d 伞上有一个字。|There is a character on the umbrella.
+- 是一个“陈”字。|It is the character "Chen".
+- “他姓陈！” 李明 高兴地说。|"His name is Chen!" says Li Ming happily.
+- “姓陈的人太多了，怎么找？”|"There are far too many people called Chen. How do we find him?"
+- 我打开伞，看见一张小纸。|I open the umbrella and see a small piece of paper.
+- “王家伞店，中山路十八号。”|"The Wangs' umbrella shop, 18 Zhongshan Road."
+- 明天我们去买伞。|Tomorrow we are going to buy an umbrella.
+? 老人姓什么？|What is the old man's surname?|姓陈|姓王|姓李
+#10|伞店|The umbrella shop|🏮
+d 中山路很长，有很多小店。|Zhongshan Road is long and has many small shops.
+d 我们找了一个小时。|We search for an hour.
+d 李明 买了烤红薯，又买了糖葫芦。|Li Ming buys a baked sweet potato, and then candied fruit.
+d “我们是来找伞店的！”我说。|"We're here to find the umbrella shop!" I say.
+d “我知道，可是我饿了。”|"I know, but I'm hungry."
+d 糖葫芦店的旁边，就是王家伞店。|Right next to the candied fruit shop is the Wangs' umbrella shop.
+- 店里有一位老板，正在修伞。|There is an owner in the shop, mending an umbrella.
+- 他看了看黑色的伞，笑了。|He looks at the black umbrella and smiles.
+- “这是陈老师的伞！我修过五次了。”|"That's Teacher Chen's umbrella! I've mended it five times."
+- “他为什么不买新的？”|"Why doesn't he buy a new one?"
+- “他说，他妹妹只认识这把伞。”|"He says this is the only umbrella his little sister knows."
+- 陈老师有一个妹妹！|Teacher Chen has a little sister!
+? 陈老师为什么不买新伞？|Why doesn't Teacher Chen buy a new umbrella?|妹妹认识这把伞|新伞太贵了|他没有时间
+#11|第二中学|Number Two Middle School|🏫
+d “陈老师在哪个学校？”我问。|"Which school is Teacher Chen at?" I ask.
+d “第二中学。可是他早就退休了。”|"Number Two Middle School. But he retired long ago."
+d 我们坐公共汽车去第二中学。|We take the bus to Number Two Middle School.
+d 学校里有人在弹钢琴。|Someone in the school is playing the piano.
+d 门口的大爷问：“你们找谁？”|The old man at the gate asks: "Who are you looking for?"
+d “我们找陈老师，教音乐的陈老师。”|"We're looking for Teacher Chen, who taught music."
+- “陈老师啊！他是个好人，可是很怪。”|"Teacher Chen! He's a good man, but odd."
+- “为什么怪？”|"Why odd?"
+- “他每个星期五都去火车站。”|"He goes to the railway station every Friday."
+- “他去哪儿？”“哪儿都不去。”|"Where does he go?" "Nowhere at all."
+- “他坐在三号站台，看火车。看了一辈子。”|"He sits on platform three and watches the trains. He has done so all his life."
+- 今天是星期四。|Today is Thursday.
+? 陈老师星期五去哪儿？|Where does Teacher Chen go on Fridays?|火车站|学校|伞店
+#12|三号站台|Platform three|🚉|耳机
+d 星期五，我请了半天假。|On Friday I take half a day off.
+d 火车站里人很多，声音很大。|The station is full of people and very loud.
+d 一号站台，二号站台……|Platform one, platform two…
+d 三号站台上有一把长椅子。|On platform three there is a long bench.
+d 椅子上坐着一位老人。|An old man is sitting on it.
+d 他的手里拿着一张旧车票。|He is holding an old train ticket in his hand.
+- 我走过去，把伞给他。|I walk over and give him the umbrella.
+- “陈老师，这是您的伞。”|"Teacher Chen, here is your umbrella."
+- 他看看伞，又看看我。|He looks at the umbrella, and then at me.
+- 我怕他又跑了。可是他没有跑。|I am afraid he will run away again. But he doesn't.
+- 他说：“那天打喷嚏的人是你吗？”|He says: "Was it you who sneezed that day?"
+- “是我。” 李明 的脸红了。|"It was me." Li Ming blushes.
+? 老人手里拿着什么？|What is the old man holding?|一张旧车票|一张新照片|一杯茶
+#13|妹妹|The little sister|👧
+d 陈老师笑了。他的笑很像照片上的男孩。|Teacher Chen smiles. His smile is just like the boy's in the photo.
+d “坐吧，下一班火车十分钟以后才来。”|"Sit down, the next train won't be here for ten minutes."
+d “那个男孩是您吗？”我问。|"Is that boy you?" I ask.
+d “是我。那年我八岁，妹妹五岁。”|"It is. I was eight that year, and my sister was five."
+d “她叫 小月 。”|"Her name is Xiaoyue, Little Moon."
+d 火车来了，又走了。他没有说话。|A train comes and goes. He doesn't speak.
+- “那时候家里很穷，没有吃的。”|"Our family was very poor then, there was nothing to eat."
+- “姑姑没有孩子，她住在很远的地方。”|"Our aunt had no children. She lived far away."
+- “爸爸说， 小月 跟姑姑走，会有饭吃。”|"Dad said that if Xiaoyue went with our aunt, she would have enough to eat."
+- “我们就在这个站台说再见。”|"We said goodbye on this very platform."
+- “火车是晚上九点十分开的。”|"The train left at ten past nine in the evening."
+- 九点十分！现在我明白了那些钟。|Ten past nine! Now I understand the clocks.
+? 小月 跟谁走了？|Who did Xiaoyue go with?|姑姑|爸爸|老师
+#14|每天晚上|Every evening|💡
+d 我把半张照片还给陈老师。|I give the half photo back to Teacher Chen.
+d “您为什么把照片撕开了？”|"Why did you tear the photo in two?"
+d “一人一半。她拿着我，我拿着她。”|"Half each. She has me… and I have her hand."
+d 照片后面 的 话只有一半。|Only half of the sentence is on the back.
+d “后面写了什么？” 李明 问。|"What did the rest say?" asks Li Ming.
+d 陈老师看着火车，慢慢地说。|Teacher Chen watches the trains and speaks slowly.
+- “我每天晚上九点给你开灯。”|"Every evening at nine I will turn on the light for you."
+- “ 小月 怕黑。她怕回来的时候找不到家。”|"Xiaoyue was afraid of the dark. She was afraid she wouldn't find the way home."
+- “所以您每天晚上去九号开灯？”|"So you go to number nine every evening to turn on the light?"
+- “每天晚上，开十分钟，做两杯茶。”|"Every evening, for ten minutes, with two cups of tea."
+- “六十多年了，她一次也没有来。”|"For more than sixty years. She has never come, not once."
+- 李明 又打了一个喷嚏。这次他在哭。|Li Ming sneezes again. This time he is crying.
+? 陈老师为什么开灯？|Why does Teacher Chen turn on the light?|妹妹怕找不到家|他怕黑|他要看书
+#15|林奶奶的盒子|Grandma Lin's box|📦|花环
+d 我回家的时候，林奶奶在门口等我。|When I get home, Grandma Lin is waiting for me at the door.
+d “你见到他了？”她问。|"Did you meet him?" she asks.
+d “见到了。您认识他，对不对？”|"I did. You know him, don't you?"
+d “我们小时候是邻居。 小月 是我最好的朋友。”|"We were neighbours as children. Xiaoyue was my best friend."
+d 她手里有一个红色的盒子。|She has a red box in her hands.
+d “我做错了一件事，错了四十年。”|"I did something wrong, and it has been wrong for forty years."
+- 盒子里有很多信，都没有打开。|There are many letters in the box, all of them unopened.
+- 信上写着：九号，陈家。|On them is written: Number nine, the Chen family.
+- “那时候九号没有人住了，信都送到我家。”|"Nobody lived at number nine any more, so the letters came to me."
+- “我想给他，可是我找不到他。”|"I wanted to give them to him, but I couldn't find him."
+- “后来我看见了灯，可是我不敢说了。”|"Later I saw the light, but by then I didn't dare to tell him."
+- “孩子，你帮我给他，好吗？”|"Child, will you give them to him for me?"
+? 盒子里有什么？|What is in the box?|没有打开的信|旧照片|饺子
+#16|第一封信|The first letter|✉️
+d 陈老师坐在三楼，看着那个盒子。|Teacher Chen sits on the third floor and looks at the box.
+d 他看了很久，不敢打开。|He looks at it for a long time and doesn't dare to open it.
+d “你们帮我念吧，我的眼睛不好。”|"Read them to me, my eyes are bad."
+d 可是我知道，他的眼睛没有问题。|But I know there is nothing wrong with his eyes.
+d 第一封信是一九八五年的。|The first letter is from 1985.
+d 信纸上有一朵干了的小花。|There is a small dried flower on the letter paper.
+- “哥哥，我是 小月 。我现在住在厦门。”|"Brother, it's Xiaoyue. I live in Xiamen now."
+- “姑姑对我很好，我也做妈妈了。”|"Our aunt has been good to me, and I am a mother now."
+- “我还怕黑，所以我家的灯晚上也开着。”|"I'm still afraid of the dark, so my light stays on in the evening too."
+- “你还记得九点的灯吗？”|"Do you still remember the light at nine?"
+- 陈老师站起来，走到窗户那儿。|Teacher Chen gets up and walks to the window.
+- “记得，”他说，“我记得。”|"I remember," he says. "I remember."
+? 小月 写信的时候住在哪儿？|Where did Xiaoyue live when she wrote the letter?|厦门|北京|九号
+#17|找 小月|Looking for Xiaoyue|📱
+d 我们写信去厦门，信回来了。|We write to Xiamen, and the letter comes back.
+d “地址不对。那条街已经没有了。”|"Wrong address. That street no longer exists."
+d 李明 说：“现在谁还写信？我们上网找！”|Li Ming says: "Who still writes letters? Let's look online!"
+d 他给半张照片拍了一张照片。|He takes a photo of the half photo.
+d “你认识另外一半吗？”他写。|"Do you know the other half?" he writes.
+d 晚上，有十二个人看了。|By the evening twelve people have seen it.
+- 第二天早上，有三千个人看了。|The next morning three thousand people have seen it.
+- 晚上，有二十万个人！|By the evening, two hundred thousand!
+- 很多人写：“我也想我的哥哥。”|Many people write: "I miss my brother too."
+- “我奶奶看了以后，哭了一个小时。”|"My grandma cried for an hour after seeing it."
+- 可是没有人认识 小月 。|But nobody knows Xiaoyue.
+- 晚上十一点， 李明 的手机响了。|At eleven at night Li Ming's phone rings.
+? 他们怎么找 小月 ？|How do they look for Xiaoyue?|上网|去厦门|问警察
+#18|一个电话|A phone call|☎️|小胡子
+d 电话里是一个男人的声音。|It is a man's voice on the phone.
+d “我认识你们要找的人。”|"I know the person you are looking for."
+d “真的吗？她在哪儿？”|"Really? Where is she?"
+d “先给我五千块钱，我再告诉你。”|"Give me five thousand yuan first, then I'll tell you."
+d 陈老师说：“给他！我有钱！”|Teacher Chen says: "Give it to him! I have money!"
+d 李明 说：“等一下。我想问一个问题。”|Li Ming says: "Wait. I want to ask one question."
+- “照片上， 小月 穿什么颜色的衣服？”|"In the photo, what colour are Xiaoyue's clothes?"
+- 那个人想了想，说：“红色的。”|The man thinks and says: "Red."
+- 李明 笑了：“照片是黑白的。”|Li Ming smiles: "It's a black and white photo."
+- 电话里没有声音了。|There is no more sound from the phone.
+- 陈老师坐下来，好像老了十岁。|Teacher Chen sits down and seems ten years older.
+- 这时候，手机又响了。是一条短信。|Just then the phone rings again. It is a message.
+? 李明 怎么知道那个人在骗他们？|How does Li Ming know the man is lying?|照片是黑白的|他认识那个人|小月 不穿红色
+#19|另外一半|The other half|🌙
+d “你好，我叫小雨，我住在厦门。”|"Hello, my name is Xiaoyu, I live in Xiamen."
+d “我不知道这是不是真的……”|"I don't know if this is real…"
+d “我奶奶的床头有半张照片。”|"There is half a photo by my grandma's bed."
+d “照片上是一个小女孩，她拉着一个人的手。”|"It shows a little girl, holding somebody's hand."
+d 我们三个人都不说话了。|All three of us fall silent.
+d 小雨发来了一张照片。|Xiaoyu sends a photo.
+- 李明 把两半放在一起。|Li Ming puts the two halves together.
+- 哥哥的手，拉着妹妹的手。|The brother's hand is holding the sister's hand.
+- 后面 的 话也完整了。|The sentence on the back is complete too.
+- “我每天晚上，九点给你开灯。”|"Every evening, at nine, I will turn on the light for you."
+- 小雨写：“奶奶还不知道。我想给她一个惊喜。”|Xiaoyu writes: "Grandma doesn't know yet. I want to surprise her."
+- 陈老师已经在找他的行李箱了。|Teacher Chen is already looking for his suitcase.
+? 小雨是谁？|Who is Xiaoyu?|小月 的孙女|陈老师的女儿|李明 的妹妹
+#20|去厦门|To Xiamen|🚄
+d 陈老师带了茶、两个杯子和那把伞。|Teacher Chen takes tea, two cups and the umbrella.
+d 小白 坐在行李箱里，不想出来。|Xiaobai sits in the suitcase and doesn't want to come out.
+d “好吧，你也去。”|"All right, you're coming too."
+d 林奶奶给我们三十个饺子，路上吃。|Grandma Lin gives us thirty dumplings for the journey.
+d 三号站台。这次陈老师要上车了。|Platform three. This time Teacher Chen is getting on.
+d 他站在车门前，看着他的旧椅子。|He stands at the train door and looks at his old bench.
+- “六十年前，我在这里，她在车上。”|"Sixty years ago I stood here and she was on the train."
+- “今天，我在车上了。”|"Today I am the one on the train."
+- 火车开得很快，外面有山，有海。|The train goes fast. Outside there are mountains, and the sea.
+- 小白 吃 了 八个饺子。|Xiaobai eats eight dumplings.
+- 陈老师问了我五次：“我的头发好看吗？”|Teacher Chen asks me five times: "Does my hair look all right?"
+- 广播说：“厦门站到了。”|The announcement says: "We have arrived at Xiamen."
+? 谁坐在行李箱里？|Who sits in the suitcase?|小白|李明|小雨
+#21|没有人在家|Nobody home|🌊|太阳花
+d 厦门很热，空气里有海的味道。|Xiamen is hot, and the air smells of the sea.
+d 陈老师走得很快，我们都跟不上他。|Teacher Chen walks so fast that none of us can keep up.
+d 小月 的家在一条小街上，门口有很多花。|Xiaoyue's home is in a small street, with many flowers by the door.
+d 他站在门口，整理了一下衣服。|He stands at the door and straightens his clothes.
+d 他敲门。一次，两次，三次。|He knocks. Once, twice, three times.
+d 没有人。|Nobody.
+- 邻居打开窗户：“你们找 小月 奶奶？”|A neighbour opens the window: "Looking for Grandma Xiaoyue?"
+- “她今天早上走了。”|"She left this morning."
+- “走了？去哪儿了？”|"Left? Where to?"
+- “她昨天在孙女的手机上看见了一张照片。”|"Yesterday she saw a photo on her granddaughter's phone."
+- “她说她要回家，去开灯的地方。”|"She said she was going home, to the place with the light."
+- 陈老师看看手表：下午五点。|Teacher Chen looks at his watch: five in the afternoon.
+? 小月 去哪儿了？|Where did Xiaoyue go?|去九号了|去买花了|去医院了
+#22|今天谁开灯|Who turns on the light today|🌃
+d “她去九号了！可是我在这儿！”|"She has gone to number nine! But I'm here!"
+d 小雨在电话里哭了：“对不起，都是我的错。”|Xiaoyu cries on the phone: "I'm sorry, it's all my fault."
+d “奶奶不会用手机，她一个人坐的火车。”|"Grandma can't use a mobile, she took the train on her own."
+d 回家的火车五点半开，晚上九点才到。|The train home leaves at half past five and only arrives at nine.
+d 我们跑！陈老师跑在最前面。|We run! Teacher Chen runs ahead of us all.
+d 五点二十九分，我们上车了。|At five twenty-nine we get on the train.
+- 陈老师坐着，手在发抖。|Teacher Chen is sitting, his hands are shaking.
+- “她会在九点到九号。她会看窗户。”|"She will be at number nine at nine o'clock. She will look at the window."
+- “可是今天我不在。没有人开灯。”|"But I'm not there today. Nobody will turn on the light."
+- “六十年，只有今天没有灯。”|"In sixty years, today is the only day without a light."
+- 我拿出手机。我知道应该给谁打电话。|I take out my phone. I know who to ring.
+- “喂？林奶奶？”|"Hello? Grandma Lin?"
+? 陈老师怕什么？|What is Teacher Chen afraid of?|没有人开灯|火车太快了|他没有票
+#23|林奶奶开灯|Grandma Lin turns on the light|🕘
+d “什么？今天晚上？ 小月 ？”|"What? This evening? Xiaoyue?"
+d “我的腿不好，九号有三楼……”|"My legs are bad, and number nine has three floors…"
+d 电话里没有声音了。|The line goes quiet.
+d 林奶奶穿上鞋，拿了一个手电筒。|Grandma Lin puts on her shoes and takes a torch.
+d 八点四十，她打开了九号的门。|At eight forty she opens the door of number nine.
+d 一步，一步，她慢慢往上走。|Step by step she slowly climbs up.
+- 八点五十九分，林奶奶到了三楼。|At eight fifty-nine Grandma Lin reaches the third floor.
+- 外面，一个女人站在街上，拿着一个小包。|Outside, a woman is standing in the street with a small bag.
+- 她看着黑黑的房子，看着黑黑的窗户。|She looks at the dark house and the dark window.
+- “太晚了，”她想，“他不在这儿了。”|"Too late," she thinks. "He isn't here any more."
+- 九点。|Nine o'clock.
+- 三楼的灯亮了。|The light on the third floor goes on.
+? 今天是谁开的灯？|Who turned on the light today?|林奶奶|陈老师|小月
+#24|哥哥|Brother|👫|雨伞
+d 两位老奶奶在三楼见面了。|The two old women meet on the third floor.
+d “ 小月 ？”“小林？你的头发都白了！”|"Xiaoyue?" "Little Lin? Your hair is all white!"
+d “你的也白了！”她们又哭又笑。|"So is yours!" They cry and laugh at once.
+d 我们的火车晚点了五分钟。|Our train is five minutes late.
+d 陈老师没有等行李，他只拿了那把伞。|Teacher Chen doesn't wait for his luggage, he only takes the umbrella.
+d 下雨了。他在雨里跑。|It is raining. He runs through the rain.
+- 九点十分，灯还亮着。|At ten past nine the light is still on.
+- 陈老师站在楼下，拿着那把黑色的伞。|Teacher Chen stands below with his black umbrella.
+- 门开了，一个人 走 出来。|The door opens and someone comes out.
+- 她看见伞，笑了：“哥哥，你迟到了。”|She sees the umbrella and smiles: "Brother, you're late."
+- 他说：“对不起，火车晚点了。”|He says: "Sorry, the train was late."
+- 他们 拉 着 手，像照片上一样。|They hold hands, just like in the photo.
+? 小月 怎么认出哥哥的？|How does Xiaoyue recognise her brother?|她看见了那把伞|她听见了他的声音|他告诉了她
+#25|钟又走了|The clocks run again|⏰
+d 早上，三楼有四杯茶，不是两杯。|In the morning there are four cups of tea on the third floor, not two.
+d 陈老师和 小月 说了一个 晚上 的 话。|Teacher Chen and Xiaoyue have talked all night.
+d 小雨也来了，她带来了花和海鲜。|Xiaoyu has come too, with flowers and seafood.
+d 小白 喜欢小雨。 小白 更喜欢海鲜。|Xiaobai likes Xiaoyu. Xiaobai likes the seafood even more.
+d “陈老师，钥匙为什么在 小白 的脖子上？”|"Teacher Chen, why was the key on Xiaobai's neck?"
+d “我老了，常常丢东西。 小白 不会丢。”|"I'm old and often lose things. Xiaobai never gets lost."
+- 陈老师打开那个大钟，放进照片。|Teacher Chen opens the big clock and puts the photo in.
+- 这次是完整的照片。|This time it is the whole photo.
+- “现在可以走了。”他说。|"Now you can go," he says to it.
+- 钟响了一声，又走了。|The clock strikes once and runs again.
+- 小月 看着空空的房子：“这里太安静了。”|Xiaoyue looks at the empty house: "It's too quiet here."
+- “我有一个想法。”她说。|"I have an idea," she says.
+? 陈老师把什么放进钟里？|What does Teacher Chen put into the clock?|完整的照片|一把钥匙|一封信
+#26|九号茶馆|The teahouse at number nine|🏮|灯笼
+d 我们洗窗户，搬桌子，买杯子。|We clean windows, carry tables and buy cups.
+d 林奶奶包饺子，小雨画画。|Grandma Lin makes dumplings, Xiaoyu paints.
+d 伞店的老板送来二十把红伞。|The owner of the umbrella shop brings twenty red umbrellas.
+d 门口有一个新牌子：九号茶馆。|There is a new sign at the door: The teahouse at number nine.
+d 中秋节晚上，茶馆开门了。|On the evening of the Mid-Autumn Festival the teahouse opens.
+d 月亮很圆，每张桌子都有人。|The moon is round, and there are people at every table.
+- 九点了，陈老师站起来。|It is nine, and Teacher Chen stands up.
+- “ 小月 ，今天你来开灯。”|"Xiaoyue, today you turn on the light."
+- 灯亮了，大家都笑了。|The light goes on and everybody laughs.
+- 我 走出 门，看看我自己的家。|I step outside and look at my own home.
+- 我家的窗户里有灯。可是我家没有人！|There is a light in my window. But there is nobody in my home!
+- 小白 坐在我 家 门口，脖子上有一把新的钥匙。|Xiaobai is sitting at my door, with a new key on its neck.
+? 最后， 小白 在哪儿？|Where is Xiaobai in the end?|在我 家 门口|在茶馆里|在火车上

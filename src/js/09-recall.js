@@ -7,12 +7,13 @@ function journalList(){quiet=true;const q=jQ.trim().toLowerCase(),flat=s=>s.norm
  $('jl').innerHTML=h.join('')||'<p class="mute">Nothing here</p>';for(const b of $('jt').children)b.setAttribute('aria-pressed',b.dataset.j==jTab)}
 $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN()<o.n),pv=OPEN.filter(o=>skillN()>=o.n).at(-1)?.n||0,nW=Object.keys(G.sk).filter(w=>DICT[w]).length,due=dueNow().length;jQ='';
  sheet(`<h2>Journal</h2><button id="jlook" aria-label="Change your look"><canvas></canvas></button>${weekRow(true)}${lifeLine()}<div class="prog"><b>${calm()?prog().n:skillN()}</b> ${calm()?`of ${prog().all} words read without help`:'read without help'}${nx?`<i><u style="width:${(skillN()-pv)/(nx.n-pv)*100}%"></u></i><span class="mute">Something new opens at ${nx.n}</span>`:''}</div>
- ${recallable().length<4?'':`<div class="row"><div>${qz('每天 复习','daily revision')}<span class="pr">${revDone()?'✓':''}</span></div><button class="go" id="jrev" aria-label="Go">${I.go}</button></div>`}
+ ${recallable().length<4?'':`<div class="row"><div>${qz(fiveDone()?'每天 复习':'今天 的 五 分钟',fiveDone()?'daily revision':"today's five minutes")}<span class="pr">${fiveDone()?'✓':''}</span></div><button class="go" id="jrev" aria-label="Go">${I.go}</button></div>`}
  <div class="row"><div>${zh(...stage().recall.zh)}<span class="pr">${due?due+' to recall':''}</span></div><button class="go" id="jgo" aria-label="Go">${I.go}</button></div>
+ <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
  <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version @@VER</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
- $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
+ $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
 /* ---------- spaced recall: mahjong in the city, homework at school age, building blocks for the baby ----------
@@ -27,7 +28,9 @@ const pyOf=ws=>ws.map(w=>DICT[w][0]).join(' ');
 function ranked(){const rank=k=>{const s=item(k);return (isDue(s)?0:1e15+(s.due||0))+(s.lk?0:1e3)+(s.p?2e3:0)+Math.random()*500},all=recallable().sort((a,b)=>rank(a)-rank(b));return all}   // due first, looked-up ones ahead
 function deal(){const all=ranked(),ex=all.filter(k=>G.ex[k]).slice(0,3),ws=all.filter(k=>!G.ex[k]).slice(0,HAND-ex.length);return shuffle([...ws,...ex])}
 /* Words of the same length as w, those sharing a character first; from the early stages while in them. */
-const near=(w,ok)=>{const own=calm()?[...new Set(ORDER.slice(0,ORDER.indexOf(G.stage)+1).flatMap(stageWords))].filter(x=>x!=w&&x.length==w.length):[];return (own.length>8?own:Object.keys(DICT)).filter(x=>x!=w&&x.length==w.length&&DICT[x][0].toLowerCase()!=DICT[w][0].toLowerCase()&&ok(x)).map(x=>[([...x].some(c=>w.includes(c))?.6:0)+Math.random(),x]).sort((a,b)=>b[0]-a[0]).map(x=>x[1])};
+const syl=x=>DICT[x][0].split(' ').length;
+/* Words like it for wrong answers: as many characters and as many syllables; 馅儿 is one syllable, so it also gets words of one character. */
+const near=(w,ok)=>{const n=syl(w),like=x=>x!=w&&(x.length==w.length||x.length==n)&&syl(x)==n,own=calm()?[...new Set(ORDER.slice(0,ORDER.indexOf(G.stage)+1).flatMap(stageWords))].filter(like):[];return (own.length>8?own:Object.keys(DICT)).filter(x=>like(x)&&DICT[x][0].toLowerCase()!=DICT[w][0].toLowerCase()&&ok(x)).map(x=>[([...x].some(c=>w.includes(c))?.6:0)+Math.random(),x]).sort((a,b)=>b[0]-a[0]).map(x=>x[1])};
 const keys=en=>new Set((en.toLowerCase().match(/[a-z]{3,}|\d/g)||[]).filter(x=>!['the','and','for','something'].includes(x)));
 const apart=(a,b)=>{const k=keys(a);return ![...keys(b)].some(x=>k.has(x))};
 /* Answers: {h: html, ok, w: the word it belongs to}. */

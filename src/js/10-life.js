@@ -55,7 +55,7 @@ function told9(w,look){const B=$('body'),b=B.querySelector('.hit'),A=b&&!b.query
 /* Its recordings, in one piece or sentence by sentence; none when a part has none. */
 async function clips9(t,who='',words=0){const w=LINES[t.replace(/[^\u4e00-\u9fff]/g,'')];for(const L of [[w||t],cut9(t),[t.replace(/[^\u4e00-\u9fff]/g,'')]]){if(!L.length)continue;const ok=await Promise.all(L.map(x=>clip(x,who).then(b=>b||who&&clip(x))));if(ok.every(Boolean))return L}
  /* Put together while playing and never recorded as a whole: by its parts, then the voice of the device, then word by word, which is slow and only for the speaker buttons. */
- const has=async L=>L.length&&(await Promise.all(L.map(x=>clip(x)))).every(Boolean)?L:null,part=t.replace(/[“”《》【】]/g,'').split(/[，、；：。！？,.!?:\s]+(?=.*[\u4e00-\u9fff0-9])|[。！？]$/).map(x=>x?.replace(/ /g,'')).filter(Boolean);
+ const has=async L=>L.length&&(await Promise.all(L.map(x=>clip(x)))).every(Boolean)?L:null,part=t.replace(/[“”《》【】]/g,'').replace(/ *(等于)/,'，$1').split(/[，、；：。！？,.!?:\s]+(?=.*[\u4e00-\u9fff0-9])|[。！？]$/).map(x=>x?.replace(/ /g,'')).filter(Boolean);
  if(!/[\u4e00-\u9fff]/.test(t))return null;const all=[];for(const x of part)all.push(await has([x])||words&&await has(words9(x)));
  if(part.length>1&&all.every((L,i)=>L?.length==1&&L[0]==part[i]))return part;if(window.speechSynthesis?.getVoices().some(v=>/^zh[-_]CN/i.test(v.lang)))return [t];return all.every(Boolean)?all.flat():null}
 /* The words of a piece, numbers up to 9999 read as numbers, longer ones digit by digit. */

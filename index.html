@@ -4857,7 +4857,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version ab0b4d5</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 945d97d</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
@@ -4970,7 +4970,7 @@ function told9(w,look){const B=$('body'),b=B.querySelector('.hit'),A=b&&!b.query
 /* Its recordings, in one piece or sentence by sentence; none when a part has none. */
 async function clips9(t,who='',words=0){const w=LINES[t.replace(/[^\u4e00-\u9fff]/g,'')];for(const L of [[w||t],cut9(t),[t.replace(/[^\u4e00-\u9fff]/g,'')]]){if(!L.length)continue;const ok=await Promise.all(L.map(x=>clip(x,who).then(b=>b||who&&clip(x))));if(ok.every(Boolean))return L}
  /* Put together while playing and never recorded as a whole: by its parts, then the voice of the device, then word by word, which is slow and only for the speaker buttons. */
- const has=async L=>L.length&&(await Promise.all(L.map(x=>clip(x)))).every(Boolean)?L:null,part=t.replace(/[“”《》【】]/g,'').split(/[，、；：。！？,.!?:\s]+(?=.*[\u4e00-\u9fff0-9])|[。！？]$/).map(x=>x?.replace(/ /g,'')).filter(Boolean);
+ const has=async L=>L.length&&(await Promise.all(L.map(x=>clip(x)))).every(Boolean)?L:null,part=t.replace(/[“”《》【】]/g,'').replace(/ *(等于)/,'，$1').split(/[，、；：。！？,.!?:\s]+(?=.*[\u4e00-\u9fff0-9])|[。！？]$/).map(x=>x?.replace(/ /g,'')).filter(Boolean);
  if(!/[\u4e00-\u9fff]/.test(t))return null;const all=[];for(const x of part)all.push(await has([x])||words&&await has(words9(x)));
  if(part.length>1&&all.every((L,i)=>L?.length==1&&L[0]==part[i]))return part;if(window.speechSynthesis?.getVoices().some(v=>/^zh[-_]CN/i.test(v.lang)))return [t];return all.every(Boolean)?all.flat():null}
 /* The words of a piece, numbers up to 9999 read as numbers, longer ones digit by digit. */

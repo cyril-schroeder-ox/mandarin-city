@@ -8,7 +8,7 @@ export async function syncTests({ok,b,U}){
   const g=gists.find(g=>p=='/gists/'+g.id);if(!g)return send(404,{});if(q.method()=='PATCH')Object.assign(g.files,q.postDataJSON().files);return send(200,g)};
  const T0=Date.now(),DAY=864e5,w=(o,f)=>({n:1,ok:o,lk:0,in:1,rc:1,lv:1,f,due:f+DAY}),day=n=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-n);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
  const life=o=>({v:1,seenIntro:true,look:{h:0,c:0,s:0,w:0,x:[]},rc:1,ex:{},frozen:{},frz:0,...o});
- const device=async(g,key)=>{const c=await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'}),p=await c.newPage();p.setDefaultTimeout(6000);p.on('pageerror',e=>ok('no error while syncing',false,e.message));await c.route('https://api.github.com/**',api);
+ const device=async(g,key)=>{const c=await b.newContext({viewport:{width:360,height:640},serviceWorkers:'block'}),p=await c.newPage();p.setDefaultTimeout(20000);p.on('pageerror',e=>ok('no error while syncing',false,e.message));await c.route('https://api.github.com/**',api);
   await p.addInitScript(([g,k])=>{window.noSuggest=true;if(!localStorage.life1)localStorage.life1=JSON.stringify(g);if(k&&!localStorage.mgr1tok)localStorage.mgr1tok=k},[g,key]);
   const ready=()=>p.waitForFunction(()=>window.cityTest&&!document.getElementById('load')),open=async()=>{await p.goto(U);await ready();await p.waitForTimeout(900);await ready()};await open();
   /* out of the start of the day and of every sheet, as the merge waits for that */

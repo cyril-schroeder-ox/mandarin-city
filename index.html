@@ -437,7 +437,7 @@ function metEx(s,en){if(quiet||!en||s.split(' ').filter(w=>DICT[w]).length<2)ret
  G.ex[s]={en,d:G.d,f:Date.now(),lv:0,due:Date.now()+IVL[0]};const k=Object.keys(G.ex);if(k.length>400)delete G.ex[k.sort((a,b)=>G.ex[a].f-G.ex[b].f)[0]]}
 function met(w){if(quiet||inBook)return;const s=G.sk[w]=G.sk[w]||{n:0,ok:0,lk:0,f:Date.now(),lv:0,due:Date.now()+IVL[0]};delete s.p;if(!s.n++&&isNew(w))G.newd.push(w)}
 /* Credit for acting on a text correctly, for every word in it that was not looked up today. */
-function used(zh,keep){for(const w of new Set(zh.split(' '))){if(!DICT[w])continue;const s=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0,f:Date.now()};if(!keep)delete s.p;if(s.lk!=G.d&&s.od!=G.d){dayMark();s.ok++;s.od=G.d;if(!s.lv)setLv(s,1);else if(isDue(s))setLv(s,s.lv)}}checkOpen()}
+function used(zh,keep){for(const w of new Set(zh.split(' '))){if(!DICT[w])continue;const s=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0,f:Date.now(),...(inBook?{p:1}:{})};if(!keep&&!inBook)delete s.p;if(s.lk!=G.d&&s.od!=G.d){dayMark();s.ok++;s.od=G.d;if(!s.lv)setLv(s,1);else if(isDue(s))setLv(s,s.lv)}}checkOpen()}
 /* Words read without help since the street opened; base: those of the opening day. */
 const skillN=()=>Math.max(0,Object.values(G.sk).filter(s=>s.ok>0&&!s.p&&(s.od==null||s.od>=G.since)).length-(G.base||0));
 const tier=()=>OPEN.filter(o=>skillN()>=o.n).length;
@@ -4831,7 +4831,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 606bd30</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 90b2def</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 

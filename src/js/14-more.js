@@ -40,7 +40,7 @@ const STEP={
  爬山:[['穿 运动鞋','👟','put on trainers'],['带 水','💧','bring water'],['坐 公交车','🚌','take the bus'],['爬山','⛰️','climb the mountain']],
  书法:[['洗 手','🧼','wash your hands'],['拿 纸','📄','take the paper'],['拿 毛笔','🖌️','take the brush'],['写字','✍️','write']],
  喝茶:[['烧 水','🔥','boil water'],['放 茶叶','🍃','put in the tea leaves'],['等 三 分钟','⏳','wait three minutes'],['喝茶','🍵','drink the tea']],
- 太极拳:[['早上 去 公园','🌳','go to the park in the morning'],['站起来','🧍','stand up'],['慢慢 动 手','👐','move your hands slowly'],['休息 一会儿','🪑','rest for a while']],
+ 太极拳:[['早上 去 公园','🌳','go to the park in the morning'],['站起来','🧍','stand up'],['慢慢 动','👐','move your hands slowly'],['休息 一会儿','🪑','rest for a while']],
  旅游:[['买 票','🎫','buy a ticket'],['带 衣服','👕','pack clothes'],['坐 飞机','✈️','take the plane'],['拍照','📸','take pictures']]};
 const LINK=['先','再','然后','最后'];
 async function steps(k){const S=STEP[k],lk=S.length<4?['先','再','最后']:LINK,more=shuffle(Object.values(STEP).flat().filter(x=>!S.some(s=>s[1]==x[1]))).filter((x,i,a)=>a.findIndex(y=>y[1]==x[1])==i).slice(0,6-S.length),pool=shuffle([...S,...more]),z=S.map((s,i)=>`${lk[i]} ${s[0]}`).join(' ， ')+' 。',e=S.map((s,i)=>`${['First','then','after that','finally'][i==S.length-1?3:i]} ${s[2]}`).join(', ')+'.';

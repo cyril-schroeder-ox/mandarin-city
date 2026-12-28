@@ -1,10 +1,11 @@
 /* ---------- journal ---------- */
-let jTab='w',jQ='';
+let jTab='w',jQ='',moreJ=null;
 const pips=k=>{const l=item(k).lv||0;return `<span class="pips" role="img" aria-label="Memory ${l} of ${IVL.length-1}">${IVL.slice(1).map((_,i)=>`<b class="${i<l?'on':''}"></b>`).join('')}</span>`};
 function journalList(){quiet=true;const q=jQ.trim().toLowerCase(),flatPy=s=>s.normalize('NFD').replace(/[\u0300-\u036f\s]/g,'').toLowerCase(),hit=(...a)=>!q||a.some(x=>x.toLowerCase().includes(q)||flatPy(x).includes(flatPy(q))),late=(a,b)=>(b[1].f||0)-(a[1].f||0);
- const h=jTab=='w'?Object.entries(G.sk).filter(([w])=>DICT[w]&&hit(w,...DICT[w])).sort(late).map(([w])=>`<div class="jw"><span>${zh(w)}</span><div><span class="py">${pyHTML(DICT[w][0])}</span><i>${esc(DICT[w][1])}</i></div>${pips(w)}</div>`)
-  :Object.entries(G.ex).filter(([s,x])=>hit(s.replace(/ /g,''),x.en)).sort(late).map(([s,x])=>`<div class="jx"><div data-chr="${esc(s)}" role="button">${zh(s)}<i>${esc(x.en)}</i></div>${short(s)?pips(s):''}</div>`);quiet=false;
- $('jl').innerHTML=h.join('')||'<p class="mute">Nothing here</p>';for(const b of $('jt').children)b.setAttribute('aria-pressed',b.dataset.j==jTab)}
+ const h=jTab=='w'?Object.entries(G.sk).filter(([w])=>DICT[w]&&hit(w,...DICT[w])).sort(late).map(([w])=>()=>`<div class="jw"><span>${zh(w)}</span><div><span class="py">${pyHTML(DICT[w][0])}</span><i>${esc(DICT[w][1])}</i></div>${pips(w)}</div>`)
+  :Object.entries(G.ex).filter(([s,x])=>hit(s.replace(/ /g,''),x.en)).sort(late).map(([s,x])=>()=>`<div class="jx"><div data-chr="${esc(s)}" role="button">${zh(s)}<i>${esc(x.en)}</i></div>${short(s)?pips(s):''}</div>`);quiet=false;
+ /* A long life has thousands of words: a hundred at a time, the next ones as the end comes into view. */
+ const L=$('jl');L.innerHTML=h.length?'':'<p class="mute">Nothing here</p>';moreJ?.disconnect();let n=0;const more=()=>{quiet=true;L.insertAdjacentHTML('beforeend',h.slice(n,n+=100).map(f=>f()).join(''));quiet=false;moreJ.disconnect();if(n<h.length)moreJ.observe(L.lastElementChild)};moreJ=new IntersectionObserver(E=>{if(E.some(e=>e.isIntersecting))more()},{rootMargin:'900px'});more();for(const b of $('jt').children)b.setAttribute('aria-pressed',b.dataset.j==jTab)}
 $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN()<o.n),pv=OPEN.filter(o=>skillN()>=o.n).at(-1)?.n||0,nW=Object.keys(G.sk).filter(w=>DICT[w]).length,due=dueNow().length;jQ='';
  sheet(`<h2>Journal</h2><button id="jlook" aria-label="Change your look"><canvas></canvas></button>${weekRow(true)}${lifeLine()}<div class="prog"><b>${calm()?prog().n:skillN()}</b> ${calm()?`of ${prog().all} words read without help`:'read without help'}${nx?`<i><u style="width:${(skillN()-pv)/(nx.n-pv)*100}%"></u></i><span class="mute">Something new opens at ${nx.n}</span>`:''}</div>
  <div class="rows">${recallable().length<4?'':`<div class="row"><div>${qz(fiveDone()?'每天 复习':'今天 的 五 分钟',fiveDone()?'daily revision':"today's five minutes")}<span class="pr">${fiveDone()?'✓':''}</span></div><button class="go" id="jrev" aria-label="Go">${I.go}</button></div>`}

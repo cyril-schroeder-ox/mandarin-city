@@ -11,16 +11,16 @@
 = 去公园玩|go and play in the park
 = 三只小猫|three kittens
 = 喝牛奶|drink milk
-- 我今年八岁。|I am eight years old this year.|今年我八岁|今年: 昨天 现在 星期
+- 我今年八岁。|I am eight years old this year.|今年我八岁|今年: 昨天 名字 星期
 - 我喜欢吃苹果。|I like eating apples.||吃: 喝 看 听
 - 这是我的书包。|This is my school bag.||的: 了 吗 不
 - 你叫什么名字？|What is your name?||什么: 哪儿 几 谁
 - 妈妈 在 家 做饭。|Mum is cooking at home.||在: 是 有 去
-- 我有两个好朋友。|I have two good friends.||两: 二 多 几
+- 我有两个好朋友。|I have two good friends.||两: 二 不 很
 - 今天天气很好。|The weather is nice today.||很: 是 有 了
 - 小猫在桌子下面。|The kitten is under the table.||下面: 今天 学校 朋友
 - 老师，我 不 会 写 这个 字。|Teacher, I can't write this character.||会: 是 有 在
-- 我们去公园玩吧！|Let's go and play in the park!||吧: 吗 的 了
+- 我们去公园玩吧！|Let's go and play in the park!||吧: 吗 的 得
 - 哥哥比我高。|My older brother is taller than me.||比: 和 在 是
 - 我想喝牛奶。|I want to drink some milk.||喝: 吃 坐 写
 - 这只狗很大。|This dog is big.||只: 本 杯 张
@@ -62,7 +62,7 @@ C 那我们在家看书吧。|Then let's read at home.
 - 你为什么没来上课？|Why didn't you come to class?||没: 不要 别 很
 - 她比我 大 一 岁。|She is one year older than me.||岁: 本 次 张
 - 我正在写作业。|I'm doing my homework right now.||写: 听 喝 穿
-- 妈妈不让我玩手机。|Mum won't let me play on my phone.||让: 给 对 被
+- 妈妈不让我玩手机。|Mum won't let me play on my phone.||让: 把 对 被
 - 我又迟到了。|I was late again.||又: 再 还 才
 - 周末你想跟我一起看电影吗？|Do you want to watch a film with me at the weekend?|你周末想跟我一起看电影吗|跟: 对 比 从
 - 如果下雨，我们就不去了。|If it rains, we won't go.||就: 才 又 还
@@ -138,7 +138,7 @@ B 好，我 去 买，你找座位。|OK, I'll buy them, you find seats.
 - 我要一张去上海的票。|I'd like a ticket to Shanghai.||张: 个 本 件
 - 我的行李不见了。|My luggage has disappeared.||的: 了 得 地
 - 从这儿到机场要多长时间？|How long does it take from here to the airport?||从: 离 往 在
-- 酒店离地铁站很近。|The hotel is close to the metro station.||离: 从 到 往
+- 酒店离地铁站很近。|The hotel is close to the metro station.||离: 从 在 往
 - 一直往前走，然后往左拐。|Go straight on, then turn left.||然后: 因为 但是 以前
 - 火车几点开？|What time does the train leave?||几点: 多少 几岁 谁
 - 我订了一个房间，住两个晚上。|I booked a room for two nights.||订: 坐 穿 带
@@ -177,14 +177,14 @@ B 三百二十块。|320 yuan.
 = 不要辣|not spicy, please
 - 我坐地铁上班。|I go to work by metro.||坐: 走 骑 做
 - 我们十点开会。|We have a meeting at ten.|十点我们开会|开会: 名字 开心 开水
-- 老板，能不能 便宜 一点？|Boss, can you make it a little cheaper?||便宜: 贵 多 近
+- 老板，能不能 便宜 一点？|Boss, can you make it a little cheaper?||便宜: 贵 年轻 高兴
 - 我要 一 碗 牛肉面，不要辣。|I'd like beef noodles, not spicy.||碗: 杯 张 条
 - 这个月的房租我已经付了。|I've already paid this month's rent.|我已经付了这个月的房租|付: 买 送 开
 - 对不起，我听不懂。|Sorry, I don't understand.||听不懂: 吃 坐 喝
 - 请你 再 说 一 遍。|Please say that again.||遍: 个 张 岁
 - 我想把钱存 在 银行里。|I want to put my money in the bank.||把: 被 跟 对
 - 他刚下班，还没吃饭。|He has just finished work and hasn't eaten yet.||刚: 正在 以后 马上
-- 外卖 什么时候 能 送 到 ？|When will the food delivery arrive?||到: 完 见 懂
+- 外卖 什么时候 能 送 到 ？|When will the food delivery arrive?||到: 开 见 懂
 - 我感冒了，今天不能上班。|I have a cold, I can't work today.|我感冒了，今天不能上班|感冒: 便宜 好吃 方便
 - 地铁里人太多了，我差点儿没下车。|The metro was so crowded that I almost couldn't get off.||差点儿: 一点儿 有点儿 一会儿
 - 邻居的狗每天晚上都叫。|The neighbour's dog barks every night.|每天晚上邻居的狗都叫|都: 被 把 很
@@ -222,17 +222,17 @@ A 三天。多喝热水！|Three. And drink plenty of hot water!
 - 请把报告发给我。|Please send me the report.||把: 被 让 对
 - 他一直加班到晚上九点。|He worked late until nine in the evening.||一直: 一起 一样 一点儿
 - 这是我的名片，请多关照。|This is my business card, pleased to work with you.||名片: 照片 合同 会议
-- 会议改到星期三下午了。|The meeting has been moved to Wednesday afternoon.||改: 做 说 开
+- 会议改到星期三下午了。|The meeting has been moved to Wednesday afternoon.||改: 做 说 写
 - 你应该早点儿告诉我。|You should have told me earlier.||应该: 可能 已经 刚才
 - 只有努力工作，才 能 成功。|Only by working hard can you succeed.||才: 就 也 都
 - 我对这份工作很满意。|I'm very satisfied with this job.||对: 给 跟 把
 - 老板让 我 去 北京出差。|The boss is sending me to Beijing on business.||让: 被 把 对
-- 合同我还没看完。|I haven't finished reading the contract yet.|我还没看完合同|完: 过 得 着
+- 合同我还没看完。|I haven't finished reading the contract yet.|我还没看完合同|完: 地 得 着
 - 越忙越要 好好 休息。|The busier you are, the more you need to rest well.||好好: 好吃 好看 好听
 - 客户对我们的产品很感兴趣。|The client is very interested in our product.||对: 把 比 被
 - 我想换一个工作。|I'd like to change jobs.||换: 花 还 加
 - 我每周去两次健身房。|I go to the gym twice a week.|每周我去两次健身房|次: 个 本 张
-- 会议室里坐着十几个人。|There are a dozen or so people sitting in the meeting room.||着: 过 完 地
+- 会议室里坐着十几个人。|There are a dozen or so people sitting in the meeting room.||着: 得 完 地
 @ 改时间|A change of time|📅
 A 王经理，明天的会能改时间吗？|Manager Wang, could tomorrow's meeting be moved?
 B 怎么了？|What's the matter?
@@ -264,12 +264,12 @@ B 跟现在一样，但是不用加班。|The same as now, but no working late.
 - 今天谁做饭？|Who is cooking today?||谁: 哪 几 什么
 - 你洗碗，我倒垃圾。|You wash the dishes, I'll take out the rubbish.|我倒垃圾，你洗碗|倒: 洗 做 吃
 - 我们结婚三年了。|We have been married for three years.||结婚: 见面 吃饭 睡觉
-- 别生气了，是我不对。|Don't be angry any more, it was my fault.|是我不对，别生气了|别: 没 不 很
+- 别生气了，是我不对。|Don't be angry any more, it was my fault.|是我不对，别生气了|别: 没 都 很
 - 你把钥匙放在哪儿了？|Where did you put the keys?||放: 走 住 穿
 - 这个沙发比那个贵一点儿。|This sofa is a little more expensive than that one.||比: 跟 把 对
 - 周末我们要去看爸妈。|We're visiting Mum and Dad at the weekend.|我们周末要去看爸妈|看: 听 说 做
 - 冰箱里什么都没有了。|There is nothing left in the fridge.||都: 就 才 又
-- 衣服洗好了，你去晒一下。|The washing is done, go and hang it out.||晒: 洗 穿 买
+- 衣服洗好了，你去晒一下。|The washing is done, go and hang it out.||晒: 洗 喝 买
 - 我们打算明年 买 房子。|We plan to buy a flat next year.|明年我们打算买房子/我们明年打算买房子|打算: 已经 刚才 觉得
 - 灯坏了，你会修吗？|The light is broken, can you fix it?||修: 坏 关 吃
 - 你做的菜越来越好吃了。|Your cooking is getting better and better.||越来越: 一定 有点儿 一样
@@ -307,7 +307,7 @@ B 啊，在冰箱上面！|Oh, on top of the fridge!
 - 别一边吃饭一边看电视。|Don't watch television while you eat.|别一边看电视一边吃饭|别: 没 不 很
 - 先洗手，再吃饭。|Wash your hands first, then eat.||再: 又 还 也
 - 孩子发烧了，我们去医院吧。|The child has a fever, let's go to the hospital.||发烧: 放学 起床 睡觉
-- 你的玩具要自己收好。|You have to put your toys away yourself.|你要自己收好你的玩具|自己: 已经 非常 一起
+- 你的玩具要自己收好。|You have to put your toys away yourself.|你要自己收好你的玩具|自己: 已经 非常 一样
 - 妈妈，再讲一个故事吧！|Mum, tell one more story!||再: 又 就 才
 - 他已经会自己 穿 衣服 了。|He can already get dressed by himself.||穿: 坐 喝 听
 - 老师说你今天很认真。|The teacher says you worked hard today.||认真: 便宜 新鲜 方便
@@ -347,10 +347,10 @@ B 没问题，我三点半就走。|No problem, I'll leave at half past three.
 = 对身体好|good for your health
 - 我退休以后每天去公园。|Since I retired I go to the park every day.|退休以后我每天去公园|每天: 昨天 去年 刚才
 - 早睡早起对身体好。|Going to bed and getting up early is good for your health.||对: 给 跟 把
-- 我的 眼镜 找 不 到 了。|I can't find my glasses.|我找不到眼镜了|到: 过 得 着
+- 我的 眼镜 找 不 到 了。|I can't find my glasses.|我找不到眼镜了|到: 过 得 会
 - 他们一边 喝茶 一边 下 棋。|They drink tea while playing chess.|他们一边下棋一边喝茶|下: 做 听 去
 - 慢慢来，不着急。|Take your time, there's no hurry.|不着急，慢慢来|着急: 新鲜 认真 高兴
-- 阳台上种着很多花。|There are many flowers growing on the balcony.||着: 过 完 得
+- 阳台上种着很多花。|There are many flowers growing on the balcony.||着: 地 的 得
 - 医生让我少吃盐。|The doctor told me to eat less salt.||少: 小 大 没
 - 我年轻的时候喜欢跳舞。|I liked dancing when I was young.|年轻的时候我喜欢跳舞|时候: 时间 小时 以后
 - 现在的手机我不太会用。|I'm not very good at using today's phones.|我不太会用现在的手机|用: 做 说 有
@@ -393,13 +393,13 @@ A 最好不要喝。|Better not.
 - 这张照片是五十年前拍的。|This photo was taken fifty years ago.||前: 后 里 下
 - 时间过得真快！|How time flies!||得: 的 地 了
 - 你要好好学习，别忘了多吃饭。|Study hard, and don't forget to eat plenty.||别: 没 不 很
-- 我最想看到你们健康快乐。|What I want most is to see you healthy and happy.||最: 太 比 都
+- 我最想看到你们健康快乐。|What I want most is to see you healthy and happy.||最: 把 比 都
 - 孩子们都长大了，也都很忙。|The children have all grown up, and they're all busy.||长大: 见面 出生 上学
 - 爷爷，你年轻的时候是什么样的？|Grandpa, what were you like when you were young?||什么样: 多少 哪儿 几个
 - 外孙女从北京给我打了一个电话。|My granddaughter rang me from Beijing.||从: 离 往 向
 - 这把椅子比我的年纪还大。|This chair is even older than I am.||把: 本 条 杯
-- 只要一家人在一起，就 是 幸福。|As long as the family is together, that is happiness.||就: 才 又 还
-- 这条路我走了一辈子。|I have walked this road all my life.||一辈子: 一会儿 一点儿 一起
+- 只要一家人在一起，就 是 幸福。|As long as the family is together, that is happiness.||就: 不 又 还
+- 这条路我走了一辈子。|I have walked this road all my life.||一辈子: 一定 一点儿 一起
 - 汤里再放一点儿盐就好了。|Add a little more salt to the soup and it's done.||再: 又 还是 才
 @ 打电话|A phone call|📞
 A 爷爷，我下个星期回来看您！|Grandpa, I'm coming home to see you next week!

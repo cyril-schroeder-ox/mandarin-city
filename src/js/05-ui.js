@@ -31,8 +31,8 @@ const LEFT=Symbol('left');let askRes=null,leftEarly=false;
    inner: called from within a scene, which goes over into this one (the door into the flat). */
 const queue9=[],goOn9=()=>{if(queue9.length&&!$('scene').classList.contains('on'))queue9.shift()()};
 function scene(place,fn,inner){return inner||!$('scene').classList.contains('on')?play1(place,fn):new Promise((res,rej)=>queue9.push(()=>play1(place,fn).then(res,rej)))}
-async function play1(place,fn){closeAll();paused++;path=[];arrive=null;artH=0;$('art').style.height='';$('scene').className='on full';hist(1);$('body').innerHTML='';try{await fn()}catch(e){if(e!==LEFT)throw e;leftEarly=true}
- $('scene').className='';askRes=null;paused=Math.max(0,paused-1);last=performance.now();closeWord();save();hud();setTimeout(goOn9,0)}
+async function play1(place,fn){closeAll();paused++;path=[];arrive=null;artH=0;$('art').style.height='';$('scene').className='on full';hist(1);$('body').innerHTML='';let bad9=null;try{await fn()}catch(e){if(e!==LEFT)bad9=e;leftEarly=true}/* also after a fault, so that the street never stays frozen */
+ $('scene').className='';askRes=null;paused=Math.max(0,paused-1);last=performance.now();closeWord();save();hud();setTimeout(goOn9,0);if(bad9)throw bad9}
 function art(place,who,extra){curArt=[place,who,extra];paintArt()}
 let curArt=null;
 /* A sentence with a known English gets a button for it, unless it is a choice or has one already. */

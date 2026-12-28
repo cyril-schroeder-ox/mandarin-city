@@ -18,7 +18,7 @@
 # wild|野生动物|Wild animals|🐼|自然
 熊猫|🐼|panda|黑白两色，住在四川，每天吃竹子。|Black and white, lives in Sichuan, eats bamboo every day.
 老虎|🐯|tiger|身上有黑色的条纹，头上有一个王字。|Black stripes, and the character for king on its forehead.
-狮子|🦁|lion|男的头上有很多毛，住在非洲，很多动物怕它。|The male has a mane, lives in Africa, many animals fear it.
+狮子|🦁|lion|公的头上有很多毛，住在非洲，很多动物怕它。|The male has a mane, lives in Africa, many animals fear it.
 大象|🐘|elephant|鼻子最长，耳朵最大，云南也有。|Longest nose, biggest ears, lives in Yunnan too.
 猴子|🐵|monkey|会爬树，很聪明，峨眉山的会抢你的包。|Climbs trees, clever, on Mount Emei they snatch your bag.
 长颈鹿|🦒|giraffe|脖子最长，可以吃到很高的叶子。|The longest neck, reaches high leaves.

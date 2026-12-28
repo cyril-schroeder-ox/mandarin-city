@@ -58,23 +58,25 @@ function step(dt){ph+=dt;moving=false;
  const L=!path.length&&!moving&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(inView(q[1])-cam.y)*k}}
 /* After zooming, once the hand rests, the ground is painted again for the new size. */
 let zoomed=0,zAt=0;
-function draw(){const dpr=DPR(),W=Math.round(VW*dpr),H=Math.round(VH*dpr);if(cv.width!=W||cv.height!=H){cv.width=W;cv.height=H}
- const s=dpr*cam.z,now=performance.now();if(s!=zoomed){zoomed=s;zAt=now}else if(bg&&zAt&&now-zAt>250&&!moving){zAt=0;if(Math.abs(fitBS()-BS)>1e-6)bake()}
- const h=G.t/60,sky=h<6||h>19.5?'#1d2b4a':h<7.5?'#e2a48c':h>17.8?'#d98a6b':G.wx=='晴'?'#8cc8cf':'#9fb3b6';cx.setTransform(1,0,0,1,0,0);cx.fillStyle=sky;cx.fillRect(0,0,cv.width,cv.height);
-
+let sky0='',dusk0='';
+function draw(){const dpr=DPR(),W=Math.round(VW*dpr),H=Math.round(VH*dpr);for(const c of [cv,fx])if(c.width!=W||c.height!=H){c.width=W;c.height=H}
+ const s=dpr*cam.z,now=performance.now();if(s!=zoomed){zoomed=s;zAt=now}else if(BS&&zAt&&now-zAt>250&&!moving){zAt=0;if(Math.abs(fitBS()-BS)>1e-6)bake()}
+ const h=G.t/60,sky=h<6||h>19.5?'#1d2b4a':h<7.5?'#e2a48c':h>17.8?'#d98a6b':G.wx=='晴'?'#8cc8cf':'#9fb3b6';if(sky!=sky0)document.body.style.background=sky0=sky;
  /* Whole pixels, for the ground and everything on it alike. */
- const ox=Math.round((VW/2-(cam.x+OX)*cam.z)*dpr),oy=Math.round((VH/2-(cam.y+OY)*cam.z)*dpr);
- if(bg&&Math.abs(BS-s)<1e-6){cx.imageSmoothingEnabled=false;cx.drawImage(bg,ox,oy);cx.imageSmoothingEnabled=true}else if(bg){cx.imageSmoothingQuality='medium';cx.drawImage(bg,ox,oy,bg.width*s/BS,bg.height*s/BS)}
- cx.setTransform(s,0,0,s,ox+OX*s,oy+OY*s);const seen=(x,y)=>{const q=iso(x,y);return Math.abs(q[0]-cam.x)<VW/2/cam.z+420&&q[1]>cam.y-VH/2/cam.z-200&&q[1]<cam.y+VH/2/cam.z+420};
+ const ox=Math.round((VW/2-(cam.x+OX)*cam.z)*dpr),oy=Math.round((VH/2-(cam.y+OY)*cam.z)*dpr),world=c=>{c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,W,H);c.setTransform(s,0,0,s,ox+OX*s,oy+OY*s)};
+ bg.style.transform=`translate(${ox/dpr}px,${oy/dpr}px) scale(${cam.z})`;
+ world(cx);const seen=(x,y)=>{const q=iso(x,y);return Math.abs(q[0]-cam.x)<VW/2/cam.z+420&&q[1]>cam.y-VH/2/cam.z-200&&q[1]<cam.y+VH/2/cam.z+420};
  const Z=[...MAP.props.filter(p=>seen(p[0],p[1])).map(p=>[p[0]+p[1],p[2],p[4]]),...(MAP.things?MAP.things():[])],at=(x,y)=>depth(x,y,wide),wide=Z.filter(z=>z[2]);const rain=G.wx=='下雨';for(const n of MAP.npc)if(h>6&&h<23)Z.push([at(n.x,n.y),c=>person(c,n.x,n.y,n.L,{walk:1,ph:n.ph,dir:n.v>0?1:-1,umb:rain})]);for(const v of MAP.cars)if(v.x>-.5&&v.x<MW+.5)Z.push([v.x+v.y,c=>scooter(c,v)]);
  Z.push([at(G.x,G.y),c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain&&G.bag['伞']})]);if(MAP.sprites)Z.push(...MAP.sprites(at));Z.push(...findSprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[1](cx);
- const [a,k]=shade();if(a>.01){cx.save();cx.setTransform(1,0,0,1,0,0);cx.globalCompositeOperation='multiply';const m=k.split(',').map(v=>255-(255-v)*a|0);cx.fillStyle=`rgb(${m})`;cx.fillRect(0,0,cv.width,cv.height);cx.restore();if(MAP==CITY&&(h<6.5||h>18))lights(cx,clamp(h<6.5?6.5-h:(h-18)/1.5,0,1))}
- if(MAP.over)MAP.over(cx);mark9(cx);
- if(G.wish&&!paused&&!moving){const p=iso(G.x,G.y,72);rr(cx,p[0]-14,p[1]-14,28,18,9,'#fff');cx.fillStyle='#2a211c';for(const d of [-6,0,6]){cx.beginPath();cx.arc(p[0]+d,p[1]-5,1.9,0,7);cx.fill()}}
- if(rain){cx.setTransform(dpr,0,0,dpr,0,0);cx.strokeStyle='rgba(220,235,245,.4)';cx.lineWidth=1.2;cx.beginPath();for(let i=0;i<90;i++){const x=(i*97+ph*60)%VW,y=(i*53+ph*900*(1+i%3*.2))%VH;cx.moveTo(x,y);cx.lineTo(x-3,y+13)}cx.stroke()}}
+ const [a,k]=shade(),dusk=a>.01?`rgb(${k.split(',').map(v=>255-(255-v)*a|0)})`:'',lit=dusk&&MAP==CITY&&(h<6.5||h>18),wish=G.wish&&!paused&&!moving;if(dusk!=dusk0){$('dusk').hidden=!dusk;$('dusk').style.background=dusk0=dusk}
+ /* What stays bright at night, and rain and marks, on a picture of their own that is only there when needed. */
+ const front=!!(lit||rain||wish||keyed9&&!moving||MAP.over&&(G.stage=='baby'||!moving));if(fx.hidden==front)fx.hidden=!front;if(!front)return;world(fc);if(lit)lights(fc,clamp(h<6.5?6.5-h:(h-18)/1.5,0,1));
+ if(MAP.over)MAP.over(fc);mark9(fc);
+ if(wish){const p=iso(G.x,G.y,72);rr(fc,p[0]-14,p[1]-14,28,18,9,'#fff');fc.fillStyle='#2a211c';for(const d of [-6,0,6]){fc.beginPath();fc.arc(p[0]+d,p[1]-5,1.9,0,7);fc.fill()}}
+ if(rain){fc.setTransform(dpr,0,0,dpr,0,0);fc.strokeStyle='rgba(220,235,245,.4)';fc.lineWidth=1.2;fc.beginPath();for(let i=0;i<90;i++){const x=(i*97+ph*60)%VW,y=(i*53+ph*900*(1+i%3*.2))%VH;fc.moveTo(x,y);fc.lineTo(x-3,y+13)}fc.stroke()}}
 function loop(t){const dt=Math.min(.05,(t-last)/1000||0);last=t;if(!$('scene').classList.contains('full')){step(dt);draw()}requestAnimationFrame(loop)}
 function size(){VW=innerWidth;VH=innerHeight}
 addEventListener('resize',size);
 /* A phone may drop the memory of canvases while another app is in front: paint the ground and the scene picture anew on the way back. */
 const repaint=()=>{if(document.visibilityState=='visible'&&MAP){bake();paintArt()}};
-document.addEventListener('visibilitychange',repaint);addEventListener('pageshow',e=>{if(e.persisted)repaint()});cv.addEventListener('contextrestored',repaint);$('art').addEventListener('contextrestored',repaint);
+document.addEventListener('visibilitychange',repaint);addEventListener('pageshow',e=>{if(e.persisted)repaint()});for(const c of [cv,bg])c.addEventListener('contextrestored',repaint);$('art').addEventListener('contextrestored',repaint);

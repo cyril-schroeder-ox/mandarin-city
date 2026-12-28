@@ -17,7 +17,7 @@ let afterSave=()=>{},hold9=false;   // hold9: progress of another device was sto
 /* What this window last read or stored. When something else is found there, another window of this browser has played on: meet9 puts both together. */
 let wrote9=null,behind9=false,meet9=s=>s;   // behind9: what is stored is ahead of what this window shows
 try{wrote9=localStorage.getItem(GKEY)}catch(e){}
-function save(){if(hold9)return;try{const there=localStorage.getItem(GKEY);let s=JSON.stringify(G);if(there!=null&&(behind9||there!==wrote9))s=meet9(there);localStorage.setItem(GKEY,s);wrote9=s}catch(e){}afterSave()}
+function save(){if(hold9)return;try{const there=localStorage.getItem(GKEY);let s=JSON.stringify(G);if(there!=null&&(behind9||there!==wrote9))s=meet9(there);try{localStorage.setItem(GKEY,s)}catch(e){/* no room: the copy from before the first sync goes first */localStorage.removeItem('life1before');localStorage.setItem(GKEY,s)}wrote9=s}catch(e){}afterSave()}
 
 /* ---------- word knowledge ----------
    A word counts as known when it was read unaided on three days, recalled at three spaced intervals, or when all its characters are basic ones. */

@@ -242,7 +242,7 @@
 # 11|21:15|地铁站|🚇|sign
 末班车：二十二点三十分|Last train: 22.30
 C口晚上九点关闭，请走A口|Exit C closes at 9 pm, please use exit A
-? 现在九点一刻。走哪个口？|It is a quarter past nine. Which exit?
+? 现在晚上九点一刻。走哪个口？|It is a quarter past nine. Which exit?
 + A口|exit A
 - C口|exit C
 - 已经没有车了|there are no more trains

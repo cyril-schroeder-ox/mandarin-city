@@ -84,7 +84,7 @@ ARTS.bath=(c,W,H,wet)=>{c.fillStyle='#d6ecf1';c.fillRect(0,0,W,H);c.strokeStyle=
  for(const d of [-24,24]){e(d,-78,8,10,'#2a1d18');e(d+3,-82,3,3,'#fff')}e(0,-57,7,5,D);e(-44,-52,10,7,'rgba(230,100,80,.35)');e(44,-52,10,7,'rgba(230,100,80,.35)');c.strokeStyle='#b0503c';c.lineWidth=4;c.beginPath();c.arc(0,-46,17,.4,Math.PI-.4);c.stroke();
  for(const p of BODY)if(p[0]==wet)for(let i=0;i<7;i++){c.strokeStyle='#7fc4d6';c.lineWidth=1.5;c.fillStyle='rgba(255,255,255,.9)';c.beginPath();c.arc(p[1]+Math.cos(i*2.4)*i*3.4,p[2]+Math.sin(i*2.4)*i*3.4,7+i%3*2,0,7);c.fill();c.stroke()}c.restore()};
 const bath=()=>scene('bath',async()=>{$('scene').classList.add('close-up');art('bath');
- await drill(pickWords(STAGES.baby.words.body,6),async w=>{ANS=w;art('bath');const a=await askArt(earTalk('mama',`洗 ${w} ！`,`Wash your ${meaning(w)}!`,w),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return bodyHit((x-cx)/s,(y-cy)/s,w)});if(a==w){art('bath',null,w);used('洗');await wait(650);return true}await tell(card(w));return false});
+ await drill(pickWords(STAGES.baby.words.body,6),async w=>{ANS=w;art('bath');const a=await askArt(earTalk('mama',`洗 ${w} ！`,`Wash your ${meaning(w)}!`,w),(x,y,W,H)=>{const [cx,cy,s]=bodyAt(W,H);return bodyHit((x-cx)/s,(y-cy)/s,w)});if(a==w){art('bath',null,w);used('洗');await dwell(w);return true}await tell(card(w));return false});
  need('mood',6);spend(9);done('bath')});
 
 /* Picture book: read the line, find its picture. */

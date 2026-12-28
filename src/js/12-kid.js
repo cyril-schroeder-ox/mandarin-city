@@ -72,7 +72,7 @@ ARTS.hide=(c,W,H,at)=>{const g=c.createLinearGradient(0,0,0,H*.4);g.addColorStop
  if(at&&at!='树 后面'&&at!='箱子 里面')pop();
  if(!at)for(const s of SPOTS){const x=W*s[1],y=H*s[2];c.fillStyle='rgba(255,253,248,.93)';c.beginPath();c.arc(x,y,15,0,7);c.fill();c.strokeStyle='#c8281f';c.lineWidth=2.500;c.stroke();txt(c,'?',x,y+1,17,'#c8281f')}};
 const hideSeek=()=>scene('hide',async()=>{$('scene').classList.add('close-up');const errand=G.req?.k=='play';
- await drill(pickWords(STAGES.kid.words.where,6),async w=>{const s=any(SPOTS.filter(s=>s[0].endsWith(w)));ANS=s[0];art('hide');const z=`我 在 ${s[0]} ！`,e=`I am ${s[3]}!`,a=await askArt(talk('friend',z,e),(x,y,W,H)=>nearest(SPOTS.map(p=>[p[0],p[1]*W,p[2]*H]),x,y,44));art('hide',null,s[0]);if(a==s[0]){used(z);await wait(900);return true}
+ await drill(pickWords(STAGES.kid.words.where,6),async w=>{const s=any(SPOTS.filter(s=>s[0].endsWith(w)));ANS=s[0];art('hide');const z=`我 在 ${s[0]} ！`,e=`I am ${s[3]}!`,a=await askArt(talk('friend',z,e),(x,y,W,H)=>nearest(SPOTS.map(p=>[p[0],p[1]*W,p[2]*H]),x,y,44));art('hide',null,s[0]);if(a==s[0]){used(z);await dwell(z);return true}
   await tell(talk('friend',z,e)+`<p class="hint">${zh(w)} <span class="py">${pyHTML(DICT[w][0])}</span> ${esc(meaning(w))}</p>`);return false});
  need('mood',12);spend(15);if(errand)used('操场');done('play')});
 

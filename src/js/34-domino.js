@@ -17,6 +17,6 @@ ARCADE.domino={zh:'多米诺',en:'Dominoes',pic:'🎲',async play(){const LEN=[8
   while(train.length<=len){at++;of++;const w=train.at(-1)[1],right=hand.find(s=>s[0]==w);art('domino',null,{train:train.slice(),en});ANS=right;
    const s=await ask(hudline(qz('多米诺'),`${at}/${LEN[0]+LEN[1]}`)+stone(train.at(-1)[0],w,en,'end'),shuffle(hand).map(x=>[stone(x[0],x[1],en),x,'tile']),{cls:'doms'}),ok=s==right;seen.push(w);if(ok){n++;usedP(w)}else missP(w);await mark(ok,'',duo(w,s[0]));
    hand.splice(hand.indexOf(right),1);train.push(right);draw()}
-  art('domino',null,{train,en});await wait(900)}
+  art('domino',null,{train,en});await dwell(4)}
  return {n,of,html:wordList(seen).replace(/class="z new"/g,'class="z"')}}};
 for(const [st,x] of Object.entries({teen:{home:'domino'},retired:{home:'domino'}}))Object.assign(HOSTS[st],x);

@@ -24,8 +24,8 @@
 葱、黄瓜、甜面酱|spring onion, cucumber, sweet bean sauce
 ? 烤鸭怎么吃？|How do you eat roast duck?
 + 用薄饼包起来|wrapped in a thin pancake
-- 放在汤里|in soup
-- 用叉子吃|with a fork
+- 用米饭包起来|wrapped in rice
+- 用面包夹起来|between slices of bread
 @ 🧱|note|长城|The Great Wall
 : 你爬长城，很累，可是风景很美。中国人说：不到长城非好汉。|You climb the Great Wall. It is tiring but the view is beautiful. The Chinese say: who has not been to the Great Wall is no true hero.
 上山可以坐缆车|You can take the cable car up
@@ -41,7 +41,7 @@
 ? 你要怎么走？|How do you go?
 + 先往前，再往左|ahead, then left
 - 先往左，再往右|left, then right
-- 一直往后走|straight back
+- 先往前，再往右|ahead, then right
 @ 🥣|menu|早饭|Breakfast
 : 豆汁是北京人的早饭，有点酸，味道很特别。很多外地人喝一口就不想喝了！|Douzhi is a Beijing breakfast: a little sour, with a very special taste. Many visitors stop after one sip!
 豆汁一碗|a bowl of douzhi (fermented mung bean drink)
@@ -128,8 +128,8 @@
 冰峰汽水|Bingfeng, orange soda from Xi'an
 ? 馍要怎么办？|What do you do with the bread?
 + 用手掰成小块|tear it into small pieces by hand
-- 用刀切|cut it with a knife
-- 给服务员|give it to the waiter
+- 用刀切成小块|cut it into small pieces with a knife
+- 用手掰成两块|break it in two by hand
 @ 🍜|note|一个很难的字|A very hard character
 : 西安有一种面，又宽又长，像裤带。它的名字有五十多笔，电脑打不出来，所以大家写拼音。|Xi'an has noodles as wide and long as a belt. The character has more than fifty strokes and computers cannot type it, so people write it in pinyin.
 今天有 biang biang 面！|Biangbiang noodles today!
@@ -224,8 +224,8 @@
 路人：出门过马路就到了。|Passer-by: Go out, cross the road and you're there.
 ? 地铁站怎么走？|How do you get to the metro?
 + 先坐电梯上楼|first take the lift up
-- 先下楼|first go downstairs
-- 坐船|take a boat
+- 先坐电梯下楼|first take the lift down
+- 先走路上楼|first walk up the stairs
 @ 🌉|sign|洪崖洞|Hongya Cave
 : 晚上，洪崖洞的灯都亮了，十一层的老楼像动画片里的地方。|At night the lights of Hongya Cave go on, and the eleven-storey old building looks like a place in an animated film.
 开灯：十九点，关灯：二十三点|Lights on: 19 h, lights off: 23 h
@@ -276,7 +276,7 @@
 服务员：好，请扫码。|Waiter: Sure, please scan the code.
 ? “唔该”什么时候说？|When do you say 唔该?
 + 请人帮忙的时候|when you ask for something
-- 吵架的时候|when you quarrel
+- 跟人吵架的时候|when you quarrel with somebody
 - 睡觉以前|before going to sleep
 @ 🗼|sign|小蛮腰|The "slim waist"
 : 广州塔很高，中间很细，所以大家叫它“小蛮腰”。|Canton Tower is very tall and thin in the middle, so everybody calls it "slim waist".
@@ -421,8 +421,8 @@
 大水车：往北三百米|Big water wheel: 300 m north
 ? 迷路了怎么办？|What do you do when you are lost?
 + 跟着水往上走|follow the water upstream
-- 等公交车|wait for the bus
-- 过大桥|cross the big bridge
+- 跟着水往下走|follow the water downstream
+- 跟着人往上走|follow the people up
 @ 🖋️|poster|东巴文|Dongba script
 : 丽江有纳西族。他们的老文字像画：一个人、一座山、一条鱼，看着图就能猜。|The Naxi people live in Lijiang. Their old script looks like drawings: a person, a mountain, a fish. You can guess from the pictures.
 学写东巴字：半小时四十元|Learn to write Dongba: 40 yuan for half an hour
@@ -689,8 +689,8 @@ Kopi O kosong：不加糖，不加奶|Kopi O kosong: no sugar, no milk
 星期三和星期天不来|Not on Wednesdays and Sundays|星期三和星期天不來
 ? 晚上听到这个音乐，大家做什么？|What does everybody do when the music comes?
 + 拿着垃圾下楼|go down with the rubbish
-- 买冰淇淋|buy ice cream
-- 跳舞|dance
+- 拿着冰淇淋下楼|go down with an ice cream
+- 拿着垃圾上楼|go up with the rubbish
 @ 🧾|sign|小票可以中奖|The lucky receipt
 : 台湾的小票上有号码，每两个月开一次奖。便利店门口常常有盒子，你可以把小票送给需要帮助的人。|Receipts in Taiwan carry a number, and every two months there is a draw. Shops have a box where you can give your receipts to charity.
 统一发票|Uniform receipt|統一發票

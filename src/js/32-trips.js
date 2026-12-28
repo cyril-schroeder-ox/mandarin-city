@@ -17,7 +17,7 @@ async function cityTrip(t){let n=0,of=0;const seen=G.tst=G.tst||{},sk=d=>t.k+d.e
  G.trips=G.trips||{};G.trips[t.k]=visits(t.k)+1;save();
  return {n,of,html:`<div class="card11" style="--c:${t.col}"><div>${t.S.map(d=>`<span>${d.pic}</span>`).join('')}</div>${stampOf(t,true)}</div>${t.loc.length?`<h4>${qz('这里 这么 说')}</h4>${t.loc.map(localRow).join('')}`:''}${wordList(t.w).replace(/class="z new"/g,'class="z"')}`}}
 let goTo=null;   // the city picked in the encyclopedia
-ARCADE.trip={zh:'去 旅行',en:'Trips',pic:'🧳',async play(){let k=goTo;goTo=null;if(!k){art('pedia',null,'🗺️');ANS=[...PEDIA.trips].sort((a,b)=>visits(a.k)-visits(b.k))[0].k;k=await ask(`<h2>${qz('你 想 去 哪儿 ？')}</h2>`,PEDIA.trips.map(t=>[stampOf(t,visits(t.k)),t.k,'tile']),{cls:'pics cities11'})}return cityTrip(TOUR[k])}};
+ARCADE.trip={zh:'去 旅行',en:'Trips',pic:'🧳',async play(){let k=goTo;goTo=null;if(!k){art('pedia',null,'🗺️');ANS=[...PEDIA.trips].sort((a,b)=>visits(a.k)-visits(b.k))[0].k;k=await ask(`<h2>${qz('你 想 去 哪儿 ？')}</h2>`,PEDIA.trips.map(t=>[stampOf(t,visits(t.k)),t.k,'tile']),{cls:'pics cities11',menu:1})}return cityTrip(TOUR[k])}};
 ARCADE.alone.pic='🌆';
 $('sheet').addEventListener('click',e=>{const b=e.target.closest('[data-trip]');if(b){goTo=b.dataset.trip;closeAll();playGame('trip')}});
 Object.assign(HOSTS.travel,{rail:'trip'});Object.assign(HOSTS.retired,{tour:'trip',home:'alone'});HOSTS.married.fix='trip';

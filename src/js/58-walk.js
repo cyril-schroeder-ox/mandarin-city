@@ -29,9 +29,9 @@ addEventListener('keydown',e=>{if(e.key!='Escape'||e.repeat||e.isComposing)retur
 addEventListener('keyup',e=>down9.delete(e.code));addEventListener('blur',()=>{down9.clear();pull9=null;knob9()});
 /* the joystick */
 const TOUCH9=matchMedia('(pointer:coarse)');
-function knob9(){$('stick').firstChild.style.transform=pull9?`translate(${pull9[0]*36}px,${pull9[1]*36}px)`:''}
-function stick9(){const s=TOUCH9.matches?G.stick||'r':'';$('stick').hidden=!s||s=='0';document.body.classList.toggle('stickr',s=='r')}
-{const S=$('stick');let id=null;const at=e=>{const b=S.getBoundingClientRect(),x=(e.clientX-b.left-b.width/2)/40,y=(e.clientY-b.top-b.height/2)/40,d=Math.hypot(x,y),k=d>1?1/d:1;if(!wait9){pull9=d<.18?null:[x*k,y*k];knob9()}};
+function knob9(){$('stick').firstChild.style.transform=pull9?`translate(${pull9[0]*17}px,${pull9[1]*17}px)`:''}
+function stick9(){const s=TOUCH9.matches?G.stick||'r':'';$('stick').hidden=!s||s=='0';for(const k of 'lr')document.body.classList.toggle('stick'+k,s==k)}
+{const S=$('stick');let id=null;const at=e=>{const b=S.getBoundingClientRect(),x=(e.clientX-b.left-b.width/2)/30,y=(e.clientY-b.top-b.height/2)/30,d=Math.hypot(x,y),k=d>1?1/d:1;if(!wait9){pull9=d<.18?null:[x*k,y*k];knob9()}};
  S.addEventListener('pointerdown',e=>{if(id!=null)return;id=e.pointerId;S.setPointerCapture(id);wait9=false;keyed9=false;at(e)});S.addEventListener('pointermove',e=>{if(e.pointerId==id)at(e)});
  const up=e=>{if(e.pointerId==id){id=null;pull9=null;wait9=false;knob9()}};S.addEventListener('pointerup',up);S.addEventListener('pointercancel',up);S.addEventListener('contextmenu',e=>e.preventDefault())}
 TOUCH9.addEventListener('change',stick9);stick9();

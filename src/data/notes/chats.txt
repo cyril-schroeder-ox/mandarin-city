@@ -1,130 +1,130 @@
 # 周末去哪儿|Weekend plans|小李|teen
 > 哈喽，干嘛呢？|Hi, what are you up to?
 < 没干嘛，在家躺着。|Nothing much, lying about at home.
-- 我是学生，你呢？|I'm a student, and you?
-- 我姓王。|My name is Wang.
+- 没干嘛，在家飞着。|Nothing much, flying about at home.
+- 没干嘛，明年躺着。|Nothing much, lying about next year.
 > 周末有空吗？一起去逛街？|Free at the weekend? Shall we go round the shops?
 < 行啊，几点？|Sure, what time?
-- 街很长。|The street is long.
-- 不客气。|You're welcome.
+- 行啊，几岁？|Sure, how old?
+- 不行，几点？|No, what time?
 > 两点，老地方见。|Two o'clock, usual place.
 < 好滴，到时候见！|Okey-dokey, see you then!
-- 老地方很老。|The old place is very old.
-- 我两岁了。|I'm two.
+- 好滴，昨天见！|Okey-dokey, see you yesterday!
+- 好滴，到时候卖！|Okey-dokey, I'll sell it then!
 # 我晚点到|Running late|小李|student
 > 你到哪儿了？我都到了。|Where have you got to? I'm here already.
 < 不好意思，堵车了！|Sorry, stuck in traffic!
-- 我到过上海。|I've been to Shanghai.
-- 到了就好。|Good that you made it.
+- 不好意思，停车了！|Sorry, I've parked!
+- 不好意思，早到了！|Sorry, I arrived early!
 > 没事儿，慢慢来。大概几点到？|It's fine, take your time. What time, roughly?
 < 十分钟吧，马上！|Ten minutes or so, nearly there!
-- 昨天十点。|Ten o'clock yesterday.
-- 十块钱吧。|About ten yuan.
+- 十块钱吧，马上！|Ten yuan or so, right away!
+- 十个人吧，马上！|Ten people or so, right away!
 > 行，我先点菜。你吃辣吗？|OK, I'll order. Do you eat spicy food?
 < 都行，你看着点。|Either is fine, you choose.
-- 辣椒是红的。|Chillies are red.
-- 我看不见。|I can't see.
+- 不行，你看着我。|No, look at me.
+- 都行，你慢着点。|Either is fine, slow down.
 # 你咋了|What's wrong?|同学|teen
 > 你今天咋了？不说话。|What's wrong today? You're so quiet.
 < 没事儿，就是有点累。|It's nothing, just a bit tired.
-- 今天星期三。|It's Wednesday.
-- 我说中文。|I speak Chinese.
+- 没事儿，就是有点贵。|It's nothing, just a bit expensive.
+- 没事儿，就是有点远。|It's nothing, just a bit far.
 > 真的假的？考试没考好？|Seriously? Did the exam go badly?
 < 唉，别提了。|Oh, don't even mention it.
-- 是真的苹果。|It's a real apple.
-- 恭喜恭喜！|Congratulations!
+- 唉，别吃了。|Oh, stop eating.
+- 唉，别拍了。|Oh, stop taking pictures.
 > 走，我请你喝奶茶！|Come on, I'll buy you a milk tea!
 < 你最好了，谢啦！|You're the best, thanks!
-- 奶茶是白的。|Milk tea is white.
-- 你请坐。|Please sit down.
+- 你最贵了，谢啦！|You're the most expensive, thanks!
+- 你最好了，算啦！|You're the best, forget it!
 # 工作群|The work chat|经理|career
 > 大家好，明天九点开会，收到请回复。|Hello all, meeting at nine tomorrow, please confirm.
 < 收到。|Got it.
-- 哈哈哈。|Hahaha.
-- 随便。|Whatever.
+- 迟到。|I'm late.
+- 没到。|Not there yet.
 > 小王，表格做好了吗？|Xiao Wang, is the table ready?
 < 差不多了，下班以前发您。|Almost, I'll send it before the end of the day.
-- 桌子很好。|The table is good.
-- 我在摸鱼。|I'm slacking off.
+- 差不多了，上班以前睡您。|Almost, I'll sleep you before work.
+- 差不多了，去年发您。|Almost, I'll send it last year.
 > 辛苦了。|Thanks for your work.
 < 应该的。|It's my job.
-- 我不辛苦你。|I don't tire you.
-- 是啊，累死了。|Yes, I'm dead tired.
+- 不应该。|You shouldn't.
+- 便宜的。|The cheap one.
 # 卖东西|Second-hand|卖家|student
 > 在的，自行车还没卖。|Yes, I'm here. The bike is still for sale.
 < 能便宜点吗？|Can you go a bit lower?
-- 你在哪个国家？|Which country are you in?
-- 我会骑自行车。|I can ride a bike.
+- 能贵点吗？|Can it be a bit dearer?
+- 能慢点吗？|Can you go a bit slower?
 > 已经很便宜了，最多少二十。|It's already cheap. Twenty off at most.
 < 行吧，今天能拿吗？|All right. Can I fetch it today?
-- 二十岁很年轻。|Twenty is young.
-- 我不拿你的手机。|I won't take your phone.
+- 行吧，昨天能拿吗？|All right. Can I fetch it yesterday?
+- 行吧，今天能吃吗？|All right. Can I eat it today?
 > 可以，六点以后都在。到了说一声。|Yes, I'm in after six. Tell me when you're there.
 < 好嘞，六点半到。|Sure thing, I'll be there at half past six.
-- 我一声也没说。|I didn't say a word.
-- 六点太贵了。|Six o'clock is too expensive.
+- 好嘞，五点半到。|Sure thing, I'll be there at half past five.
+- 好嘞，六块半到。|Sure thing, I'll be there at six and a half yuan.
 # 妈妈的微信|Messages from Mum|妈妈|job
 > 吃了吗？天冷了，多穿点。|Have you eaten? It's getting cold, wrap up.
 < 吃了吃了，放心吧妈。|Yes, I have. Don't worry, Mum.
-- 你多大了？|How old are you?
-- 我穿不上。|It doesn't fit me.
+- 睡了睡了，放心吧妈。|I'm asleep. Don't worry, Mum.
+- 吃了吃了，小心吧妈。|Yes, I have. Watch out, Mum.
 > 别老点外卖，不健康。|Don't keep ordering food in, it's unhealthy.
 < 知道啦，我自己做。|I know, I'll cook myself.
-- 外卖三十块。|The takeaway is thirty yuan.
-- 我是健康人。|I am a healthy person.
+- 知道啦，我自己点。|I know, I'll order it myself.
+- 知道啦，你自己做。|I know, cook it yourself.
 > 有对象了没有？|Have you got a partner yet?
 < 妈，再说吧，我在上班呢。|We'll see, Mum, I'm at work.
-- 有大象。|There is an elephant.
-- 没有大衣。|I have no coat.
+- 妈，再吃吧，我在上班呢。|Mum, eat some more, I'm at work.
+- 妈，再说吧，你在上班呢。|We'll see, Mum, you're at work.
 # 晚上吃啥|What's for dinner?|朋友|travel
 > 晚上吃啥？|What shall we eat tonight?
 < 火锅咋样？|How about hotpot?
-- 我吃过饭了吗？|Have I eaten?
-- 晚上很黑。|The evening is dark.
+- 天气咋样？|How's the weather?
+- 考试咋样？|How was the exam?
 > 又火锅？昨天刚吃的。|Hotpot again? We had that yesterday.
 < 那你定，我都行。|You decide then, I don't mind.
-- 昨天是星期天。|Yesterday was Sunday.
-- 火锅很火。|Hotpot is hot.
+- 那你吃，我不吃。|You eat then, I won't.
+- 那我定，你别说。|I'll decide then, don't say a word.
 > 有家新开的网红店，去不去？|There's a new place that's famous online. Are you in?
 < 走！别踩雷就行。|Let's go! As long as it's not a dud.
-- 我不红。|I'm not red.
-- 雷声很大。|The thunder is loud.
+- 走！别踩我就行。|Let's go! As long as you don't step on me.
+- 走！别下雨就行。|Let's go! As long as it doesn't rain.
 # 外卖到了|The delivery is here|外卖小哥|job
 > 您好，外卖到了，楼下的门打不开。|Hello, your food is here, but the door downstairs won't open.
 < 不好意思，我马上下来。|Sorry, I'll be right down.
-- 门是绿色的。|The door is green.
-- 我不会开车。|I can't drive.
+- 不好意思，我明天下来。|Sorry, I'll be down tomorrow.
+- 不好意思，我马上出国。|Sorry, I'm about to go abroad.
 > 我有点赶时间，放门口行吗？|I'm a bit pressed for time. Can I leave it at the door?
 < 行，放门口就行，辛苦了！|Sure, leave it there. Thanks for your work!
-- 现在三点。|It's three o'clock.
-- 不行，太贵了。|No, too expensive.
+- 行，放床上就行，辛苦了！|Sure, leave it on the bed. Thanks for your work!
+- 不行，放门口就行，再见！|No, leave it at the door, bye!
 > 好嘞，祝您用餐愉快！|Sure thing, enjoy your meal!
 < 谢谢，路上小心。|Thanks, take care on the road.
-- 祝你生日快乐。|Happy birthday.
-- 我没用过。|I've never used it.
+- 谢谢，头上小心。|Thanks, take care on your head.
+- 谢谢，路上睡觉。|Thanks, sleep on the road.
 # 加个微信|Swapping WeChat|新朋友|travel
 > 你中文说得真好！|Your Chinese is really good!
 < 哪里哪里，还差得远呢。|Not at all, I still have a long way to go.
-- 我在哪里？|Where am I?
-- 中国很远。|China is far away.
+- 哪里哪里，还走得远呢。|Not at all, I can still walk far.
+- 这里这里，还差得远呢。|Here, here, still a long way to go.
 > 加个微信吧，我扫你？|Shall we connect on WeChat? Shall I scan yours?
 < 好啊，这是我的码。|Sure, here's my code.
-- 我不扫地。|I don't sweep the floor.
-- 我的号码是十号。|I'm number ten.
+- 好啊，这是我的妈。|Sure, here's my mum.
+- 好啊，这是我的马。|Sure, here's my horse.
 > 有空来我们家吃饭！|Come and eat at our place some time!
 < 太客气了，一定去！|That's so kind, I will!
-- 我家有四口人。|There are four of us at home.
-- 我没有空调。|I have no air conditioning.
+- 太生气了，一定去！|I'm so angry, I will!
+- 太客气了，我不去！|That's so kind, I won't go!
 # 孙女的微信|Your granddaughter writes|孙女|grandparent
 > 奶奶，你在干嘛呀？|Grandma, what are you doing?
 < 刚跳完舞，在喝茶呢。|Just finished dancing, I'm having tea.
-- 我是你奶奶。|I'm your grandmother.
-- 干净的。|It's clean.
+- 刚跳完舞，在上学呢。|Just finished dancing, I'm at school.
+- 刚起完床，在睡觉呢。|Just got up, I'm sleeping.
 > 视频一下？我想你了。|Video call? I miss you.
 < 好好好，等我戴上眼镜。|Yes, yes, let me put my glasses on.
-- 我看过电影。|I've seen the film.
-- 你想什么？|What are you thinking about?
+- 好好好，等我戴上帽子。|Yes, yes, let me put my hat on.
+- 好好好，等我卖了眼镜。|Yes, yes, let me sell my glasses.
 > 哈哈哈，奶奶你拿反了！|Hahaha, Grandma, you're holding it upside down!
 < 哎呀，这个手机真麻烦。|Oh dear, this phone is such a nuisance.
-- 我拿不动。|It's too heavy for me.
-- 反对！|I object!
+- 哎呀，这个手机真好吃。|Oh dear, this phone is so tasty.
+- 哎呀，这个奶奶真麻烦。|Oh dear, this grandma is such a nuisance.

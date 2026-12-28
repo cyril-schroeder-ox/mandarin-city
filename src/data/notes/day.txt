@@ -51,8 +51,8 @@
 行李可以放在前台，免费|Luggage can be left at reception, free of charge
 ? 现在十点半。你可以做什么？|It is half past ten. What can you do?
 + 把行李放在前台|leave your luggage at reception
-- 去房间睡觉|go to your room and sleep
-- 付钱放行李|pay to leave your luggage
+- 把行李放在房间|leave your luggage in the room
+- 把护照放在前台|leave your passport at reception
 # 3|10:30|酒店前台|🏨|chat
 前台：您好！请给我您的护照。|Reception: Hello! Your passport, please.
 前台：押金三百元，走的时候还给您。|Reception: The deposit is 300 yuan, you get it back when you leave.
@@ -167,8 +167,8 @@
 小林：六点半，地铁站C口见。|Xiao Lin: Half past six, see you at metro exit C.
 ? 在哪儿见面？|Where do you meet?
 + 地铁站的出口|at the metro exit
-- 火锅店里|in the hotpot restaurant
-- 你的酒店|at your hotel
+- 火锅店的门口|outside the hotpot restaurant
+- 酒店的门口|outside the hotel
 # 8|16:30|朋友的微信|💬|chat
 小林：不好意思，今天要加班。|Xiao Lin: Sorry, I have to work late today.
 小林：我们明天中午见，行吗？|Xiao Lin: Shall we meet tomorrow at noon instead?
@@ -251,8 +251,8 @@ C口晚上九点关闭，请走A口|Exit C closes at 9 pm, please use exit A
 夜间施工，请绕行|Night works, please go round
 ? 你可以一直走吗？|Can you go straight on?
 + 不可以，要走别的路|no, take another way
-- 可以，路上没有人|yes, nobody is there
-- 可以，前面是地铁站|yes, the metro is ahead
+- 可以，不要走别的路|yes, take no other way
+- 不可以，要坐别的车|no, take another bus
 # 12|22:30|酒店房间|🛏️|note
 亲爱的客人：|Dear guest,
 明天早上七点到十点停水。|there will be no water tomorrow from 7 to 10 am.

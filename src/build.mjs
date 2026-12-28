@@ -28,6 +28,8 @@ for(const l of rd('data/words.txt').trim().split('\n')){const [,w,m]=l.match(/^(
 for(const l of rd('data/chars.txt').trim().split(/\||\n/).filter(Boolean)){const [,c,p,m]=l.match(/^(.)(?:@(\S+))? (.+)$/su);if(K[c])K[c]=[p||K[c][0],m];if(D[c]&&!GLOSS[c]&&!/^\(in/.test(m))D[c]=[p||D[c][0],m]}
 for(const c of GC)if(!K[c]){console.error('No character entry:',c);process.exit(1)}
 const lack=[...words].filter(w=>!D[w]&&!DRAWN.has(w));if(lack.length){console.error('Run with --dict. Missing:',lack.join(' '));process.exit(1)}
+/* What a dish, place, festival or figure is, in a sentence or two, for its word card (data/about.txt). */
+PED.about=Object.fromEntries(rd('data/about.txt').trim().split('\n').map(l=>l.split('|')));for(const w in PED.about)if(!D[w]){console.error('about.txt: no entry for',w);process.exit(1)}
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
 let html=src.replace('__DICT__',()=>lit(D)).replace('__CHARS__',()=>lit(K)).replace('__STROKES__',()=>rd('data/strokes.json').trim()).replace('__CARDS__',()=>rd('data/cards.json').trim().replace(/</g,'\\u003c')).replace('__GAMES__',()=>lit({rad:GM.rad,sim:GM.sim,rid:GM.rid,join:GM.join})).replace('__PEDIA__',()=>lit(PED)).replace('__MAP__',()=>rd('data/map.json').trim());html=html.replace('@@VER',crypto.createHash('sha1').update(html).digest('hex').slice(0,7));
 fs.mkdirSync(path.join(OUT,'dist','claude','fonts'),{recursive:true});fs.writeFileSync(path.join(OUT,'dist','claude','index.html'),html); // Claude artifact version

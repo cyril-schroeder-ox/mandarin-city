@@ -30,11 +30,12 @@ const setLv=(s,l)=>{s.lv=clamp(l,0,IVL.length-1);s.due=Date.now()+IVL[s.lv]};
 const isDue=s=>(s.due||0)<=Date.now();
 /* Expressions short enough to recall: one clause of up to six characters, no numbers. Longer sentences only stay in the journal. */
 const short=s=>/^[\p{Script=Han} ]+[。！？]?$/u.test(s)&&s.replace(/[^\p{Script=Han}]/gu,'').length<=6;
-/* Taught: shown with its meaning, looked up or read right at least once. Having stood somewhere on the screen is not enough. */
-const taught=w=>{const s=G.sk[w];return !!s&&!!(s.ok||s.in||s.lk||s.lv)},readable=w=>basic(w)||taught(w);
+/* Met: shown with its meaning, looked up, asked and answered right, or read on three days. Having stood in a sentence that was got through (ok) is not
+   enough: words came up in the recall that nobody had ever explained. */
+const taught=w=>{const s=G.sk[w];return !!s&&!!(s.in||s.lk||s.r||s.ok>2||s.lv>2)},SURE=new Set('我们 你们 他们 她们 不是 没有 什么 中国 今天 可以 知道 一个 一下 一点 上面 下面 里面 大家 国家 这个 那个 这样 那样 这里 那里 不会 不能 多少 出来 出去 上去 下来 回来 回去 起来 看见 回家 在家 大人 天天'.split(' ')),readable=w=>basic(w)&&(w.length<2||SURE.has(w))||taught(w);
 /* Enough of a sentence is known to work it out: at most one word in four is not. */
 const strange=z=>z.split(' ').filter(w=>DICT[w]&&!readable(w)),within=z=>{const n=z.split(' ').filter(w=>DICT[w]).length;return strange(z).length<=n/4};
-const recallable=()=>[...Object.keys(G.sk).filter(w=>DICT[w]&&!basic(w)&&taught(w)),...Object.keys(G.ex).filter(s=>short(s)&&!strange(s).length)];
+const recallable=()=>[...Object.keys(G.sk).filter(w=>DICT[w]&&(!basic(w)||w.length>1&&G.sk[w].in)&&taught(w)),...Object.keys(G.ex).filter(s=>short(s)&&!strange(s).length)];
 const dueNow=()=>recallable().filter(k=>isDue(item(k)));
 /* How often a word was read right: in the game (once a day) and in the recall. */
 const reads=k=>{const s=item(k);return s?(s.ok||0)+(s.r||0):0};

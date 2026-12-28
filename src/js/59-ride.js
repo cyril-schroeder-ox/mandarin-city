@@ -6,20 +6,20 @@
    Crossings are whole numbers 0 to TOWN9, blocks lie between them, headings are 0 north, 1 east, 2 south, 3 west. */
 const SPOT9=[['银行','the bank'],['医院','the hospital'],['学校','the school'],['药店','the pharmacy'],['超市','the supermarket'],['酒店','the hotel'],['书店','the bookshop'],['电影院','the cinema'],['咖啡馆','the café'],['图书馆','the library'],['面馆','the noodle place'],['邮局','the post office']];
 const CHAT9=[ // the driver, the fitting answer, two that do not fit
- ['你 是 哪 国 人 ？','What country are you from?','我 是 英国 人 。','I am from Britain.','我 坐 地铁 。','我 三十 岁 。'],
- ['你 的 中文 说 得 真 好 ！','Your Chinese is really good!','哪里 哪里 ， 还 差 得 远 。','Not at all, I still have a long way to go.','不 用 找 了 。','我 不 会 开车 。'],
- ['你 来 中国 多久 了 ？','How long have you been in China?','快 一 年 了 。','Almost a year.','明天 早上 八 点 。','很 远 。'],
- ['你 做 什么 工作 ？','What do you do for a living?','我 是 老师 。','I am a teacher.','我 在 家 吃饭 。','他 是 我 哥哥 。'],
- ['今天 真 热 ， 要 不 要 开 空调 ？','Really hot today. Shall I put the air conditioning on?','好 ， 谢谢 。','Yes, thank you.','我 不 喝 茶 。','今天 星期三 。'],
- ['前面 堵车 了 ， 我们 换 一 条 路 ， 行 吗 ？','There is a jam ahead. Shall we take another road?','行 ， 听 您 的 。','Fine, whatever you say.','行李 很 重 。','我 在 等 朋友 。'],
- ['你 赶 时间 吗 ？','Are you in a hurry?','不 急 ， 慢慢 开 。','No rush, take your time.','我 不 饿 。','三 个 人 。'],
- ['你 喜欢 吃 中国 菜 吗 ？','Do you like Chinese food?','喜欢 ， 我 最 喜欢 饺子 。','Yes, I like dumplings best.','我 早上 七 点 起床 。','在 冰箱 里 。'],
- ['你 结婚 了 吗 ？','Are you married?','还 没有 呢 。','Not yet.','两 张 票 。','我 去 过 。'],
- ['你 会 用 筷子 吗 ？','Can you use chopsticks?','会 一点儿 。','A little.','在 左边 。','不 太 贵 。'],
- ['我 女儿 也 在 学 英语 ， 很 难 。','My daughter is learning English too. It is hard.','慢慢 来 ， 会 越 来 越 好 的 。','Step by step, it gets better and better.','我 要 一 碗 米饭 。','请 不要 拍照 。'],
- ['你 去 过 长城 吗 ？','Have you been to the Great Wall?','没有 ， 下个月 想 去 。','No, I would like to go next month.','我 没 带 雨伞 。','长城 不 好吃 。'],
- ['开 窗户 可以 吗 ？','May I open the window?','可以 ， 没 问题 。','Yes, no problem.','我 听 不 见 音乐 。','门 在 后面 。'],
- ['周末 你 一般 做 什么 ？','What do you usually do at weekends?','跟 朋友 去 爬山 。','I go hiking with friends.','昨天 下雨 了 。','我 坐 在 后面 。']];
+ ['你 是 哪 国 人 ？','What country are you from?','我 是 英国 人 。','I am from Britain.','英国 是 我 人 。','他 是 英国 人 。'],
+ ['你 的 中文 说 得 真 好 ！','Your Chinese is really good!','哪里 哪里 ， 还 差 得 远 。','Not at all, I still have a long way to go.','这里 这里 ， 还 差 得 远 。','哪里 哪里 ， 还 走 得 远 。'],
+ ['你 来 中国 多久 了 ？','How long have you been in China?','快 一 年 了 。','Almost a year.','快 一 点 了 。','快 一百 岁 了 。'],
+ ['你 做 什么 工作 ？','What do you do for a living?','我 是 老师 。','I am a teacher.','他 是 老师 。','我 是 英国 人 。'],
+ ['今天 真 热 ， 要 不 要 开 空调 ？','Really hot today. Shall I put the air conditioning on?','好 ， 谢谢 。','Yes, thank you.','好 ， 再见 。','不 ， 好吃 。'],
+ ['前面 堵车 了 ， 我们 换 一 条 路 ， 行 吗 ？','There is a jam ahead. Shall we take another road?','行 ， 听 您 的 。','Fine, whatever you say.','行 ， 喝 您 的 。','不 行 ， 听 您 的 。'],
+ ['你 赶 时间 吗 ？','Are you in a hurry?','不 急 ， 慢慢 开 。','No rush, take your time.','很 急 ， 慢慢 开 。','不 急 ， 慢慢 吃 。'],
+ ['你 喜欢 吃 中国 菜 吗 ？','Do you like Chinese food?','喜欢 ， 我 最 喜欢 饺子 。','Yes, I like dumplings best.','喜欢 ， 我 最 喜欢 爬山 。','不 喜欢 ， 我 最 喜欢 饺子 。'],
+ ['你 结婚 了 吗 ？','Are you married?','还 没有 呢 。','Not yet.','还 没 走 呢 。','还 没 吃 呢 。'],
+ ['你 会 用 筷子 吗 ？','Can you use chopsticks?','会 一点儿 。','A little.','慢 一点儿 。','贵 一点儿 。'],
+ ['我 女儿 也 在 学 英语 ， 很 难 。','My daughter is learning English too. It is hard.','慢慢 来 ， 会 越 来 越 好 的 。','Step by step, it gets better and better.','慢慢 来 ， 会 越 来 越 难 的 。','快点儿 来 ， 会 越 来 越 贵 的 。'],
+ ['你 去 过 长城 吗 ？','Have you been to the Great Wall?','没有 ， 下个月 想 去 。','No, I would like to go next month.','没有 ， 上个月 去 过 。','去 过 ， 下个月 想 吃 。'],
+ ['开 窗户 可以 吗 ？','May I open the window?','可以 ， 没 问题 。','Yes, no problem.','可以 ， 没 窗户 。','不 行 ， 没 问题 。'],
+ ['周末 你 一般 做 什么 ？','What do you usually do at weekends?','跟 朋友 去 爬山 。','I go hiking with friends.','跟 老板 去 睡觉 。','昨天 跟 朋友 去 爬山 了 。']];
 const LEFT9=[['手机','📱'],['书包','🎒'],['雨伞','☂️'],['帽子','🧢'],['眼镜','👓']],FARE9=[18,23,27,32,36,45,54,61].map(n=>[n,nz(n)]);
 const CAB9={tail:['你好 ！ 手机 尾号 多少 ？','Hello! What are the last digits of your phone number?'],belt:['请 系好 安全带 。','Please fasten your seat belt.'],way:['我 不 认识 路 ， 前面 怎么 走 ？','I do not know the way. Which way up ahead?'],far:['这样 走 有点 远 。','It is a bit further this way.'],no:['这里 不能 掉头 。','I cannot turn round here.'],near:['到 了 ， 停 在 哪儿 ？','We are there. Where shall I stop?'],
  pay:s=>[`一共 ${s} 块 。`,''],left:w=>[`别 忘 了 您 的 ${w} ！`,`Do not forget your ${meaning(w)}!`],ok:{l:['好 ， 左转 。','Right, turning left.'],s:['好 ， 直走 。','Right, straight on.'],r:['好 ， 右转 。','Right, turning right.']}};
@@ -84,7 +84,7 @@ ARCADE.ride={zh:'坐 出租车',en:'A taxi ride',pic:'🚖',async play(){const D
   let step1=0;while(!(S.x==S.goal.x&&S.y==S.goal.y)&&step1<16){if(step1==1||step1==3)await chat();map();
    const left=stopsTo(S.x,S.y,S.d,S.goal),dirs=[['l',3],['s',0],['r',1]].map(([w,t])=>[w,(S.d+t)%4]).filter(([,d])=>inTown(S.x+GX9[d],S.y+GY9[d])),best=dirs.filter(([,d])=>stopsTo(S.x+GX9[d],S.y+GY9[d],d,S.goal)<left).map(x=>x[0]),mk=beyond9(S).find(b=>b?.k),form=lv<1?0:rnd(mk?Math.min(4,2+lv):3);
    const say=w=>TURN9[w][form].map((t,j)=>t.replace('@',j?mk?.e:mk?.k)),opts=dirs.map(x=>x[0]);if(opts.length<3)opts.push('u');else if(step1%3==2)opts[opts.findIndex(w=>!best.includes(w))]='u';
-   ANS=best[0];let quiet1=false;const sec=lv<1?14:lv<3?11:8,q=ask('',opts.map(w=>[zt(plain(say(w)[0])),w,'tile']),{cls:form?'opts zhs mid two12':'three11'}),car=go(.12,.7/sec).then(()=>{if(opts.includes('s')&&askRes){quiet1=true;answer('pick',opts.indexOf('s'))}});
+   ANS=best[0];let quiet1=false;const sec=lv<1?14:lv<3?11:8,q=ask('',opts.map(w=>[zt(plain(say(w)[0])),w,'tile']),{cls:form?'opts zhs mid two12':'three11',cold:1}),car=go(.12,.7/sec).then(()=>{if(opts.includes('s')&&askRes){quiet1=true;answer('pick',opts.indexOf('s'))}});
    a=await q;f9=null;until=null;const ok=best.includes(a);step1++;if(!quiet1||!ok){of++;if(ok)n++}document.querySelector('#body .hit')?.classList.add(ok?'good':'bad');await wait(ok?420:260);
    if(ok&&!quiet1)for(const w of say(a)[0].split(' '))if(DICT[w])usedP(w);if(!ok){const l=a=='u'?CAB9.no:CAB9.far;talkS(l);ANS=null;await tell(cabSay(l)+lineEn(...say(best[0])))}
    if(a!='u'){ANS=null;$('body').innerHTML=lineEn(...say(a));if(ok)talkS(CAB9.ok[a]);await rideOn(dirs.find(x=>x[0]==a)[1])}}

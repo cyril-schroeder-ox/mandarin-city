@@ -43,8 +43,12 @@ async function intro(w){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1;if(calm()&&!G
 async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){const w=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,w);if(unmet(w)){await intro(w);again();continue}
   byEar=null;const ok=await test(w),ear=byEar?.w==w;byEar=null;if(ok){if(ear){heardRight(w);if(!bad.has(w))need('mood',2);await writtenNow(w)}else if(!bad.has(w)){used(w);need('mood',2)}}else{bad.add(w);miss(w);again()}save();hud()}return ws.length-bad.size}
 /* Marks the chosen answer; a wrong one shows what the word was. */
-async function mark(ok,w,extra=''){const b=document.querySelector('#body .hit');b?.classList.add(ok?'good':'bad');await wait(ok?420:260);if(!ok)await tell(extra||card(w));return ok}
-const three=(w,pool,key=x=>x)=>{const seen=new Set([key(w)]);return shuffle(pool).filter(x=>{const k=key(x);if(!k||seen.has(k))return false;seen.add(k);return true}).slice(0,3)};
+/* A right answer stays for a while, longer for longer Chinese; a tap goes on at once. */
+const chars9=t=>(String(t||'').match(/\p{Script=Han}/gu)||[]).length;
+const dwell=t=>new Promise(r=>{const n=typeof t=='number'?t:chars9(t),B=$('scene'),go=()=>{clearTimeout(a);clearTimeout(b);B.removeEventListener('click',go);r()},a=setTimeout(go,Math.min(4200,1300+n*170)*PACE),b=setTimeout(()=>B.addEventListener('click',go),450*PACE)});
+async function mark(ok,w,extra=''){const b=document.querySelector('#body .hit');b?.classList.add(ok?'good':'bad');const line=[...$('body').querySelectorAll('.cue,.line,.say,.q9')].pop();if(ok)await dwell(Math.min(16,Math.max(chars9(w),chars9(b?.textContent),chars9(line?.textContent))));else await wait(260);if(!ok)await tell(extra||card(w));return ok}
+/* Three wrong answers beside w, words already met before others. */
+const three=(w,pool,key=x=>x)=>{const seen=new Set([key(w)]),old=x=>typeof x!='string'||!DICT[x]||readable(x)?0:1;return shuffle(pool).sort((a,b)=>old(a)-old(b)).filter(x=>{const k=key(x);if(!k||seen.has(k))return false;seen.add(k);return true}).slice(0,3)};
 const big=(s,en)=>`<div class="line">${zh(s,en)}</div>`,tiles=(ws,html)=>ws.map(w=>[html(w),w,'tile']),han=w=>`<span lang="zh-CN" class="zh">${esc(w.replace(/ /g,''))}</span>`;
 async function wordToPic(w,pool,line){ANS=w;const o=shuffle([w,...three(w,pool.filter(x=>PIC[x]),x=>PIC[x])]),a=await ask(typeof line=='string'?line:earTalk(...(line||['',w,'']),w),tiles(o,x=>picture(x,'pt')),{cls:'pics'});return mark(a==w,w)}
 async function picToWord(w,pool){ANS=w;const o=shuffle([w,...three(w,pool.filter(x=>PIC[x]),x=>PIC[x])]),a=await ask(`<div class="line">${picture(w)}</div>`,tiles(o,han),{cls:'pics words'});return mark(a==w,w)}

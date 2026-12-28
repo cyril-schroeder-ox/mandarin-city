@@ -26,9 +26,11 @@ $('body').addEventListener('click',e=>{const b=e.target.closest('.form10 button'
  save();document.querySelector('.form10').outerHTML=revForm()});
 $('body').addEventListener('change',e=>{const b=e.target.closest('.form10 input');if(!b)return;const k=b.closest('.step10').dataset.k,v=Math.max(0,Math.round(+b.value||0));G.rset[k]=v?Math.max(REVN[k][0],v):k=='min'?10:0;if(k=='n'&&v>=revMax())G.rset.n=0;save();document.querySelector('.form10').outerHTML=revForm()});
 /* force: from the journal, without the greeting. */
-function dayStart(force){revDot();if(force&&!fiveDone()&&(revDone()||G.five?.d==dkey(0)&&G.five.s))return fiveDay();if(!force&&(G.hi==dkey(0)||!G.seenIntro||paused||recallable().length<4))return;const iced=force?0:thaw();G.hi=dkey(0);save();
- let next=0;return scene('today',async()=>{const h=new Date().getHours(),n=streak();let top=force?`<div class="reveal hello10"><b>${qz('每天 复习','daily revision')}</b></div>`:`<div class="reveal hello10"><b>${qz(h<11?'早上好':h<18?'下午好':'晚上好')}</b><h2>Welcome back!</h2><p class="fire10">${n>1?`🔥 ${n}-day streak${iced?' ❄️':''}`:n?'🔥 Your streak has started':'Good to see you'}</p></div>${fiveDone()?weekRow():''}`;
-  const day=!fiveDone();do{art('dayat',stage().look,'|'+skyHour());ANS='go';await ask(top+(day?fiveRow(0):'')+revForm(),[[qz(day?'开始':'开始 复习',day?'start':'start the revision'),'go']]);top=`<div class="reveal hello10"><b>${qz('每天 复习','daily revision')}</b></div>`}while((next=await revise(day))===1)}).then(()=>{revDot();if(next=='five')return fiveDay();if(next)return playGame(next)})}
+const hail9=h=>h<5||h>17?'晚上好':h<11?'早上好':'下午好';
+const greeted9=async a=>{try{return await a}finally{G.hi=dkey(0);save()}};
+function dayStart(force){revDot();if(force&&!fiveDone()&&(revDone()||G.five?.d==dkey(0)&&G.five.s))return fiveDay();if(!force&&(G.hi==dkey(0)||!G.seenIntro||paused||recallable().length<4))return;const iced=force?0:thaw();save();
+ let next=0;return scene('today',async()=>{const h=new Date().getHours(),n=streak();let top=force?`<div class="reveal hello10"><b>${qz('每天 复习','daily revision')}</b></div>`:`<div class="reveal hello10"><b>${qz(hail9(h))}</b><h2>Welcome back!</h2><p class="fire10">${n>1?`🔥 ${n}-day streak${iced?' ❄️':''}`:n?'🔥 Your streak has started':'Good to see you'}</p></div>${fiveDone()?weekRow():''}`;
+  const day=!fiveDone();do{art('dayat',stage().look,'|'+skyHour());ANS='go';await greeted9(ask(top+(day?fiveRow(0):'')+revForm(),[[qz(day?'开始':'开始 复习',day?'start':'start the revision'),'go']]));top=`<div class="reveal hello10"><b>${qz('每天 复习','daily revision')}</b></div>`}while((next=await revise(day))===1)}).then(()=>{revDot();if(next=='five')return fiveDay();if(next)return playGame(next)})}
 async function revise(day){const s=G.rset,m=revMax(),all=ranked().slice(0,s.by=='min'?m:Math.min(s.n||m,m)),end=s.by=='min'?Date.now()+s.min*MIN:0,blk=s.blk||all.length,blocks=[];for(let i=0;i<all.length;i+=blk)blocks.push(all.slice(i,i+blk));
  const missed=new Set(),over=()=>end&&Date.now()>=end;let done=0,first=0;inRev=true;
  const top=()=>`<div class="prog rev10"><i role="img" aria-label="${done} words done"><u style="width:${end?clamp(100-(end-Date.now())/(s.min*600),0,100):done/all.length*100}%"></u></i></div>`;
@@ -39,4 +41,15 @@ async function revise(day){const s=G.rset,m=revMax(),all=ranked().slice(0,s.by==
  if(!over())await patSome(top());need('mood',12);G.rev=dkey(0);save();if(day){Object.assign(five(),{s:1,first,of:done});return 'five'}const more=dueNow().length;ANS=0;
  return ask(`<div class="reveal hello10"><b>${qz('复习 完 了 ！','Revision done!')}</b><p class="fire10">🔥 ${streak()}-day streak</p><p>${first} of ${done} right the first time</p></div>${weekRow()}${missList(missed)}`,[...(more>=4?[[`${qz('再 来 一 次 。','One more time.')}<span class="pr">${more} left</span>`,1]]:[]),...(typeShare()?['listen','make'].map(k=>[gameRow(k),k]):[])],{menu:1,bar:'<button class="btn red wide" data-next>OK</button>',leave:false})}
 const missList=S=>S.size?`<h3>To remember</h3>${[...S].map(k=>G.ex[k]?lineEn(k,G.ex[k].en):wordList([k])).join('')}`:'';
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='visible')dayStart()});
+/* Coming back. The time of the last touch is kept on this device; after an hour without one there is a short greeting, on a new day the full start.
+   Every sign of the player counts, as a window left open over night fires neither focus nor visibilitychange. A game or a panel that is open is
+   never interrupted: the short greeting is then left out, the start of the day follows as soon as the street is free. */
+const AWAY9='city-seen',HOUR9=36e5;let seen9=0,kept9=0,late9=false;try{seen9=+localStorage.getItem(AWAY9)||0}catch(e){}
+const free9=()=>!paused&&!$('load')&&!$('scene').classList.contains('on')&&!$('sheet').classList.contains('on');
+function here9(boot){const now=Date.now(),gap=now-seen9;if(boot!==true&&gap<1000)return;seen9=now;if(now-kept9>15000||gap>HOUR9)keep9();if(document.visibilityState!='visible'||!G.seenIntro)return;
+ if(G.hi!=dkey(0)){if(boot===true||gap>5*MIN)late9=true}else if(gap>HOUR9&&!window.noSuggest&&free9())return hello9();if(late9&&free9()){late9=false;return dayStart()}}
+const keep9=()=>{kept9=seen9;try{localStorage.setItem(AWAY9,seen9)}catch(e){}};
+for(const e of ['focus','pointerdown','pointermove','keydown'])addEventListener(e,here9,{passive:true});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='visible')here9();else{seen9=Math.max(seen9,Date.now());keep9()}});
+setInterval(()=>{if(late9&&document.visibilityState=='visible'&&free9()){late9=false;dayStart()}},1500);
+const hello9=()=>{let go=false;return scene('today',async()=>{art('dayat',stage().look,'|'+skyHour());const n=streak(),day=!fiveDone()&&recallable().length>3,F=five().s;ANS=null;go=await ask(`<div class="reveal hello10"><b>${qz(hail9(new Date().getHours()))}</b><h2>Welcome back!</h2>${n?`<p class="fire10">🔥 ${n}-day streak</p>`:''}</div>${weekRow()}${day?fiveRow(F):''}`,[],{bar:`<button class="btn red wide" data-next>${day?F?'Carry on':'Start':'OK'}</button>`,leave:day});go=day}).then(()=>{if(go)return dayStart(true)})};

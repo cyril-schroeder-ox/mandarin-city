@@ -45,7 +45,7 @@
 他八岁，我[也]八岁。|He is eight, and so am I.|都 和
 +这些水果我[都]喜欢吃。|I like all of these fruits.|和 是
 她会游泳，弟弟[也]会。|She can swim, and so can my little brother.|都 和
-我每天[都]看书。|I read every day.|也是 和
+我每天[都]看书。|I read every day.|比 和
 哥哥不去，我[也]不去。|My brother isn't going, and neither am I.|都 和
 # 跟|kid|p|跟 + 人 + 做什么|with someone|跟 comes before the person, and the two together before the verb: 我跟他玩. Not: 我玩跟他.
 +我[跟]朋友一起玩。|I play with my friend.|在 从
@@ -134,18 +134,18 @@
 等一下，我马上[就]来。|Wait a moment, I'm coming right away.|才 又
 电影八点开始，他八点半[才]到。|The film starts at eight, he didn't arrive until half past.|就 再
 她五岁[就]会写字了。|She could write when she was only five.|才 还
-我找了一个小时[才]找到钥匙。|It took me an hour to find the key.|就 再
+我找了一个小时[才]找到钥匙。|It took me an hour to find the key.|还 再
 坐高铁两个小时[就]到了。|By fast train you are there in just two hours.|才 又
-你怎么现在[才]告诉我？|Why are you only telling me now?|就 再
+你怎么现在[才]告诉我？|Why are you only telling me now?|还 再
 # 还再又|teen|s|还 / 再 / 又|still, again|还: still, or in addition. 再: again, in the future. 又: again, already happened.
 十点了，他[还]在睡觉。|It's ten and he is still asleep.|再 就
 我没听懂，请[再]说一次。|I didn't understand, please say it again.|又 还是
-他今天[又]迟到了！|He was late again today!|再 还是
+他今天[又]迟到了！|He was late again today!|再 才
 我们明天[再]来吧。|Let's come again tomorrow.|又 还在
 我买了苹果，[还]买了香蕉。|I bought apples and bananas too.|再 就是
-昨天下雨，今天[又]下雨了。|It rained yesterday, and today it's raining again.|再 还是
+昨天下雨，今天[又]下雨了。|It rained yesterday, and today it's raining again.|再 才
 欢迎下次[再]来！|Do come again!|又 还是
-作业[还]没写完，不能玩游戏。|The homework is not finished yet, so no games.|再 又
+作业[还]没写完，不能玩游戏。|The homework is not finished yet, so no games.|再 才
 # 着|student|g|动词 + 着|in that position, still like that|着 after the verb: a state goes on. The door is open, someone is sitting: 门开着, 他坐着.
 +门开[着]，你进来吧。|The door is open, come in.|得 过
 +墙上挂[着]一张地图。|A map is hanging on the wall.|得 过
@@ -192,14 +192,14 @@
 [如果]我是你，我会告诉他。|If I were you, I would tell him.|因为 虽然
 如果你不去，我[也]不去。|If you don't go, I won't either.|才 但是
 # 的时候|student|l|… 的时候 / 以前 / 以后|when, before, after|In Chinese these stand at the end of their half, not at the beginning: 吃饭以前, 下课以后.
-上课[的时候]，不要玩手机。|Don't play with your phone in class.|以后 以前
-吃饭[以前]要洗手。|Wash your hands before eating.|以后 的时候
+上课[的时候]，不要玩手机。|Don't play with your phone in class.|已经 刚才
+吃饭[以前]要洗手。|Wash your hands before eating.|刚才 已经
 大学毕业[以后]，他就不是学生了。|After graduating he is no longer a student.|以前 的时候
 我小[的时候]住在农村。|When I was little I lived in the country.|以后 以前
-睡觉[以前]，我喜欢看一会儿书。|Before sleeping I like to read for a while.|以后 的时候
-下课[以后]，我们去喝咖啡吧。|Let's go for coffee after class.|以前 的时候
-他打电话来[的时候]，我正在洗澡。|When he called I was in the shower.|以后 以前
-出门[以前]，别忘了带钥匙。|Don't forget your keys before you go out.|以后 的时候
+睡觉[以前]，我喜欢看一会儿书。|Before sleeping I like to read for a while.|以后 刚才
+下课[以后]，我们去喝咖啡吧。|Let's go for coffee after class.|以前 刚才
+他打电话来[的时候]，我正在洗澡。|When he called I was in the shower.|以后 刚才
+出门[以前]，别忘了带钥匙。|Don't forget your keys before you go out.|以后 刚才
 # 是的|student|g|是 … 的|when, where, how it happened|Both know it happened, you ask or tell when, where, how or with whom: 我是昨天来的.
 +你是什么时候来[的]？|When did you come?|了 过
 +我[是]坐火车来的。|I came by train.|有 在
@@ -212,9 +212,9 @@
 # 来去|travel|g|动词 + 来 / 去|towards me, away from me|来 when it comes towards the speaker, 去 when it goes away. A place stands in between: 回家去, 进房间来.
 快进[来]吧，我在里面等你。|Come in, I'm waiting for you inside.|去 到
 他不在这儿，他出[去]了。|He's not here, he has gone out.|来 到
-你站在那儿别动，我过[去]找你。|Stay there, I'll come over to you.|来 到
+你站在那儿别动，我过[去]找你。|Stay there, I'll come over to you.|到 进
 我在楼上，你快上[来]看看！|I'm upstairs, come up and look!|去 到
-电梯坏了，我们走上[去]吧。|The lift is broken, let's walk up.|来 到
+电梯坏了，我们走上[去]吧。|The lift is broken, let's walk up.|回 到
 我已经回[来]了，在家等你。|I'm back already, waiting for you at home.|去 到
 请把护照拿出[来]给我看看。|Please take out your passport and show it to me.|去 到
 太晚了，你快回[去]吧，我送你到门口。|It's late, you had better go home. I'll see you to the door.|来 到
@@ -231,10 +231,10 @@
 我不[会]游泳，没学过。|I can't swim, I never learned.|可以 应该
 这里[可以]拍照吗？|Am I allowed to take photos here?|会 想
 他病了，今天不[能]来。|He is ill, he can't come today.|会用 应该会
-我[会]说英语，是在学校学的。|I speak English, I learned it at school.|可以 应该
+我[会]说英语，是在学校学的。|I speak English, I learned it at school.|要 应该
 博物馆里不[可以]吃东西。|You are not allowed to eat in the museum.|会 想要
 行李太重了，我拿不动，你[能]帮我吗？|The luggage is too heavy, can you help me?|会 应该
-她三岁就[会]骑自行车了。|She could ride a bicycle at three.|可以 应该
+她三岁就[会]骑自行车了。|She could ride a bicycle at three.|是 有
 对不起，这儿不[能]停车。|Sorry, you can't park here.|会 想
 # 被|job|g|东西 + 被 + 谁 + 动词|something happened to it|The other side of 把: the thing it happened to comes first. The person after 被 can be left out. Often it is something unwelcome.
 +我的手机[被]偷了！|My phone has been stolen!|把 对
@@ -270,7 +270,7 @@
 我[刚]下班，还没吃饭。|I've just finished work, I haven't eaten yet.|快要 正在
 我[已经]告诉你三次了！|I have told you three times already!|正在 快要
 等一下，我[正在]接电话。|Wait, I'm on the phone.|已经 刚才
-[刚才]有人找你，现在走了。|Someone was looking for you a moment ago, they've gone now.|已经 正在
+[刚才]有人找你，现在走了。|Someone was looking for you a moment ago, they've gone now.|快要 正在
 春节[快要]到了，票很难买。|Spring Festival is coming, tickets are hard to get.|正在 刚才
 # 只要只有|job|l|只要 … 就 … / 只有 … 才 …|as long as, only if|只要…就: this alone is enough. 只有…才: nothing else will do. 就 and 才 show which is meant.
 只要努力，你[就]能学会。|As long as you try hard you can learn it.|才 但是
@@ -311,7 +311,7 @@
 # 越|career|l|越来越 … / 越 … 越 …|more and more, the more the more|越来越 + quality: more and more. Two 越: the more this, the more that. No 很 after them.
 天气[越来越]冷了。|It's getting colder and colder.|一定 非常
 中文越学[越]有意思。|The more you learn Chinese, the more interesting it gets.|很 更
-你的发音[越来越]好了。|Your pronunciation is getting better and better.|非常 一点
+你的发音[越来越]好了。|Your pronunciation is getting better and better.|一直 一点
 雨[越]下越大，别走了。|It's raining harder and harder, don't go.|很 更
 吃得[越]多，长得越胖。|The more you eat, the fatter you get.|很 太
 他越说，我[越]听不懂。|The more he talks, the less I understand.|很 太
@@ -373,7 +373,7 @@
 [即使]是大人，也会害怕。|Even grown-ups get scared.|因为 不但
 # 却|parent|s|却 / 其实 / 反正 / 到底|yet, in fact, anyway, after all|却 (yet) stands after the person, before the verb. 其实 and 反正 may open the sentence. 到底 makes a question urgent.
 大家都笑了，他[却]哭了。|Everyone laughed, yet he cried.|到底 反正
-他看起来很严格，[其实]人很好。|He looks strict, but in fact he is kind.|到底 反正
+他看起来很严格，[其实]人很好。|He looks strict, but in fact he is kind.|到底 却
 别急，[反正]还有时间。|No hurry, there's time anyway.|到底 却
 你[到底]去不去？|Are you going or not?|反正 却
 我等了一天，他[却]没来。|I waited all day, yet he didn't come.|反正 到底
@@ -381,10 +381,10 @@
 去不去都行，[反正]我没事。|We can go or not, I have nothing on anyway.|到底 却
 这[到底]是怎么回事？|What on earth is going on here?|反正 却
 # 不是而是|retired|l|不是 … ， 而是 … / 不是 … ， 就是 …|not … but …, either … or …|而是 corrects: not this but that. 就是 leaves two possibilities: either this or that.
-我不是不想去，[而是]没有时间。|It's not that I don't want to go, I have no time.|就是 但是
-他每天不是下棋，[就是]钓鱼。|Every day he either plays chess or goes fishing.|而是 但是
+我不是不想去，[而是]没有时间。|It's not that I don't want to go, I have no time.|就是 还是
+他每天不是下棋，[就是]钓鱼。|Every day he either plays chess or goes fishing.|或者 但是
 这[不是]钱的问题，而是时间的问题。|It's not a question of money but of time.|就是 还是
-周末他不是睡觉，[就是]看电视。|At weekends he either sleeps or watches TV.|而是 但是
+周末他不是睡觉，[就是]看电视。|At weekends he either sleeps or watches TV.|或者 但是
 最重要的不是快，[而是]好。|What matters is not speed but quality.|就是 所以
 她不是我女儿，[而是]我孙女。|She is not my daughter but my granddaughter.|就是 所以
 这几天[不是]刮风，就是下雨。|These days it's either windy or raining.|虽然 因为
@@ -399,12 +399,12 @@
 我们[按照]计划六点出发。|We set off at six as planned.|关于 随着
 [随着]天气变冷，公园里的人越来越少。|As the weather gets colder there are fewer people in the park.|关于 按照
 # 终于|retired|s|终于 / 果然 / 居然 / 毕竟|at last, as expected, of all things, after all|What you think about it, in one word. 果然: just as I thought. 居然: who would have thought it.
-等了三个小时，车[终于]来了。|After three hours the bus came at last.|毕竟 居然
-天气预报说会下雨，[果然]下雨了。|The forecast said rain, and sure enough it rained.|毕竟 居然
+等了三个小时，车[终于]来了。|After three hours the bus came at last.|毕竟 到底
+天气预报说会下雨，[果然]下雨了。|The forecast said rain, and sure enough it rained.|毕竟 到底
 他八十岁了，[居然]还能跑步！|He is eighty and can still run, would you believe it!|果然 终于
 别怪他，他[毕竟]还是个孩子。|Don't blame him, he is only a child after all.|终于 居然
-我找了十年，[终于]找到了老同学。|I searched for ten years and finally found my old classmate.|毕竟 果然
-大家都说这家店好吃，[果然]不错。|Everyone said this place is good, and it is.|居然 毕竟
+我找了十年，[终于]找到了老同学。|I searched for ten years and finally found my old classmate.|毕竟 到底
+大家都说这家店好吃，[果然]不错。|Everyone said this place is good, and it is.|到底 毕竟
 这么重要的事，他[居然]忘了！|Something this important, and he forgot it!|果然 终于
 老朋友[毕竟]是老朋友，什么都能说。|Old friends are old friends after all, you can tell them anything.|终于 居然
 # 不管|grandparent|l|不管 / 无论 … ， 都 …|no matter|After it comes a question word or a choice: 不管谁, 不管多忙, 不管去不去. 都 or 也 has to follow.

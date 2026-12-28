@@ -58,7 +58,7 @@ const wordTest=(w,pool)=>!PIC[w]?wordToPinyin(w):G.sk[w]?.ok>0&&Math.random()<.6
 /* A picture to tap: hit(x,y,W,H) gives the name of what is there, or nothing. */
 let artHit=null;
 function askArt(top,hit){ask(top,[]);return new Promise((res,rej)=>{const end=f=>v=>{artHit=null;f(v)};askRes={pick(){},next(){},leave:()=>end(rej)(LEFT)};artHit={hit,res:k=>{askRes=null;closeWord();end(res)(k)}}})}
-ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRect(),k=artHit.hit(e.clientX-r.left,e.clientY-r.top,r.width,r.height);if(k)artHit.res(k)});
+ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRect(),k=artHit.hit(e.clientX-r.left,e.clientY-r.top,r.width,r.height);if(k!=null)artHit.res(k)/* 0 is a place too */});
 const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
 
 /* ---------- days in the calm stages ---------- */

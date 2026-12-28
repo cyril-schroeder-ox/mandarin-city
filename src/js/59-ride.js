@@ -84,7 +84,7 @@ ARCADE.ride={zh:'坐 出租车',en:'A taxi ride',pic:'🚖',async play(){const D
   let step1=0;while(!(S.x==S.goal.x&&S.y==S.goal.y)&&step1<16){if(step1==1||step1==3)await chat();map();
    const left=stopsTo(S.x,S.y,S.d,S.goal),dirs=[['l',3],['s',0],['r',1]].map(([w,t])=>[w,(S.d+t)%4]).filter(([,d])=>inTown(S.x+GX9[d],S.y+GY9[d])),best=dirs.filter(([,d])=>stopsTo(S.x+GX9[d],S.y+GY9[d],d,S.goal)<left).map(x=>x[0]),mk=beyond9(S).find(b=>b?.k),form=lv<1?0:rnd(mk?Math.min(4,2+lv):3);
    const say=w=>TURN9[w][form].map((t,j)=>t.replace('@',j?mk?.e:mk?.k)),opts=dirs.map(x=>x[0]);if(opts.length<3)opts.push('u');else if(step1%3==2)opts[opts.findIndex(w=>!best.includes(w))]='u';
-   ANS=best[0];let quiet1=false;const sec=lv<1?14:lv<3?11:8,q=ask('',opts.map(w=>[zt(plain(say(w)[0])),w,'tile']),{cls:form?'opts zhs mid two12':'three11',cold:1}),car=go(.12,.7/sec).then(()=>{if(opts.includes('s')&&askRes){quiet1=true;answer('pick',opts.indexOf('s'))}});
+   ANS=best[0];let quiet1=false;const sec=(lv<1?14:lv<3?11:8)*ease9('ride'),q=ask('',opts.map(w=>[zt(plain(say(w)[0])),w,'tile']),{cls:form?'opts zhs mid two12':'three11',cold:1}),car=go(.12,.7/sec).then(()=>{if(opts.includes('s')&&askRes){quiet1=true;answer('pick',opts.indexOf('s'))}});
    a=await q;f9=null;until=null;const ok=best.includes(a);step1++;if(!quiet1||!ok){of++;if(ok)n++}document.querySelector('#body .hit')?.classList.add(ok?'good':'bad');await wait(ok?420:260);
    if(ok&&!quiet1)for(const w of say(a)[0].split(' '))if(DICT[w])usedP(w);if(!ok){const l=a=='u'?CAB9.no:CAB9.far;talkS(l);ANS=null;await tell(cabSay(l)+lineEn(...say(best[0])))}
    if(a!='u'){ANS=null;$('body').innerHTML=lineEn(...say(a));if(ok)talkS(CAB9.ok[a]);await rideOn(dirs.find(x=>x[0]==a)[1])}}

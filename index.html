@@ -4667,7 +4667,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 16a1462</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version a23f515</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
@@ -7400,7 +7400,7 @@ return NOTE})();
 /* ---------- something for two ----------
    Notes to each other between the three games, as a code inside a link that is sent with any messenger (54-partner.js, the same file in all of them).
    A note is text from somebody else: always escaped, never clickable. What arrives stays in the game, in G.mail. */
-const GAMES9={zh:['人生','中文','mandarin-city'],de:['Lebenslauf','Deutsch','german-life'],es:['Mexican Spanish Stories','Español','mexican-spanish-stories']},gameURL=l=>`https://cyril-schroeder-ox.github.io/${GAMES9[l][2]}/`;
+const GAMES9={zh:['人生','中文','mandarin-city'],de:['Lebenslauf','Deutsch','german-life'],es:['Chisme','Español','mexican-spanish-stories']},gameURL=l=>`https://cyril-schroeder-ox.github.io/${GAMES9[l][2]}/`;
 /* Chinese as people type it, cut into the longest words of the dictionary. */
 function seg9(s){const out=[];for(const part of s.split(/\s+/)){let i=0;while(i<part.length){let n=0;for(let k=Math.min(8,part.length-i);k>0;k--)if(DICT[part.slice(i,i+k)]){n=k;break}if(!n){const m=/^[^\u4e00-\u9fff]+/.exec(part.slice(i));n=m?m[0].length:1}out.push(part.slice(i,i+n));i+=n}}return out.filter(Boolean)}
 const newNotes=()=>(G.mail||[]).filter(m=>!m.done).length,mailText=t=>t.split('\n').map(l=>qz(seg9(l).join(' '))).join('<br>'),mailCard=m=>`<div class="say mail9">${m.f?`<small>${esc(m.f)}</small>`:''}<p>${mailText(m.t.replace(/[{}]/g,''))}</p></div>${m.m?`<div class="say mail9"><p>${mailText(m.m)}</p></div>`:''}`;

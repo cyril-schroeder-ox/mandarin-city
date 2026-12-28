@@ -1,7 +1,7 @@
 /* ---------- something for two ----------
    Notes to each other between the three games, as a code inside a link that is sent with any messenger (54-partner.js, the same file in all of them).
    A note is text from somebody else: always escaped, never clickable. What arrives stays in the game, in G.mail. */
-const GAMES9={zh:['人生','中文','mandarin-city'],de:['Lebenslauf','Deutsch','german-life'],es:['Mexican Spanish Stories','Español','mexican-spanish-stories']},gameURL=l=>`https://cyril-schroeder-ox.github.io/${GAMES9[l][2]}/`;
+const GAMES9={zh:['人生','中文','mandarin-city'],de:['Lebenslauf','Deutsch','german-life'],es:['Chisme','Español','mexican-spanish-stories']},gameURL=l=>`https://cyril-schroeder-ox.github.io/${GAMES9[l][2]}/`;
 /* Chinese as people type it, cut into the longest words of the dictionary. */
 function seg9(s){const out=[];for(const part of s.split(/\s+/)){let i=0;while(i<part.length){let n=0;for(let k=Math.min(8,part.length-i);k>0;k--)if(DICT[part.slice(i,i+k)]){n=k;break}if(!n){const m=/^[^\u4e00-\u9fff]+/.exec(part.slice(i));n=m?m[0].length:1}out.push(part.slice(i,i+n));i+=n}}return out.filter(Boolean)}
 const newNotes=()=>(G.mail||[]).filter(m=>!m.done).length,mailText=t=>t.split('\n').map(l=>qz(seg9(l).join(' '))).join('<br>'),mailCard=m=>`<div class="say mail9">${m.f?`<small>${esc(m.f)}</small>`:''}<p>${mailText(m.t.replace(/[{}]/g,''))}</p></div>${m.m?`<div class="say mail9"><p>${mailText(m.m)}</p></div>`:''}`;

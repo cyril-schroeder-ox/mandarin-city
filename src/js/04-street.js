@@ -25,7 +25,7 @@ function walkTo(k){const d=MAP.door[k];cam.free=0;path=route(...d);path.push(d);
 const toW=(sx,sy)=>{const x=(sx-VW/2)/cam.z+cam.x,y=(sy-VH/2)/cam.z+cam.y;return [x,y]};
 const unIso=(x,y)=>[(x/32+y/16)/2,(y/16-x/32)/2];
 const inP=(p,q)=>{let r=false;for(let i=0,j=q.length-1;i<q.length;j=i++)if((q[i][1]>p[1])!=(q[j][1]>p[1])&&p[0]<(q[j][0]-q[i][0])*(p[1]-q[i][1])/(q[j][1]-q[i][1])+q[i][0])r=!r;return r};
-function tapWorld(sx,sy){const p=toW(sx,sy);if(tapFind(p))return;if(MAP.tap)return MAP.tap(p);
+function tapWorld(sx,sy){const p=toW(sx,sy);if(petTap(p)||tapFind(p))return;if(MAP.tap)return MAP.tap(p);
  for(const s of MAP.signs){const q=iso(s[0]+(s[0]==12.6?.2:0),s[1]-.1);if(Math.abs(p[0]-q[0])<s[2].length*9&&p[1]<q[1]-34&&p[1]>q[1]-74){sign(s);return}}
  for(let i=MAP.hit.length-1;i>=0;i--){const [k,a,b,c,d,h]=MAP.hit[i];if(inP(p,[iso(a,d),iso(c,d),iso(c,b),iso(c,b,h),iso(a,b,h),iso(a,d,h)])){walkTo(k);return}}
  const [x,y]=unIso(...p);if(x<-1||y<-1||x>MW+1||y>MH+1)return;if(MAP==CITY&&y>12.1&&y<13.4&&x>19.5&&x<26.5){walkTo('park');return}cam.free=0;arrive=null;path=route(x,y)}
@@ -53,7 +53,7 @@ function turn(dx,dy,dt){const d=Math.hypot(dx,dy);if(!d)return;const sx=(dx-dy)/
 function depth(x,y,list){let k=x+y;for(const [z,,b] of list)if(b&&x>b[0]-1.3&&x<b[2]+1.3&&y>b[1]-1.3&&y<b[3]+1.3){if(x>=b[0]&&y>=b[1])k=Math.max(k,z+.01);else if(x<=b[2]&&y<=b[3])k=Math.min(k,z-.01)}return k}
 function step(dt){ph+=dt;moving=false;
  if(!walk9(dt)&&!paused){if(path.length){let s=(G.energy<15?2.3:3.9)*dt;const fx=G.x,fy=G.y;while(s>0&&path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy);if(d<=s){G.x=tx;G.y=ty;path.shift();s-=d}else{G.x+=dx/d*s;G.y+=dy/d*s;s=0}}moving=true;turn(G.x-fx,G.y-fy,dt);if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}}
- if(!paused){if(!calm()&&document.hasFocus())acc+=dt;while(acc>=1.2){acc-=1.2;pass(1,true)}}
+ if(!paused){petStep(dt);if(!calm()&&document.hasFocus())acc+=dt;while(acc>=1.2){acc-=1.2;pass(1,true)}}
  for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;n.y+=clamp(aside(n)-n.y,-dt*Math.abs(n.v),dt*Math.abs(n.v));if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
  const L=!path.length&&!moving&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(inView(q[1])-cam.y)*k}}
 /* After zooming, once the hand rests, the ground is painted again for the new size. */
@@ -67,7 +67,7 @@ function draw(){const dpr=DPR(),W=Math.round(VW*dpr),H=Math.round(VH*dpr);for(co
  bg.style.transform=`translate(${ox/dpr}px,${oy/dpr}px) scale(${cam.z})`;
  world(cx);const seen=(x,y)=>{const q=iso(x,y);return Math.abs(q[0]-cam.x)<VW/2/cam.z+420&&q[1]>cam.y-VH/2/cam.z-200&&q[1]<cam.y+VH/2/cam.z+420};
  const Z=[...MAP.props.filter(p=>seen(p[0],p[1])).map(p=>[p[0]+p[1],p[2],p[4]]),...(MAP.things?MAP.things():[])],at=(x,y)=>depth(x,y,wide),wide=Z.filter(z=>z[2]);const rain=G.wx=='下雨';for(const n of MAP.npc)if(h>6&&h<23)Z.push([at(n.x,n.y),c=>person(c,n.x,n.y,n.L,{walk:1,ph:n.ph,dir:n.v>0?1:-1,umb:rain})]);for(const v of MAP.cars)if(v.x>-.5&&v.x<MW+.5)Z.push([v.x+v.y,c=>scooter(c,v)]);
- Z.push([at(G.x,G.y),c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain&&G.bag['伞']})]);if(MAP.sprites)Z.push(...MAP.sprites(at));Z.push(...findSprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[1](cx);
+ Z.push([at(G.x,G.y),c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain&&G.bag['伞']})]);if(MAP.sprites)Z.push(...MAP.sprites(at));Z.push(...petSprite(at),...findSprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[1](cx);
  const [a,k]=shade(),dusk=a>.01?`rgb(${k.split(',').map(v=>255-(255-v)*a|0)})`:'',lit=dusk&&MAP==CITY&&(h<6.5||h>18),wish=G.wish&&!paused&&!moving;if(dusk!=dusk0){$('dusk').hidden=!dusk;$('dusk').style.background=dusk0=dusk}
  /* What stays bright at night, and rain and marks, on a picture of their own that is only there when needed. */
  const front=!!(lit||rain||wish||keyed9&&!moving||MAP.over&&(G.stage=='baby'||!moving));if(fx.hidden==front)fx.hidden=!front;if(!front)return;world(fc);if(lit)lights(fc,clamp(h<6.5?6.5-h:(h-18)/1.5,0,1));

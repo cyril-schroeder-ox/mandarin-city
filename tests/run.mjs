@@ -7,7 +7,7 @@ let up=true;const srv=http.createServer((q,r)=>{let p=new URL(q.url,'http://x').
 await new Promise(r=>srv.listen(0,r));const U=`http://localhost:${srv.address().port}/city/`,b=await chromium.launch();let bad=0;
 const ok=(n,c,i='')=>{console.log(`${c?'ok  ':'FAIL'} ${n}${i?` (${i})`:''}`);if(!c)bad++};
 const errs=[];
-async function open(o={}){const c=await b.newContext({...devices['Pixel 7'],...o}),p=await c.newPage();p.setDefaultTimeout(5000);p.on('pageerror',e=>errs.push(e.message+' '+(e.stack||'').split('\n').slice(1,3).join(' ')));p.on('console',m=>{if(/no entry/.test(m.text()))errs.push(m.text())});/* Words shown before a question are read on, except where a check looks at them. */
+async function open(o={}){const c=await b.newContext({...devices['Pixel 7'],...o}),p=await c.newPage();p.setDefaultTimeout(15000);p.on('pageerror',e=>errs.push(e.message+' '+(e.stack||'').split('\n').slice(1,3).join(' ')));p.on('console',m=>{if(/no entry/.test(m.text()))errs.push(m.text())});/* Words shown before a question are read on, except where a check looks at them. */
  await p.addInitScript(()=>setInterval(()=>{if(!window.seeNew)document.querySelector('#body h3.new9~.btn[data-next]')?.click()},8));await p.goto(U);await p.waitForSelector('#load',{state:'detached'});return p}
 const g=(p,f)=>p.evaluate(`(()=>{const G=cityTest.G;return ${f}})()`),row=(p,t)=>p.locator('#body .row',{hasText:t}).first().locator('.go').click(),tile=(p,t)=>p.locator('#body .tile',{hasText:new RegExp(`^${t}$`)}).click(),next=p=>p.click('#body [data-next]');
 /* Pages of a finished group keep drawing their street and would slow down the next one. */

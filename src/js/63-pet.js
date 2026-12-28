@@ -66,7 +66,7 @@ async function petShelter(){const k=G.pet.k,R=shuffle(PETS9[k]),row=R.map(r=>({k
  petLog(`${r[5]} 的 ${G.pet.n} 来 我们 家 了 。`,`${r[6][0].toUpperCase()+r[6].slice(1)} ${petWordE()} ${pinyinName()} came to live with us.`);await tell(`<div class="reveal"><b>${zh(G.pet.n)}</b><div class="py">${pyHTML(DICT[G.pet.n][0])}</div><p>${zh('欢迎 你 回家 ！','Welcome home!')}</p></div>`)}
 const pinyinName=()=>(DICT[G.pet.n]?.[0]||'').replace(/ /g,'').replace(/^./,c=>c.toUpperCase());
 async function petName(){const p=G.pet,L=shuffle(PETNAMES.filter(n=>(!n[3]||n[3]==p.k)&&(!n[4]||n[4]==p.coat))).sort((a,b)=>!!(b[4]||b[3])-!!(a[4]||a[3])).slice(0,5);petShow({pose:'sit',bub:'❓'});ANS=null;
- p.n=await ask(`<p class="q9">${qz('它 叫 什么 名字 ？')}</p>`,shuffle(L).map(n=>[`${zh(n[0])} <span class="py">${pyHTML(DICT[n[0]][0])}</span><small class="nm9">${esc(n[1])}</small>`,n[0]]),{menu:1,leave:false});teach(p.n)}
+ p.n=await ask(`<p class="q9">${qz('它 叫 什么 名字 ？')}</p>`,shuffle(L).map(n=>[`${zh(n[0])} <span class="py">${pyHTML(DICT[n[0]][0])}</span><small class="pnick9">${esc(n[1])}</small>`,n[0]]),{menu:1,leave:false});teach(p.n)}
 
 /* ---------- first days ---------- */
 const BUY9={dog:[['狗粮','dog food'],['碗','bowl'],['牵引绳','lead'],['球','ball']],cat:[['猫粮','cat food'],['碗','bowl'],['猫砂','cat litter'],['玩具','toy']]};

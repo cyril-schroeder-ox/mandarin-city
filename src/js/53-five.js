@@ -4,7 +4,7 @@
 const fresh5=()=>({d:dkey(0),s:0}),five=()=>G.five?.d==dkey(0)?G.five:(G.five=fresh5()),fiveDone=()=>G.five?.d==dkey(0)&&G.five.s>3;
 const fiveRow=s=>`<div class="five9">${['🔁','✨','🎮','📖'].map((e,i)=>`<span class="${i<s?'was':i==s?'now':''}">${i<s?'✓':e}</span>`).join('')}</div>`;
 /* Three words that belong to this stage of life. */
-function threeNew(){const A=shuffle(stageWords().filter(w=>DICT[w]&&!readable(w))),B=gameWords(20).filter(w=>!readable(w));return [...new Set([...A,...B])].slice(0,3)}
+function threeNew(){const A=shuffle(stageWords().filter(w=>DICT[w]&&!readable(w))),B=gameWords(20).filter(w=>!readable(w));return [...new Set([...focusNew().slice(0,2),...A,...B])].slice(0,3)}
 /* Short games only. Listening and sentences take turns with the ones that are due. */
 const SHORT9='pairs odd spot domino tones search chain dish radio slang type build'.split(' ');
 function fiveGame(){const n=Object.keys(G.days).length;if(G.stage=='baby')return n%2?'listen':'pairs';if(n%3<2)return n%3?'make':'listen';const L=SHORT9.filter(k=>ready(k)&&(found1(k)||TRYALL)&&(!calm()||'pairs odd spot build'.includes(k)));return shuffle(L).sort((a,b)=>(G.best?.[a]?.due||0)-(G.best?.[b]?.due||0))[0]||'listen'}

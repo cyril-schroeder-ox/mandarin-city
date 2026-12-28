@@ -26,7 +26,7 @@ const sense=w=>DICT[w][1].split('; ').slice(0,2).join('; ');
 const bare=s=>{const p=s.replace(/[^\p{Script=Han}]/gu,'');if(s.includes(' '))SPLIT.set(p,s);return p};
 const parts=k=>G.ex[k]?k.split(' ').filter(w=>DICT[w]):[k];
 const pyOf=ws=>ws.map(w=>DICT[w][0]).join(' ');
-function ranked(){const rank=k=>{const s=item(k);return (isDue(s)?0:1e15+(s.due||0))+(s.lk?0:1e3)+(s.p?2e3:0)+Math.random()*500},all=recallable().sort((a,b)=>rank(a)-rank(b));return all}   // due first, looked-up ones ahead
+function ranked(){const rank=k=>{const s=item(k),f=G.focus?.length&&DICT[k]&&focusOn(k);return (isDue(s)?0:f&&s.due-Date.now()<IVL[s.lv||0]/2?100:1e15+(s.due||0))-(f?900:0)+(s.lk?0:1e3)+(s.p?2e3:0)+Math.random()*500},all=recallable().sort((a,b)=>rank(a)-rank(b));return all}   // due first, looked-up ones ahead
 function deal(){const all=ranked(),ex=all.filter(k=>G.ex[k]).slice(0,3),ws=all.filter(k=>!G.ex[k]).slice(0,HAND-ex.length);return shuffle([...ws,...ex])}
 /* Words of the same length as w, those sharing a character first; from the early stages while in them. */
 const syl=x=>DICT[x][0].split(' ').length;

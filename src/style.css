@@ -222,3 +222,5 @@ svg.em{width:1.12em;height:1.12em;vertical-align:-.16em;display:inline-block;fil
 #stick{position:fixed;right:16px;bottom:calc(20px + var(--sb));width:124px;height:124px;border-radius:50%;background:rgba(255,253,248,.42);border:3px solid rgba(255,253,248,.75);box-shadow:0 3px 10px rgba(0,0,0,.18);display:grid;place-items:center;touch-action:none;user-select:none;-webkit-user-select:none}#stick[hidden]{display:none}#stick i{width:56px;height:56px;border-radius:50%;background:#fffdf8;box-shadow:0 3px 0 rgba(0,0,0,.22);pointer-events:none}
 body:not(.stickr) #stick{right:auto;left:16px}body.stickr #dock{right:auto;left:14px}
 .stk9{gap:12px}.stk9>span{font-size:22px;padding-left:8px}.stk9 .tabs{display:grid;flex:1;margin:0;grid-template-columns:repeat(3,1fr);font-size:16px}.stk9 .tabs button{font-size:16px;min-height:38px;padding:0 4px;width:auto;display:grid;place-items:center}
+/* the taxi ride */
+.cab9{display:flex;align-items:center;justify-content:space-between;gap:8px}.cab9 p{flex:1}.cab9 .nb9{flex:none;white-space:nowrap}.tail9{text-align:center;font-size:22px;margin:4px 0 12px}.tail9 b{font-size:30px;letter-spacing:3px}.yen9{font-size:26px}

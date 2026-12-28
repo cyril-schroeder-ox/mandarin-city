@@ -51,7 +51,8 @@ let last=0,acc=0,tdir=1,tback=false,held=0;
 function turn(dx,dy,dt){const d=Math.hypot(dx,dy);if(!d)return;const sx=(dx-dy)/d,sy=(dx+dy)/d,w=Math.abs(sx)>.2?sx>0?1:-1:mdir,b=sy<-.35||sy<.1&&mback;if(w==mdir&&b==mback){held=0;tdir=w;tback=b;return}if(w!=tdir||b!=tback){tdir=w;tback=b;held=0}held+=dt;if(held>=(path.length>1?.16:.05)){mdir=w;mback=b;held=0}}
 /* How far in front someone at x, y stands. Beside a wide thing its middle is no guide: b holds the ground it covers. */
 function depth(x,y,list){let k=x+y;for(const [z,,b] of list)if(b&&x>b[0]-1.3&&x<b[2]+1.3&&y>b[1]-1.3&&y<b[3]+1.3){if(x>=b[0]&&y>=b[1])k=Math.max(k,z+.01);else if(x<=b[2]&&y<=b[3])k=Math.min(k,z-.01)}return k}
-function step(dt){ph+=dt;moving=false;
+let walked9=-1e9;   // when someone last walked
+function step(dt){ph+=dt;if(moving)walked9=performance.now();moving=false;
  if(!walk9(dt)&&!paused){if(path.length){let s=(G.energy<15?2.3:3.9)*dt;const fx=G.x,fy=G.y;while(s>0&&path.length){const [tx,ty]=path[0],dx=tx-G.x,dy=ty-G.y,d=Math.hypot(dx,dy);if(d<=s){G.x=tx;G.y=ty;path.shift();s-=d}else{G.x+=dx/d*s;G.y+=dy/d*s;s=0}}moving=true;turn(G.x-fx,G.y-fy,dt);if(!path.length&&arrive){const a=arrive;arrive=null;moving=false;a()}}}
  if(!paused){petStep(dt);if(!calm()&&document.hasFocus())acc+=dt;while(acc>=1.2){acc-=1.2;pass(1,true)}}
  for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;n.y+=clamp(aside(n)-n.y,-dt*Math.abs(n.v),dt*Math.abs(n.v));if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}

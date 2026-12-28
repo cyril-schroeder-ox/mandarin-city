@@ -76,14 +76,15 @@ async function clip(t,who=''){t=who?who+':'+t:DICT[t]?t:LINES[t.replace(/[^\u4e0
  const e=AUX[dir].c[pre+fnv(t)];if(!e)continue;const f=dir+AUX[dir].packs[e[0]].f;if(!PK[f]){const r=await c.match(f);if(!r)continue;PK[f]=await r.blob()}return PK[f].slice(e[1],e[1]+e[2],'audio/webm')}catch(e){}return null}
 /* The list is stored last: once it is there, every recording in it is. */
 async function getAudio(){if(!navigator.serviceWorker||!window.caches||!navigator.onLine||navigator.connection?.saveData)return;try{const [cache,dir]=AUDIO[0],r=await fetch(dir+'index.json',{cache:'no-cache'});if(!r.ok)return;const x=await r.clone().json(),c=await caches.open(cache);
- for(const p of x.packs)if(!await c.match(dir+p.f)){const q=await fetch(dir+p.f);if(!q.ok)return;await c.put(dir+p.f,q)}await c.put(dir+'index.json',r);AUX[dir]=x;for(const k of await c.keys())if(!k.url.endsWith('index.json')&&!x.packs.some(p=>k.url.endsWith(p.f)))await c.delete(k);navigator.storage?.persist?.()}catch(e){}}
+ for(const p of x.packs)if(!await c.match(dir+p.f)){/* not while someone walks: storing them drops frames */while(moving||performance.now()-walked9<1500)await new Promise(r=>setTimeout(r,400));const q=await fetch(dir+p.f);if(!q.ok)return;await c.put(dir+p.f,q)}await c.put(dir+'index.json',r);AUX[dir]=x;for(const k of await c.keys())if(!k.url.endsWith('index.json')&&!x.packs.some(p=>k.url.endsWith(p.f)))await c.delete(k);navigator.storage?.persist?.()}catch(e){}}
 setTimeout(getAudio,4000);addEventListener('online',()=>setTimeout(getAudio,2000));
 /* The player's own speed, for everything that is said. The pitch, and with it the tones, stays the same. */
 let slow9=1;   // below 1 while a line is said again more slowly
 const RATE=()=>(G.rate||.8)*slow9;
 const dial=()=>`<label class="dial9">🐢<input type="range" min=".5" max="1.3" step=".05" value="${G.rate||.8}" aria-label="Speed"><b>${G.rate||.8}×</b></label>`;
 document.addEventListener('input',e=>{if(!e.target.closest?.('.dial9'))return;G.rate=Math.round(e.target.value*20)/20;for(const d of document.querySelectorAll('.dial9')){d.lastChild.textContent=G.rate+'×';if(d.children[0]!=e.target)d.children[0].value=G.rate}if(aud)aud.playbackRate=G.rate;save()});
-async function speak(t,who=''){const b=await clip(t,who)||who&&await clip(t);if(b){aud=aud||new Audio();aud.preservesPitch=true;aud.defaultPlaybackRate=RATE();if(aud.src)URL.revokeObjectURL(aud.src);aud.src=URL.createObjectURL(b);aud.playbackRate=RATE();await aud.play().catch(()=>{});return}
+let spoke9=-1e9;   // when something was last said aloud
+async function speak(t,who=''){spoke9=performance.now();const b=await clip(t,who)||who&&await clip(t);if(b){aud=aud||new Audio();aud.preservesPitch=true;aud.defaultPlaybackRate=RATE();if(aud.src)URL.revokeObjectURL(aud.src);aud.src=URL.createObjectURL(b);aud.playbackRate=RATE();await aud.play().catch(()=>{});return}
  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='zh-CN';u.rate=RATE();const v=speechSynthesis.getVoices().find(v=>/^zh[-_]CN/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
 
 const svg=(p,v=24)=>`<svg viewBox="0 0 ${v} ${v}" aria-hidden="true">${p}</svg>`;

@@ -43,10 +43,33 @@ async function intro(w){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1;if(calm()&&!G
 async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){const w=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,w);if(unmet(w)){await intro(w);again();continue}
   byEar=null;const ok=await test(w),ear=byEar?.w==w;byEar=null;if(ok){if(ear){heardRight(w);if(!bad.has(w))need('mood',2);await writtenNow(w)}else if(!bad.has(w)){used(w);need('mood',2)}}else{bad.add(w);miss(w);again()}save();hud()}return ws.length-bad.size}
 /* Marks the chosen answer; a wrong one shows what the word was. */
-/* A right answer stays for a while, longer for longer Chinese, and as long as a word card is open; a tap goes on at once. */
-const chars9=t=>(String(t||'').match(/\p{Script=Han}/gu)||[]).length;
-const dwell=t=>new Promise(r=>{const n=typeof t=='number'?t:chars9(t),B=$('scene'),go=e=>{if(e&&e.target.closest('.z,.en,.ic,[data-chr],[data-en]'))return;clearInterval(a);clearTimeout(b);B.removeEventListener('click',go);r()},all=Math.min(4200,1300+n*170)*PACE,each=Math.min(40,all),a=setInterval(()=>{if(!$('pop').classList.contains('on')&&(left-=each)<=0)go()},each),b=setTimeout(()=>B.addEventListener('click',go),450*PACE);let left=all});
-async function mark(ok,w,extra=''){const b=document.querySelector('#body .hit');b?.classList.add(ok?'good':'bad');const line=[...$('body').querySelectorAll('.cue,.line,.say,.q9')].pop();if(ok)await dwell(Math.min(16,Math.max(chars9(w),chars9(b?.textContent),chars9(line?.textContent))));else await wait(260);if(!ok)await tell(extra||card(w));return ok}
+/* What a right answer leaves to take in: the pinyin below the sentence and the sentence said aloud. It lasts as long as those two need, and hardly at all
+   where there is neither. A tap anywhere (not on a word, EN or a speaker), Space, Enter or the right arrow goes on at once. */
+const chars9=t=>(String(t||'').match(/\p{Script=Han}/gu)||[]).length,YES9=/^不?(对|是|可以)的?$/;
+const bareOf=(el,fill='')=>{const c=el.cloneNode(true);for(const b of c.querySelectorAll('.blank'))b.textContent=fill;for(const x of c.querySelectorAll('button,small,time,h3,h5,rt,.ens,.hlp9,.py'))x.remove();return c.textContent.replace(/\s+/g,'')};
+const pyLine=t=>pyHTML(seg9(t).map(w=>DICT[w]?.[0]||CHARS[w]?.[0]||'').filter(Boolean).join(' '));
+/* The sentence to take in: the one completed, the one chosen, or the one asked about. */
+function told9(w,look){const B=$('body'),b=B.querySelector('.hit'),A=b&&!b.querySelector('.py,[class^="t"]')?bareOf(b):'',L=[...B.querySelectorAll('.cue,.line,.say,.q9,.board1,.slip,.bub')].filter(x=>!x.closest('.tile')&&(chars9(bareOf(x))||x.querySelector('.blank'))).pop();
+ if(L?.querySelector('.blank')&&chars9(A)){const t=bareOf(L,A);if(!look)for(const g of L.querySelectorAll('.blank')){g.textContent=A;g.classList.add('full9')}return [t,L]}
+ if(chars9(A)&&!YES9.test(A.replace(/[^\u4e00-\u9fff]/g,'')))return [A,b,L];if(L)return [bareOf(L),L];return [String(w||'').replace(/\s/g,''),null]}
+/* Its recordings, in one piece or sentence by sentence; none when a part has none. */
+async function clips9(t,who=''){const w=LINES[t.replace(/[^\u4e00-\u9fff]/g,'')];for(const L of [[w||t],cut9(t),[t.replace(/[^\u4e00-\u9fff]/g,'')]]){if(!L.length)continue;const ok=await Promise.all(L.map(x=>clip(x,who).then(b=>b||who&&clip(x))));if(ok.every(Boolean))return L}return null}
+const talking9=()=>!!aud&&!aud.paused&&!aud.ended;
+function dwell(w,most=2400){cand9=null;const [t,el,L]=told9(w),n=chars9(t),B=$('body');let shown=0;
+ const under=(el,t)=>{const k=chars9(t);if(!el||!k||k>30)return;const p=document.createElement('div'),q=!el.matches('.tile')&&el.querySelector(':scope>p');p.className='py after9';p.innerHTML=pyLine(t);(q||el).insertAdjacentElement(q?'afterend':'beforeend',p);shown+=k;p.scrollIntoView({block:'nearest'})};
+ if([...B.querySelectorAll('.py')].some(x=>x.offsetParent)){if(el?.querySelector('.py'))shown=n}else{if(L)under(L,bareOf(L));under(el,t)}
+ return new Promise(r=>{const said=performance.now()-spoke9<400||talking9(),t0=performance.now();let left=(shown||n&&!el?Math.min(most,450+n*90):350)*PACE,busy=!G.mute&&n>0,gone=false;
+  const end=()=>{if(gone)return;gone=true;clearInterval(a);clearTimeout(on);removeEventListener('click',go,true);removeEventListener('keydown',go,true);r()};
+  const go=e=>{const key=e.type=='keydown';if(key&&!NEXT9.includes(e.key)||$('pop').classList.contains('on'))return;if(!key&&e.target.closest?.('.ic,[data-hp],[data-hw],[data-say9],[data-line]')){left=Math.max(left,900*PACE);return}if(!key&&e.target.closest?.('.z,.en,[data-chr],[data-en],#leave'))return;e.preventDefault();e.stopImmediatePropagation();if(e.repeat)return;hush();end()};
+  let at=t0;const a=setInterval(()=>{const now=performance.now(),d=now-at;at=now;if($('pop').classList.contains('on'))return;left-=d;if(left<=0&&(!busy&&!talking9()||performance.now()-t0>12000*PACE+400))end()},40),on=setTimeout(()=>{addEventListener('click',go,true);addEventListener('keydown',go,true)},0);
+  if(busy)(async()=>{if(said)await new Promise(r=>setTimeout(r,400*PACE));else{const L=await clips9(t)||DICT[w]&&await clips9(bare(w));if(L)for(const x of L){if(gone||!await sayLine(x))break}}busy=false})().catch(()=>{busy=false})})}
+/* Games that run on without a pause: the right answer is heard while they do. used() tells that it was right, mark() and dwell() say it themselves. */
+let cand9=null;const NEXT9=[' ','Enter','ArrowRight'];
+const sayOn9=(t,w)=>{if(t&&!G.mute&&!HEAR&&performance.now()-spoke9>400)clips9(t).then(async L=>{L=L||DICT[w]&&await clips9(bare(w));for(const x of L||[])if(!await sayLine(x))break}).catch(()=>{})};
+const chosen9=()=>{const t=byEar||HEAR?'':told9('',1)[0];cand9=t?{t,at:performance.now()}:null},right9=()=>{const c=cand9;if(!c||c.on||performance.now()-c.at>900)return;c.on=1;setTimeout(()=>{if(cand9==c)sayOn9(c.t)},120)};
+addEventListener('keydown',e=>{if(!NEXT9.includes(e.key)||e.ctrlKey||e.metaKey||e.altKey||askRes?.rows?.length!==0||$('pop').classList.contains('on')||/^(INPUT|TEXTAREA|SELECT|BUTTON|A)$/.test(e.target.tagName||'')&&e.target.id!='body')return;const b=[...$('body').querySelectorAll('[data-next]')];if(b.length!=1||!b[0].offsetParent)return;e.preventDefault();e.stopImmediatePropagation();if(!e.repeat)b[0].click()});
+/* Marks the chosen answer; a wrong one shows what the word was. more: a card with the same line comes next, which is where it is said. */
+async function mark(ok,w,extra='',more=0){cand9=null;document.querySelector('#body .hit')?.classList.add(ok?'good':'bad');if(ok&&(byEar||more)){if(more&&!byEar)sayOn9(told9(w)[0],w);await wait(300)}else if(ok)await dwell(w);else await wait(260);if(!ok)await tell(extra||card(w));return ok}
 /* Three wrong answers beside w, words already met before others. */
 const three=(w,pool,key=x=>x)=>{const seen=new Set([key(w)]),old=x=>typeof x!='string'||!DICT[x]||readable(x)?0:1;return shuffle(pool).sort((a,b)=>old(a)-old(b)).filter(x=>{const k=key(x);if(!k||seen.has(k))return false;seen.add(k);return true}).slice(0,3)};
 const big=(s,en)=>`<div class="line">${zh(s,en)}</div>`,tiles=(ws,html)=>ws.map(w=>[html(w),w,'tile']),han=w=>`<span lang="zh-CN" class="zh">${esc(w.replace(/ /g,''))}</span>`;

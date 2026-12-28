@@ -1,0 +1,55 @@
+# Saying things in one's own words: a story in pictures, or a question. Then an example to compare with.
+# # stage|title|English|pictures, one after the other, or one for a question
+# = question|English|example|English|words that help
+# kid|狗和冰淇淋|The dog and the ice cream|🌳🧒🍦 🐕🧒🍦 🐕🍦😭 👩🧒🍦🍦
+= 看图，讲 一 讲发生了什么。|Look at the pictures and tell what happened.|一个孩子在公园吃冰淇淋。一只狗来了。狗吃了他的冰淇淋，孩子哭了。妈妈又买了两个。|A child is eating ice cream in the park. A dog comes. The dog eats their ice cream and the child cries. Mum buys two more.|公园 狗 哭 又
+# kid|我的家|My family|👨‍👩‍👧‍👦
+= 你家有几个人？他们是谁？|How many people are in your family? Who are they?|我家有四个人：爸爸、妈妈、姐姐和我。姐姐比我大两岁。我们很喜欢一起吃饭。|There are four people in my family: Dad, Mum, my older sister and me. My sister is two years older than me. We love eating together.|家 有 和 喜欢
+# kid|下雨了|It's raining|☀️👦⚽ 🌧️👦⚽ 🏠👦🪟 🌈👦⚽
+= 看图，讲 一 讲发生了什么。|Look at the pictures and tell what happened.|天气很好，男孩在外面踢球。突然下雨了，他马上跑回家。他在家里等。雨停了，他又去踢球了。|The weather is lovely and a boy is playing football outside. Suddenly it rains and he runs home at once. He waits at home. The rain stops and he goes out to play again.|外面 下雨 回家 又
+# teen|迟到了|Late|⏰😴 😱🏃 🚌💨 🏫🧑‍🏫😳
+= 看图，讲 一 讲他的早上。|Look at the pictures and tell the story of his morning.|闹钟响了，可是他还在睡觉。他起床的时候已经八点了。他跑到车站，公共汽车刚走。到学校的时候，老师已经开始上课了。|The alarm rang but he was still asleep. When he got up it was already eight. He ran to the stop, but the bus had just left. When he got to school the teacher had already begun.|闹钟 已经 刚 开始
+# teen|周末|The weekend|🎬🏀📖
+= 你周末最喜欢做什么？为什么？|What do you like doing best at the weekend? Why?|周末我最喜欢打篮球，因为可以跟朋友在一起，对 身体 也 好。如果下雨，我就在家看书或者看电影。|At weekends I like playing basketball best, because I can be with my friends and it's good for you. If it rains I stay at home and read or watch a film.|最 因为 如果 或者
+# teen|父母不同意|My parents don't agree|👨‍👩‍👦📱
+= 你想跟朋友去旅行，父母不同意。你怎么说？|You want to go travelling with friends and your parents don't agree. What do you say?|爸妈，我知道你们担心我。可是我们有五个人，晚上也不会出去。我每天给你们打一个电话，好不好？|Mum, Dad, I know you're worried about me. But there are five of us and we won't go out at night. I'll call you once every day, all right?|知道 担心 可是 每天
+# student|借来的自行车|The borrowed bicycle|👧🚲👦 👦🚲🌳 👦🔧🚲 👦🚲🌻👧
+= 看图，讲 一 讲这个故事。|Look at the pictures and tell the story.|男孩向同学借了一辆自行车。他骑得太快，撞到 了 树上，车坏了。他自己把车修好了。还车的时候，他还送给她一朵花，说对不起。|A boy borrowed a bicycle from a classmate. He rode too fast, hit a tree, and the bike broke. He repaired it himself. When he gave it back he gave her a flower too and said sorry.|借 太快 把 修好
+# student|学中文|Learning Chinese|📚✍️
+= 你为什么学中文？什么最难？|Why are you learning Chinese? What is hardest?|我学中文，是因为我对中国的文化很感兴趣，也想跟中国朋友聊天。我觉得汉字最难，不过越学越有意思。|I'm learning Chinese because I'm very interested in Chinese culture and want to chat with Chinese friends. I find characters hardest, but the more I learn the more interesting it gets.|因为 对 最难 越
+# student|大城市和小城市|Big city or small town|🌆🏡
+= 你想住在大城市还是小城市？为什么？|Would you rather live in a big city or a small town? Why?|我想住在大城市，因为工作机会多，去哪儿都很方便。小城市虽然安静，空气 也 好，但是对 年轻人 来说有点儿无聊。|I'd like to live in a big city because there are more job opportunities and it's easy to get anywhere. A small town is quiet with good air, but for young people it's a bit boring.|机会 方便 虽然 对
+# travel|猴子和帽子|The monkey and the hat|🏔️🧢🚶 🐒👀🧢 🐒🧢😮 🍌🐒🧢😊
+= 看图，讲 一 讲他在山上遇到了什么。|Look at the pictures and tell what happened to him on the mountain.|他戴着一顶帽子去爬山。一只猴子一直 看 着 他，突然把帽子拿走了。他想了一个办法：给猴子一根香蕉。猴子拿了香蕉，就把帽子还给他了。|He went up the mountain wearing a hat. A monkey kept watching him and suddenly took the hat away. He had an idea: he gave the monkey a banana. The monkey took it and gave him his hat back.|戴着 突然 把 办法
+# travel|最难忘的旅行|A trip to remember|🗺️🧳
+= 讲讲你最难忘的一次旅行。|Tell about a trip you'll never forget.|去年秋天我一个人去了海边。第一天一直下雨，我很失望。第二天早上我五点就起床，看到了最美的日出。所以旅行的时候，不要太早失望。|Last autumn I went to the seaside alone. The first day it rained all the time and I was disappointed. The next morning I got up at five and saw the most beautiful sunrise. So when travelling, don't be disappointed too soon.|去年 一直 看到 所以
+# job|咖啡和电脑|Coffee and the computer|👩‍💻☕ ☕💥💻 😱💻💧 🍚💻🤞
+= 看图，讲 一 讲办公室里发生了什么。|Look at the pictures and tell what happened in the office.|她一边喝咖啡一边工作。不小心 把咖啡倒在电脑上了，电脑马上黑了。她非常着急，把电脑放进一袋米里，希望明天能好。|She was drinking coffee while working. By accident she spilled it on the computer, and it went black at once. She was very anxious and put the computer into a bag of rice, hoping it would work tomorrow.|一边 不小心 把 希望
+# job|介绍自己|Introducing yourself|🤝
+= 第一天上班，向同事介绍一下自己。|It's your first day at work. Introduce yourself to your colleagues.|大家好！我是新来的，以前在一家小公司工作了两年。我 会 说 英文，正在学中文。如果我说错了，请告诉我。以后请多多关照！|Hello everyone! I'm new here, and before this I worked at a small company for two years. I speak English and am learning Chinese. If I say something wrong, please tell me. I look forward to working with you!|以前 会 正在 请
+# job|钱和时间|Money or time|💴⏳
+= 钱多但是很忙的工作，和钱少但是有时间的工作，你选哪个？|A well-paid but busy job, or a lower-paid one with time to spare: which would you choose?|如果我还年轻，我会选钱多的工作，努力 几 年。但是有了孩子以后，我会选有时间的，因为钱可以再赚，时间过去了就没有了。|If I were still young, I'd choose the well-paid job and work hard for a few years. But once I had children I'd choose the one with time, because you can earn more money, but time that has passed is gone.|如果 选 以后 因为
+# career|错的蛋糕|The wrong cake|🎂📦🚗 👰🤵📦 🎂🦖😳 😂👰🤵🎂
+= 看图，讲 一 讲这个婚礼。|Look at the pictures and tell the story of this wedding.|有人开车把蛋糕送到婚礼上。新郎新娘打开盒子，发现里面是一个恐龙蛋糕，应该是给孩子过生日的。大家先是不知道说什么，后来都笑了。最后他们决定就吃这个蛋糕。|Someone drove the cake to the wedding. The bride and groom opened the box and found a dinosaur cake inside, surely meant for a child's birthday. At first nobody knew what to say, then everybody laughed. In the end they decided to eat this cake.|打开 发现 应该 最后
+# career|你的一个决定|A decision|🔀
+= 说说你做过的一个重要的决定。|Tell about an important decision you've made.|三年前我决定换工作。原来的工作钱很多，可是我每天都不开心。父母不太同意，说我太冲动。现在我赚得少了，但是睡得好了，我一点儿也不后悔。|Three years ago I decided to change jobs. The old job paid well, but I was unhappy every day. My parents didn't quite agree and said I was too impulsive. Now I earn less but sleep well, and I don't regret it at all.|决定 原来 可是 后悔
+# career|给老板提意见|A suggestion for the boss|👔💡
+= 你们公司开会太多。给老板提一个意见。|Your company has too many meetings. Make a suggestion to the boss.|王总，我有一个想法。我们每个星期开六次会，很多人没有时间做自己的工作。能不能只在星期一开一次长一点儿的会？小事可以发消息。如果不合适，我们再改回来。|Mr Wang, I have an idea. We have six meetings a week, and many people have no time for their own work. Could we have just one longer meeting on Mondays? Small things can go by message. If it doesn't work, we'll change it back.|想法 能不能 只 如果
+# married|新沙发|The new sofa|🛋️📦🚚 🛋️🚪😓 🪚🚪🛋️ 🛋️👫📺🥶
+= 看图，讲 一 讲他们的新沙发。|Look at the pictures and tell the story of their new sofa.|他们买了一个很大的沙发。沙发送来了，可是比门还宽，进不去。没有办法，他们把 门 拆了。现在沙发很舒服，就是没有门，看电视的时候有点儿冷。|They bought a very big sofa. It was delivered, but it was wider than the door and wouldn't go in. There was no other way, they took the door out. Now the sofa is very comfortable, only there's no door, and it's a bit cold watching TV.|比 宽 把 就是
+# married|分家务|Sharing the housework|🧹🍳
+= 你觉得家务应该怎么分？|How do you think housework should be shared?|我觉得不一定要一人一半，应该看谁有时间、谁不讨厌做什么。比如我喜欢做饭，不喜欢洗碗，他正好相反。最重要的是，不要觉得对方做的事都是应该的。|I don't think it has to be half each. It should depend on who has time and who doesn't hate doing what. I like cooking and don't like washing up, for example, and with him it's just the opposite. What matters most is not to take for granted what the other one does.|不一定 比如 相反 最重要
+# parent|安静的孩子|A quiet child|👨📞 🤫👧✏️ 🎨🧱👧 😱👨🎨❤️
+= 看图，讲 一 讲孩子为什么这么安静。|Look at the pictures and tell why the child was so quiet.|爸爸在打电话，打了很久。他觉得孩子今天特别安静，真好。其实女儿正在墙上画画。爸爸看见的时候吓了一跳，可是墙上画的是他，旁边 还 有 一 颗心，他 就 生不了气 了。|Dad was on the phone for a long time. He thought how nice it was that his child was so quiet today. In fact his daughter was drawing on the wall. When he saw it he got a fright, but the drawing was of him, with a heart next to it, and he couldn't be angry any more.|特别 其实 正在 看见
+# parent|孩子要不要上补习班？|Extra lessons for children?|🧮🎻
+= 很多孩子周末还要上补习班。你怎么看？|Many children have extra lessons at the weekend. What do you think?|我觉得要看孩子自己愿意不愿意。如果他有兴趣，学一样就够了。周末把时间都排满，孩子会累，也不会自己安排时间。玩也是学习，特别是对 小孩子 来说。|I think it depends on whether the child wants to. If they're interested, one subject is enough. If the weekend is completely filled up, children get tired and don't learn to plan their own time. Playing is learning too, especially for small children.|要看 愿意 如果 特别
+# parent|孩子说谎了|Your child told a lie|🧒🏺
+= 孩子打破了花瓶，却说是猫打破的。你怎么跟他说？|Your child broke the vase but says it was the cat. What do you say to them?|我知道你害怕我生气。花瓶破了没关系，可以再买。但是你说是猫打破的，对猫不公平，我也会不知道该不该相信你。下次直接告诉我，好吗？|I know you're afraid I'll be angry. It doesn't matter that the vase is broken, we can buy another. But saying it was the cat isn't fair to the cat, and I won't know whether to believe you. Next time tell me straight away, all right?|害怕 没关系 相信 下次
+# retired|钓鱼|Fishing|🎣👴🌅 🎣👴🌞😴 🐟🐟🐱 👴🪣😲🐱
+= 看图，讲 一 讲爷爷钓鱼的一天。|Look at the pictures and tell of Grandpa's day fishing.|天 刚 亮，爷爷就去河边钓鱼了。他钓到 了两条，很高兴，后来太阳晒得他睡着了。一只猫来了，把鱼都吃了。爷爷醒来的时候，桶里只有一只吃饱的猫。|At first light Grandpa went to the river to fish. He caught two and was very happy, but then the sun made him fall asleep. A cat came and ate all the fish. When Grandpa woke up there was only a well-fed cat in his bucket.|刚 后来 睡着了 只有
+# retired|以前和现在|Then and now|📻📱
+= 你小时候的生活跟现在有什么不一样？|How was life in your childhood different from now?|我小时候没有手机，要找朋友玩，就在楼下大声叫他的名字。大人不知道我们在哪儿，天黑了我们自己会回家。现在联系方便多了，可是孩子们一起在外面玩的时间反而少了。|When I was little there were no mobile phones. To play with a friend you shouted their name from downstairs. The grown-ups didn't know where we were, and we went home by ourselves when it got dark. Now it's much easier to keep in touch, yet children spend less time playing outside together.|小时候 就 现在 反而
+# grandparent|孙子修电脑|The grandson repairs the computer|👵💻❓ 👵📞👦 👦🔌💻 👵🥟👦😋
+= 看图，讲 一 讲奶奶的电脑怎么了。|Look at the pictures and tell what was wrong with Grandma's computer.|奶奶的电脑打不开了，她给孙子打电话。孙子坐了一个小时的车过来，发现只是电源没插好。奶奶说谢谢，还 给 他 做 了一大盘饺子。我觉得，她可能早就知道是电源的问题。|Grandma's computer wouldn't switch on, so she phoned her grandson. He travelled an hour to get there and found it simply wasn't plugged in properly. Grandma thanked him and made him a big plate of dumplings. I think she may well have known all along that it was the plug.|打不开 发现 只是 可能
+# grandparent|给 年轻人 的 话|Words for the young|🌱
+= 一个年轻人问你：怎么样才能过得幸福？你怎么回答？|A young person asks you: how do you live a happy life? What do you answer?|我也没有标准答案。不过我发现，幸福的人不一定有很多钱，也不一定没有困难，但是他们身边都有几个可以说真话的人。所以，好好对朋友和家人，别等到有时间的时候再去看他们。|I don't have a standard answer either. But I've found that happy people don't necessarily have a lot of money, nor are they free of troubles, but they all have a few people around them they can be honest with. So be good to your friends and family, and don't wait until you have time to visit them.|不过 不一定 但是 所以

@@ -1,0 +1,231 @@
+# When things go wrong: disagreeing, complaining, apologising, explaining a problem, some of it on the phone.
+# # key|stage|picture|who|title|English|talk or phone
+# * the situation|English
+# @ what the other one says|English
+# + the reply that works|English|what the other one answers|English
+# - a reply that does not|English|answer|English|why
+# = to say in one's own words|English|example|English|words that help
+
+# late|teen|⏰|friend|我迟到了|I'm late|talk
+* 你和朋友三点见面，现在三点半了。|You were to meet your friend at three. It's half past three now.
+@ 你怎么现在才来？|Why are you only coming now?
++ 对不起，让你等了这么久。|Sorry for making you wait so long.|没事，我就是有点儿冷。|It's all right, I'm just a bit cold.
+- 没关系，让你等了这么久。|Never mind, for making you wait so long.|你说没关系？应该我说吧！|You say never mind? That's for me to say!|没关系 is the answer to an apology, not the apology.
+- 对不起，你等了这么久吗？|Sorry, have you waited that long?|我等了半个小时！|I've waited half an hour!|A question sounds as if you doubted it.
+@ 你为什么不给我打电话？|Why didn't you call me?
++ 我的手机没电了。|My phone was out of battery.|哦，那也没办法。|Oh, then it can't be helped.
+- 我的手机没钱了。|My phone has no money left.|手机没钱？什么意思？|No money? What do you mean?|电 is power, 钱 is money.
+- 我不想给你打电话。|I didn't want to call you.|什么？你真过分！|What? That's too much!|True or not, it hurts more than being late.
+@ 下次怎么办呢？|And what about next time?
++ 下次我一定早点儿出门。|Next time I'll be sure to leave earlier.|好，那今天你请我喝奶茶！|Good. Then today you treat me to a bubble tea!
+- 下次我可能早点儿出门。|Next time I might leave earlier.|可能？|Might?|一定 is a promise, 可能 only a maybe.
+- 下次你 也 晚 点儿 出门。|Next time you leave later too.|是你迟到，不是我！|You were late, not me!|It puts the fault on your friend.
+= 你迟到了一个小时。给朋友发一条消息。|You are an hour late. Send your friend a message.|真对不起，我坐错车了，还要二十分钟才到。你 先 进去 喝点儿东西，我请客。下次我一定早点儿出门。|I'm so sorry, I took the wrong bus and it'll be another twenty minutes. Go in and have a drink, it's on me. Next time I'll be sure to leave earlier.|对不起 因为 先 一定
+
+# film|teen|🎬|friend|看哪个电影？|Which film?|talk
+* 朋友想看恐怖片，可是你不想看。|Your friend wants to see a horror film, but you don't.
+@ 我们看这个恐怖片吧，大家 都 说 好看！|Let's watch this horror film, everyone says it's good!
++ 我知道大家 都 说 好看，不过我有点儿怕。|I know everyone says it's good, but I'm a bit scared.|真的吗？我不知道你怕这个。|Really? I didn't know you were scared of these.
+- 我知道大家 都 说 好看，所以我有点儿怕。|I know everyone says it's good, so I'm a bit scared.|因为好看，所以怕？|Scared because it's good?|不过 turns to the other side; 所以 gives a result.
+- 只有小孩子才喜欢看这个。|Only little children like this.|你说我是小孩子？|You're calling me a child?|Say what you feel, not what is wrong with the other one.
+@ 那你想看什么？|What do you want to see then?
++ 我们看喜剧怎么样？|How about a comedy?|喜剧也可以。|A comedy is fine too.
+- 我们必须看喜剧。|We must see a comedy.|谁说的？|Says who?|怎么样 makes it a suggestion, 必须 an order.
+- 随便，看什么都不好。|Whatever, nothing is any good.|那你别去了。|Then don't come.|随便 with a complaint helps nobody decide.
+@ 可是下次要听我的！|But next time we do what I say!
++ 没问题，下次你来选。|No problem, next time you choose.|说好了！|It's a deal!
+- 有问题，下次你来选。|There's a problem, next time you choose.|有什么问题？|What problem?|没问题 agrees, 有问题 objects.
+- 没问题，下次还是我选。|No problem, next time I choose again.|不公平！|That's not fair!|You'd have both turns.
+= 朋友想去唱歌，你想去公园。说说你的想法。|Your friend wants to go singing, you'd rather go to the park. Say what you think.|我知道你喜欢唱歌，不过今天天气这么好，我们先去公园走走，晚上再去唱歌，怎么样？|I know you like singing, but the weather is so lovely today. How about a walk in the park first and singing in the evening?|知道 不过 先 怎么样
+
+# roommate|student|🔊|roommate|室友太吵了|A noisy roommate|talk
+* 晚上十二点了，室友还在打游戏，声音很大。|It's midnight and your roommate is still gaming, loudly.
+@ 啊，赢了！你还没睡啊？|Ah, won! You're not asleep yet?
++ 还没呢。你能不能把声音关小一点儿？|Not yet. Could you turn the sound down a little?|哎呀，不好意思，我没注意。|Oh, sorry, I didn't notice.
+- 还没呢。你能不能把声音开大一点儿？|Not yet. Could you turn the sound up a little?|更大？好啊！|Even louder? Sure!|关小 is down, 开大 is up.
+- 你这个人怎么这么没有礼貌？|How can you be so rude?|我怎么了？|What have I done?|你这个人 attacks the person, not the noise.
+@ 明天没有课，再玩一会儿吧。|There are no lessons tomorrow, just a bit longer.
++ 你没有课，可是我明天早上有考试。|You have none, but I have an exam tomorrow morning.|啊，我忘了！|Ah, I forgot!
+- 你没有课，而且我明天早上有考试。|You have none, and moreover I have an exam tomorrow morning.|而且？你到底想说什么？|Moreover? What are you trying to say?|可是 sets the two against each other, 而且 adds one to the other.
+- 没有课就可以不学习吗？|No lessons, so no need to study?|你又不是我妈。|You're not my mum.|A lecture makes people stubborn.
+@ 那我戴耳机，行吗？|I'll wear headphones then, all right?
++ 太好了，谢谢你。|Great, thank you.|晚安，考试加油！|Good night, and good luck with the exam!
+- 太晚了，谢谢你。|Too late, thank you.|太晚了？那我不戴了。|Too late? Then I won't.|太好了 is thanks, 太晚了 is a reproach.
+- 你早就应该戴了。|You should have done so long ago.|好 ， 好 ， 知道 了。|Yes, yes, I know.|He has just given in: thank him.
+= 室友总是不打扫房间。你怎么跟他说？|Your roommate never cleans the room. What do you say to them?|我想跟你说一件事。最近都是我一个人打扫，我有点儿累。我们能不能一人一个星期？这个星期我来，下个星期你来。|I'd like to talk to you about something. Lately I've been doing all the cleaning and I'm a bit tired. Could we take turns by the week? I'll do this week, you do next.|最近 有点儿 能不能 一人
+
+# grade|student|📝|teacher|分数错了|The wrong mark|talk
+* 你觉得老师算错了你的分数。|You think the teacher added up your mark wrong.
+@ 你好，有什么事吗？|Hello, what is it?
++ 老师，我想请您再看一下我的卷子。|Teacher, I'd like to ask you to look at my paper again.|好，哪里有问题？|Fine, where's the problem?
+- 老师，您必须再看一下我的卷子。|Teacher, you have to look at my paper again.|必须？|Have to?|想请您 asks; 必须 orders, and that to a teacher.
+- 老师，我想请您再写一下我的卷子。|Teacher, I'd like to ask you to write my paper again.|我帮你写？|I write it for you?|看 is look at, 写 is write.
+@ 你觉得哪里不对？|What do you think is wrong?
++ 这两题加起来好像是二十分，不是 十二 分。|These two together seem to be twenty points, not twelve.|我看看。对，是我算错了。|Let me see. Right, I added it up wrong.
+- 这两题加起来当然是二十分，您不会算吗？|These two together are twenty of course, can't you add up?|注意你的态度。|Mind your tone.|好像 leaves the other one a way out.
+- 这两题加起来好像是 十二 分，不是二十分。|These two together seem to be twelve points, not twenty.|对啊，我写的就是 十二 分。|Yes, twelve is what I wrote.|The numbers are the wrong way round.
+@ 我给 你 改 过来，不好意思。|I'll correct it. Sorry about that.
++ 没关系，谢谢老师。|That's all right, thank you.|不客气，考得不错！|You're welcome. Well done in the exam!
+- 对不起，谢谢老师。|Sorry, thank you.|你为什么说对不起？|Why are you sorry?|She apologised, so 没关系 is the answer.
+- 下次小心一点儿吧。|Be a bit more careful next time.|……|...|You don't scold a teacher who has just apologised.
+= 你生病了，不能按时交作业。给老师写一条消息。|You're ill and can't hand in your homework on time. Write to your teacher.|王老师，您好！我昨天发烧了，作业还没写完。我能不能星期五再交？给您添麻烦了，谢谢您！|Hello, Teacher Wang! I had a fever yesterday and my homework isn't finished. Could I hand it in on Friday? Sorry for the trouble, and thank you!|您 还没 能不能 麻烦
+
+# hotelroom|travel|🚿|clerk|没有热水|No hot water|phone
+* 酒店的浴室没有热水。你给前台打电话。|There's no hot water in your hotel bathroom. You call the front desk.
+@ 您好，这里是前台。|Hello, this is the front desk.
++ 你好，我住三零八，浴室没有热水。|Hello, I'm in 308, there's no hot water in the bathroom.|真不好意思，给您添麻烦了。|I'm very sorry for the trouble.
+- 你好，我住三零八，浴室没有冷水。|Hello, I'm in 308, there's no cold water in the bathroom.|没有冷水？您别洗，太烫了！|No cold water? Don't shower, it's too hot!|热 is hot, 冷 is cold.
+- 你们的酒店太差了！|Your hotel is awful!|请问，出了什么问题？|What's the problem?|They can't help before they know the room and the problem.
+@ 我马上叫人去修，要半个小时，可以吗？|I'll send someone right away. It'll take half an hour, is that all right?
++ 可是我二十分钟以后就要出门了。|But I have to leave in twenty minutes.|那我给您换一个房间吧。|Then let me give you another room.
+- 可是我二十分钟以前就出门了。|But I left twenty minutes ago.|您不在房间？|You're not in your room?|以后 is after, 以前 is before.
+- 半个小时？你们是走路来吗？|Half an hour? Are they coming on foot?|我们已经很快了。|That's already fast.|Sarcasm doesn't bring the water back. Say why it's too long.
+@ 三 一 二 可以吗？在您旁边。|Would 312 do? It's next to yours.
++ 可以，麻烦你把房卡拿上来。|That's fine. Could you bring up the key card, please?|好的，两分钟就到。|Of course, two minutes.
+- 可以，麻烦你把 房卡 拿 下去。|That's fine. Could you take the key card down, please?|拿 下去 ？房卡在我这里。|Take it down? I have the card here.|上来 comes up to you, 下去 goes down and away.
+- 不可以，我要退钱！|No, I want my money back!|退钱要问经理，今天可能不行。|For that I'd have to ask the manager, perhaps not today.|You asked for hot water and are being offered it.
+= 酒店的空调坏了，很吵。给前台打电话，说清楚问题。|The air conditioning in your hotel is broken and loud. Call the front desk and explain.|你好，我住五零六。房间的空调坏了，声音特别大，我睡不着。你们能不能马上来看看？如果修不好，我想换一个房间。|Hello, I'm in 506. The air conditioning is broken and very loud, and I can't sleep. Could you come and look right away? If it can't be fixed, I'd like another room.|我住 坏了 能不能 如果
+
+# police|travel|👜|police|护照丢了|A lost passport|talk
+* 你的包不见了，护照在里面。你去了警察局。|Your bag is gone, with your passport in it. You've gone to the police.
+@ 别着急，慢慢说。发生了什么事？|Don't worry, take your time. What happened?
++ 我的包不见了，护照也在里面。|My bag is gone, and my passport is in it too.|包是什么 样子 的？|What does the bag look like?
+- 我的包看见了，护照也在里面。|I've seen my bag, and my passport is in it too.|看见了？那很好啊。|You've seen it? Well, that's good.|不见了 means gone, 看见了 means seen.
+- 你们的城市都是小偷！|Your city is full of thieves!|请你说说你的情况。|Please tell me what happened to you.|He needs facts, and it offends.
+@ 你最后一次看见它是什么时候？|When did you last see it?
++ 大概两点，我在咖啡店付钱的时候。|About two, when I was paying in the café.|好，我们先给咖啡店打个电话。|Good, let's call the café first.
+- 大概两点，我在咖啡店付钱以前没有。|About two, not before I paid in the café.|两点以前就没有了？|It was gone before two already?|的时候 is when; 以前 is before.
+- 我不知道，这是你们的工作。|I don't know, that's your job.|没有时间，我们很难找。|Without a time it's hard for us to look.|A rough time (大概) is much better than none.
+@ 他们说有一个黑色的包，是你的吗？|They say they have a black bag. Is it yours?
++ 应该是我的，里面有一本蓝色的书。|It should be mine, there's a blue book in it.|对，有一本蓝色的书！|Yes, there's a blue book!
+- 应该是我的，外面有一本蓝色的书。|It should be mine, there's a blue book outside it.|外面没有书。|There's no book outside.|里面 is inside, 外面 is outside.
+- 不管是谁的，给我吧。|Whoever's it is, give it to me.|这样不行，要先说清楚。|That won't do, it has to be clear first.|You have to show that it's yours.
+= 你的手机在出租车上丢了。告诉警察发生了什么。|You left your phone in a taxi. Tell the police what happened.|今天上午十点左右，我从火车站坐出租车到酒店。下车以后，我才发现手机不见了。手机是黑色的，背面有一只猫。车是绿色的，可是我没记住车牌。|Around ten this morning I took a taxi from the station to the hotel. Only after getting out did I notice my phone was gone. It's black with a cat on the back. The car was green, but I didn't note the number plate.|左右 从 才发现 可是
+
+# wrongfood|job|🍜|waiter|上错菜了|The wrong dish|talk
+* 你点了素面，可是来的是牛肉面。|You ordered vegetable noodles, but beef noodles came.
+@ 您的牛肉面，请慢用！|Your beef noodles, enjoy!
++ 不好意思，我点的是素面，不是牛肉面。|Excuse me, I ordered vegetable noodles, not beef.|啊，对不起！我看看单子。|Oh, sorry! Let me look at the order.
+- 不好意思，我点的是牛肉面，不是素面。|Excuse me, I ordered beef noodles, not vegetable.|对啊，这就是牛肉面。|Yes, these are the beef noodles.|What you ordered comes after 点的是.
+- 这是什么东西？拿走！|What's this stuff? Take it away!|……好的。|...All right.|She made a mistake. Say what you ordered.
+@ 真的是我们错了。重新做要十分钟，行吗？|It really is our mistake. Making it again takes ten minutes, all right?
++ 行，不过请不要放辣椒。|Fine, but no chilli, please.|没问题，不放辣椒。|No problem, no chilli.
+- 行，不过请多放辣椒。|Fine, but lots of chilli, please.|您能吃辣啊？好的！|You like it hot? All right!|不要放 is leave out, 多放 is put in more.
+- 不行，我一分钟也不等。|No, I won't wait a minute.|那我把钱退给您吧。|Then I'll give you your money back.|You'd go back to work hungry.
+@ 这碟小菜送给您，真对不起。|This little dish is on the house. I'm really sorry.
++ 你太客气了，谢谢。|That's very kind of you, thanks.|应该的，您慢慢吃。|It's the least we can do. Enjoy your meal.
+- 你太不客气了，谢谢。|That's very impolite of you, thanks.|啊？我哪里不客气？|What? How was I impolite?|不 turns the thanks into a complaint.
+- 只有一碟吗？|Only one dish?|是的，只有一碟。|Yes, only one.|It sounds greedy after a gift.
+= 你买的衣服回家以后发现有一个洞。去店里说一说。|At home you find a hole in the clothes you bought. Go to the shop and explain.|你好，这件衣服是我昨天在这儿买的。回家以后，我发现袖子上有一个洞。这是小票。我想换一件新的，如果没有我的号，就退钱，可以吗？|Hello, I bought this here yesterday. At home I found a hole in the sleeve. Here's the receipt. I'd like to exchange it for a new one, or if you don't have my size, get my money back. Is that possible?|昨天 发现 换 如果
+
+# boss|job|💼|boss|我做错了|My mistake|talk
+* 你把文件发给了错的客户。你去告诉经理。|You sent a file to the wrong client. You go and tell your manager.
+@ 你找我有事？|You wanted to see me?
++ 经理，有一件事我做错了，想马上告诉您。|I've made a mistake and want to tell you right away.|你说吧。|Go ahead.
+- 经理，有一件事您做错了，想马上告诉您。|You've made a mistake and I want to tell you right away.|我做错了什么？|What did I do wrong?|我 or 您 makes all the difference here.
+- 经理，没事，一点儿小问题。|It's nothing, just a small problem.|小问题为什么要找我？|Why come to me with a small problem?|He will find out, and then it's worse.
+@ 发生了什么？|What happened?
++ 我不小心把文件发给了别的客户。|By accident I sent the file to another client.|里面有价格吗？|Are there prices in it?
+- 我故意把文件发给了别的客户。|I sent the file to another client on purpose.|故意？为什么？|On purpose? Why?|不小心 is by accident, 故意 on purpose.
+- 文件被发给了别的客户，不知道是谁发的。|The file was sent to another client, I don't know by whom.|我会查清楚的。|I'll find out.|被 can hide who did it, and here he'll notice.
+@ 那现在怎么办？|So what now?
++ 我已经给他打了电话，请他删掉。|I've already called him and asked him to delete it.|做得对。谢谢你告诉我。|Well done. Thank you for telling me.
+- 我已经给他打了电话，请他看完。|I've already called him and asked him to read it to the end.|看完？你在开玩笑吗？|To the end? Are you joking?|删掉 is delete, 看完 is finish reading.
+- 我不知道，您决定吧。|I don't know, you decide.|你先想一个办法，再来找我。|Think of a solution first, then come to me.|Bring at least one idea with the problem.
+= 你忘了参加一个重要的会。跟经理说对不起。|You forgot an important meeting. Apologise to your manager.|经理，对不起，昨天的会我忘了，这是我的错。我已经看了会议记录，也跟小陈谈过了。以后我会在手机上提醒自己，不会再忘了。|I'm sorry, I forgot yesterday's meeting. That was my fault. I've already read the minutes and talked to Xiao Chen. From now on I'll set reminders on my phone, it won't happen again.|对不起 我的错 已经 以后
+
+# parcel9|career|📦|courier|快递坏了|A broken delivery|phone
+* 你收到的杯子都碎了。你给客服打电话。|The cups you received are all broken. You call customer service.
+@ 您好，请问有什么可以帮您？|Hello, how can I help you?
++ 我昨天收到的杯子碎了两个。|Two of the cups I received yesterday are broken.|非常抱歉。您的订单号是多少？|I'm very sorry. What's your order number?
+- 我昨天收到了两个杯子。|I received two cups yesterday.|好的，那有什么问题吗？|I see. And is there a problem?|You left out the problem: 碎了, broken.
+- 我昨天收到的杯子洗了两个。|I washed two of the cups I received yesterday.|洗了？|Washed?|碎 is broken to pieces, 洗 is washed.
+@ 我查到了。盒子有没有问题？|I've found it. Was the box damaged?
++ 盒子没坏，可能是里面没放好。|The box wasn't damaged, perhaps they weren't packed properly inside.|明白了，那是我们的责任。|I see, then it's our responsibility.
+- 盒子没坏，可能是我没放好。|The box wasn't damaged, perhaps I didn't put them down properly.|如果是您打碎的，就不能换了。|If you broke them, we can't exchange them.|里面 or 我: one of them makes it your own fault.
+- 盒子有没有问题，跟你有什么关系？|What business of yours is the box?|我需要知道才能帮您。|I need to know in order to help you.|A question about the facts is no attack.
+@ 您想换新的，还是退钱？|Would you like new ones, or your money back?
++ 换新的吧，这次请包好一点儿。|New ones please, and pack them a bit better this time.|好的，三天以内送到。|Certainly, they'll arrive within three days.
+- 换旧的吧，这次请包好一点儿。|Old ones please, and pack them a bit better this time.|旧的？我们没有旧的。|Old ones? We have none.|新 is new, 旧 is old.
+- 都要！|Both!|对不起，只能选一个。|Sorry, you can only choose one.|还是 asks you to choose one of the two.
+= 你在网上买的灯不亮。给客服写一条消息。|The lamp you bought online doesn't light up. Write to customer service.|你好，我上个星期五买的灯今天到了，可是打开以后不亮。我换了一个插座，还是不行。订单号在图片里。请你们给我换一个新的，谢谢。|Hello, the lamp I bought last Friday arrived today, but it doesn't light up. I tried another socket and it still doesn't work. The order number is in the picture. Please send me a new one, thank you.|可是 还是 换 订单号
+
+# meetingno|career|📊|boss|我不同意|I disagree|talk
+* 经理想把周末的班加到三天。你不同意。|The manager wants to raise weekend work to three days a month. You disagree.
+@ 从下个月起，每个月周末上三天班。大家有意见吗？|From next month on, three weekend days a month. Any comments?
++ 我理解公司很忙，不过三天可能太多了。|I understand the company is busy, but three days may be too many.|嗯，你说说看。|Hm, tell me more.
+- 我不理解公司很忙，不过三天可能太多了。|I don't understand that the company is busy, but three days may be too many.|你不知道我们很忙？|You don't know we're busy?|First show that you see their side: 我理解.
+- 我反对，这个想法太糟糕了。|I'm against it, this idea is terrible.|那你有更好的想法吗？|Have you a better one then?|不过 and 可能 say no without a slap in the face.
+@ 可是客户都在周末打电话。|But the clients all call at weekends.
++ 您说得对。能不能大家轮流上班？|You're right. Could we take turns?|轮流？怎么轮流？|Take turns? How?
+- 您说得不对。能不能大家轮流上班？|You're wrong. Could we take turns?|我说得不对？电话你来接吗？|I'm wrong? Will you answer the calls?|Agree with the part that is true, then suggest.
+- 您说得对，那没办法了。|You're right, then there's nothing to be done.|好，那就这样决定了。|Good, so that's decided.|You gave up your point.
+@ 如果有人不愿意呢？|And if somebody doesn't want to?
++ 周末上班的人，平时可以休息一天。|Those who work at the weekend could take a weekday off.|这个办法不错，我们试试。|That's not a bad idea, let's try it.
+- 周末休息的人，平时可以休息一天。|Those who are off at the weekend could take a weekday off.|那谁来上班？|Then who works?|上班 is work, 休息 is rest.
+- 那他就别干了。|Then they can quit.|我不想这样对大家。|I don't want to treat people like that.|You were speaking for your colleagues a moment ago.
+= 同事想把公司旅行改到冬天。你不同意，说说为什么。|A colleague wants to move the company trip to winter. You disagree. Say why.|我明白冬天比较便宜，不过我觉得还是秋天好。第一，冬天太冷，很多活动不能做。第二，年底大家都特别忙。要不我们十月去，早点儿订票也不贵。|I see that winter is cheaper, but I still think autumn is better. First, winter is too cold for many activities. Second, everyone is very busy at the end of the year. How about October? If we book early it isn't expensive either.|明白 不过 第一 要不
+
+# birthday9|married|🎂|love|我忘了生日|The forgotten birthday|talk
+* 昨天是你爱人的生日，你忘了。|Yesterday was your partner's birthday and you forgot.
+@ 你知道昨天是什么日子吗？|Do you know what day it was yesterday?
++ 是你的生日，我真的忘了，对不起。|It was your birthday. I really forgot, I'm sorry.|我等了你一个晚上。|I waited for you all evening.
+- 是我的生日，我真的忘了，对不起。|It was my birthday. I really forgot, I'm sorry.|你的生日？你还在开玩笑！|Your birthday? You're still joking!|你的, not 我的.
+- 昨天是星期日啊，怎么了？|It was Sunday yesterday, why?|没什么。|Nothing.|没什么 said like this means a great deal.
+@ 你最近只 想着 工作。|Lately you only think of work.
++ 你说得对，我最近陪你的时间太少了。|You're right, I've had too little time for you lately.|我也知道你很累。|I know you're tired too.
+- 你说得对，你最近陪我的时间太少了。|You're right, you've had too little time for me lately.|我？明明是你！|Me? It was you!|我 and 你 have changed places.
+- 我工作还不是为了你！|I only work for you!|所以是我的错？|So it's my fault?|It turns the apology into a reproach.
+@ 那你打算怎么办？|So what are you going to do?
++ 今天晚上我做饭，我们再过一次生日吧。|I'll cook tonight, and we'll have the birthday again.|那我要吃你做的长寿面。|Then I want your longevity noodles.
+- 明年我做饭，我们再过一次生日吧。|I'll cook next year, and we'll have the birthday again.|明年？还要等一年？|Next year? Another year?|今天晚上 is what helps now.
+- 我给你钱，你自己买礼物吧。|I'll give you money, buy yourself a present.|我 不 要 钱。|I don't want money.|It was about time together, not about a present.
+= 你说了让爱人难过 的 话。写一张小纸条道歉。|You said something that made your partner sad. Write a small note to apologise.|昨天 我 说 的 话太 过分 了，对不起。我不是真的那么想，只是那天工作太累了。但是累不是理由。晚上我们一起去散步，好吗？我想听你说。|What I said yesterday went too far, I'm sorry. I didn't really mean it, I was just worn out from work that day. But being tired is no excuse. Shall we go for a walk tonight? I'd like to listen to you.|对不起 不是 只是 理由
+
+# doctorcall|parent|🤒|doctor|孩子发烧了|The child has a fever|phone
+* 晚上九点，孩子发烧了。你给医院打电话。|It's nine in the evening and your child has a fever. You call the hospital.
+@ 你好，儿童医院。孩子怎么了？|Hello, children's hospital. What's wrong with the child?
++ 他从下午开始发烧，现在三十九度。|He's had a fever since the afternoon, it's thirty-nine now.|别着急，他几岁了？|Don't worry, how old is he?
+- 他到下午不发烧了，现在三十九度。|He had no more fever by the afternoon, it's thirty-nine now.|不发烧了，怎么是三十九度？|No fever, and yet thirty-nine?|从…开始 is since, 到…不…了 is until.
+- 你们快来，快来！|Come quickly, quickly!|请先告诉我孩子怎么了。|Please tell me first what's wrong.|Since when and how high is what the doctor needs.
+@ 除了发烧，还有别的问题吗？|Apart from the fever, is there anything else?
++ 他还咳嗽，不过能喝水。|He's coughing too, but he can drink water.|能喝水就好，让他多喝。|If he can drink that's good, give him plenty.
+- 他还咳嗽，而且不能喝水。|He's coughing too, and moreover he can't drink water.|不能喝水？那要马上来医院！|He can't drink? Then come to the hospital at once!|One small word, and the doctor sends an ambulance.
+- 别的没问题，就是玩具太多。|Nothing else, just too many toys.|我说的是身体。|I meant his health.|Not the moment for jokes.
+@ 先给他吃退烧药。如果明天还烧，就来医院。|Give him something for the fever first. If he still has one tomorrow, come to the hospital.
++ 好，今天先吃药，明天还烧就去。|Right, medicine today, and if it's still there tomorrow we'll come.|对，夜里多看看他。|Yes, and check on him during the night.
+- 好，今天先去医院，明天再吃药。|Right, to the hospital today and medicine tomorrow.|不对，是先吃药。|No, medicine first.|先 comes first: 先吃药.
+- 为什么要等到明天？你是医生吗？|Why wait until tomorrow? Are you a doctor at all?|是的，我是医生。三十九度可以先在家看看。|Yes, I'm a doctor. At thirty-nine you can watch him at home first.|Repeating what you understood is the safest thing on the phone.
+= 你的肚子 疼 了 两 天。给医生打电话，说清楚。|Your stomach has been hurting for two days. Call the doctor and explain.|医生您好，我的肚子从前天晚上开始疼，吃了东西以后更疼。我没有发烧，也没有吐。我想问一下，是先吃药，还是明天去医院看看？|Hello doctor, my stomach has been hurting since the evening before last, and more after eating. I have no fever and haven't been sick. I'd like to ask whether to take something first or come to the hospital tomorrow.|从 开始 以后 还是
+
+# neighbourfix|retired|💧|neighbour|楼上漏水|Water from upstairs|talk
+* 楼上漏水，你家的天花板湿了。你去找邻居。|Water is leaking from upstairs and your ceiling is wet. You go to see the neighbour.
+@ 您好，有事吗？|Hello, is something the matter?
++ 我住在楼下。我家的天花板在漏水。|I live downstairs. Water is coming through my ceiling.|啊？漏水了？|What? A leak?
+- 我住在楼上。我家的天花板在漏水。|I live upstairs. Water is coming through my ceiling.|楼上？我就住在最高的一层。|Upstairs? I live on the top floor.|楼下 is below, 楼上 above.
+- 你把我的家都弄坏了！|You've ruined my home!|我什么都没做啊！|I haven't done anything!|They don't know yet. First say what has happened.
+@ 会不会是您家的问题？|Couldn't it be a problem in your flat?
++ 也有可能。我们一起看看你家的厨房，好吗？|That's possible too. Shall we look at your kitchen together?|好，请进。哎呀，地上都是水！|All right, come in. Oh dear, there's water all over the floor!
+- 不可能。你一个人看看你家的厨房，好吗？|Impossible. Would you look at your kitchen by yourself?|我现在没空。|I have no time now.|也有可能 and 一起 open the door.
+- 你的意思是我说谎？|You mean I'm lying?|我不是这个意思。|That's not what I mean.|The question was a fair one.
+@ 真对不起！修天花板的钱我来付。|I'm so sorry! I'll pay for the ceiling.
++ 谢谢。先把水关掉，别的明天再说。|Thank you. Turn the water off first, the rest can wait until tomorrow.|对对对，我马上关！|Yes, yes, I'll turn it off at once!
+- 谢谢。先把水打开，别的明天再说。|Thank you. Turn the water on first, the rest can wait until tomorrow.|打开？那不是更湿了？|On? Won't it get even wetter?|关掉 is off, 打开 is on.
+- 那你先给我一万块。|Then give me ten thousand first.|一万？我们先看看要多少钱吧。|Ten thousand? Let's see first what it costs.|Nobody knows the damage yet, and the water is still running.
+= 邻居晚上十一点还在用洗衣机。写一张纸条。|Your neighbour runs the washing machine at eleven at night. Write a note.|邻居你好！我住在楼下。最近晚上十一点以后，常常能听到洗衣机的声音，我睡得不太好。能不能麻烦你早一点儿洗？谢谢你的理解！|Hello neighbour! I live downstairs. Lately I often hear the washing machine after eleven at night and don't sleep too well. Could I ask you to wash a bit earlier? Thank you for understanding!|住在 最近 能不能 麻烦
+
+# scam|grandparent|📵|stranger|奇怪的电话|A strange call|phone
+* 一个不认识的人打来电话，说他是你的孙子。|A stranger calls and says he is your grandson.
+@ 喂，是我呀！我出事了，要用钱！|Hello, it's me! Something's happened, I need money!
++ 你是谁？你先说你叫什么名字。|Who are you? First tell me your name.|我……我是您的孙子啊！|I... I'm your grandson!
+- 你是小明吗？你先说你要多少钱。|Are you Xiaoming? First tell me how much you need.|对对对，我是小明！要五万！|Yes, yes, I'm Xiaoming! Fifty thousand!|Never give the name yourself: now he has it.
+- 好的，我马上给你钱。|All right, I'll give you the money at once.|太好了，您快点儿！|Great, please hurry!|Real grandsons can wait five minutes.
+@ 您别告诉爸爸妈妈，他们会生气的。|Don't tell Mum and Dad, they'd be angry.
++ 我先给他们打一个电话，再跟你说。|I'll call them first and then talk to you.|不行不行，没有时间了！|No, no, there's no time!
+- 我先跟你说，再给他们打一个电话。|I'll talk to you first and then call them.|好，那您先记一下卡号。|Good, then write down this card number.|先 … 再 …: whoever comes first decides it.
+- 好，我谁也不告诉。|All right, I won't tell anyone.|您真好！|You're the best!|别告诉别人 is the surest sign of a trick.
+@ 您不相信我吗？|Don't you believe me?
++ 不相信。我现在就报警。|No, I don't. I'm calling the police right now.|嘟……嘟……|Beep... beep...
+- 相信。我现在就去银行。|I do. I'm going to the bank right now.|快去，快去！|Go, go!|报警 is call the police, 银行 is the bank.
+- 对不起，我不应该这样说。|Sorry, I shouldn't have said that.|没关系，您先去银行吧。|Never mind, just go to the bank.|You owe a stranger no apology.
+= 告诉朋友这个奇怪的电话，提醒他小心。|Tell a friend about this strange call and warn them.|今天有人给我打电话，说是我的孙子，要我马上给他五万块，还不让我告诉别人。我问他叫什么名字，他 说 不 出来。如果你也接到这样的电话，千万别给钱，先给家里人打电话。|Today someone called me and said he was my grandson. He wanted fifty thousand at once and told me not to tell anyone. When I asked his name he couldn't say it. If you get a call like that too, whatever you do don't pay, call your family first.|有人 如果 千万 先

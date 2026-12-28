@@ -9,7 +9,7 @@ ARTS.line=(c,W,H)=>{ARTS.wall(c,W,H);c.strokeStyle='#8a7a60';c.lineWidth=2;c.beg
 const wearSay=w=>`宝宝 ， ${w=='帽子'||w=='手套'?'戴':'穿'} ${w} ！`;
 const dressing=()=>scene('line',async()=>{worn=[];art('line');const P=STAGES.baby.words.clothes;await drill(pickWords(P,5),async w=>{const v=w=='帽子'||w=='手套'?'戴':'穿',z=wearSay(w),r=G.sk[w]?.ok>0&&Math.random()<.4?await picToWord(w,P):await wordToPic(w,P,['mama',z,`Baby, put on the ${meaning(w)}!`]);if(r){if(!byEar)used(v);worn.push(w);paintArt()}return r});need('mood',5);spend(8);done('dress')});
 /* Looking out of the window: day on the left, night on the right. Touch what is named. */
-const SKYAT=[['太阳',.14,.13],['云',.36,.20],['雨',.36,.37],['树',.12,.72],['山',.36,.60],['星星',.62,.12],['月亮',.86,.15],['雪',.68,.40],['花',.28,.88],['鸟',.18,.40],['房子',.80,.74]];
+const SKYAT=[['太阳',.14,.13],['云',.36,.20],['雨',.36,.37],['树',.12,.72],['山',.36,.60],['星星',.66,.13],['月亮',.86,.33],['雪',.62,.42],['花',.28,.88],['鸟',.18,.40],['房子',.80,.74]];
 ARTS.sky=(c,W,H,got)=>{const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#7cc4e0');g.addColorStop(1,'#d9f0f0');c.fillStyle=g;c.fillRect(0,0,W/2,H);c.fillStyle='#232f55';c.fillRect(W/2,0,W/2,H);c.fillStyle='#fff';for(let i=0;i<34;i++)c.fillRect(W/2+(i*53+9)%(W/2),(i*37+5)%(H*.6),1.8,1.8);
  const u=Math.min(W/400,H/430),at=(k,f)=>{const s=SKYAT.find(s=>s[0]==k);c.save();c.translate(W*s[1],H*s[2]);c.scale(u,u);f();c.restore()},ball=(x,y,r,k)=>{c.fillStyle=k;c.beginPath();c.arc(x,y,r,0,7);c.fill()};
  /* One landscape under both skies: the mountain and the ground are cut at the middle, green by day and white at night. */

@@ -40,7 +40,7 @@ const WALL=[];for(const [x0,y0,x1,y1] of [[7,0,7.2,2.5],[7,4.7,7.2,5.8],[7,6,7.2
 let yay=0;   // seconds left of a small cheer over the head
 const HOME={w:14,h:12,zoom:.82,look:()=>{const r=G.req,o=r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);return o&&[o.x,o.y]},ground:homeGround,props:WALL,door:{积木:[5.4,10.900]},hit:[],signs:[],npc:[],cars:[],free:(x,y)=>x>.4&&y>.7&&x<13.6&&y<11.7&&!SOLID.some(([a,b,c,d])=>x>a&&x<c&&y>b&&y<d),
  things:()=>OBJ.filter(o=>o.w!='窗户'&&o.w!='门').map(o=>[o.x+o.y+(o.dz||0),o.draw,o.b]),sprites:at=>folk().map((f,i)=>[at(f.x,f.y),c=>person(c,f.x,f.y,LOOKS[f.L],{dir:(i+G.d)%2?1:-1})]),
- tap(p){let b=null,d=1;for(const o of things()){const q=iso(o.x,o.y,o.z),e=Math.hypot(p[0]-q[0],p[1]-q[1])/o.r;if(e<d){d=e;b=o}}
+ tap(p){let b=null,d=1.35;for(const o of things()){const q=iso(o.x,o.y,o.z),e=Math.hypot(p[0]-q[0],p[1]-q[1])/o.r;if(e<d){d=e;b=o}}
   if(b){const [x,y]=b.near||[b.x,b.y+.6];walkNear(x,y,()=>touch(b));return}const [x,y]=unIso(...p);cam.free=0;arrive=null;path=route(clamp(x,0,14),clamp(y,0,12))},
  over(c){const r=G.req;if(label9&&(label9.t-=.016)<0)label9=null;const o=label9?.o||r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);if(o){const q=iso(o.x,o.y,o.z),y=q[1]-o.r*.7-14+Math.sin(ph*5)*4,W=o.w.length*18+20;rr(c,q[0]-W/2,y-26,W,28,8,'#fffdf8');poly(c,[[q[0]-7,y+1],[q[0]+7,y+1],[q[0],y+10]],'#fffdf8');txt(c,o.w,q[0],y-11,18,'#c8281f')}
   if(yay>0){yay-=.016;const q=iso(G.x,G.y,58);c.globalAlpha=clamp(yay,0,1);c.font='24px sans-serif';c.textAlign='center';c.fillText('❤️',q[0]+8,q[1]-(1.2-yay)*22);c.globalAlpha=1}}};
@@ -72,9 +72,10 @@ const meal=()=>scene('meal',async()=>{const who=any(['mama','nai']),P=STAGES.bab
 
 /* Bath: touch the part of the body that is named. */
 const BODY=[['头',0,-122],['眼睛',-24,-78],['眼睛',24,-78],['鼻子',0,-58],['嘴巴',0,-34],['耳朵',-66,-70],['耳朵',66,-70],['肚子',0,38],['手',-88,8],['手',88,8],['脚',-34,128],['脚',34,128]];
-/* What a finger touches: the whole of each part, small ones first. The face belongs to the head, arms count as hands and legs as feet. */
+/* What a finger touches: the whole of each part, small ones first. The face belongs to the head, arms count as hands and legs as feet. Around the
+   small parts a fingertip of room counts too: the nearest of them, unless the head itself was asked for. */
 const TOUCH=[['眼睛',24,-78,18,18],['鼻子',0,-58,13,12],['嘴巴',0,-34,26,13],['耳朵',70,-70,20,24],['头',0,-76,70,72],['手',78,10,44,28],['肚子',0,40,54,56],['脚',36,116,34,42]];
-const bodyHit=(x,y,want)=>{const on=TOUCH.filter(([,a,b,p,q])=>((Math.abs(x)-a)/p)**2+((y-b)/q)**2<=1).map(t=>t[0]);return want=='头'&&on.includes('头')?'头':on[0]};
+const bodyHit=(x,y,want)=>{const near=want!='头'&&TOUCH.slice(0,3).map(([n,a,b])=>[n,Math.hypot(Math.abs(x)-a,y-b)]).sort((a,b)=>a[1]-b[1])[0];if(near&&near[1]<30)return near[0];const on=TOUCH.filter(([,a,b,p,q])=>((Math.abs(x)-a)/p)**2+((y-b)/q)**2<=1).map(t=>t[0]);return want=='头'&&on.includes('头')?'头':on[0]};
 const bodyAt=(W,H)=>[W/2,H*.52,Math.min(W/250,H/310)];
 ARTS.bath=(c,W,H,wet)=>{c.fillStyle='#d6ecf1';c.fillRect(0,0,W,H);c.strokeStyle='#bfdde4';c.lineWidth=1.5;for(let x=0;x<W;x+=34){c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke()}for(let y=0;y<H;y+=34){c.beginPath();c.moveTo(0,y);c.lineTo(W,y);c.stroke()}
  const [x,y,s]=bodyAt(W,H);c.save();c.translate(x,y);c.scale(s,s);const S=LOOKS.baby.skin,D=blend(S,'#8a4a20',.22),e=(a,b,p,q,k,r=0)=>{c.fillStyle=k;c.beginPath();c.ellipse(a,b,p,q,r,0,7);c.fill()};

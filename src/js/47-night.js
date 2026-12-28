@@ -71,7 +71,7 @@ ARCADE.night={zh:'夜 火车',en:'Night train',pic:'🚉',async play(){const D=G
    const card=`<div class="reveal"><b>${qz(q.r[0])}</b><p>${esc(q.r[1])}</p></div>`+(ok?'':`<p class="also9">${qz(took.z)} ${esc(took.en)}</p>`);
    if(ok){const R9=till(()=>S.dark>=1);ANS=null;$('body').innerHTML=card;await R9}else await mark(false,'',card)}
   /* The platform. */
-  mode='plat';const from=k.car>6?R(1,k.car-3):R(k.car+3,12);Object.assign(S,{x:(from-1)*1.3,goal:from,off:0,go:false,dir:1,y:0,near:0,max:Math.min(60,Math.max(28,30+S.left*2))});S.secs=S.max;of++;let tries=0,on=false,say='';
+  mode='plat';const from=k.car>6?R(1,k.car-3):R(k.car+3,12);Object.assign(S,{x:(from-1)*1.3,goal:from,off:0,go:false,dir:1,y:0,near:0,max:Math.min(60,Math.max(28,30+S.left*2))*ease9('night')});S.secs=S.max;of++;let tries=0,on=false,say='';
   while(!on){ANS=way();const a=await ask(nTicket(k)+(say||`<div class="stop11">${askLine('找 你 的 车厢 ， 快 上车 ！','Find your carriage and get on, quick!')}</div>`),[[`<b>←</b>`,'l','tile'],[qz('上车 ！'),'in','tile'],[`<b>→</b>`,'r','tile']],{cls:'three11 big9'});
    if(a===undefined)break;if(a!='in'){S.goal=Math.max(1,Math.min(12,S.goal+(a=='l'?-1:1)));continue}
    if(!S.near)await till(()=>S.near||S.secs<-8.5);if(!S.near)break;if(S.near==k.car){on=true;S.go=false;jump9();break}

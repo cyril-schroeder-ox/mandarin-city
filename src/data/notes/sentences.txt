@@ -20,7 +20,7 @@
 - 今天天气很好。|The weather is nice today.||很: 是 有 了
 - 小猫在桌子下面。|The kitten is under the table.||下面: 今天 学校 朋友
 - 老师，我 不 会 写 这个 字。|Teacher, I can't write this character.||会: 是 有 在
-- 我们去公园玩吧！|Let's go and play in the park!||吧: 吗 的 得
+- 我们去公园玩吧！|Let's go and play in the park!||吧: 呢 的 得
 - 哥哥比我高。|My older brother is taller than me.||比: 和 在 是
 - 我想喝牛奶。|I want to drink some milk.||喝: 吃 坐 写
 - 这只狗很大。|This dog is big.||只: 本 杯 张
@@ -177,13 +177,13 @@ B 三百二十块。|320 yuan.
 = 不要辣|not spicy, please
 - 我坐地铁上班。|I go to work by metro.||坐: 走 骑 做
 - 我们十点开会。|We have a meeting at ten.|十点我们开会|开会: 名字 开心 开水
-- 老板，能不能 便宜 一点？|Boss, can you make it a little cheaper?||便宜: 贵 年轻 高兴
+- 老板，能不能 便宜 一点？|Boss, can you make it a little cheaper?||便宜: 贵 年轻 认识
 - 我要 一 碗 牛肉面，不要辣。|I'd like beef noodles, not spicy.||碗: 杯 张 条
 - 这个月的房租我已经付了。|I've already paid this month's rent.|我已经付了这个月的房租|付: 买 送 开
 - 对不起，我听不懂。|Sorry, I don't understand.||听不懂: 吃 坐 喝
 - 请你 再 说 一 遍。|Please say that again.||遍: 个 张 岁
 - 我想把钱存 在 银行里。|I want to put my money in the bank.||把: 被 跟 对
-- 他刚下班，还没吃饭。|He has just finished work and hasn't eaten yet.||刚: 正在 以后 马上
+- 他刚下班，还没吃饭。|He has just finished work and hasn't eaten yet.||刚: 正在 以后 经常
 - 外卖 什么时候 能 送 到 ？|When will the food delivery arrive?||到: 开 见 懂
 - 我感冒了，今天不能上班。|I have a cold, I can't work today.|我感冒了，今天不能上班|感冒: 便宜 好吃 方便
 - 地铁里人太多了，我差点儿没下车。|The metro was so crowded that I almost couldn't get off.||差点儿: 一点儿 有点儿 一会儿
@@ -263,15 +263,15 @@ B 跟现在一样，但是不用加班。|The same as now, but no working late.
 = 今天谁做饭|who is cooking today
 - 今天谁做饭？|Who is cooking today?||谁: 哪 几 什么
 - 你洗碗，我倒垃圾。|You wash the dishes, I'll take out the rubbish.|我倒垃圾，你洗碗|倒: 洗 做 吃
-- 我们结婚三年了。|We have been married for three years.||结婚: 见面 吃饭 睡觉
+- 我们结婚三年了。|We have been married for three years.||结婚: 下班 吃饭 睡觉
 - 别生气了，是我不对。|Don't be angry any more, it was my fault.|是我不对，别生气了|别: 没 都 很
 - 你把钥匙放在哪儿了？|Where did you put the keys?||放: 走 住 穿
 - 这个沙发比那个贵一点儿。|This sofa is a little more expensive than that one.||比: 跟 把 对
 - 周末我们要去看爸妈。|We're visiting Mum and Dad at the weekend.|我们周末要去看爸妈|看: 听 说 做
 - 冰箱里什么都没有了。|There is nothing left in the fridge.||都: 就 才 又
-- 衣服洗好了，你去晒一下。|The washing is done, go and hang it out.||晒: 洗 喝 买
+- 衣服洗好了，你去晒一下。|The washing is done, go and hang it out.||晒: 洗 喝 开
 - 我们打算明年 买 房子。|We plan to buy a flat next year.|明年我们打算买房子/我们明年打算买房子|打算: 已经 刚才 觉得
-- 灯坏了，你会修吗？|The light is broken, can you fix it?||修: 坏 关 吃
+- 灯坏了，你会修吗？|The light is broken, can you fix it?||修: 坏 住 吃
 - 你做的菜越来越好吃了。|Your cooking is getting better and better.||越来越: 一定 有点儿 一样
 - 谢谢你一直陪着我。|Thank you for always being by my side.||陪: 倍 赔 配
 - 婚礼 上 来 了 很多朋友。|Many friends came to the wedding.||来: 吃 做 住
@@ -306,7 +306,7 @@ B 啊，在冰箱上面！|Oh, on top of the fridge!
 - 我每天下午四点去接孩子。|I pick up the child at four every afternoon.|每天下午四点我去接孩子|接: 借 喝 开
 - 别一边吃饭一边看电视。|Don't watch television while you eat.|别一边看电视一边吃饭|别: 没 不 很
 - 先洗手，再吃饭。|Wash your hands first, then eat.||再: 又 还 也
-- 孩子发烧了，我们去医院吧。|The child has a fever, let's go to the hospital.||发烧: 放学 起床 睡觉
+- 孩子发烧了，我们去医院吧。|The child has a fever, let's go to the hospital.||发烧: 方便 新鲜 年轻
 - 你的玩具要自己收好。|You have to put your toys away yourself.|你要自己收好你的玩具|自己: 已经 非常 一样
 - 妈妈，再讲一个故事吧！|Mum, tell one more story!||再: 又 就 才
 - 他已经会自己 穿 衣服 了。|He can already get dressed by himself.||穿: 坐 喝 听
@@ -394,7 +394,7 @@ A 最好不要喝。|Better not.
 - 时间过得真快！|How time flies!||得: 的 地 了
 - 你要好好学习，别忘了多吃饭。|Study hard, and don't forget to eat plenty.||别: 没 不 很
 - 我最想看到你们健康快乐。|What I want most is to see you healthy and happy.||最: 把 比 都
-- 孩子们都长大了，也都很忙。|The children have all grown up, and they're all busy.||长大: 见面 出生 上学
+- 孩子们都长大了，也都很忙。|The children have all grown up, and they're all busy.||长大: 下雨 出生 开门
 - 爷爷，你年轻的时候是什么样的？|Grandpa, what were you like when you were young?||什么样: 多少 哪儿 几个
 - 外孙女从北京给我打了一个电话。|My granddaughter rang me from Beijing.||从: 离 往 向
 - 这把椅子比我的年纪还大。|This chair is even older than I am.||把: 本 条 杯

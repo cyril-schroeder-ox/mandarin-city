@@ -234,12 +234,56 @@ for b in open(S+'data/notes/patterns.txt',encoding='utf-8').read().split('\n# ')
     assert len(p['s'])>7 and p['t'] in 'glpsm',h
     PAT.append(p)
 assert len({p['k'] for p in PAT})==len(PAT)
+# Longer texts: L paragraphs of [who, zh, en], q questions, o the order of events, t what to tell in one's own words.
+def tellof(r):
+    p=r.split('|');assert len(p)==5,r
+    w=p[4].split();[used.add(x) for x in w];return [seg(p[0]),p[1],seg(p[2]),p[3],w]
+LONG=[]
+for b in open(S+'data/notes/long.txt',encoding='utf-8').read().split('\n# ')[1:]:
+    X=b.strip().split('\n');h=X[0].split('|')
+    if len(h)!=6 or h[0][0]=='#':continue
+    t=dict(k=h[0],st=h[1],t=h[2],pic=h[3],zh=seg(h[4]),en=h[5],L=[[]],q=[],o=[])
+    for l in X[1:]:
+        if not l:continue
+        if l=='--':t['L'].append([]);continue
+        a,r=l[:2],l[2:]
+        if a=='? ':p=r.split('|');assert len(p)==8,l;t['q'].append([seg(p[0]),p[1],[[seg(p[i]),p[i+1]] for i in(2,4,6)]])
+        elif a=='> ':p=r.split('|');t['o'].append([seg(p[0]),p[1]])
+        elif a=='= ':t['tell']=tellof(r)
+        else:
+            z,e=l.split('|');who=''
+            if t['t']=='dialogue':who,z=z.split('：',1);who=seg(who);e=e.split(': ',1)[1]
+            t['L'][-1].append([who,seg(z),e])
+    assert t['q'] and t['tell'] and len(t['o']) in(0,3,4),h
+    LONG.append(t)
+OWN=[]
+for b in open(S+'data/notes/own.txt',encoding='utf-8').read().split('\n# ')[1:]:
+    X=b.strip().split('\n');h=X[0].split('|')
+    if len(h)!=4 or h[0][0]=='#':continue
+    OWN.append(dict(st=h[0],zh=seg(h[1]),en=h[2],pic=h[3].split(),tell=tellof(X[1][2:])))
+# When things go wrong: S turns {z, e, a: [reply, English, answer, English, why not]}, the first reply is the one that works.
+TRB=[]
+for b in open(S+'data/notes/trouble.txt',encoding='utf-8').read().split('\n# ')[1:]:
+    X=b.strip().split('\n');h=X[0].split('|')
+    if len(h)!=7 or h[0][0]=='#':continue
+    t=dict(k=h[0],st=h[1],pic=h[2],who=h[3],zh=seg(h[4]),en=h[5],tel=int(h[6]=='phone'),S=[])
+    for l in X[1:]:
+        a,p=l[:2],l[2:].split('|')
+        if a=='* ':t['sit']=[seg(p[0]),p[1]]
+        elif a=='@ ':t['S'].append(dict(z=seg(p[0]),e=p[1],a=[]))
+        elif a in('+ ','- '):
+            assert len(p)==(4 if a=='+ ' else 5),l
+            t['S'][-1]['a'].append([seg(p[0]),p[1],seg(p[2]),p[3],*p[4:]])
+        elif a=='= ':t['tell']=tellof(l[2:])
+        else:assert 0,l
+    assert len(t['S'])==3 and all(len(x['a'])==3 for x in t['S']),h
+    TRB.append(t)
 HAND=''.join(sorted({ch for d in [*[d for c in CASES for d in c['docs']],*DAY,*[x for t in TRIPS for x in t['S']]] if d['t'] in('note','letter') for z in [*[x[0] for x in d['L']],d['zh']] for ch in z if ord(ch)>0x2000}))
 OPP=[l.split() for l in open(S+'data/common/pairs.txt',encoding='utf-8') if l.strip()]
 for a,b in OPP:used|={a,b}
 D={w:look(w) for w in sorted(used)}
 for w in [w for w in D if not D[w]]:unk['!'+w]+=1
-json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,story=STORY,pat=PAT,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,story=STORY,pat=PAT,long=LONG,own=OWN,trb=TRB,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump({w:v for w,v in D.items() if v and (OLD.get(w)!=v or w not in GL and w not in RW)},open(S+'data/dict2.json','w'),ensure_ascii=False,indent=0)
 CH={c[0]:c for c in json.load(open(RD+'data/chars.json'))};old=json.load(open(S+'data/dict.json'))['c']
 json.dump({c:[CH[c][1].split('/')[0],CH[c][2]] for c in sorted({c for w in D if len(w)>1 for c in w}) if c in CH and c not in old},open(S+'data/chars2.json','w'),ensure_ascii=False,indent=0)

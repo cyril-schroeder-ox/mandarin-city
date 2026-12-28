@@ -1,0 +1,518 @@
+# Longer texts, by stage of life: 60 to 80 characters from university on, about 150 in the career and family stages, 250 to 300 in the last ones.
+# # key|stage|kind|picture|title|English
+# a sentence|English, one per line; -- starts a new paragraph
+# ? question about the whole text|English|right|English|wrong|English|wrong|English
+# > what happened, in the right order|English
+# = to tell in one's own words|English|an example of how it can be said|English|words that help
+
+# move|student|email|📦|第一次住宿舍|Living in a dorm for the first time
+爸妈，我已经搬进宿舍了。|Mum and Dad, I've moved into the dorm.
+房间不大，住四个人，我睡在窗户旁边。|The room isn't big, there are four of us, and I sleep by the window.
+室友都很热情，昨天还帮我拿行李。|My roommates are all very warm, and yesterday they even helped me with my luggage.
+就是晚上有点儿吵，我睡得不太好。|It's just a bit noisy at night and I don't sleep too well.
+别担心，我会慢慢习惯的。|Don't worry, I'll slowly get used to it.
+? 这封信主要想说什么？|What is the main point of this letter?|新生活还不错|The new life is quite all right|宿舍太小了|The dorm is too small|我想回家|I want to go home
+? 他为什么睡得不好？|Why does he sleep badly?|晚上太吵|It's too noisy at night|床太小|The bed is too small|想家了|He misses home
+= 告诉朋友你的新房间怎么样。|Tell a friend what your new room is like.|我的房间不大，可是很亮。室友都很好，就是晚上有点儿吵。|My room isn't big, but it's bright. My roommates are all nice, it's just a bit noisy at night.|房间 室友 可是 就是
+
+# lib|student|notice|📚|图书馆通知|A notice from the library
+各位同学，下个星期开始考试。|Dear students, exams begin next week.
+从星期一到星期五，图书馆每天开到晚上十二点。|From Monday to Friday the library will be open until midnight every day.
+请不要用书包占座位，也不要在里面吃东西。|Please don't hold seats with your bag, and don't eat inside.
+如果你要打电话，请去外面打。|If you need to make a call, please do it outside.
+祝大家考试顺利！|Good luck with your exams, everyone!
+? 图书馆为什么开得更晚？|Why is the library open later?|因为要考试了|Because exams are coming|因为放假了|Because it's the holidays|因为人太少|Because there are too few people
+? 哪件事可以做？|Which of these is allowed?|晚上十一点去看书|Going there to read at eleven at night|用书包占座位|Holding a seat with a bag|在里面打电话|Making a call inside
+= 朋友没看到通知，告诉他两件重要的事。|A friend hasn't seen the notice. Tell them two important things.|下个星期图书馆开到晚上十二点。可是不能用书包占座位，打电话也要去外面。|Next week the library is open until midnight. But you can't hold seats with your bag, and for calls you have to go outside.|开到 不能 如果 外面
+
+# umbrella|student|story|☂️|一把雨伞|An umbrella
+下课的时候突然下大雨，我没带伞，只好站在门口等。|When class ended it suddenly poured. I had no umbrella and could only wait at the door.
+一个不认识的同学把她的伞给了我，自己跑了。|A student I didn't know gave me her umbrella and ran off herself.
+第二天，我拿着伞在门口等了她一个小时。|The next day I waited for her at the door for an hour with the umbrella.
+现在她是我最好的朋友。|Now she's my best friend.
+> 突然下大雨|It suddenly pours
+> 同学把伞给了我|A student gives me her umbrella
+> 我在门口等她|I wait for her at the door
+> 我们成了好朋友|We become good friends
+? 第二天他为什么等她？|Why did he wait for her the next day?|想把伞还给她|He wanted to give the umbrella back|又下雨了|It was raining again|想和她一起上课|He wanted to go to class with her
+= 用自己的话讲讲这个故事。|Tell this story in your own words.|那天 下 大雨，我没有伞。一个同学把伞给了我。第二天我把伞还给她，后来我们成了好朋友。|It was raining hard that day and I had no umbrella. A student gave me hers. The next day I gave it back, and later we became good friends.|那天 把 第二天 后来
+
+# phone1|student|opinion|📱|上课能不能用手机？|Phones in class?
+有的老师说，上课不能用手机，因为 学生 会 玩 游戏。|Some teachers say phones aren't allowed in class because students would play games.
+我觉得这样不太对。|I don't think that's quite right.
+手机可以查生词，也可以拍黑板，对学习很有帮助。|You can look up new words with a phone, or take a picture of the board. It really helps with studying.
+当然，如果有人一直玩，老师可以让他把手机放进 书包 里。|Of course, if someone keeps playing, the teacher can make them put the phone in their bag.
+? 写的人怎么想？|What does the writer think?|上课可以用手机|Phones can be used in class|上课不能用手机|Phones can't be used in class|手机对学习没有帮助|Phones don't help with studying
+? 为什么手机有帮助？|Why are phones helpful?|可以查生词|You can look up new words|可以玩游戏|You can play games|可以给老师打电话|You can call the teacher
+= 你觉得上课可以用手机吗？为什么？|Do you think phones should be allowed in class? Why?|我觉得不应该用。虽然可以查生词，但是大家很容易去看别的东西。下课以后再查也不晚。|I don't think they should be used. You can look up words, but people easily end up looking at other things. After class is soon enough to look things up.|我觉得 虽然 但是 应该
+
+# hostel|travel|review|🛏️|客人的评价|A guest's review
+这家青年旅馆离火车站很近，走路只要五分钟。|This youth hostel is very close to the railway station, only five minutes on foot.
+房间很干净，老板也很热情，还 给 我们 画了一张地图。|The room is very clean and the owner is warm too, and even drew us a map.
+不过热水只有晚上七点以后才有。|But there's only hot water after seven in the evening.
+如果你早上喜欢洗澡，最好住别的地方。|If you like to shower in the morning, you'd better stay somewhere else.
+? 这位客人觉得怎么样？|What did this guest think?|很好，但是有一个问题|Very good, but with one problem|什么都很好|Everything was very good|什么都不好|Nothing was good
+? 谁最好别住这里？|Who had better not stay here?|早上要洗澡的人|People who want to shower in the morning|坐火车来的人|People who come by train|喜欢干净的人|People who like things clean
+= 说说你住过的一家酒店：什么好，什么不好？|Describe a hotel you've stayed at: what was good, what wasn't?|那家酒店离地铁站很近，房间也很干净。不过早饭不太好吃，晚上还有点儿吵。|That hotel was very close to the underground and the room was clean. But breakfast wasn't very tasty, and it was a bit noisy at night.|离 近 不过 还
+
+# train1|travel|story|🚄|坐错车|The wrong train
+我要去苏州，可是上错了火车。|I wanted to go to Suzhou but got on the wrong train.
+开车以后，我听见广播说下一站是杭州，心里很着急。|After it left I heard the announcement say the next stop was Hangzhou, and I got very anxious.
+旁边的阿姨告诉我，到 了 杭州可以换车，不用再买票。|The lady next to me told me I could change in Hangzhou without buying another ticket.
+最后我 晚到 了 三 个小时，但是在杭州吃了一碗很香的面。|In the end I was three hours late, but I had a delicious bowl of noodles in Hangzhou.
+> 上错火车|Gets on the wrong train
+> 听见广播|Hears the announcement
+> 阿姨告诉他怎么办|A lady tells him what to do
+> 在杭州吃面|Eats noodles in Hangzhou
+? 他怎么知道坐错车了？|How did he know he was on the wrong train?|他听见了广播|He heard the announcement|阿姨告诉他的|The lady told him|他看了车票|He looked at the ticket
+= 用自己的话讲讲他的旅行。|Tell the story of his trip in your own words.|他想去苏州，可是坐错车了，到 了 杭州。一位阿姨告诉他可以换车。虽然晚了三个小时，但是他吃到 了 很 香的面。|He wanted to go to Suzhou but took the wrong train and ended up in Hangzhou. A lady told him he could change trains. He was three hours late, but he got to eat delicious noodles.|想 可是 告诉 虽然
+
+# wall1|travel|diary|🏯|在长城上|On the Great Wall
+今天六点就起床去长城了。|Today I got up at six already to go to the Great Wall.
+爬了两个小时，我的腿都软了，可是上面的风景真美。|After climbing for two hours my legs had gone weak, but the view up there is truly beautiful.
+有一位七十多岁的老爷爷走得比我还快。|An old man of over seventy walked even faster than me.
+他说，每个星期都来一次，所以身体很好。|He said he comes once every week, so he's in very good health.
+我决定回家以后多运动。|I've decided to exercise more once I'm home.
+? 他为什么想多运动？|Why does he want to exercise more?|因为老爷爷走得比他快|Because the old man walked faster than him|因为风景很美|Because the view is beautiful|因为他起得太早|Because he got up too early
+? 老爷爷身体为什么很好？|Why is the old man in good health?|他每个星期都来爬|He comes to climb every week|他每天六点起床|He gets up at six every day|他今年七十岁|He's seventy this year
+= 写写你今天的日记：去了哪儿，看见了什么？|Write your diary for today: where did you go, what did you see?|今天下午我去公园散步。天气很好，很多老人在跳舞。我也跟他们学了一会儿，觉得很开心。|This afternoon I went for a walk in the park. The weather was lovely and many old people were dancing. I learned a bit with them and felt very happy.|今天 去 看见 觉得
+
+# bag1|travel|post|🎒|找背包|Looking for a backpack
+昨天下午三点左右，我在二号线地铁上忘了一个蓝色的背包。|Yesterday around three in the afternoon I left a blue backpack on underground line 2.
+里面有一本护照、一件毛衣和一个旧相机。|In it were a passport, a jumper and an old camera.
+相机不贵，但是里面有我爷爷的照片，对我很重要。|The camera isn't expensive, but it has photos of my grandfather in it, which matter a lot to me.
+如果你看见了，请给我打电话。非常感谢！|If you've seen it, please call me. Thank you so much!
+? 他最想找到什么？|What does he most want to find?|爷爷的照片|The photos of his grandfather|新毛衣|The new jumper|很贵的相机|The expensive camera
+? 看见背包的人应该做什么？|What should someone who sees the backpack do?|给他打电话|Call him|把它放在地铁上|Leave it on the underground|去他爷爷家|Go to his grandfather's home
+= 你丢了一样东西。写一写它什么样，在哪儿丢的。|You've lost something. Write what it looks like and where you lost it.|今天早上我在公园丢了一把黑色的雨伞。伞很旧，但是对我很重要。如果你看见了，请告诉我。|This morning I lost a black umbrella in the park. It's old, but it matters to me. If you've seen it, please tell me.|丢了 里面 如果 请
+
+# newjob|job|email|🏢|第一天上班|The first day at work
+你好！欢迎来我们公司。|Hello! Welcome to our company.
+明天请九点到，先去三楼找王经理，她会带你看办公室。|Please arrive at nine tomorrow and first see Manager Wang on the third floor, who will show you round the office.
+上午十点有一个会，你听就可以了，不用说话。|At ten there's a meeting. You only need to listen, you don't have to speak.
+中午我们一起吃饭。|At noon we'll have lunch together.
+别忘了带身份证和一张照片。|Don't forget your ID card and a photo.
+> 去三楼找王经理|Go to Manager Wang on the third floor
+> 看办公室|Look round the office
+> 听会|Listen in on the meeting
+> 一起吃饭|Have lunch together
+? 明天的会，他要做什么？|What does he have to do at tomorrow's meeting?|只要听|Just listen|要说话|Speak|要带大家看办公室|Show everybody round the office
+= 新同事明天来。告诉他几点来，先做什么。|A new colleague comes tomorrow. Tell them when to come and what to do first.|明天请你九点半到。先去二楼找我，我带你看看办公室。中午我们一起去吃饭。|Please come at half past nine tomorrow. First find me on the second floor and I'll show you the office. At noon we'll go for lunch together.|先 再 然后 别忘了
+
+# rent1|job|notice|🔧|停水通知|No water
+各位邻居，这个星期三上午九点到下午四点，我们楼要修水管，没有水用。|Dear neighbours, this Wednesday from nine in the morning to four in the afternoon the pipes in our building will be repaired and there'll be no water.
+请大家前一天晚上先准备好水。|Please get some water ready the evening before.
+修好以后，刚开始的水可能有点儿黄，等几分钟就好了。|Once repaired, the water may be a bit yellow at first, but it'll be fine after a few minutes.
+? 这个通知要大家做什么？|What does the notice ask people to do?|先准备好水|Get water ready first|自己修水管|Repair the pipes themselves|星期三别回家|Not come home on Wednesday
+? 水有点儿黄，怎么办？|The water is a bit yellow. What now?|等几分钟|Wait a few minutes|马上打电话|Call right away|出去买水|Go out and buy water
+= 你的邻居看不懂通知，用 简单 的 话 告诉她。|Your neighbour doesn't understand the notice. Explain it in simple words.|星期三白天没有水，因为他们要修水管。你星期二晚上先准备一点儿水，下午四点以后就有水了。|There's no water during the day on Wednesday because they're repairing the pipes. Get some water ready on Tuesday evening, after four in the afternoon there'll be water again.|因为 先 以后 就
+
+# noodle1|job|story|🍜|老板的面|The owner's noodles
+楼下的面馆开了三十年。|The noodle shop downstairs has been open for thirty years.
+有人问老板为什么不开第二家，他说：“面要自己做才好吃。我只有两只手。”|Someone asked the owner why he didn't open a second one. "Noodles are only good if you make them yourself," he said. "I only have two hands."
+每天卖完两百碗，他就关门回家。|Every day, once two hundred bowls are sold, he closes and goes home.
+所以想吃的人都要早点儿去。|So everyone who wants some has to go early.
+? 老板为什么不开第二家？|Why doesn't the owner open a second shop?|他想自己做面|He wants to make the noodles himself|他没有钱|He has no money|他的面不好卖|His noodles don't sell well
+? 为什么要早点儿去？|Why do you have to go early?|卖完就关门|It closes once sold out|早上便宜|It's cheaper in the morning|老板晚上做别的菜|The owner cooks other dishes at night
+= 介绍一家你喜欢的小店。|Introduce a small shop you like.|我家旁边有一家小面馆，已经开了很多年。老板每天自己做面，所以特别好吃。中午人很多，最好早点儿去。|Next to my home there's a small noodle shop that has been open for many years. The owner makes the noodles himself every day, so they're especially good. At noon it's crowded, better go early.|旁边 已经 所以 最好
+
+# gym1|job|opinion|🚲|怎么去上班？|How to get to work
+以前我坐地铁上班，每天都很挤。|I used to take the underground to work, and it was crowded every day.
+上个月我开始骑自行车，虽然要多花十分钟，但是心情好多了。|Last month I started cycling. It takes ten minutes more, but I'm in a much better mood.
+下雨的时候我还是坐地铁。|When it rains I still take the underground.
+同事说我瘦了，我觉得最大的好处是早上不生气了。|My colleagues say I've lost weight, but I think the biggest advantage is that I'm no longer angry in the morning.
+? 他觉得骑车最大的好处是什么？|What does he think is the biggest advantage of cycling?|早上心情好|A good mood in the morning|比地铁快|It's faster than the underground|人瘦了|He's lost weight
+? 他什么时候坐地铁？|When does he take the underground?|下雨的时候|When it rains|生气的时候|When he's angry|每天早上|Every morning
+= 你怎么去上班或者上学？为什么？|How do you get to work or school? Why?|我一般坐公共汽车去上班，因为车站就在我家楼下。虽然有点儿慢，但是我可以在车上看书。|I usually go to work by bus because the stop is right by my building. It's a bit slow, but I can read on the bus.|一般 因为 虽然 可以
+
+# meeting1|career|email|📅|会议改时间|The meeting is moved
+各位同事，大家好！|Dear colleagues, hello!
+原来星期四下午的会议改到星期五上午十点，因为客户的飞机晚点了，他们星期四晚上才到。|Thursday afternoon's meeting has been moved to Friday morning at ten, because the client's plane is late and they won't arrive until Thursday evening.
+地点不变，还是在五楼的大会议室。|The place is unchanged, still the big meeting room on the fifth floor.
+--
+请小李准备上个月的销售数字，小陈负责介绍新产品。|Xiao Li, please prepare last month's sales figures. Xiao Chen will present the new product.
+每个人最多讲十分钟，把时间留给客户提问题。|Everyone speaks for ten minutes at most, so there's time for the client's questions.
+会后我们请客户吃午饭，请大家星期三下班以前告诉我你能不能参加，我好订位子。|After the meeting we're taking the client to lunch. Please tell me by the end of work on Wednesday whether you can join, so I can book a table.
+谢谢！|Thank you!
+? 这封邮件最重要的消息是什么？|What is the most important news in this email?|会议改到星期五了|The meeting has been moved to Friday|会议换地方了|The meeting is in another place|客户不来了|The client isn't coming
+? 会议为什么改时间？|Why is the meeting moved?|客户的飞机晚点了|The client's plane is late|小李没准备好|Xiao Li isn't ready|会议室有人用|Somebody is using the room
+? 星期三以前大家要做什么？|What does everyone have to do before Wednesday is over?|说能不能去吃午饭|Say whether they can come to lunch|准备销售数字|Prepare the sales figures|订位子|Book a table
+= 一位同事没看邮件。告诉他什么变了，他要做什么。|A colleague hasn't read the email. Tell them what has changed and what they have to do.|会议不在星期四了，改到星期五上午十点，因为客户晚到。地点没变。你星期三以前要告诉经理，会后能不能一起吃午饭。|The meeting isn't on Thursday any more, it's been moved to Friday at ten because the client arrives late. The place hasn't changed. By Wednesday you need to tell the manager whether you can join for lunch afterwards.|改到 因为 地点 以前
+
+# sleep1|career|article|😴|你睡够了吗？|Do you sleep enough?
+很多人觉得少睡一点儿就可以多做一点儿事。|Many people think that by sleeping a little less they can get a little more done.
+其实正好相反。|In fact it's exactly the opposite.
+医生说，如果每天只睡五个小时，一个星期以后，你的反应会变慢，也更容易生病和生气。|Doctors say that if you sleep only five hours a day, after a week you react more slowly and get ill and angry more easily.
+--
+最奇怪的是，很多人自己不知道。|The strangest thing is that many people don't notice it themselves.
+他们说：“我已经习惯了。”|They say: "I'm used to it."
+可是一做测试，他们的错误比别人多得多。|But as soon as they take a test, they make far more mistakes than others.
+--
+怎么才能睡得好？|How can you sleep well?
+医生的办法很简单：每天在同一个时间上床，睡觉以前一个小时不看手机，下午三点以后不喝咖啡。|The doctors' method is simple: go to bed at the same time every day, don't look at your phone for an hour before sleeping, and drink no coffee after three in the afternoon.
+? 这篇文章主要说什么？|What is this article mainly about?|睡得少，做事反而更慢|With little sleep you get less done|医生睡得太少|Doctors sleep too little|咖啡对身体不好|Coffee is bad for you
+? 睡得少的人，哪一点最奇怪？|What is the strangest thing about people who sleep little?|他们自己不知道有问题|They don't know there's a problem|他们不想做测试|They don't want to take a test|他们从来不生病|They never fall ill
+? 哪个不是医生的办法？|Which is not one of the doctors' methods?|早上多喝咖啡|Drinking more coffee in the morning|睡觉前不看手机|No phone before sleeping|每天同一个时间上床|Going to bed at the same time every day
+= 你一般睡几个小时？够不够？你觉得怎么样才能睡得更好？|How many hours do you usually sleep? Is it enough? What would help you sleep better?|我一般睡六个小时，其实不太够。我总是躺在床上看手机，越看越晚。我想从今天开始，十一点以前就把手机放在客厅里。|I usually sleep six hours, which actually isn't quite enough. I always look at my phone in bed, and it gets later and later. From today I want to put my phone in the living room before eleven.|一般 其实 越 开始
+
+# interview1|career|story|🧹|一把椅子|A chair
+一家大公司找新经理，来了三个人。|A big company was looking for a new manager, and three people came.
+门口的地上倒着一把椅子。|By the door a chair lay on the floor.
+第一个人从旁边走过去，好像没看见。|The first person walked past as if they hadn't seen it.
+第二个人看了一眼，说：“怎么没人管？”|The second glanced at it and said: "Why does nobody take care of this?"
+第三个人把椅子扶起来，放好，才走 进去。|The third picked the chair up, put it in its place, and only then went in.
+--
+老板只问了他们一个问题：“你在门口看见了什么？”|The boss asked them only one question: "What did you see at the door?"
+第一个人说不知道，第二个人说公司的管理有问题，第三个人说：“看见一把椅子，现在没事了。”|The first said they didn't know, the second said the company was badly run, and the third said: "I saw a chair. It's fine now."
+第二天，第三个人就来上班了。|The next day the third person started work.
+> 门口倒着一把椅子|A chair lies by the door
+> 第二个人说没人管|The second says nobody takes care of it
+> 第三个人把椅子放好|The third puts the chair right
+> 老板问他们看见了什么|The boss asks what they saw
+? 这个故事想告诉我们什么？|What does this story want to tell us?|看见问题就去做|See a problem and do something about it|说话要小心|Be careful what you say|经理要会修椅子|A manager must be able to repair chairs
+? 第二个人为什么没有得到这个工作？|Why didn't the second person get the job?|他只说，不做|They only talked and did nothing|他没看见椅子|They didn't see the chair|他来得太晚|They came too late
+= 用自己的话讲讲这个故事。|Tell this story in your own words.|有一家公司找经理，门口故意放了一把倒着的椅子。第一个人没看见，第二个人只是说了几句，第三个人把椅子放好了。最后老板要了第三个人，因为他会自己解决问题。|A company was looking for a manager and had left a fallen chair by the door on purpose. The first person didn't see it, the second only commented on it, the third put it right. In the end the boss took the third, because they solved the problem by themselves.|第一个人 只是 把 最后
+
+# home1|career|opinion|🏠|在家上班好不好？|Is working from home good?
+现在很多公司让员工在家上班。|These days many companies let their staff work from home.
+好处很清楚：不用坐两个小时的地铁，可以多睡一会儿，中午还能自己做饭。|The advantages are clear: no two hours on the underground, a bit more sleep, and at noon you can even cook for yourself.
+有孩子的人特别喜欢这样。|People with children especially like it.
+--
+但是问题也不少。|But there are quite a few problems too.
+有的 人 觉得，家和办公室分不开了，晚上十点还在回邮件。|Some feel that home and office can no longer be separated, and they're still answering emails at ten at night.
+年轻人住的地方小，只能在床上开会。|Young people have little space and can only hold meetings on the bed.
+还有人说，一天没跟人说话，心里很孤单。|Others say that not talking to anyone all day makes them lonely.
+--
+我觉得一半一半最好：两天在家，三天去公司。|I think half and half is best: two days at home, three days at the office.
+? 写的人最后怎么想？|What does the writer think in the end?|家里和公司都要有|There should be both home and office|在家上班最好|Working from home is best|大家都应该去公司|Everyone should go to the office
+? 年轻人有什么问题？|What problem do young people have?|住的地方太小|Their homes are too small|不会做饭|They can't cook|孩子太吵|The children are too noisy
+? 哪一点是好处？|Which of these is an advantage?|可以多睡一会儿|You can sleep a bit longer|晚上也能回邮件|You can answer emails at night too|不用跟人说话|You don't have to talk to people
+= 你喜欢在家上班还是去公司？说两个原因。|Do you prefer working from home or going to the office? Give two reasons.|我更喜欢去公司。第一，跟同事一起吃饭聊天，工作没那么无聊。第二，下班以后我可以真的休息，不用再想工作。当然，下雪的时候在家更舒服。|I prefer going to the office. First, having lunch and chatting with colleagues makes work less boring. Second, after work I can really rest and needn't think of work any more. Of course, when it snows home is more comfortable.|更 第一 第二 当然
+
+# inlaws1|married|letter|💌|妈妈的信|A letter from Mum
+孩子，你们结婚已经三个月了。|My child, you've been married for three months already.
+上次你在电话里说，因为谁洗碗吵了一架，我听了就笑了。|Last time you said on the phone you'd had a row over who does the dishes, and I had to laugh.
+我和你爸爸刚结婚的时候，也是天天为小事吵架。|When your father and I were newly married, we also argued over little things every day.
+--
+后来我发现，你爸爸不是不想洗碗，是不知道我累。|Later I found out that it wasn't that your father didn't want to do the dishes, he didn't know I was tired.
+我不说，他怎么会知道呢？|If I didn't say so, how would he know?
+从那以后，我有话就说，他也学会了问。|From then on I said what was on my mind, and he learned to ask.
+--
+两个人在一起，不是看谁对谁错，是要让两个人都舒服。|Being together isn't about who's right and who's wrong, it's about both being comfortable.
+周末回来吃饭吧，你爸爸洗碗。|Come for dinner at the weekend. Your father will do the dishes.
+? 妈妈最想告诉孩子什么？|What does Mum most want to tell her child?|心里有 话 要 说 出来|Say what's on your mind|洗碗要快一点儿|Do the dishes faster|不要跟爸爸吵架|Don't argue with Dad
+? 以前爸爸为什么不洗碗？|Why didn't Dad do the dishes back then?|他不知道妈妈累|He didn't know Mum was tired|他不会洗碗|He couldn't do the dishes|他每天很晚回家|He came home late every day
+? 妈妈听了吵架的事，觉得怎么样？|How did Mum feel when she heard about the row?|觉得很平常，笑了|She found it quite normal and laughed|觉得很生气|She was angry|觉得很担心|She was worried
+= 你跟家里人为小事吵过架吗？后来怎么样了？|Have you ever argued with your family over something small? What happened then?|有一次，我和姐姐为了看什么电视吵了一架，两个人一天没说话。晚上她给我拿来一碗水果，我就笑了。其实我们早就不生气了，只是不好意思先说话。|Once my sister and I had a row over what to watch on TV, and we didn't speak for a day. In the evening she brought me a bowl of fruit and I had to laugh. In fact we'd long stopped being angry, we were just too embarrassed to speak first.|有一次 为了 其实 只是
+
+# flat1|married|article|🏘️|租 房子还是买 房子？|Rent or buy?
+很多中国人觉得，有了自己的房子才算有家。|Many Chinese people feel that only with a flat of your own do you have a home.
+结婚以前，两家人常常先坐下来商量买 房子的事。|Before a wedding the two families often sit down first to talk about buying a flat.
+可是大城市的房子太 贵 了，有的夫妻要还三十年的钱。|But flats in big cities are too expensive, and some couples have to pay the money back for thirty years.
+--
+现在越来越多的年轻人不这样想。|Now more and more young people think differently.
+他们说，租 房子更自由，换工作的时候可以搬家，省下来的钱可以去旅行。|They say renting gives more freedom: you can move when you change jobs, and travel with the money you save.
+不过租 房子也有麻烦：房东说要卖房子，你就得走。|But renting has its troubles too: if the landlord says they're selling, you have to go.
+--
+买还是租，没有一个答案对所有人都合适。|Buy or rent, no single answer suits everybody.
+? 这篇文章主要在说什么？|What is this article mainly doing?|比较买房和租房|Comparing buying and renting|教大家怎么买房|Teaching people how to buy a flat|说房东都不好|Saying all landlords are bad
+? 年轻人为什么喜欢租 房子？|Why do young people like renting?|搬家比较自由|They're freer to move|房东很热情|The landlords are warm|租的房子更大|Rented flats are bigger
+? 租 房子有什么麻烦？|What is the trouble with renting?|房东可能让你搬走|The landlord may make you move out|要还三十年的钱|You pay back money for thirty years|不能去旅行|You can't travel
+= 你觉得租 房子好还是买 房子好？|Do you think renting or buying is better?|我觉得要看情况。如果你常常换工作，还是租 房子好，因为搬家很方便。但是如果有了孩子，想一直住在一个地方，那就应该买。|I think it depends. If you often change jobs, renting is better because moving is easy. But if you have children and want to stay in one place, you should buy.|要看 如果 还是 但是
+
+# neighbour1|married|story|🎹|楼上的钢琴|The piano upstairs
+我们搬进新家的第一个晚上，楼上有人弹钢琴，弹得很难听，一直弹到九点。|On the first evening in our new home someone upstairs played the piano, badly, until nine.
+第二天、第三天也一样。|The second and third day were the same.
+我很生气，想上去说说。|I was angry and wanted to go up and say something.
+--
+我丈夫说：“先别生气，我们带一点儿水果去认识一下邻居。”|My husband said: "Don't be angry yet. Let's take some fruit and get to know the neighbours."
+开门的是一位八十岁的奶奶。|An eighty-year-old lady opened the door.
+她不好意思地说，她年轻的时候没有机会学钢琴，上个月才开始。|She said, embarrassed, that when she was young she'd had no chance to learn the piano, and had only begun last month.
+--
+从那天起，琴声还是很难听，可是我不生气了。|From that day on the piano still sounded awful, but I was no longer angry.
+有一天晚上没有声音，我反而很担心。|One evening there was no sound, and I even got worried.
+> 楼上的琴声很难听|The piano upstairs sounds awful
+> 我们带水果去看邻居|We visit the neighbour with fruit
+> 知道奶奶刚开始学琴|We learn that the lady has just begun
+> 没有琴声，我很担心|There's no piano and I'm worried
+? 她为什么不生气了？|Why was she no longer angry?|她认识了奶奶，明白了原因|She got to know the lady and understood the reason|奶奶弹得好听了|The lady played well now|奶奶不弹琴了|The lady stopped playing
+? 奶奶为什么现在才 学 钢琴？|Why is the lady only learning the piano now?|年轻的时候没有机会|She had no chance when young|医生让她学的|The doctor told her to|想教邻居的孩子|She wants to teach the neighbours' children
+= 用自己的话讲讲楼上的钢琴。|Tell the story of the piano upstairs in your own words.|刚搬家的时候，楼上每天有人弹钢琴，弹得很难听，她很生气。后来他们去看邻居，才知道是一位八十岁的奶奶在学琴。虽然琴声没变，但是她不生气了，反而会担心奶奶。|When they had just moved, someone upstairs played the piano badly every day and she was angry. Later they visited the neighbour and learned it was an eighty-year-old lady learning to play. The sound didn't change, but she was no longer angry, and even worried about the lady.|刚 后来 才知道 反而
+
+# money1|married|dialogue|💰|钱放在哪儿？|Whose money?
+小雨：我们结婚了，钱要不要放在一起？|Xiaoyu: We're married now. Should we put our money together?
+大明：我觉得应该放在一起，这样最简单。|Daming: I think we should, it's the simplest.
+小雨：可是我想给你买礼物，你马上就知道多少钱了。|Xiaoyu: But if I want to buy you a present, you'll know at once what it cost.
+大明：有道理。那我们开三个账户怎么样？|Daming: Good point. How about three accounts then?
+小雨：为什么要三个？|Xiaoyu: Why three?
+大明：一个付房子和吃饭的钱，每个月一人放一半。另外两个是我们自己的，想买什么就买什么。|Daming: One for the flat and food, and each month we each put in half. The other two are our own, and we buy whatever we like.
+小雨：可是我的工资比你少，一人一半不公平。|Xiaoyu: But I earn less than you, half each isn't fair.
+大明：你说得对。那我放六成，你放四成。|Daming: You're right. Then I'll put in sixty per cent and you forty.
+小雨：好，不过大的东西要先商量。|Xiaoyu: Fine, but big things we discuss first.
+大明：没问题。对了，我昨天买了一辆摩托车……|Daming: No problem. By the way, I bought a motorbike yesterday...
+? 他们最后怎么决定？|What do they decide in the end?|开三个账户，他放得多一点儿|Three accounts, and he puts in a bit more|钱都放在一起|All the money together|每个人放一半|Half from each
+? 小雨觉得什么不公平？|What does Xiaoyu find unfair?|工资不一样，付的一样多|Different wages but paying the same|他的礼物太贵|His present is too expensive|她要付房子的钱|She has to pay for the flat
+? 最后一句话为什么有意思？|Why is the last line funny?|他没商量就买了大东西|He bought something big without discussing it|他不会骑摩托车|He can't ride a motorbike|摩托车是给小雨的|The motorbike is for Xiaoyu
+= 你觉得两个人的钱应该放在一起吗？为什么？|Do you think a couple's money should be put together? Why?|我觉得一部分可以放在一起，比如房子和吃饭的钱。但是每个人也应该有自己的钱，这样买礼物或者自己喜欢的东西，就不用先问别人。|I think part of it can be put together, for example the money for the flat and food. But everyone should have money of their own too, so you don't have to ask first to buy presents or things you like.|一部分 比如 但是 这样
+
+# teacher1|parent|email|🏫|老师的邮件|An email from the teacher
+乐乐的爸爸妈妈，你们好！|Hello, Lele's parents!
+我想跟你们说说乐乐最近的情况。|I'd like to tell you how Lele has been doing lately.
+他的数学进步很大，这次考了 九十二 分。|He has made great progress in maths and got ninety-two points this time.
+上课也很喜欢回答问题。|He also likes answering questions in class.
+--
+不过这两个星期，他常常没带作业，下午上课的时候还睡着了两次。|But in these two weeks he often hasn't brought his homework, and twice he fell asleep in the afternoon lesson.
+我问他，他说晚上睡得很晚，因为他在学做动画，想给妹妹一个生日礼物。|I asked him, and he said he goes to sleep very late because he's learning to make animations and wants to give his sister a birthday present.
+--
+我觉得他的想法很好，不想让他难过，只是希望他早点儿睡觉。|I think it's a lovely idea and don't want to make him sad, I only hope he goes to sleep earlier.
+你们能不能跟他商量一个时间？|Could you agree on a time with him?
+如果方便，星期四下午四点以后可以给我打电话。|If it suits you, you can call me on Thursday after four.
+? 老师为什么写这封邮件？|Why does the teacher write this email?|希望乐乐早点儿睡觉|To get Lele to sleep earlier|乐乐的数学太差了|Lele's maths is too weak|要给妹妹过生日|To celebrate his sister's birthday
+? 乐乐为什么睡得很晚？|Why does Lele go to sleep late?|给妹妹做礼物|He's making a present for his sister|作业太多|He has too much homework|玩游戏|He's playing games
+? 老师觉得乐乐怎么样？|What does the teacher think of Lele?|是个好孩子，但是太累了|A good child, but too tired|不喜欢上课|He doesn't like lessons|总是不听话|He never listens
+= 给老师回一封短信，说说你们会怎么做。|Write a short reply to the teacher and say what you will do.|王老师，谢谢您告诉我们。我们真的不知道乐乐在做动画。今天晚上我们会跟他谈谈，让他每天九点半以前睡觉，周末再做礼物。星期四我给您打电话。|Teacher Wang, thank you for telling us. We really didn't know Lele was making animations. We'll talk to him this evening and have him sleep before half past nine every day, and he can work on the present at weekends. I'll call you on Thursday.|谢谢 我们会 让 周末
+
+# screen1|parent|article|🎮|孩子可以玩多久手机？|How long may children use a phone?
+每个家长都知道这个问题：孩子一拿到手机就放 不 下来。|Every parent knows this problem: once a child has the phone, they can't put it down.
+有的家长完全不让孩子玩，有的家长觉得管不了，就不管了。|Some parents don't allow it at all, others feel they can't control it and stop trying.
+--
+专家说，时间不是最重要的，重要的是孩子在做什么。|Experts say time isn't what matters most, what matters is what the child is doing.
+用手机画画、跟奶奶视频，和一个人看两个小时短视频，完全不一样。|Drawing on the phone or video-calling Grandma is completely different from watching short videos alone for two hours.
+--
+他们还说，规定应该一起商量，全家都要做到。|They also say that rules should be agreed together and kept by the whole family.
+如果爸爸吃饭的时候一直看手机，孩子怎么会听他 的 话 呢？|If Dad looks at his phone all through dinner, why would the child listen to him?
+最好的办法是吃饭的时候，大家都把手机放在另一个房间。|The best way is for everyone to leave their phone in another room at mealtimes.
+? 专家觉得什么最重要？|What do the experts find most important?|孩子用手机做什么|What children do with the phone|孩子每天玩几个小时|How many hours a day children play|买什么手机|Which phone to buy
+? 为什么说到爸爸？|Why is Dad mentioned?|大人自己也要做到|Adults have to keep to it too|爸爸最喜欢玩手机|Dad likes the phone best|爸爸不在家吃饭|Dad doesn't eat at home
+? 哪个办法文章里没有？|Which method is not in the article?|晚上关掉网络|Switching off the internet at night|一起商量规定|Agreeing the rules together|吃饭时放下手机|Putting phones away at meals
+= 你家的手机规定是什么？你会怎么定？|What are the phone rules in your home, or what would they be?|我家的规定很简单：吃饭的时候谁都不能看手机，大人也一样。写完作业以后，孩子可以玩半个小时。如果是跟爷爷奶奶视频，就不算时间。|The rules in my home are simple: nobody may look at a phone during meals, adults included. After homework the children may play for half an hour. Video calls with their grandparents don't count.|规定 谁都 以后 如果
+
+# lost1|parent|story|🐼|熊猫丢了|The panda is lost
+女儿有一只布熊猫，睡觉、吃饭、上幼儿园都带着。|My daughter has a cloth panda and takes it along to bed, to meals and to nursery.
+上个星期天，我们从动物园回来，发现熊猫不见了。|Last Sunday, back from the zoo, we found the panda was gone.
+她哭了一个晚上。|She cried all evening.
+--
+我给动物园打电话，他们说找到了，但是第二天才能去拿。|I called the zoo. They said they'd found it, but it could only be picked up the next day.
+第二天我 到 了 那里，工作人员给我一只熊猫，还 给 我 一 本小照片。|When I got there the next day, a member of staff gave me the panda and a little book of photos too.
+照片里，我女儿的熊猫在看真的熊猫，在吃竹子，还坐在经理的椅子上。|In the photos my daughter's panda was looking at the real pandas, eating bamboo, and sitting in the manager's chair.
+--
+现在她对每个人说：“我的熊猫不是丢了，它是去上班了。”|Now she tells everyone: "My panda wasn't lost, it went to work."
+> 发现熊猫不见了|They find the panda is gone
+> 给动物园打电话|A call to the zoo
+> 拿到熊猫和照片|Gets the panda and the photos
+> 女儿说熊猫去上班了|The daughter says the panda went to work
+? 工作人员为什么 拍 照片？|Why did the staff take photos?|想让孩子高兴|To make the child happy|想卖照片|To sell the photos|要证明熊猫是真的|To prove the panda is real
+? 女儿最后觉得怎么样？|How does the daughter feel in the end?|觉得很骄傲|She's proud|还是很难过|She's still sad|不想要熊猫了|She doesn't want the panda any more
+= 用自己的话讲讲熊猫的一天。|Tell of the panda's day in your own words.|小女孩把布熊猫忘在动物园了，哭了很久。工作人员找到了熊猫，还带它去看真的熊猫，给它拍了很多照片。女孩看了照片就笑了，说她的熊猫是去上班了。|The little girl left her cloth panda at the zoo and cried for a long time. The staff found it, took it to see the real pandas and took many photos of it. When the girl saw the photos she laughed and said her panda had gone to work.|忘在 找到了 还 照片
+
+# park2|parent|post|🛝|小区的孩子去哪儿玩？|Where can the children play?
+各位邻居，我是八楼的陈先生。|Dear neighbours, I'm Mr Chen from the eighth floor.
+我们小区有六十 多 个 孩子，可是没有一个玩的地方。|There are over sixty children in our compound, but not one place to play.
+他们只能在停车场骑车，上个月就有一个孩子差点儿被车撞到。|They can only cycle in the car park, and last month one child was nearly hit by a car.
+--
+楼后面有一块空地，现在只放着旧自行车。|Behind the building there's an empty piece of land with only old bicycles on it.
+我建议把它变成一个小公园：几棵树，一个滑梯，再放两把椅子给老人坐。|I suggest turning it into a small park: a few trees, a slide, and two benches for the elderly.
+我问过了，一家人只要出一百块钱。|I've asked: it would cost only a hundred yuan per family.
+--
+有人担心会太吵。|Some are worried it'll be too noisy.
+我们可以规定晚上八点以后关门。|We could make it a rule to close it after eight in the evening.
+星期六上午十点，请大家到楼下一起商量。|Please come downstairs on Saturday at ten to discuss it together.
+? 陈先生想做什么？|What does Mr Chen want to do?|把空地变成小公园|Turn the empty land into a small park|再建一个停车场|Build another car park|卖掉旧自行车|Sell the old bicycles
+? 他为什么着急？|Why is it urgent to him?|孩子在停车场玩很危险|It's dangerous for children to play in the car park|空地太脏了|The land is too dirty|老人没有地方坐|The elderly have nowhere to sit
+? 怕吵的人怎么办？|What about those who fear the noise?|晚上八点以后关门|It closes after eight in the evening|可以搬家|They can move|不用出钱|They don't have to pay
+= 你同意陈先生吗？给他写几句话。|Do you agree with Mr Chen? Write him a few lines.|陈先生，我同意您的想法。孩子在停车场玩真的太危险了。不过我有一个问题：谁来打扫小公园呢？我们可以每家打扫一个星期。星期六我一定去。|Mr Chen, I agree with your idea. Playing in the car park really is too dangerous for children. But I have a question: who will clean the park? Every family could do it for a week. I'll be there on Saturday for sure.|同意 不过 问题 可以
+
+# retire1|retired|article|🌅|退休以后的第一年|The first year after retiring
+退休那天，同事们送给老周一块手表。|On the day he retired, Lao Zhou's colleagues gave him a watch.
+他笑着说：“现在我最不需要的就是手表。”|He said with a smile: "A watch is the last thing I need now."
+那时候他觉得，以后每天都是星期天，想几点起床就几点起床。|He thought then that from now on every day would be a Sunday and he'd get up whenever he liked.
+--
+可是过了一个月，他开始觉得不舒服。|But after a month he began to feel uneasy.
+早上醒来，不知道今天要做什么。|He woke up in the morning not knowing what to do that day.
+老伴儿有自己的朋友，每天去跳舞、学画画。|His wife had friends of her own and went dancing and learned painting every day.
+他一个人坐在家里看电视，越看越没意思。|He sat at home alone watching TV, and the more he watched the duller it got.
+他甚至有点儿想念以前最讨厌的星期一。|He even missed Mondays a little, which he used to hate most.
+--
+有一天，楼下小学的老师问他能不能帮忙修一把椅子。|One day the teacher from the primary school downstairs asked if he could help repair a chair.
+老周以前是工程师，修椅子太简单了。|Lao Zhou had been an engineer, repairing a chair was all too easy.
+孩子们围着他看，问了很多问题。|The children stood around him watching and asked a lot of questions.
+第二个星期，他带着工具又去了，教孩子们做小木船。|The next week he went again with his tools and taught the children to make little wooden boats.
+船做好了，大家一起拿到河边去试。|When the boats were finished they all took them to the river to try them out.
+--
+现在每个星期二和星期四，老周都要去学校上课。|Now Lao Zhou goes to the school to teach every Tuesday and Thursday.
+他又戴上了那块手表，因为孩子们不喜欢等人。|He wears that watch again, because children don't like waiting.
+? 这篇文章主要想说什么？|What does this text mainly want to say?|退休以后也需要有事做|After retiring you still need something to do|退休以后应该多休息|You should rest more after retiring|手表是最好的礼物|A watch is the best present
+? 老周为什么又戴上了手表？|Why does Lao Zhou wear the watch again?|他有课，不能迟到|He has lessons and can't be late|同事要来看他|His colleagues are coming to see him|他又回公司上班了|He's back working at the company
+? 刚退休一个月，他怎么样？|How was he a month after retiring?|没事做，觉得没意思|He had nothing to do and was bored|天天去跳舞|He went dancing every day|忙着修椅子|He was busy repairing chairs
+> 同事送他手表|Colleagues give him a watch
+> 一个人在家看电视|Alone at home watching TV
+> 帮小学修椅子|Repairs a chair for the primary school
+> 每个星期去上课|Teaches every week
+= 如果你退休了，你想做什么？为什么？|If you were retired, what would you like to do? Why?|如果我退休了，我想先去旅行，因为工作的时候总是没有时间。回来以后，我想学做木头的东西，或者去小学给孩子们讲故事。我觉得最重要的是每天都有一件想做的事。不然 的话，时间虽然多，心里却 是 空的。|If I were retired I'd like to travel first, because while working there's never time. After coming back I'd like to learn woodwork, or tell stories to children at the primary school. I think what matters most is having something you want to do every day. Otherwise you have plenty of time, but feel empty inside.|如果 先 或者 最重要 不然
+
+# village1|retired|story|🌳|村口的老树|The old tree at the village entrance
+我小时候，村口有一棵很大的树。|When I was little, there was a very big tree at the entrance of our village.
+夏天的晚上，大人 们 坐 在树下喝茶、下棋，孩子们在旁边跑来跑去。|On summer evenings the grown-ups sat under it drinking tea and playing chess, while the children ran about beside them.
+爷爷说，他小时候这棵树就这么大。|Grandpa said the tree had been just as big when he was little.
+谁要出远门，家里人就送到树下；谁回来了，也是先看见这棵树。|Whoever set out on a long journey was seen off at the tree, and whoever came back saw the tree first.
+--
+后来年轻人都去城里工作了，我也一样。|Later the young people all went to work in the city, and so did I.
+有一年，要修一条新路，有人说得把树砍掉。|One year a new road was to be built, and it was said the tree had to be cut down.
+那时候村里只剩下几十个老人。|By then only a few dozen old people were left in the village.
+他们没有吵，也没有生气，每天早上搬着椅子坐在树下，一句话也不说。|They didn't quarrel, nor did they get angry. Every morning they carried their chairs out and sat under the tree without a word.
+--
+第十天，修路的人来了，看了看老人，又看了看树。|On the tenth day the road builders came, looked at the old people, then looked at the tree.
+一位奶奶给他倒了一杯茶，请他也坐一会儿。|An old lady poured one of them a cup of tea and asked him to sit down for a while too.
+他拿出地图，用 笔 画 了一条弯的线。|He took out the map and drew a curved line with a pen.
+--
+今年春天我带孙子回去。|This spring I went back with my grandson.
+那条路 到 了 村口就拐了一个弯，树还在那里。|At the entrance of the village the road makes a bend, and the tree is still there.
+孙子问我：“爷爷，路为什么是弯的？”|My grandson asked me: "Grandpa, why is the road curved?"
+我说：“因为有人坐在这里等过。”|I said: "Because some people once sat here and waited."
+? 路为什么是弯的？|Why is the road curved?|因为老人保护了树|Because the old people protected the tree|因为 地图 画 错了|Because the map was drawn wrong|因为村里没有钱|Because the village had no money
+? 老人是怎么做的？|What did the old people do?|安静地坐在树下|They sat quietly under the tree|跟修路的人吵架|They quarrelled with the road builders|给城里写信|They wrote letters to the city
+? 讲故事的人现在多大？|How old is the storyteller now?|已经是爷爷了|A grandfather already|还 是 孩子|Still a child|刚去城里工作|Just gone to work in the city
+> 孩子们在树下玩|Children play under the tree
+> 有人要把树砍掉|The tree is to be cut down
+> 老人每天坐在树下|The old people sit under the tree every day
+> 我带孙子回去看树|I go back with my grandson to see the tree
+= 用自己的话讲讲这棵树的故事。|Tell the story of this tree in your own words.|村口有一棵很老的树，大家夏天都坐在下面聊天。后来要修路，有人想把树砍掉。村里的老人没有吵架，只是每天坐在树下。十天以后，修路的人改了地图，让 路 拐了一个弯。所以现在树还在，路是弯的。|At the entrance of the village there was a very old tree, and in summer everyone sat under it and chatted. Then a road was to be built and some wanted to cut the tree down. The old people didn't quarrel, they just sat under the tree every day. After ten days the road builders changed the map and let the road make a bend. So the tree is still there today, and the road is curved.|村口 后来 只是 以后 所以
+
+# letter30|retired|letter|✉️|给三十岁的自己|To myself at thirty
+三十岁的我：|To me at thirty:
+你好！我是六十五岁的你。|Hello! I'm you at sixty-five.
+我知道你现在很忙，可能没有时间看信，所以我只说几件事。|I know you're very busy now and may have no time for letters, so I'll only say a few things.
+--
+第一，你现在担心的事，十件里有九件不会发生。|First, of ten things you're worried about now, nine will never happen.
+那次开会你说错了一句话，晚上睡不着觉，还记得吗？|That time you said something wrong in a meeting and couldn't sleep, remember?
+第二天就没有 人记得了。|The next day nobody remembered it.
+所以睡不着的时候，别想工作，想想明天早饭吃什么。|So when you can't sleep, don't think of work, think of what's for breakfast tomorrow.
+--
+第二，多给爸爸打电话。|Second, call Dad more often.
+你总是说“下个星期吧”，好像下个星期一直会有。|You always say "next week then", as if there would always be a next week.
+他不会告诉你他想你，他只会问你吃饭了没有。|He won't tell you he misses you. He'll only ask whether you've eaten.
+你要听懂那句话。|You have to understand what that means.
+有空就回去看看，帮他修修灯，陪他喝杯茶。|When you're free, go and see him, repair a lamp for him, have a cup of tea with him.
+--
+第三，去学游泳。|Third, go and learn to swim.
+你一直觉得自己太老了，学不会。|You've always thought you're too old to learn it.
+我五十八岁才学会，每次下水都想：为什么没有早一点儿开始？|I only learned at fifty-eight, and every time I get into the water I think: why didn't I start earlier?
+--
+最后，别太着急。|Lastly, don't be in such a hurry.
+你想去的地方，你都会到，只是路跟你想的不一样。|You'll reach all the places you want to go, only the way is different from what you think.
+? 这封信是谁写给谁的？|Who wrote this letter to whom?|老了以后写给年轻的自己|An older person to their younger self|爸爸写给孩子|A father to his child|学生写给老师|A student to a teacher
+? 爸爸问“吃饭了没有”，是什么意思？|What does Dad mean by asking "have you eaten"?|他想你|He misses you|他饿了|He's hungry|他要请你吃饭|He wants to take you to dinner
+? 为什么写游泳的事？|Why does the letter mention swimming?|想做的事要早点儿开始|Start early with what you want to do|游泳对身体好|Swimming is healthy|水很危险|Water is dangerous
+= 给十年以前的自己写几句话。|Write a few lines to yourself ten years ago.|十年以前的我，你好！别那么担心工作，后来都会好的。你应该多花一点儿时间跟朋友在一起，因为有的 人 很 快 就 要搬走了。还有，早点儿开始学中文吧，虽然很难，但是每认识一个新的字，你都会很高兴。|Hello, me ten years ago! Don't worry so much about work, it'll all turn out well. You should spend a bit more time with your friends, because some of them will soon move away. And start learning Chinese earlier. It's hard, but every new character you get to know will make you happy.|以前 别 应该 因为 虽然
+
+# market2|retired|article|🥬|菜市场会不见吗？|Will the food market disappear?
+早上六点，城东的菜市场已经很热闹了。|At six in the morning the food market in the east of the city is already busy.
+卖豆腐的刘阿姨在这里站了二十八年。|Auntie Liu, who sells tofu, has stood here for twenty-eight years.
+她知道哪位客人喜欢老一点儿的豆腐，哪位客人牙不好。|She knows which customer likes their tofu firmer and which one has bad teeth.
+--
+但是来的人一年比一年少。|But every year fewer people come.
+年轻人下班以后，用手机买菜，半个小时就送到家。|After work young people buy their groceries by phone, delivered home within half an hour.
+超市里又干净又安静，每样东西都写着价钱，不用问，也不用讲价。|The supermarket is clean and quiet, everything has a price on it, and there's no need to ask or haggle.
+下雨的时候，更没有人愿意走那么远。|And when it rains, even fewer people want to walk that far.
+去年，市场里关了十几家店。|Last year more than ten stalls in the market closed.
+--
+有人说这很自然，时代不一样了。|Some say this is natural, times have changed.
+可是住在附近的老人不同意。|But the old people who live nearby disagree.
+张爷爷说：“我一个人住，有时候一天只跟卖菜的人说话。手机 会 问我要不要辣椒，可是不会问我腿还疼不疼。”|Grandpa Zhang says: "I live alone, and some days the vegetable sellers are the only people I talk to. The phone asks me whether I want chilli, but it won't ask me whether my leg still hurts."
+--
+今年，市场想了一个新办法：周末请大学生来，跟老人学做菜，用的都是市场里的菜。|This year the market came up with something new: at weekends students are invited to learn cooking from the elderly, all with food from the market.
+第一次来了十二个人，上个星期来了八十个。|The first time twelve people came, last week it was eighty.
+? 这篇文章最关心什么？|What is this article most concerned with?|菜市场对人的意思|What the market means to people|哪里的菜最便宜|Where vegetables are cheapest|怎么用手机买菜|How to buy groceries by phone
+? 张爷爷为什么喜欢菜市场？|Why does Grandpa Zhang like the market?|那里有人关心他|Someone there cares about him|那里有辣椒卖|They sell chilli there|那里很安静|It's quiet there
+? 新办法怎么样？|How is the new idea going?|来的人越来越多|More and more people come|只有老人来|Only the elderly come|没有 人感兴趣|Nobody is interested
+= 你喜欢去市场、去超市，还是用手机买菜？为什么？|Do you prefer the market, the supermarket or buying by phone? Why?|平时 我 去 超市，因为下班以后市场已经关门了。但是周末我喜欢去市场。那里的菜更新鲜，卖菜的人还会告诉我怎么做。用手机买虽然最方便，可是我看不到菜好不好，而且一个 人 都 不用 见，我觉得有点儿没意思。|On normal days I go to the supermarket, because after work the market has already closed. But at weekends I like going to the market. The vegetables are fresher, and the sellers tell me how to cook them. Buying by phone is the most convenient, but I can't see whether the vegetables are good, and you don't meet a single person, which I find a bit dull.|平时 因为 但是 虽然 而且
+
+# grandkid1|grandparent|story|🎁|最好的礼物|The best present
+奶奶七十岁生日，全家人都回来了。|For Grandma's seventieth birthday the whole family came home.
+大儿子送了一台新 手机，女儿送了一件红色的大衣，小 儿子 说要请她去海边旅行。|Her elder son gave her a new phone, her daughter a red coat, and her younger son said he'd take her on a trip to the seaside.
+奶奶一直笑，一直说“太 贵 了，太 贵 了”。|Grandma kept smiling and kept saying "too expensive, too expensive".
+每个人都等着看她最喜欢哪一个。|Everyone was waiting to see which one she liked best.
+--
+六岁的孙女小米什么也没说，她的脸红红的。|Her six-year-old granddaughter Xiaomi said nothing, and her face was all red.
+奶奶问她怎么了。|Grandma asked her what was wrong.
+小米从口袋里拿出一张纸，很小声地说：“我没有钱，我画了十张票。”|Xiaomi took a sheet of paper from her pocket and said very quietly: "I have no money. I drew ten tickets."
+--
+每张票上都写着一件事：“陪奶奶散步一次”，“帮奶奶找眼镜一次”，“听奶奶讲以前的事一次”。|On every ticket stood one thing: "One walk with Grandma", "Help Grandma find her glasses once", "Listen to Grandma's old stories once".
+最后一张写着：“抱一下，用多少次都可以。”|The last one said: "A hug, valid as many times as you like."
+--
+一年以后，新 手机还在盒子里，红大衣只穿过两次。|A year later the new phone was still in its box and the red coat had been worn only twice.
+去海边的旅行也没有去成，因为小儿子太忙了。|The trip to the seaside never happened either, because the younger son was too busy.
+可是那十张票，九张已经用完了。|But of the ten tickets, nine had been used up.
+只剩下最后一张，放在奶奶的枕头下面，已经有点儿破了。|Only the last one was left, under Grandma's pillow, already a little torn.
+? 奶奶最喜欢哪个礼物？|Which present does Grandma like best?|小米画的票|The tickets Xiaomi drew|红色的大衣|The red coat|新 手机|The new phone
+? 小米的脸为什么红红的？|Why was Xiaomi's face red?|她觉得自己的礼物不好|She thought her present wasn't good|她生病了|She was ill|她穿得太多|She was wearing too much
+? 最后一张票为什么有点儿破了？|Why is the last ticket a little torn?|奶奶常常用它|Grandma often uses it|小米画得不好|Xiaomi drew it badly|它在洗衣机里洗过|It went through the washing machine
+> 大人送很贵的礼物|The adults give expensive presents
+> 小米拿出十张票|Xiaomi takes out ten tickets
+> 奶奶用完了九张票|Grandma has used nine tickets
+= 你收到过最好的礼物是什么？|What is the best present you ever got?|我收到过最好的礼物是一本旧书。那是我爷爷年轻的时候看的，他在书里写了很多小字。虽然书已经很旧了，也不值钱，但是每次打开它，我都觉得爷爷在跟我说话。所以搬家的时候，我总是先把它放进包里。|The best present I ever got is an old book. My grandfather read it when he was young and wrote many small notes in it. It's old and not worth any money, but every time I open it I feel he's talking to me. So whenever I move, I put it into my bag first.|收到 虽然 每次 所以 把
+
+# old1|grandparent|article|🧓|一百岁的秘密|The secret of a hundred years
+记者去采访一个很特别的村子，那里有十九位一百岁以上的老人。|A journalist went to report on a very special village, where nineteen people are over a hundred years old.
+记者想知道他们有什么秘密，是吃的，喝的，还是空气？|The journalist wanted to know their secret. Was it the food, the drink or the air?
+--
+第一位老人一百零二岁，正在地里种菜。|The first was a hundred and two and was just planting vegetables in the field.
+他说：“我每天喝一小杯酒。”|"I drink a small glass of spirits every day," he said.
+第二位老人一百零四岁，听了马上说：“别听他的！我一辈子没喝过酒，天天吃红薯。”|The second, a hundred and four, said at once: "Don't listen to him! I've never drunk in my life. I eat sweet potatoes every day."
+第三位老奶奶笑了：“我最喜欢吃肉，肥的。”|The third, an old lady, laughed: "I like meat best, the fat kind."
+--
+记者越听越糊涂。|The more the journalist listened, the more confused they got.
+他在村子里住了一个星期，才慢慢看明白。|Only after a week in the village did it slowly become clear.
+他每天跟着老人走来走去，晚上累得倒在床上就睡着了。|Every day he walked around after the old people, and in the evening he was so tired that he fell into bed and was asleep.
+这些老人吃的不一样，但是没有 一个 人 整天坐着。|These old people eat different things, but not one of them sits around all day.
+早上他们都去地里，下午一起在树下说话，谁家有事，大家都去帮忙。|In the morning they all go to the fields, in the afternoon they talk under the trees, and if a family needs something, everyone goes to help.
+--
+离开的时候，记者又问那位老奶奶：“您最想告诉年轻人什么？”|On leaving, the journalist asked the old lady once more: "What would you most like to tell young people?"
+她想了想，说：“别老问问题。来，帮我把菜拿进去。”|She thought for a moment and said: "Don't ask questions all the time. Come, help me carry the vegetables in."
+? 记者最后发现了什么？|What did the journalist find out in the end?|他们一直动，也互相帮助|They keep moving and help each other|他们吃的都一样|They all eat the same|每天喝酒最健康|A drink a day is healthiest
+? 记者为什么糊涂了？|Why was the journalist confused?|每个老人说的不一样|Every old person said something different|老人说话太快|The old people spoke too fast|村子太大了|The village was too big
+? 老奶奶最后一句话是什么意思？|What does the old lady mean by her last words?|少说话，多做事|Talk less, do more|她不喜欢年轻人|She doesn't like young people|她的菜不好吃|Her vegetables don't taste good
+= 你觉得怎么样才能健康地变老？|What do you think it takes to grow old in good health?|我觉得最重要的不是吃什么，而是每天都要动一动。比如走路去买菜，或者在院子里种花。另外，有朋友也很重要。如果每天都有人跟你说话，心情就会好，身体也会更好。当然，早点儿睡觉也不错。|I think what matters most isn't what you eat but moving a little every day, for example walking to the shops or growing flowers in the yard. Having friends is important too. If someone talks to you every day you're in a good mood, and your body is better for it. Of course, going to bed early isn't bad either.|不是 而是 比如 另外 如果
+
+# photo1|grandparent|letter|📷|一张老照片|An old photo
+亲爱的孩子们：|Dear children,
+昨天我整理房间，找到一张照片。|Yesterday I was tidying my room and found a photo.
+照片上有一个年轻人，站在火车站前面，手里拿着一个很旧的箱子。|In it a young person stands in front of the railway station holding a very old suitcase.
+你们一定认不出来，那是我，二十岁，第一次离开家。|You surely wouldn't recognise it: that's me at twenty, leaving home for the first time.
+--
+箱子里只有两件衣服、一本字典和妈妈做的十个鸡蛋饼。|In the suitcase there were only two pieces of clothing, a dictionary and ten egg pancakes my mum had made.
+火车要开两天一夜，我舍不得吃，结果第二天都坏了。|The train took two days and a night. I couldn't bring myself to eat them, and on the second day they'd all gone off.
+我坐在那里哭，对面的一个姑娘给了我半个苹果。|I sat there crying, and a girl opposite gave me half an apple.
+那个姑娘，就是你们的奶奶。|That girl is your grandma.
+她后来说，她不是可怜我，只是觉得我哭得太难听了。|She said later that she hadn't pitied me, she'd just thought my crying sounded awful.
+--
+这么 多 年，我学会了一件事：好东西不要等。|In all these years I've learned one thing: don't wait with good things.
+鸡蛋饼要趁热吃，想 说 的 话 要早点儿说。|Eat egg pancakes while they're hot, and say early what you want to say.
+所以我今天就写信告诉你们，你们是我这一辈子最高兴的事。|So I'm writing today to tell you that you're the greatest joy of my whole life.
+--
+下个月回来吧，我给你们做鸡蛋饼。|Come home next month, I'll make you egg pancakes.
+不过要说好，一个也不能剩下。|But let's agree on one thing: not a single one may be left over.
+爷爷|Grandpa
+? 爷爷最想告诉孩子们什么？|What does Grandpa most want to tell the children?|好东西和好话都不要等|Don't wait with good things or good words|坐火车要带鸡蛋饼|Take egg pancakes on the train|房间要常常整理|Tidy your room often
+? 他在火车上为什么哭？|Why did he cry on the train?|妈妈做的饼都坏了|The pancakes his mum made had gone off|他丢了箱子|He'd lost his suitcase|姑娘不跟他说话|The girl wouldn't talk to him
+? 爷爷是怎么认识奶奶的？|How did Grandpa meet Grandma?|她给了他半个苹果|She gave him half an apple|他们是同学|They were classmates|妈妈介绍的|His mother introduced them
+> 妈妈做了鸡蛋饼|Mum makes egg pancakes
+> 爷爷在火车上哭了|Grandpa cries on the train
+> 姑娘给他半个苹果|The girl gives him half an apple
+> 爷爷找到老照片|Grandpa finds the old photo
+= 说说一张你喜欢的照片：上面有谁，在做什么？|Describe a photo you like: who is in it, and what are they doing?|我最喜欢的一张照片是在海边拍的。照片上有我、姐姐和一只很小的狗。那天风很大，我们的头发都乱了，姐姐在笑，狗在喝我的饮料。虽然照片拍得不清楚，但是我每次看到都会想起那个夏天。|My favourite photo was taken at the seaside. In it are me, my sister and a very small dog. It was windy that day and our hair was all messy. My sister is laughing and the dog is drinking my drink. The photo isn't sharp, but every time I see it I think of that summer.|照片上 那天 在 虽然 每次
+
+# robot1|grandparent|dialogue|🤖|机器人能照顾老人吗？|Can robots look after the elderly?
+主持人：今天我们请来两位客人，谈谈一个问题：以后能不能让机器人照顾老人？林医生，您先说。|Host: Today we've invited two guests to discuss a question: could robots look after the elderly in future? Dr Lin, you first.
+林医生：我觉得不但可以，而且必须。现在老人越来越多，年轻人越来越少。机器人不怕累，晚上也不用睡觉。如果老人半夜摔倒了，它马上就能打电话。|Dr Lin: I think it's not only possible but necessary. There are more and more old people and fewer and fewer young ones. Robots don't get tired and needn't sleep at night. If an old person falls in the middle of the night, it can call at once.
+主持人：高奶奶，您今年七十八岁，您同意吗？|Host: Granny Gao, you're seventy-eight. Do you agree?
+高奶奶：我同意一半。机器人帮我拿药、打扫房间，都很好。可是我儿子现在说：“妈，你有机器人了，我就放心了。”他以前每个星期来，现在一个月才来一次。|Granny Gao: I agree by half. A robot that brings my medicine and cleans the room is very good. But now my son says: "Mum, you have a robot now, so I needn't worry." He used to come every week, and now he comes only once a month.
+林医生：这不是机器人的错。|Dr Lin: That isn't the robot's fault.
+高奶奶：对，不是它的错，是人的错。所以我说，机器人应该帮我们省时间，让家里人有空坐下来聊天，而不是替他们来看我。|Granny Gao: Right, it's not its fault, it's people's. So I say robots should save us time, so the family is free to sit down and talk, not visit me in their place.
+林医生：这一点我完全同意。|Dr Lin: On that point I fully agree.
+主持人：高奶奶，您的机器人叫什么名字？|Host: Granny Gao, what's your robot called?
+高奶奶：我叫它“儿子”。这样我儿子一听就不好意思了。|Granny Gao: I call it "Son". That way my son is embarrassed as soon as he hears it.
+? 高奶奶怎么想？|What does Granny Gao think?|机器人可以帮忙，但是不能代替家人|Robots can help but not replace the family|机器人一点儿用也没有|Robots are of no use at all|有机器人就不需要家人了|With a robot you don't need family
+? 林医生为什么说“必须”？|Why does Dr Lin say "necessary"?|老人多，年轻人少|There are many old people and few young ones|机器人很便宜|Robots are cheap|医生不想工作|Doctors don't want to work
+? 她为什么叫它“儿子”？|Why does she call it "Son"?|想让儿子多来看她|She wants her son to visit more|机器人长得像儿子|The robot looks like her son|儿子送给她的|Her son gave it to her
+= 你觉得机器人能照顾老人吗？说说你的看法。|Do you think robots can look after the elderly? Give your view.|我觉得机器人可以做一部分工作，比如打扫房间、提醒老人吃药。但是它不能代替人，因为老人最需要的是有人听他们说话。如果我们把省下来的时间用来陪他们，那机器人就是好事。不然，老人会更孤单。|I think robots can do part of the work, such as cleaning rooms or reminding old people to take their medicine. But they can't replace people, because what old people need most is someone who listens. If we use the time we save to be with them, robots are a good thing. Otherwise the elderly will be even lonelier.|一部分 比如 代替 如果 不然

@@ -8,7 +8,8 @@ const later9=(f)=>(l,r)=>{const a=f(l),b=f(r);for(const i in a)if(a[i]!=b[i])ret
 const card9=(l,r,b)=>{const at=s=>(s.due||0)-(IVL[s.lv||0]||0),[a,z]=at(l)<at(r)?[l,r]:[r,l],o={...a,...z,r:b?Math.max(0,(l.r||0)+(r.r||0)-(b.r||0)):Math.max(l.r||0,r.r||0)};
  if(z.lv)o.ok=Math.max(l.ok||0,r.ok||0);if(l.f&&r.f)o.f=Math.min(l.f,r.f);if(!l.p||!r.p)delete o.p;return o};
 const RULES9={life:later9(l=>[l.lives||1,ORDER.indexOf(l.stage),l.d||0,l.t||0]),'sk.*':card9,'ex.*':card9,'pt.*':card9,focus:'newer',tr:'newer','days.*':'sum',five:later9(x=>[x.d,x.s]),tale:later9(x=>[x.c||0,x.i||0]),rset:'newer',
-  mail:(l,r)=>{const M=new Map();for(const m of [...l,...r]){const k=JSON.stringify(m.n);M.set(k,{...M.get(k),...m,...(M.get(k)?.done||m.done?{done:m.done||M.get(k).done}:{})})}return [...M.values()].slice(-50)}};
+  mail:(l,r)=>{const M=new Map();for(const m of [...l,...r]){const k=JSON.stringify(m.n);M.set(k,{...M.get(k),...m,...(M.get(k)?.done||m.done?{done:m.done||M.get(k).done}:{})})}return [...M.values()].slice(-50)},
+  own:(l,r)=>{const M=new Map();for(const o of [...l||[],...r||[]].sort((a,b)=>a.d-b.d))M.set(o.k+'|'+o.p,o);return [...M.values()].sort((a,b)=>b.d-a.d).slice(0,60)}};
 /* A day practised on the other device needs no freeze. */
 const fix9=x=>{for(const d of Object.keys(x.frozen||{}))if(x.days?.[d]){delete x.frozen[d];x.frz=Math.min(FREEZES,(x.frz||0)+1)}};
 const SYNC=makeSync({name:'life1',file:'mandarin-city.json',title:'Rénshēng progress',get:()=>{save();return split9(JSON.parse(localStorage.getItem(GKEY))||G)},

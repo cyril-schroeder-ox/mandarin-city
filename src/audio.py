@@ -16,14 +16,14 @@ def clips_of(d,pre=''):
     if not os.path.exists(d+'/index.json'):return {},[]
     i=json.load(open(d+'/index.json'));B=[open(f"{d}/{p['f']}",'rb').read() for p in i['packs']]
     return {k[len(pre):]:B[p][o:o+n] for k,(p,o,n) in i['c'].items() if k.startswith(pre)},i
-W=json.load(open(sys.argv[1]));M=sys.argv[2];LEX={}
+W=json.load(open(sys.argv[1]));M=sys.argv[2];LEX={};LEXRAW={}
 for l in open(M+'/lexicon-zh.txt',encoding='utf-8'):
-    w,_,p=l.rstrip('\n').partition(' ');LEX.setdefault(w,p.replace(' ',''))
+    w,_,p=l.rstrip('\n').partition(' ');LEX.setdefault(w,p.replace(' ',''));LEXRAW.setdefault(w,p)
 TONE={'\u0304':1,'\u0301':2,'\u030c':3,'\u0300':4}
 def syl(p):
     d=unicodedata.normalize('NFD',p.lower());t=next((TONE[c] for c in d if c in TONE),5);return unicodedata.normalize('NFC',''.join(c for c in d if c not in TONE)),t
 # One character for each sound: common, and with a single reading.
-FREQ=collections.Counter(c for w in W for c in w);SOUND={}
+FREQ=collections.Counter(c for w in W if w[1:2]!=':' for c in w);SOUND={}
 for c in sorted((c for c in LEX if len(c)==1 and HAN.match(c)),key=lambda c:-FREQ[c]):
     r=pypinyin.pinyin(c,style=pypinyin.Style.TONE,heteronym=True)[0]
     if len(r)==1:SOUND.setdefault(syl(r[0]),[]).append(c)
@@ -58,7 +58,27 @@ def spoken(t,py):
 WHO={'B':50,'C':51}
 # E: the English of the hands-free review, said by the reader's English voice.
 def split(t):return (t[0],t[2:]) if t[:2] in('B:','C:','E:') else ('',t)
-SAY={t:(t[2:],[]) if t[:2]=='E:' else spoken(split(t)[1],v[0]) for t,v in W.items()};odd={t:s for t,s in SAY.items() if s[1]}
+# A syllable no character has for itself alone (it has several readings, or the tone is neutral): the sounds of the same syllable in another tone
+# with the tone sign changed, given to the voice through a character it does not know (EXTRA, added to a copy of its word list).
+SIGN={1:'→',2:'↗',3:'↓',4:'↘',5:''};EXTRA={}
+def lone(p):
+    b,t=syl(p)
+    if (b,t) in SOUND:return SOUND[b,t]
+    for o in (4,1,2,3):
+        if (b,o) in SOUND:
+            c=chr(0x3400+len(EXTRA));EXTRA[c]=re.sub('[→↗↓↘]',SIGN[t],LEXRAW[SOUND[b,o]]);return c
+    for c in sorted(FREQ,key=lambda c:-FREQ[c]):   # 给: its commonest reading
+        if c in LEX and HAN.match(c) and pypinyin.pinyin(c,style=pypinyin.Style.TONE)[0][0]==p:return c
+    return {'shéi':'谁'}.get(p,'')
+# L: a line under its bare characters, its text comes third. P: a single syllable, said through a character that has just this reading.
+def say(t,v):
+    if t[:2]=='E:':return t[2:],[]
+    if t[:2]=='L:':return spoken(v[2],v[0])
+    if t[:2]=='P:':return lone(v[0]),['']
+    return spoken(split(t)[1],v[0])
+SAY={t:say(t,v) for t,v in W.items()};mute=[t for t,s in SAY.items() if not s[0]]
+if mute:print('no character for',' '.join(mute))
+SAY={t:s for t,s in SAY.items() if s[0]};odd={t:s for t,s in SAY.items() if s[1]}
 print(len(W),'texts,',len(odd),'with a reading put right')
 if '--check' in sys.argv:
     for t,(s,c) in odd.items():print(t,W[t][0],s)
@@ -82,6 +102,11 @@ def one(x):
     if x[2]=='E':return x[0],gen.synth(('en',x[1]))[2]
     gen.ZH_SID=WHO.get(x[2],WOMAN);return x[0],gen.synth(('zh',x[1]))[2]
 if todo:
+    if EXTRA:
+        import tempfile;D=tempfile.mkdtemp()
+        for f in os.listdir(M):
+            if f!='lexicon-zh.txt':os.symlink(os.path.abspath(M+'/'+f),D+'/'+f)
+        open(D+'/lexicon-zh.txt','w',encoding='utf-8').write(open(M+'/lexicon-zh.txt',encoding='utf-8').read().rstrip('\n')+'\n'+''.join(f'{c} {" ".join(p.split())}\n' for c,p in EXTRA.items()));M=D
     lex=gen.lexicon(M,[x[1] for x in todo])
     with Pool(os.cpu_count(),initializer=gen.init,initargs=(M,lex)) as pool:
         for i,(k,b) in enumerate(pool.imap_unordered(one,todo,chunksize=4)):

@@ -8,7 +8,7 @@ for(const x of LONG9){for(const [z,w] of voices9(x))SAID9.push(w=='A'?[z]:[w,z])
 for(const x of OWN9)for(const z of cut9(x.tell[2]))SAID9.push([z]);
 /* Several lines one after the other; tapping again stops. */
 let run9=0;
-async function sayAll(L,b){if(b?.classList.contains('on')){hush();run9++;b.classList.remove('on');return}const id=++run9;for(const o of document.querySelectorAll('[data-say9].on'))o.classList.remove('on');b?.classList.add('on');for(const [z,w] of L){if(!await sayLine(z,w)||id!=run9||b&&!b.isConnected)break}if(id==run9)hush();b?.classList.remove('on')}
+async function sayAll(L,b){if(b?.classList.contains('on')){hush();run9++;b.classList.remove('on');return}const id=++run9;for(const o of document.querySelectorAll('[data-say9].on'))o.classList.remove('on');b?.classList.add('on');let on=true;for(const [z,w] of L){const P=/^\w:/.test(z)?[z]:await clips9(z,w,1)||[z];for(const x of P)if(on)on=await sayLine(x,w)&&id==run9&&!(b&&!b.isConnected);if(!on)break}if(id==run9)hush();b?.classList.remove('on')}
 /* The lines stand on the button itself, so that one from an earlier page never reads out something else. */
 const allBtn=L=>`<button class="ic" data-say9="${esc(JSON.stringify(L))}" aria-label="Listen">${I.spk}</button>`;
 $('body').addEventListener('click',e=>{const b=e.target.closest('[data-say9]');if(b)sayAll(JSON.parse(b.dataset.say9),b);else if(e.target.closest('[data-lt]')){const o=$('lt9');o.hidden=!o.hidden;e.target.closest('[data-lt]').classList.toggle('on',!o.hidden)}});

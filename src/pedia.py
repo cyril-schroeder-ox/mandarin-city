@@ -289,7 +289,7 @@ for b in open(S+'data/notes/trouble.txt',encoding='utf-8').read().split('\n# ')[
     TRB.append(t)
 # Careers: an episode is a list of steps, see the top of jobs.txt.
 JOBS=[]
-for f in ('jobs','cafe','office','house'):
+for f in ('jobs','cafe','office','arch','news','house'):
     if not os.path.exists(S+'data/notes/'+f+'.txt'):continue
     ch=None
     for l in open(S+'data/notes/'+f+'.txt',encoding='utf-8'):

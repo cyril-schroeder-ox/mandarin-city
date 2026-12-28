@@ -127,10 +127,6 @@
 "yī shuō",
 "an expression of opinion; according to some"
 ],
-"一路顺风": [
-"yí lù shùn fēng",
-"have a good trip"
-],
 "一辈子": [
 "yī bèi zi",
 "a lifetime"
@@ -142,10 +138,6 @@
 "一部分": [
 "yī bù fen",
 "portion; part of; subset"
-],
-"七十": [
-"qī shí",
-"seventy"
 ],
 "七夕": [
 "Qī xī",
@@ -727,10 +719,6 @@
 "wèi",
 "for"
 ],
-"主人": [
-"zhǔ rén",
-"master; host; owner"
-],
 "主播": [
 "zhǔ bō",
 "live streamer"
@@ -823,10 +811,6 @@
 "yě hǎo",
 "also good"
 ],
-"书房": [
-"shū fáng",
-"study; studio"
-],
 "书桌": [
 "shū zhuō",
 "desk"
@@ -898,6 +882,10 @@
 "互联网": [
 "Hù lián wǎng",
 "Internet"
+],
+"五千万": [
+"wǔ qiān wàn",
+"fifty million"
 ],
 "五号": [
 "wǔ hào",
@@ -1511,6 +1499,10 @@
 "quán chǎng",
 "everything in the shop"
 ],
+"全城": [
+"quán chéng",
+"whole city"
+],
 "全家": [
 "quán jiā",
 "whole family"
@@ -1871,6 +1863,10 @@
 "jǐ suì",
 "how old are you?"
 ],
+"几年": [
+"jǐ nián",
+"a few years; several years; how many years?"
+],
 "几点": [
 "jǐ diǎn",
 "what time?"
@@ -1986,6 +1982,10 @@
 "利是": [
 "lì shì",
 "lai see, the Hong Kong word for a red envelope"
+],
+"利用": [
+"lì yòng",
+"to exploit; to make use of; to use"
 ],
 "别开玩笑了": [
 "bié kāi wán xiào le",
@@ -2287,10 +2287,6 @@
 "dān wèi",
 "unit; work unit"
 ],
-"单子": [
-"dān zǐ",
-"the only son of a family; monad"
-],
 "单数": [
 "dān shù",
 "positive odd number; singular"
@@ -2462,6 +2458,10 @@
 "压力": [
 "yā lì",
 "pressure"
+],
+"厘米": [
+"lí mǐ",
+"centimeter"
 ],
 "厚": [
 "hòu",
@@ -3367,6 +3367,10 @@
 "dì xià",
 "underground"
 ],
+"地下室": [
+"dì xià shì",
+"basement; cellar"
+],
 "地下通道": [
 "dì xià tōng dào",
 "underpass; subway; tunnel"
@@ -3699,10 +3703,6 @@
 "dà lóu",
 "large building"
 ],
-"大概": [
-"dà gài",
-"roughly; probably; rough"
-],
 "大河": [
 "dà hé",
 "large river"
@@ -3911,6 +3911,10 @@
 "tóu jīn",
 "cloth head covering worn by men in ancient times; headscarf; kerchief"
 ],
+"头版": [
+"tóu bǎn",
+"front page"
+],
 "头盔": [
 "tóu kuī",
 "helmet"
@@ -3938,6 +3942,10 @@
 "奖金": [
 "jiǎng jīn",
 "premium; award money; bonus"
+],
+"套": [
+"tào",
+"set; counts flats; cover"
 ],
 "套餐": [
 "tào cān",
@@ -4059,10 +4067,6 @@
 "rú xū bāng zhù",
 "if you need help"
 ],
-"姐": [
-"jiě",
-"older sister"
-],
 "姐妹": [
 "jiě mèi",
 "sisters; siblings; sister"
@@ -4175,6 +4179,10 @@
 "wán měi",
 "perfect"
 ],
+"官": [
+"guān",
+"government official; governmental; official"
+],
 "定": [
 "dìng",
 "to set; to fix; to determine"
@@ -4198,10 +4206,6 @@
 "实验": [
 "shí yàn",
 "experiment; test; experimental"
-],
-"客房": [
-"kè fáng",
-"guest room; room"
 ],
 "客满": [
 "kè mǎn",
@@ -4278,6 +4282,10 @@
 "寿司": [
 "shòu sī",
 "sushi"
+],
+"封顶": [
+"fēng dǐng",
+"to put a roof; to cap the roof; fig. to put a ceiling"
 ],
 "射": [
 "shè",
@@ -5723,10 +5731,6 @@
 "ná lái",
 "to bring; to fetch; to get"
 ],
-"拿走": [
-"ná zǒu",
-"to take away"
-],
 "拿铁": [
 "ná tiě",
 "latte"
@@ -5799,9 +5803,17 @@
 "niē",
 "to hold between the thumb and fingers; to pinch; to mold"
 ],
+"捐": [
+"juān",
+"to donate; to give money"
+],
 "捞": [
 "lāo",
 "to fish up; to dredge up"
+],
+"换成": [
+"huàn chéng",
+"to exchange for; to replace with; to convert into"
 ],
 "换钱": [
 "huàn qián",
@@ -5854,10 +5866,6 @@
 "推出": [
 "tuī chū",
 "to push out; to release; to launch"
-],
-"推荐": [
-"tuī jiàn",
-"to recommend; recommendation"
 ],
 "推迟": [
 "tuī chí",
@@ -6302,6 +6310,10 @@
 "时间表": [
 "shí jiān biǎo",
 "schedule; timetable"
+],
+"旺旺": [
+"Wàng wang",
+"Wangwang (a dog’s name)"
 ],
 "昆明": [
 "Kūn míng",
@@ -6915,6 +6927,10 @@
 "gēn jù",
 "according to; based on; basis"
 ],
+"根本": [
+"gēn běn",
+"fundamental; basic; root"
+],
 "桂林": [
 "Guì lín",
 "Guilin"
@@ -6942,6 +6958,10 @@
 "桃花": [
 "táo huā",
 "peach blossom"
+],
+"案子": [
+"àn zi",
+"long table; counter; case"
 ],
 "桌": [
 "zhuō",
@@ -7038,6 +7058,10 @@
 "椰汁": [
 "yē zhī",
 "coconut milk"
+],
+"楼顶": [
+"lóu dǐng",
+"top of a building"
 ],
 "榴莲": [
 "liú lián",
@@ -7170,10 +7194,6 @@
 "每次": [
 "měi cì",
 "every time"
-],
-"比如": [
-"bǐ rú",
-"for example; for instance; such as"
 ],
 "比萨": [
 "bǐ sà",
@@ -8407,10 +8427,6 @@
 "shēng cí",
 "new word; word that is unfamiliar or not yet studied"
 ],
-"用中文怎么说": [
-"yòng zhōng wén zěn me shuō",
-"how do you say it in Chinese?"
-],
 "用来": [
 "yòng lái",
 "to be used for"
@@ -8490,6 +8506,10 @@
 "男装": [
 "nán zhuāng",
 "men's clothes"
+],
+"画图": [
+"huà tú",
+"to draw designs, maps; picture"
 ],
 "画家": [
 "huà jiā",
@@ -8591,6 +8611,10 @@
 "bái jiǔ",
 "baijiu, grain spirit"
 ],
+"百万": [
+"bǎi wàn",
+"million"
+],
 "百闻不如一见": [
 "bǎi wén bù rú yí jiàn",
 "seeing is believing"
@@ -8619,6 +8643,10 @@
 "pén",
 "basin; flower pot"
 ],
+"盏": [
+"zhǎn",
+"a small cup; classifier for lamps"
+],
 "盐水鸭": [
 "yán shuǐ yā",
 "Nanjing salted duck"
@@ -8638,6 +8666,10 @@
 "盖子": [
 "gài zi",
 "cover; lid; shell"
+],
+"盖楼": [
+"gài lóu",
+"to construct a building; to reply to a thread"
 ],
 "盘": [
 "pán",
@@ -8703,9 +8735,17 @@
 "shěng",
 "province; to save (money)"
 ],
+"省事": [
+"shěng shì",
+"to simplify matters; to save trouble"
+],
 "省级": [
 "shěng jí",
 "province-level"
+],
+"省钱": [
+"shěng qián",
+"to save money"
 ],
 "看一看": [
 "kàn yī kàn",
@@ -8763,6 +8803,10 @@
 "zhēn shi",
 "really (is)"
 ],
+"真棒": [
+"zhēn bàng",
+"super!; really great; wonderful"
+],
 "真正": [
 "zhēn zhèng",
 "genuine; real; true"
@@ -8774,6 +8818,10 @@
 "真的假的": [
 "zhēn de jiǎ de",
 "Seriously?"
+],
+"真相": [
+"zhēn xiàng",
+"the truth about something; the actual facts"
 ],
 "眼前": [
 "yǎn qián",
@@ -8842,6 +8890,10 @@
 "砍": [
 "kǎn",
 "to chop; to cut down; to throw something at somebody"
+],
+"砍树": [
+"kǎn shù",
+"to chop wood; to chop down trees"
 ],
 "研究": [
 "yán jiū",
@@ -9203,14 +9255,6 @@
 "suàn pán",
 "abacus"
 ],
-"算错": [
-"suàn cuò",
-"to add up wrong"
-],
-"管": [
-"guǎn",
-"to take care; to control; to manage"
-],
 "管理": [
 "guǎn lǐ",
 "to supervise; to manage; to administer"
@@ -9487,10 +9531,6 @@
 "lǜ mào zi",
 "green hat"
 ],
-"绿茶": [
-"lǜ chá",
-"green tea"
-],
 "绿豆": [
 "lǜ dòu",
 "mung bean"
@@ -9542,6 +9582,10 @@
 "网页": [
 "wǎng yè",
 "web page"
+],
+"罗海": [
+"Luó Hǎi",
+"Luo Hai (a name)"
 ],
 "罚款": [
 "fá kuǎn",
@@ -10383,6 +10427,10 @@
 "yào bù",
 "how about; or else"
 ],
+"要不然": [
+"yào bù rán",
+"otherwise; or else; or"
+],
 "要冲水": [
 "yào chōng shuǐ",
 "must flush"
@@ -10527,9 +10575,9 @@
 "xǔ duō",
 "many; a lot of; much"
 ],
-"设计": [
-"shè jì",
-"to design; to plan; design"
+"设计师": [
+"shè jì shī",
+"designer; architect"
 ],
 "证明": [
 "zhèng míng",
@@ -10683,6 +10731,10 @@
 "tán tán",
 "to discuss; to have a chat"
 ],
+"谢": [
+"xiè",
+"to thank; to apologize; to wither"
+],
 "谢啦": [
 "xiè la",
 "Thanks!"
@@ -10803,6 +10855,10 @@
 "zǒu kāi",
 "to leave; to walk away; to beat it"
 ],
+"走过": [
+"zǒu guò",
+"to walk past; to pass by"
+],
 "走进": [
 "zǒu jìn",
 "to enter"
@@ -10918,6 +10974,10 @@
 "跳绳": [
 "tiào shéng",
 "skipping rope"
+],
+"跳进": [
+"tiào jìn",
+"to plunge into; to jump into"
 ],
 "践踏": [
 "jiàn tà",
@@ -11067,10 +11127,6 @@
 "yùn",
 "to move; to transport; to use"
 ],
-"运动会": [
-"yùn dòng huì",
-"sports competition"
-],
 "运动员": [
 "yùn dòng yuán",
 "athlete"
@@ -11102,10 +11158,6 @@
 "这时候": [
 "zhè shíhòu",
 "At this moment"
-],
-"这是什么意思": [
-"zhè shì shén me yì si",
-"what does this mean?"
 ],
 "这种": [
 "zhè zhǒng",
@@ -11527,6 +11579,10 @@
 "zhǎng de",
 "to look (like); to grow"
 ],
+"长椅": [
+"cháng yǐ",
+"bench"
+],
 "长江三峡": [
 "Cháng jiāng Sān xiá",
 "Three Gorges of the Yangtze"
@@ -11558,6 +11614,10 @@
 "闭馆": [
 "bì guǎn",
 "to be closed"
+],
+"问号": [
+"wèn hào",
+"question mark; unknown factor; unsolved problem"
 ],
 "闲不住": [
 "xián bu zhù",
@@ -11710,6 +11770,10 @@
 "难道": [
 "nán dào",
 "could it be that…?"
+],
+"难闻": [
+"nán wén",
+"unpleasant smell; stink"
 ],
 "难题": [
 "nán tí",
@@ -12222,10 +12286,6 @@
 "麻将馆": [
 "má jiàng guǎn",
 "mahjong parlour"
-],
-"麻烦": [
-"má fan",
-"trouble; inconvenience; inconvenient"
 ],
 "麻烦你了": [
 "má fán nǐ le",

@@ -1,0 +1,152 @@
+# The architect: eight episodes around an old factory, and a visit later in life. After the German game; the plans are put together in 77-arch.js.
+
+# arch1|✏️|第一张图|The first drawing
+bild 📐 ☕ | xia9
+xia9: 欢迎你！设计房子的人，不是先画，是先听。|Welcome! People who design houses don't draw first, they listen.
+? 应该先做什么？|What do you do first?|先听客人说|listen to the client|先画图|draw|先算钱|work out the money
+xia9: 你的第一个工作很小，真的很小。这个客人不会说话。|Your first job is small, really small. This client can't speak.
+bild 🐕 🌳 | hua9
+hua9: 我的狗旺旺需要一个房子！要暖和，要干，它还想看见马路。|My dog Wangwang needs a house! It has to be warm and dry, and he wants to see the street.
+? 门应该开在哪边？|On which side should the door be?|马路那边|the side of the street|花园那边|the side of the garden|房顶上面|on the roof
+! 狗的房子做成什么样？|What will the dog house be like?
+- 小小的，很暖和，只给旺旺住。|Small and warm, just for Wangwang.|klein ruf+3|它已经躺在里面了！叫它出来，它也不出来。|He's lying in it already! I call him, but he won't come out.
+- 大一点儿，旺旺和您都能进去。|A bit bigger, so that you both fit in.|gross ruf+3|你怎么知道打雷的时候我会去陪它？|How did you know that I keep him company when it thunders?
+bild 📐 🖊️ | nan9
+nan9: 我是小南，坐在你旁边。下面是给人住的房子了。|I'm Xiao Nan, I sit next to you. Now comes a home for people.
+= plan 4 3
+
+# arch2|👨‍👩‍👧|四个人，五个愿望|Four people, five wishes
+bild 🏡 📝 | bba9
+bba9: 我们终于要 盖 房子 了！我只想要一个大厨房，别的都不要。|We're building at last! I only want a big kitchen, nothing else.
+mma9: 我想要一个房间，谁都不能进来。|I'd like a room that nobody can come into.
+duo9: 我要一个滑梯，从我的床 一直 到 厨房！|I want a slide, all the way from my bed to the kitchen!
+yye9: 我老了，不想爬楼梯。门口有一把椅子就够了。|I'm old and don't want to climb stairs. A chair outside the door is enough for me.
+? 谁应该住在一楼？|Who should live on the ground floor?|爷爷|the grandfather|妈妈|the mother|孩子|the child
+? 妈妈想要什么？|What does the mother want?|一个自己的房间|a room of her own|一个大家的房间|a room for everybody|一个自己的厨房|a kitchen of her own
+! 钱不够，不能什么都做。你怎么说？|There isn't enough money for everything. What do you say?
+- 滑梯比楼梯便宜。|A slide is cheaper than a staircase.|rutsche ruf+4|太好了！那我的房间小一点儿也没关系。|Great! Then I don't mind if my room is a bit smaller.
+- 每个人一个愿望，谁也不能有两个。|One wish each, nobody gets two.|gerecht ruf+4|好吧，这样很公平。|All right, that's fair.
+= plan 6 4
+
+# arch3|🏭|老鞋厂|The old shoe factory
+bild 🏭 🐦 | xia9
+xia9: 这里以前是做鞋的工厂，已经空了三十年。|They used to make shoes in this factory. It has been empty for thirty years.
+> 老鞋厂怎么办？我们在找好办法！|What to do with the old shoe factory? We're looking for good ideas!
+> 要有四十套房子和一个幼儿园，最多花 六千万 元。|Forty flats and a nursery school, sixty million yuan at most.
+> 请在三月一号以前把图交给我们。|Please hand in your drawings before 1 March.
+? 什么是不可以的？|What is not allowed?|花 七千万|spending 70 million|花 五千万|spending 50 million|二月交图|handing in the drawings in February
+bild 🏭 🧓 | he9
+he9: 我爸爸在这里工作过，我也是在这个大门口认识我老婆的。千万别拆！|My father worked here, and I met my wife at this gate. Whatever you do, don't pull it down!
+bild 🏭 💰 | jin9
+jin9: 老房子只会花钱。拆了，盖 新 的，又快又省事。|Old buildings only cost money. Pull it down and build a new one, that's quick and easy.
+? 老何为什么不想拆？|Why doesn't Lao He want it pulled down?|这里有他的回忆|his memories are here|他想买这个工厂|he wants to buy the factory|他还在这里上班|he still works here
+! 你有什么建议？|What do you suggest?
+- 外面的墙不动，里面都换成新的。|The outer walls stay, inside everything will be new.|mauern|这样比较难，不过会更漂亮。|That's harder, but it will be more beautiful.
+- 盖 新 的，可是把老大门 留 下来。|We'll build new, but keep the old gate.|tor|把大门 留 下来，这个想法真聪明。|Keeping the gate, that's a really clever idea.
+= plan 6 4
+
+# arch4|🌳|一棵老树|An old tree
+bild 🌳 🚗 | nan9
+nan9: 我们赢了！他们选了我们的图！只有一个问题，它已经两百岁了。|We've won! They chose our drawing! There's only one problem, and it's two hundred years old.
+* 要建停车场的地方，有一棵很大的老树。|Where the car park is supposed to go, there is a big old tree.
+? 老树在哪儿？|Where is the old tree?|在要建停车场的地方|where the car park is to be built|在停车场后面|behind the car park|在旧停车场旁边|next to the old car park
+bild 🌳 🪧 | hua9
+hua9: 我小时候就在这棵树下面玩。谁想砍树，先跟我说！|I played under this tree when I was little. Whoever wants to cut it down has to talk to me first!
+! 你怎么改图？|How do you change the drawing?
+- 把停车场放到地下。|The car park goes underground.|baum ruf+8|要多花两百万，可是这样做是对的。|That costs two million more, but it's the right thing to do.
+- 只能把树砍了，再种十棵新的。|The tree has to go, and we plant ten new ones.|keinbaum ruf-8|十棵小树，也没有这一棵凉快。|Ten little trees don't give as much shade as this one.
+bild 📐 📞 | xia9
+xia9: 好，现在客人要改图了。客人总是要改图的。|Right, now the clients want changes. Clients always want changes.
+= swap9 3
+
+# arch5|📑|选哪家公司|Which company?
+bild 📑 🧮 | xia9
+xia9: 有三家公司想盖这个楼。都 看 清楚，最下面的小字也要看。|Three companies want to build it. Read it all carefully, the small print at the bottom too.
+> 快快公司：五千 二百万，十二个月盖好。以后修理要另外付钱。|Kuaikuai Company: 52 million, finished in twelve months. Later repairs cost extra.
+> 兄弟公司：五千 七百万，十八个月盖好。五年以内免费修理。|Brothers Company: 57 million, finished in eighteen months. Free repairs for five years.
+> 黄金公司：六千 五百万，十五个月盖好。十年以内免费修理。|Gold Company: 65 million, finished in fifteen months. Free repairs for ten years.
+? 哪家公司太贵了？|Which company is too expensive?|黄金公司|Gold|快快公司|Kuaikuai|兄弟公司|Brothers
+? 快快公司有什么问题？|What is the catch with Kuaikuai?|坏了要自己花钱修|you pay for repairs yourself|坏了他们免费修|they repair for free|盖得太慢了|they build too slowly
+! 你选哪家？|Whom do you choose?
+- 兄弟公司，慢 一点儿，可是放心。|Brothers, a bit slower, but I'll sleep well.|garantie ruf+3|他们兄弟俩我认识，选得好。|I know the two brothers, good choice.
+- 快快公司，又快又便宜。|Kuaikuai, quick and cheap.|blitz ruf-1|希望你是对的。请在这儿签字。|I hope you're right. Please sign here.
+= plan 6 5
+
+# arch6|📏|两厘米|Two centimetres
+bild 🏗️ 📏 | sun9
+sun9: 设计师，您来看看！幼儿园的门都太窄了。|Come and have a look! The doors in the nursery school are all too narrow.
+> 五月三号的图：门宽七十八厘米。|Drawing of 3 May: doors 78 centimetres wide.
+> 规定：轮椅要进去，门最少要宽八十厘米。|Rule: for a wheelchair to get in, a door must be at least 80 centimetres wide.
+? 差多少？|How much is missing?|两厘米|two centimetres|八厘米|eight centimetres|两米|two metres
+* 这张图是你画的，数字也是你自己写的。|You drew this plan, and you wrote the number yourself.
+! 你怎么说？|What do you say?
+- 是我的错。请 把 门 都 换成新的。|It was my mistake. Please put in new doors everywhere.|ehrlich ruf+6|好。现在换，比开门以后换好。|Good. Better now than after the opening.
+- 才两厘米，没有人会发现的。|Only two centimetres, nobody will notice.|schmal ruf-3|听您的，不过我要 写 下来。|As you wish, but I'm writing it down.
+( blitz
+sun9: 还有一件事：地下室的墙是湿的。快快公司说这很正常。|One more thing: the wall in the basement is wet. Kuaikuai says that's quite normal.
+? 快快公司怎么说？|What does Kuaikuai say?|墙湿是正常的|a wet wall is normal|墙不湿|the wall isn't wet|湿的墙很贵|wet walls are expensive
+! 湿的墙怎么办？|What do you do about the wet wall?
+- 马上请人来修。|Get somebody to repair it at once.|trocken|花点儿钱，以后就放心了。|It costs a bit, but then you needn't worry.
+- 先等等，看看再说。|Wait and see for now.|nass|水可不会等您。|Water won't wait for you.
+)
+= swap9 3
+
+# arch7|🧨|封顶了|The roof is on
+bild 🏗️ 🧨 | sun9
+sun9: 楼顶盖好了！今天封顶，要好好热闹一下。上来吧，小心点儿！|The roof is on! Today we celebrate the topping-out. Come up, but be careful!
+* 楼顶上挂着红布，大家放鞭炮，还往下扔糖。|Red cloth hangs from the roof, people set off firecrackers and throw sweets down.
+sun9: 糖一定要接住，接住的人今年有好运！|You have to catch the sweets, whoever catches one will be lucky this year!
+? 什么人会有好运？|Who will be lucky?|接住糖的人|whoever catches a sweet|扔糖的人|whoever throws the sweets|挂红布的人|whoever hangs up the cloth
+! 大家请你 说 两 句。你说什么？|You are asked to say a few words. What do you say?
+- 我要谢谢每天在这里工作的人。|I'd like to thank the people who work here every day.|dank ruf+4|这样 的 话，我们第一次听到。一般人只谢老板。|We've never heard anybody say that. People usually only thank the boss.
+- 有人在里面笑，房子才算盖好了。|A house is only finished when somebody laughs in it.|lacht ruf+4|那今天就算盖好了。你听，下面都在笑！|Then it's finished today. Listen, they're all laughing down there!
+( baum
+bild 🌳 🎶 | hua9
+hua9: 今天晚上大家又在老树下面跳舞。来吧，你也来！|Tonight everybody is dancing under the old tree again. Come on, you too!
+)
+( keinbaum
+* 十棵小树站成 一 排，有一棵已经长出了叶子。|Ten little trees stand in a row. One of them already has leaves.
+)
+
+# arch8|🌿|十年以后|Ten years later
+bild 🏘️ 🌿 | nan9
+nan9: 夏老师退休了，公司交给我们两个人了！|Mrs Xia has retired and handed the company over to the two of us!
+( schmal
+bild 🏘️ 🧑‍🦽 | duo9
+duo9: 我朋友坐轮椅，进不了幼儿园的门。这是谁设计的？|My friend is in a wheelchair and can't get through the nursery school door. Who designed that?
+! 你怎么回答？|What do you answer?
+- 是我。明天我们就去换门。|I did. We'll go and change the doors tomorrow.|wieder ruf+6|真的吗？那我告诉她，她 可以 来 了！|Really? Then I'll tell her she can come!
+- 那是以前的 图 画 错 了。|That was a mistake on an old drawing.|ruf-4|那为什么现在还没改？|Then why hasn't it been changed yet?
+)
+( nass
+* 地下室的味道很难闻。现在修，要花当时 三 倍 的钱。|The basement smells awful. Repairing it now costs three times as much as back then.
+? 当时怎么做最省钱？|What would have been cheapest back then?|马上修|repairing it at once|晚一点儿修|repairing it later|再等几年|waiting a few more years
+)
+( baum
+* 老树下面放了一把长椅，老何和他老婆坐在那儿吃冰淇淋。|There is a bench under the old tree. Lao He and his wife are sitting there eating ice cream.
+)
+( tor
+* 老大门还在，每天早上有一百个孩子从这里走过。|The old gate is still there. Every morning a hundred children walk through it.
+)
+( mauern
+* 老墙里面现在有四十个家。有一家的门上还挂着一双工厂的旧鞋。|There are forty homes inside the old walls now. On one of the doors hangs a pair of old shoes from the factory.
+)
+! 你下一个想设计什么？|What would you like to design next?
+- 一个老人和年轻人一起住的楼|a building where old and young live together|altjung|我 去 拿 一张大纸。|I'll get a big sheet of paper.
+- 给我自己盖一个家|a home for myself, at last|selbst|要有滑梯哦！|With a slide, of course!
+
+# mem_arch|📐|那张旧图|The old drawing
+bild 📐 ☕ | nan9
+nan9: 看看我找到了什么：你的第一张图！旺旺的房子！|Look what I've found: your very first drawing! The house for Wangwang!
+? 第一张图是给谁画的？|Who was the first drawing for?|给一只狗|for a dog|给一只猫|for a cat|给一家人|for a family
+( klein
+nan9: 那个小房子还在，现在里面住着一只小猫。|The little house is still there. Now a kitten lives in it.
+)
+( gross
+nan9: 那个房子还在，下雨的时候，孩子们都坐在里面。|The house is still there. When it rains, the children all sit in it.
+)
+bild 📐 👩‍🎓 | duo9
+duo9: 我是小朵，要滑梯的那个孩子！我现在在大学学设计。你猜是为什么？|I'm Xiao Duo, the child who wanted the slide! I'm studying design now. Guess why.
+! 你想对她说什么？|What would you like to tell her?
+- 先听别人说，再开始画。|Listen to people first, then draw.|froh mem|这句话我每天都记着！|I remember that every day!
+- 每个门都要量两次。|Measure every door twice.|froh mem|两次？我 量 三 次！|Twice? I measure three times!

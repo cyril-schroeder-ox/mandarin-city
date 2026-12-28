@@ -72,11 +72,13 @@ const AUDIO=[['life-audio',new URL('audio/',location.href).pathname,''],['mgr-au
 const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(16).padStart(8,'0')};
 /* Lines by their bare characters, see 51-listen.js. A letter before a line names who says it: B a man, C a boy. */
 const LINES={};
-async function clip(t,who=''){t=who?who+':'+t:DICT[t]?t:LINES[t.replace(/[^\u4e00-\u9fff]/g,'')]||t;for(const [cache,dir,pre] of AUDIO)try{if(!window.caches||!await caches.has(cache))continue;const c=await caches.open(cache);if(!AUX[dir]){const r=await c.match(dir+'index.json');if(!r)continue;AUX[dir]=await r.json()}
+async function clip(t,who=''){const l=!who&&!DICT[t]&&LINES[t.replace(/[^\u4e00-\u9fff]/g,'')];return await clip1(who?who+':'+t:l&&key9(l)==key9(t)?l:t)||(who||t[1]==':'?null:clip1('L:'+key9(t)))}
+async function clip1(t){for(const [cache,dir,pre] of AUDIO)try{if(!window.caches||!await caches.has(cache))continue;const c=await caches.open(cache);if(!AUX[dir]){const r=await c.match(dir+'index.json');if(!r)continue;AUX[dir]=await r.json()}
  const e=AUX[dir].c[pre+fnv(t)];if(!e)continue;const f=dir+AUX[dir].packs[e[0]].f;if(!PK[f]){const r=await c.match(f);if(!r)continue;PK[f]=await r.blob()}return PK[f].slice(e[1],e[1]+e[2],'audio/webm')}catch(e){}return null}
 /* The list is stored last: once it is there, every recording in it is. */
-async function getAudio(){if(!navigator.serviceWorker||!window.caches||!navigator.onLine||navigator.connection?.saveData)return;try{const [cache,dir]=AUDIO[0],r=await fetch(dir+'index.json',{cache:'no-cache'});if(!r.ok)return;const x=await r.clone().json(),c=await caches.open(cache);
- for(const p of x.packs)if(!await c.match(dir+p.f)){/* not while someone walks: storing them drops frames */while(moving||performance.now()-walked9<1500)await new Promise(r=>setTimeout(r,400));const q=await fetch(dir+p.f);if(!q.ok)return;await c.put(dir+p.f,q)}await c.put(dir+'index.json',r);AUX[dir]=x;for(const k of await c.keys())if(!k.url.endsWith('index.json')&&!x.packs.some(p=>k.url.endsWith(p.f)))await c.delete(k);navigator.storage?.persist?.()}catch(e){}}
+let tries9=0;/* a download that broke off goes on where it was, a little later each time */const retry9=()=>{if(++tries9<6)setTimeout(getAudio,tries9*30000)};
+async function getAudio(){if(window.noAudio||!navigator.serviceWorker||!window.caches||!navigator.onLine||navigator.connection?.saveData)return;try{const [cache,dir]=AUDIO[0],r=await fetch(dir+'index.json',{cache:'no-cache'});if(!r.ok)return;const x=await r.clone().json(),c=await caches.open(cache);
+ for(const p of x.packs)if(!await c.match(dir+p.f)){/* not while someone walks: storing them drops frames */while(moving||performance.now()-walked9<1500)await new Promise(r=>setTimeout(r,400));const q=await fetch(dir+p.f);if(!q.ok)return retry9();await c.put(dir+p.f,q)}await c.put(dir+'index.json',r);AUX[dir]=x;for(const k of await c.keys())if(!k.url.endsWith('index.json')&&!x.packs.some(p=>k.url.endsWith(p.f)))await c.delete(k);navigator.storage?.persist?.()}catch(e){retry9()}}
 setTimeout(getAudio,4000);addEventListener('online',()=>setTimeout(getAudio,2000));
 /* The player's own speed, for everything that is said. The pitch, and with it the tones, stays the same. */
 let slow9=1;   // below 1 while a line is said again more slowly
@@ -85,7 +87,7 @@ const dial=()=>`<label class="dial9">🐢<input type="range" min=".5" max="1.3" 
 document.addEventListener('input',e=>{if(!e.target.closest?.('.dial9'))return;G.rate=Math.round(e.target.value*20)/20;for(const d of document.querySelectorAll('.dial9')){d.lastChild.textContent=G.rate+'×';if(d.children[0]!=e.target)d.children[0].value=G.rate}if(aud)aud.playbackRate=G.rate;save()});
 let spoke9=-1e9;   // when something was last said aloud
 async function speak(t,who=''){spoke9=performance.now();const b=await clip(t,who)||who&&await clip(t);if(b){aud=aud||new Audio();aud.preservesPitch=true;aud.defaultPlaybackRate=RATE();if(aud.src)URL.revokeObjectURL(aud.src);aud.src=URL.createObjectURL(b);aud.playbackRate=RATE();await aud.play().catch(()=>{});return}
- try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='zh-CN';u.rate=RATE();const v=speechSynthesis.getVoices().find(v=>/^zh[-_]CN/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+ if(t[1]==':')return; try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='zh-CN';u.rate=RATE();const v=speechSynthesis.getVoices().find(v=>/^zh[-_]CN/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
 
 const svg=(p,v=24)=>`<svg viewBox="0 0 ${v} ${v}" aria-hidden="true">${p}</svg>`;
 const I={spk:svg('<path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/>'),x:svg('<path d="M6 6l12 12M18 6L6 18" class="s"/>'),go:svg('<path d="M9 5l7 7-7 7" class="s"/>'),

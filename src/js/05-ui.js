@@ -37,7 +37,7 @@ function art(place,who,extra){curArt=[place,who,extra];paintArt()}
 let curArt=null;
 /* A sentence with a known English gets a button for it, unless it is a choice or has one already. */
 const enBtn=e=>`<button class="en" data-en="${esc(e)}">EN</button>`;
-function addEN(root){for(const s of root.querySelectorAll('.zh[data-tr]')){if(!/[。！？]\s*$/.test(s.textContent)||s.closest('button,.row,.tile,.say,.goal9,.msgs,h1,h2,h3,summary')||s.parentElement.querySelector(':scope>.en,:scope>.hint')||s.closest('.board1,.slip')?.parentElement.querySelector('.en'))continue;s.insertAdjacentHTML('afterend',enBtn(s.dataset.tr))}}
+function addEN(root){for(const s of root.querySelectorAll('.zh[data-tr]')){if(!/[。！？]\s*$/.test(s.textContent)||s.closest('button,.row,.tile,.say,.goal9,.msgs,h1,h2,h3,summary')||s.parentElement.querySelector(':scope>.en,:scope>.hint')||s.closest('.board1,.slip')?.parentElement.querySelector('.en'))continue;s.insertAdjacentHTML('afterend',enBtn(s.dataset.tr))}hearAll9(root)}
 /* The picture gives way when a screen would not fit: nobody should have to scroll to reach the button. It stays small for the rest of the scene,
    except when the picture itself is what to tap. */
 let artH=0;
@@ -60,7 +60,7 @@ function ask(top,rows,o={}){if(isQuiz(rows,o)){const W=unmetIn(top,rows);if(W.le
 function askNow(top,rows,{bar='',cls='',leave=true}={}){$('leave').hidden=!leave;$('body').classList.remove('enl');$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`<button class="tile" data-i="${i}">${r[0]}</button>`:r[2]=='head'?`<h3>${r[0]}</h3>`:`<div class="row ${r[2]||''}"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="Choose">${I.go}</button></div>`).join('')+`</div>`+bar;addEN($('body'));$('body').scrollTop=0;hud();fit(!rows.length&&!bar);
  return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label='OK')=>ask(top,[],{bar:`<button class="btn red wide" data-next>${label}</button>`,leave:false});
-function answer(k,v){const a=askRes;if(!a)return;if(k=='pick')chosen9();askRes=null;closeWord();a[k](v)}
+function answer(k,v){const a=askRes;if(!a)return;if(k=='pick'){chosen9();const r=a.rows?.[v]?.[1];if(ANS!=null&&(r===ANS||ANS=='ok'&&r?.ok))right9()}askRes=null;closeWord();a[k](v)}
 $('body').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)b.classList.add('hit');if(b)answer('pick',+b.dataset.i);else if(e.target.closest('[data-next]'))answer('next')});
 $('leave').addEventListener('click',()=>answer('leave'));
 document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b){const s=b.nextElementSibling;if(b.classList.toggle('on')){if(s?.classList.contains('ens'))s.hidden=false;else{const free=calm()||inBook;if(!free)pass(10);b.insertAdjacentHTML('afterend',`<span class="ens">${esc(b.dataset.en)}${free?'':' <i class="cost">+10 min</i>'}</span>`)}if($('body').contains(b)&&!artHit)fit(false)}else if(s)s.hidden=true;return}

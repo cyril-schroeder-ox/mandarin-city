@@ -53,10 +53,10 @@ function told9(w,look){const B=$('body'),b=B.querySelector('.hit'),A=b&&!b.query
  if(L?.querySelector('.blank')&&chars9(A)){const t=bareOf(L,A);if(!look)for(const g of L.querySelectorAll('.blank')){g.textContent=A;g.classList.add('full9')}return [t,L]}
  if(chars9(A)&&!YES9.test(A.replace(/[^\u4e00-\u9fff]/g,'')))return [A,b,L];if(L)return [bareOf(L),L];return [String(w||'').replace(/\s/g,''),null]}
 /* Its recordings, in one piece or sentence by sentence; none when a part has none. */
-async function clips9(t,who=''){const w=LINES[t.replace(/[^\u4e00-\u9fff]/g,'')];for(const L of [[w||t],cut9(t),[t.replace(/[^\u4e00-\u9fff]/g,'')]]){if(!L.length)continue;const ok=await Promise.all(L.map(x=>clip(x,who).then(b=>b||who&&clip(x))));if(ok.every(Boolean))return L}
- /* Put together while playing and never recorded as a whole: by its parts, then the voice of the device, then word by word. */
+async function clips9(t,who='',words=0){const w=LINES[t.replace(/[^\u4e00-\u9fff]/g,'')];for(const L of [[w||t],cut9(t),[t.replace(/[^\u4e00-\u9fff]/g,'')]]){if(!L.length)continue;const ok=await Promise.all(L.map(x=>clip(x,who).then(b=>b||who&&clip(x))));if(ok.every(Boolean))return L}
+ /* Put together while playing and never recorded as a whole: by its parts, then the voice of the device, then word by word, which is slow and only for the speaker buttons. */
  const has=async L=>L.length&&(await Promise.all(L.map(x=>clip(x)))).every(Boolean)?L:null,part=t.replace(/[“”《》【】]/g,'').split(/[，、；：。！？,.!?:\s]+(?=.*[\u4e00-\u9fff0-9])|[。！？]$/).map(x=>x?.replace(/ /g,'')).filter(Boolean);
- if(!/[\u4e00-\u9fff]/.test(t))return null;const all=[];for(const x of part)all.push(await has([x])||await has(words9(x)));
+ if(!/[\u4e00-\u9fff]/.test(t))return null;const all=[];for(const x of part)all.push(await has([x])||words&&await has(words9(x)));
  if(part.length>1&&all.every((L,i)=>L?.length==1&&L[0]==part[i]))return part;if(window.speechSynthesis?.getVoices().some(v=>/^zh[-_]CN/i.test(v.lang)))return [t];return all.every(Boolean)?all.flat():null}
 /* The words of a piece, numbers up to 9999 read as numbers, longer ones digit by digit. */
 const count9=n=>n<100?numZh(n):n<1000?`${numZh(n/100|0)} 百${n%100?(n%100<10?' 零 ':' ')+(n%100>9&&n%100<20?'一 ':'')+numZh(n%100):''}`:`${numZh(n/1000|0)} 千${n%1000?(n%1000<100?' 零 ':' ')+count9(n%1000):''}`;

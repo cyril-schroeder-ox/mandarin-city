@@ -16,7 +16,7 @@ const plan9t=(p,on)=>p.map((k,i)=>[`<span class="rm9${on==i?' on':''}">${k?`<i>$
 PART9.plan=async(S,k='6',m='4')=>{const n=+k/2,R=shuffle(ROOM9.map(r=>r[0])).slice(0,+k),{L,p:sol}=wishes9(R,n,+m),p=Array(+k).fill(''),B=$('scene'),box=res=>`<div class="wun9">${L.map((w,i)=>`<div class="say"><p>${res?res[i]?'✓ ':'✗ ':''}${qz(w.z)}</p>${enBtn(w.e)}</div>`).join('')}</div>`,head=hudline(qz('画 图'),'📐');let tries=0,on=null,res=null;
  for(const r of R)if(!taught(r)){ANS=null;await tell(card(r));teach(r)}B.classList.add('noart');
  try{for(;;){const free=R.filter(r=>!p.includes(r)),full=!free.length;/* the test plays the plan that was drawn first */ANS=on==null&&full&&p.every((r,i)=>r==sol[i])?'ok':on!=null&&on[0]=='r'?'p'+sol.indexOf(on.slice(1)):on!=null?'p'+sol.indexOf(p[+on.slice(1)]):free.length?'r'+free[0]:'p'+p.findIndex((r,i)=>r!=sol[i]);
-   const a=await ask(head+box(res)+north9,[...plan9t(p,on?.[0]=='p'?+on.slice(1):null),...free.map(r=>[`<span class="${on=='r'+r?'pk9':''}">${rm9(r)[1]} ${zt(r)}</span>`,'r'+r,'tile']),...(full&&!on?[[`<b class="ok9">${qz('画 好 了')}</b>`,'ok','tile']]:[])],{cls:`arch9 c${n}`,menu:1,cold:1});cand9=null;
+   const a=await ask(head+box(res)+north9,[...plan9t(p,on?.[0]=='p'?+on.slice(1):null),...free.map(r=>[`<span class="${on=='r'+r?'pk9':''}">${rm9(r)[1]} ${zt(r)}</span>`,'r'+r,'tile']),...(full&&!on?[[`<b class="ok9">${qz('画 好 了')}</b>`,'ok','tile']]:[])],{cls:`arch9 c${n}`,menu:1,cold:1});if(a[0]!='r')cand9=null;
    if(a=='ok'){tries++;res=L.map(w=>w.ok(p,n));if(res.every(Boolean)||tries>1)break;continue}
    if(a[0]=='r'){on=on==a?null:a;continue}
    const i=+a.slice(1);if(on==null){on=p[i]?a:null;continue}if(on[0]=='r'){p[i]=on.slice(1);on=null}else{const j=+on.slice(1);[p[i],p[j]]=[p[j],p[i]];on=null}}

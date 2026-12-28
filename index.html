@@ -4370,7 +4370,7 @@ async function clip1(t){for(const [cache,dir,pre] of AUDIO)try{if(!window.caches
  const e=AUX[dir].c[pre+fnv(t)];if(!e)continue;const f=dir+AUX[dir].packs[e[0]].f;if(!PK[f]){const r=await c.match(f);if(!r)continue;PK[f]=await r.blob()}return PK[f].slice(e[1],e[1]+e[2],'audio/webm')}catch(e){}return null}
 /* The list is stored last: once it is there, every recording in it is. */
 let tries9=0;/* a download that broke off goes on where it was, a little later each time */const retry9=()=>{if(++tries9<6)setTimeout(getAudio,tries9*30000)};
-async function getAudio(){if(!navigator.serviceWorker||!window.caches||!navigator.onLine||navigator.connection?.saveData)return;try{const [cache,dir]=AUDIO[0],r=await fetch(dir+'index.json',{cache:'no-cache'});if(!r.ok)return;const x=await r.clone().json(),c=await caches.open(cache);
+async function getAudio(){if(window.noAudio||!navigator.serviceWorker||!window.caches||!navigator.onLine||navigator.connection?.saveData)return;try{const [cache,dir]=AUDIO[0],r=await fetch(dir+'index.json',{cache:'no-cache'});if(!r.ok)return;const x=await r.clone().json(),c=await caches.open(cache);
  for(const p of x.packs)if(!await c.match(dir+p.f)){/* not while someone walks: storing them drops frames */while(moving||performance.now()-walked9<1500)await new Promise(r=>setTimeout(r,400));const q=await fetch(dir+p.f);if(!q.ok)return retry9();await c.put(dir+p.f,q)}await c.put(dir+'index.json',r);AUX[dir]=x;for(const k of await c.keys())if(!k.url.endsWith('index.json')&&!x.packs.some(p=>k.url.endsWith(p.f)))await c.delete(k);navigator.storage?.persist?.()}catch(e){retry9()}}
 setTimeout(getAudio,4000);addEventListener('online',()=>setTimeout(getAudio,2000));
 /* The player's own speed, for everything that is said. The pitch, and with it the tones, stays the same. */
@@ -4857,7 +4857,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version f132441</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version ab0b4d5</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 

@@ -1,7 +1,7 @@
 /* ---------- the same life on several devices ----------
    How this game's progress is merged, and its sheet; the helper is 56-sync.js, the same file in every game.
    A life is one thing: its day, street, errands and money come whole from the copy that got further. What was learned is merged word by word. */
-const LIFE9='stage age since d t money food energy mood x y bag home room tasks msgs step job sent wx wx2 wish ill med friends newd lastReq lastMeet req todo fest fday fd fresh opened ate wait turn album farewell fate offer join lastW lastGame nday block cal9 lok base lives seenIntro look pet pets petno car cars like tst tsd major eps ill9 tea9 caf9 off9 haus'.split(' ');
+const LIFE9='stage age since d t money food energy mood x y bag home room tasks msgs step job sent wx wx2 wish ill med friends newd lastReq lastMeet req todo fest fday fd fresh opened ate wait turn album farewell fate offer join lastW lastGame nday block cal9 lok base lives seenIntro look pet pets petno car cars like tst tsd major eps ill9 tea9 caf9 off9 haus eat'.split(' ');
 const split9=g=>{const o={life:{}};for(const k in g)(LIFE9.includes(k)?o.life:o)[k]=g[k];return o},whole9=({life,...o})=>({...fresh(),...o,...life});
 const later9=(f)=>(l,r)=>{const a=f(l),b=f(r);for(const i in a)if(a[i]!=b[i])return a[i]>b[i]?l:r;return l};
 /* A word or expression: what the later answer said about it, and the sum of all right answers. */

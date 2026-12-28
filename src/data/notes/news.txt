@@ -1,0 +1,275 @@
+# The journalist: ten episodes, one big case (from the German game). The writer of the nameless letter always writes 在 where 再 belongs.
+# Families: 冯 is the treasurer, 吕 the pool attendant, 白 the mayor, 柯 the chairman. Clues and the special parts are in 78-news.js.
+
+# news1|📰|第一天|The first day
+bild 📰 ☕ | tian9
+tian9: 欢迎来到《城市报》！我们有 三 条 规矩：先问，再查，最后写。|Welcome to the City Paper! We have three rules: first ask, then check, and write last.
+? 写以前要先做什么？|What do you do before you write?|先查清楚|check it all|先印出来|print it|先告诉大家|tell everybody
+tian9: 从 小 的 开始吧。给每条新闻找一个对的标题。|Start small. Find the headline that is true for each news item.
+= headl 3
+bild 📰 📷 | mei9
+mei9: 我是小梅，我 拍 照片。跟 我 去 游泳馆吧，那儿今天很热闹！|I'm Xiao Mei, I take the photos. Come to the swimming pool with me, it's lively there today!
+bild 🏊 🎈 | ke9
+ke9: 你好，我姓柯。游泳馆快要关门了，所以大家捐了六十万元。星期六把钱交给城市，游泳馆就不用关了！|Hello, my name is Ke. The pool is about to close, so people gave 600,000 yuan. On Saturday the city gets the money, and the pool can stay open!
+? 大家为什么捐钱？|Why did people give money?|为了游泳馆不关门|so that the pool stays open|为了游泳馆不搬家|so that the pool doesn't move|为了游泳馆不开门|so that the pool doesn't open
+! 你还想问柯先生什么？|What else do you ask Mr Ke?
+- 这么多钱，谁来管？|Who looks after so much money?|geldfrage ruf+3|冯姐管钱，还有我。每次花钱，都要两个人签字。|Feng does, and I do. Whenever money is spent, two people have to sign.
+- 您自己喜欢游泳吗？|Do you like swimming yourself?|nett|我？我根本不会游泳。千万别告诉别人！|Me? I can't swim at all. Please don't tell anybody!
+> 谢谢你来看我们！我下星期在给你打电话。欢迎在来！|Thank you for visiting us! I'll call you again next week. Do come again!
+> 柯先生|Mr Ke
+* 柯先生的卡片上有两个字写错了，不过你没说什么。|There are two wrong characters on Mr Ke's card, but you say nothing.
+? “欢迎在来”应该怎么写？|How should “欢迎在来” be written?|欢迎再来|Do come again|欢迎才来|(does not exist)|欢迎在这儿|(does not exist)
+
+# news2|💰|钱不见了|The money is gone
+bild 🏊 🎤 | bai9
+bai9: 大家好！今天是我们城市的好日子。|Hello everybody! Today is a good day for our city.
+bild 🏊 🎤 | ke9
+ke9: 对不起，白市长……出大事了。账户里 一 分 钱 也没有了！|I'm sorry, Mayor Bai … Something terrible has happened. There isn't a cent left in the account!
+* 没有人说话了。小梅拍了一张照片，上面有四张脸：白市长、柯先生、冯姐和吕师傅。|Nobody says anything any more. Xiao Mei takes a photo with four faces on it: Mayor Bai, Mr Ke, Feng and Lü, the pool attendant.
+> 银行的单子|A paper from the bank
+> 星期四下午四点：六十万元，付给海景公司|Thursday, 4 p.m.: 600,000 yuan, paid to the Haijing Company
+> 签字：冯、柯|Signed: Feng, Ke
+? 钱去哪儿了？|Where did the money go?|付给了 一 家 公司|it was paid to a company|还给了大家|it was given back to people|从 一 家 公司 来的|it came from a company
+= clue konto unterschrift
+bild 📰 📌 | tian9
+tian9: 这已经不是小新闻了，这是你的大案子！你找到的东西，都放在这面墙上。|This isn't small news any more, this is your big case! Whatever you find goes on this wall.
+tian9: 记住：没查清楚以前，只能写“据说”和“可能”。|Remember: until everything is checked, we only write "it is said" and "possibly".
+= sure 3
+! 今天你怎么写？|What do you write today?
+- 六十万元不见了，警察正在找。|600,000 yuan have disappeared. The police are looking for them.|ruf+5|又短又清楚，都查过了。就应该这样写！|Short and clear, and all of it checked. That's how it's done!
+- 是自己人偷了钱吗？|Did one of their own steal the money?|frech ruf-2|加一个问号，什么都可以说。小心点儿！|With a question mark you can say anything. Careful!
+
+# news3|🚗|一辆新车|A new car
+bild ☕ 🚗 | feng9
+feng9: 大家看我的样子，好像我是小偷。十二年了，每 一 分 钱 我都数得清清楚楚！|People look at me as if I were a thief. For twelve years I've counted every single cent!
+feng9: 星期四我根本不在这儿。我 去 苏州 看我妈妈了。|On Thursday I wasn't even here. I went to Suzhou to see my mother.
+? 要是冯姐说的是真的，星期四她在哪儿？|If Feng is telling the truth, where was she on Thursday?|在她妈妈家|at her mother's|在她姐姐家|at her sister's|和妈妈在银行|at the bank with her mother
+* 她 家 门口 停着一辆新车。|A new car is parked outside her door.
+= clue auto
+! 车的事，你怎么问？|How do you ask about the car?
+- 我可以问一下，这辆车是什么时候来的吗？|May I ask when this car arrived?|autook ruf+4|星期一。是我弟弟的，我的车坏了。你看，这儿写着他的名字。|On Monday. It's my brother's, mine has broken down. Look, here is his name.
+- 你哪儿来的钱买这种车？|Where did you get the money for a car like that?|autofrech ruf-4|够了，请你现在就走。|That's enough. Please leave now.
+( autook
+= clue bruder
+)
+bild 📰 📷 | mei9
+mei9: 你相信她吗？|Do you believe her?
+! 你怎么回答？|What do you answer?
+- 我相信她，可是我需要证据。|I believe her, but I need proof.|glaubt|那就去找她去苏州的火车票！|Then look for her train ticket to Suzhou!
+- 没 看 清楚 以前，我谁都不相信。|Until I've seen it all clearly, I believe nobody.|glaubtnicht|你说话已经像田主编了！|You already sound like the boss!
+
+# news4|🔦|晚上的灯|A light in the evening
+bild 🏊 🛟 | lv9
+lv9: 我在这儿当了二十年救生员。游泳馆要是关了，我就没工作了。|I've been a lifeguard here for twenty years. If the pool closes, I have no job.
+lv9: 星期四晚上有点儿奇怪。办公室里没有人，灯却亮着。|Something was odd on Thursday evening. There was nobody in the office, and yet the light was on.
+? 吕师傅为什么觉得奇怪？|Why did Lü find it odd?|办公室里不应该有人|nobody should have been in the office|办公室里不应该没有人|somebody should have been in the office|办公室里没有灯|there was no light in the office
+= clue licht
+bild 🏊 🍟 | hua9
+hua9: 吕师傅啊？听说他到处借钱！是我邻居说的。|Lü? I hear he borrows money everywhere! My neighbour says so.
+? 她说的是什么？|What is it that she tells you?|别人 说 的 话|something others say|她看见的事|something she has seen|吕师傅 说 的 话|something Lü said
+= clue schulden
+! 天快黑了，你还想去哪儿？|It's getting dark. Where else do you go?
+- 去办公室，看看那盏灯|to the office where the light was|vereinshaus|
+- 去问吕师傅的领导|to Lü's boss|rathaus|
+( vereinshaus
+bild 🔦 🗄️
+* 办公室里有咖啡的味道。垃圾桶里有一张纸，有人在上面练习写字，写了十遍“冯”。|The office smells of coffee. In the bin there is a sheet of paper on which somebody has practised writing the name Feng, ten times.
+? 那个人在练习什么？|What was that person practising?|签别人的名字|signing somebody else's name|签自己的名字|signing their own name|给别人写信|writing somebody a letter
+= clue papierkorb
+)
+( rathaus
+bild 🏛️ 📋 | boss9
+boss9: 吕师傅？星期四下午他一直在教小朋友游泳，六点才结束。三十个家长都在旁边看着。|Lü? On Thursday afternoon he was teaching children to swim until six. Thirty parents were watching.
+? 四点的时候，吕师傅可能在银行吗？|Could Lü have been at the bank at four?|不可能，他在教游泳|no, he was teaching swimming|不可能，他在看孩子游泳|no, he was watching his child swim|可能，他三点就走了|yes, he left at three
+= clue kurs
+)
+
+# news5|🏛️|酒店的计划|A plan for a hotel
+bild 🏛️ 🖼️ | bai9
+bai9: 不好意思，我只有五分钟。请问吧！|I'm sorry, I only have five minutes. Go ahead!
+! 你先问什么？|What do you ask first?
+- 您知道海景公司吗？|Do you know the Haijing Company?|direkt|海景？嗯……没听说过。哦，对了，他们好像是盖酒店的。|Haijing? Er … never heard of it. Oh yes, I think they build hotels.
+- 要是游泳馆关了，那块地怎么办？|If the pool closes, what happens to the land?|klug ruf+3|那就在那儿盖楼。已经有计划了，是 一 家 叫 海景的公司做的。|Then something will be built there. There is already a plan, by a company called Haijing.
+> 海景大酒店，八十个房间，明年夏天开门|Haijing Hotel, 80 rooms, opening next summer
+> 等游泳馆关了门，马上开始盖。|Building starts as soon as the pool has closed.
+? 酒店什么时候可以开始盖？|When can they start building the hotel?|游泳馆关门以后|after the pool closes|游泳馆关门以前|before the pool closes|游泳馆开门以后|after the pool opens
+= clue hotel
+bai9: 我知道这看起来不太好。可是那六十万跟我没有关系！|I know this doesn't look good. But I have nothing to do with those 600,000!
+bild 📰 ☎️ | ke9
+ke9: 喂，我是老柯。我不想说别人不好，可是你看见冯姐的新车了吗？|Hello, this is Ke. I don't want to speak badly of anybody, but have you seen Feng's new car?
+? 柯先生为什么打电话？|Why does Mr Ke call?|想让你怀疑冯姐|he wants you to suspect Feng|想让你相信冯姐|he wants you to believe Feng|想让你帮助冯姐|he wants you to help Feng
+( direkt
+bild 📰 📷 | mei9
+mei9: 白市长很紧张。不过，紧张不是证据。|The mayor was nervous. But being nervous isn't proof.
+)
+
+# news6|✉️|一封没有名字的信|A letter without a name
+bild 📰 ✉️ | mei9
+mei9: 今天早上，这封信在我们门口。没有人签名。|This letter was at our door this morning. Nobody signed it.
+> 冯姐在骗你们！别在相信她了。问问 她，新车是哪儿来的！|Feng is lying to you! Don't believe her any more. Ask her where the new car came from!
+? 写信的人说谁不好？|Whom does the letter accuse?|管钱的冯姐|Feng, who looks after the money|救生员吕师傅|Lü, the lifeguard|白市长|Mayor Bai
+tian9: 写这种信的人，心里很害怕。你仔细看看里面的字，每个人写错的字都不一样。|Whoever writes a letter like that is afraid. Look closely at the characters. Everybody gets different ones wrong.
+= letters9
+( fehler
+tian9: 把“再”写成“在”！一个小小的字，就告诉我们这封信是谁写的。真棒！|Writing “在” instead of “再”! One little character tells us who wrote the letter. Brilliant!
+)
+( !fehler
+tian9: 还不清楚。有时间的话，以后再看看这几封信。|That's not clear yet. When you have time, look at the letters again.
+)
+! 这封信要印在报纸上吗？|Do you print the letter?
+- 不印。没有名字的信，不是证据。|No. A letter without a name isn't proof.|ruf+5|对。要不然，他就是在利用我们。|Right. Otherwise he would be using us.
+- 印，让大家自己决定。|Yes, let people decide for themselves.|gedruckt ruf-6|好吧，这是你的新闻。可是冯姐不会忘记的。|All right, it's your story. But Feng won't forget this.
+( gedruckt
+bild 📰 ☎️ | feng9
+feng9: 今天有人在我家门上写了“小偷”两个字。真谢谢你们。|Today somebody wrote "thief" on my door. Thank you very much.
+)
+
+# news7|🎫|一张火车票|A train ticket
+bild ☕ 🎫 | feng9
+( gedruckt
+feng9: 我本来不想再跟你说话了。可是，真相更重要。|Actually I never wanted to speak to you again. But the truth is more important.
+)
+feng9: 你看，我在大衣里找到了这个！|Look, I found this in my coat!
+> 星期四，去苏州的火车|Thursday, train to Suzhou
+> 两点 二十一 分 开，五点零五分到|departs 2:21, arrives 5:05
+? 四点的时候，冯姐在哪儿？|Where was Feng at four?|在火车上|on the train|在银行里|at the bank|在苏州|in Suzhou
+? 那么，银行的单子是谁签的？|So who signed the bank's paper?|别人签了她的名字|somebody else signed her name|她签了别人的名字|she signed somebody else's name|没有人签她的名字|nobody signed her name
+= clue fahrkarte
+bild 📰 ☎️ | ke9
+ke9: 听说你们有新的证据了？是谁给的？跟我说没关系！|I hear you have new evidence? Who gave it to you? You can tell me!
+! 你怎么跟柯先生说？|What do you tell Mr Ke?
+- 对不起，这个我不能说。|I'm sorry, I can't tell you that.|quelle ruf+5|当然，当然，我就是随便 问问。|Of course, of course. I was only asking.
+- 冯姐找到了她的火车票。|Feng has found her train ticket.|verraten ruf-5|哦……真的吗？不好意思，我得走了！|Oh … really? Excuse me, I have to go!
+( verraten
+bild 📰 ☎️ | feng9
+feng9: 昨天夜里有人进了我家！还好火车票在你们那儿。|Somebody got into my home last night! Luckily you have the ticket.
+)
+bild 📰 📷 | mei9
+mei9: 我们还有一个下午。去哪儿看看？|We have one more afternoon. Where shall we look?
+! 你们去哪儿？|Where do you go?
+- 去查海景公司是谁的|to find out who owns the Haijing Company|firma|
+- 去问白市长星期四在哪儿|to ask where the mayor was on Thursday|termin|
+( firma
+bild 🗄️ 📑
+> 海景公司，老板：罗海|Haijing Company, owner: Luo Hai
+> 电话：八八六二 零四一七|Telephone: 8862 0417
+* 罗海？没听说过。可是这个电话号码，你好像在哪儿见过。你把柯先生的名片 拿 出来。|Luo Hai? Never heard of him. But you think you've seen this phone number somewhere. You take out Mr Ke's business card.
+> 柯先生的名片|Mr Ke's business card
+> 家里的电话：八八六二 零四一七|Telephone at home: 8862 0417
+? 海景公司的电话是谁家的？|Whose telephone does the Haijing Company use?|柯先生家的|Mr Ke's at home|冯姐家的|Feng's at home|白市长家的|the mayor's at home
+= clue lindner
+)
+( termin
+bild 🏛️ 📋 | boss9
+boss9: 星期四？市长一天都在北京开会。你看，这是那天的照片。|On Thursday? The mayor was at a meeting in Beijing all day. Look, here's the photo.
+? 星期四，谁不可能在银行？|Who can't have been at the bank on Thursday?|白市长|Mayor Bai|柯先生|Mr Ke|海景公司的老板|the owner of the Haijing Company
+= clue berlin
+)
+
+# news8|📌|那面墙|The wall
+bild 📌 📰 | tian9
+tian9: 明天早上就要印了。我们看看你的墙：这些线索，对谁好，对谁不好？|We print tomorrow morning. Let's look at your wall: whom do these clues help, and whom do they harm?
+= wall9 4
+( !fehler
+bild 📌 📷 | mei9
+mei9: 今天我们还可以再查一件事。|There is one more thing we can check today.
+! 你们再查什么？|What do you check once more?
+- 那几封信|the letters|briefe|
+- 海景公司|the Haijing Company|nachfirma|
+( briefe
+= letters9
+)
+( nachfirma
+> 海景公司的电话：八八六二 零四一七|The Haijing Company's telephone: 8862 0417
+> 柯先生家里的电话：八八六二 零四一七|Mr Ke's telephone at home: 8862 0417
+= clue lindner
+)
+)
+( fehler
+( !firma
+bild 📌 📷 | mei9
+mei9: 还有一件事没查：海景公司到底是谁的？你看，我找到了两个电话号码！|One thing is still open: who actually owns the Haijing Company? Look, I've found two phone numbers!
+> 海景公司的电话：八八六二 零四一七|The Haijing Company's telephone: 8862 0417
+> 柯先生家里的电话：八八六二 零四一七|Mr Ke's telephone at home: 8862 0417
+= clue lindner
+)
+)
+tian9: 好了，现在你得决定。要是印错了名字，就收不回来了。|Right, now you have to decide. If we print a wrong name, we can't take it back.
+= accuse
+
+# news9|🗞️|头版|The front page
+( urteil=beweis
+bild 📰 🗞️ | tian9
+tian9: 今天早上，警察把柯先生带走了。你的证据那么清楚，他只好都说了。|The police took Mr Ke away this morning. Your evidence was so clear that he had to admit everything.
+? 柯先生为什么都说了？|Why did Mr Ke admit everything?|因为证据很清楚|because the evidence was clear|虽然证据很清楚|although the evidence was clear|因为证据不清楚|because the evidence was not clear
+bild 🏊 🎉 | feng9
+feng9: 钱找回来了！我家门上现在写着“对不起”。|The money is back! And now it says "sorry" on my door.
+)
+( urteil=knapp
+bild 📰 🗞️ | tian9
+tian9: 你找对了人，可是证据不够。柯先生说，这都是误会。|You've got the right person, but not enough evidence. Mr Ke says it's all a misunderstanding.
+? 柯先生怎么说？|What does Mr Ke say?|这是一个误会|it's a misunderstanding|这是一个礼物|it's a present|这是一个机会|it's an opportunity
+* 一个星期以后，警察找到了钱，可是已经少了一半。游泳馆还是开门了，不过只有夏天开。|A week later the police find the money, but half of it is already gone. The pool opens after all, but only in summer.
+)
+( urteil=falsch
+bild 📰 ⚖️ | tian9
+tian9: 我们写错了，全城的人都看见了。坐下吧，现在我们来写最难的一篇。|We were wrong, and the whole city has seen it. Sit down. Now we'll write the hardest piece of all.
+? 他们要写什么？|What are they going to write?|一封道歉信|an apology|一封感谢信|a thank-you letter|一封介绍信|a letter of introduction
+! 你怎么开始？|How do you begin?
+- 我们错了，对不起。|We were wrong. We are sorry.|sorry ruf+8|七个字，不能说得更好了。|Seven characters. It can't be said any better.
+- 因为一些原因，发生了一点儿误会。|For certain reasons there has been a slight misunderstanding.|feige ruf-3|当官的才这样说话。算了，印吧。|That's how officials talk. Never mind, print it.
+* 三天以后，警察在机场找到了柯先生。他的箱子里只有衣服，没有钱。|Three days later the police find Mr Ke at the airport. There are only clothes in his suitcase, no money.
+bild 🏊 🪣 | lv9
+lv9: 那我们再捐一次吧！这次大家都来帮忙，你也来！|Then let's collect once more! This time everybody helps, and you too!
+)
+bild 🏊 ☀️ | kid9
+kid9: 你是写报纸的吗？你写一下，水太冷了！|Do you write the newspaper? Please write that the water is too cold!
+! 你怎么跟孩子说？|What do you tell the child?
+- 我得先自己查一查！|I have to check that myself first!|gesprungen|
+- 好，明天放在头版。|Fine, that goes on the front page tomorrow.|kalt|
+( gesprungen
+* 你穿着衣服就跳进了水里。是真的，水真的太冷了。|You jump into the water with your clothes on. It's true, the water really is too cold.
+)
+( kalt
+* 第二天，头版上写着：“游泳馆开门了，水太冷！”全城的孩子还是都来了。|The next day the front page says: "Pool open, water too cold!" All the children in the city come anyway.
+)
+
+# news10|☕|十年以后|Ten years later
+bild 📰 🌱 | mei9
+mei9: 田主编要退休了。你猜，明天开始谁当主编？|The editor is retiring. Guess who is going to be the editor from tomorrow?
+tian9: 这是钥匙，给你。那 三 条 规矩，你都记得吧。|Here is the key. You remember the three rules, don't you?
+? 写新闻的时候，应该怎么做？|How do you work when you write the news?|先问，再查，最后写|first ask, then check, and write last|先问，再写，最后查|first ask, then write, and check last|先写，再问，最后查|first write, then ask, and check last
+( urteil=falsch
+tian9: 你还记得那封道歉信吗？我一直留着。从那以后，每句话你都查两遍。|Do you remember the apology? I've kept it. Since then you've checked every sentence twice.
+)
+( urteil=beweis
+tian9: 你还记得“在”和“再”的事吗？每次吃饭我都给大家讲。|Do you remember the business with “在” and “再”? I tell it at every dinner.
+)
+( urteil=knapp
+tian9: 你还记得游泳馆的事吗？名字是对的，可是我们太着急了。|Do you remember the pool? The name was right, but we were in too much of a hurry.
+)
+bild 📰 🎧 | neu9
+neu9: 您好，我是新来的。我应该从哪儿开始？|Hello, I'm new here. Where should I start?
+! 你先给新同事什么？|What do you give your new colleague first?
+- 一条小新闻：一只猫不见了|a little news item: a cat has disappeared|katze|一只猫？可是我想写大新闻！|A cat? But I want to write big news!
+- 一 杯 咖啡，和窗户旁边的位子|a coffee and the seat by the window|platz|从这儿能看见游泳馆！|You can see the swimming pool from here!
+( katze
+tian9: 我们都是这样开始的。|That's how we all started.
+)
+
+# mem_news|📰|老同事|The old colleagues
+bild 📰 📷 | mei9
+mei9: 我找到了那张游泳馆的照片。四张脸，有 一 个 人 在骗我们。|I've found that photo from the pool. Four faces, and one of them was lying to us.
+? 照片上有 几 个 人 说了真话？|How many people in the photo told the truth?|三个|three|四个|four|一个|one
+bild 📰 ☕ | feng9
+( gedruckt
+feng9: 那封没有名字的信，我早就不生气了。只 用 了 九年。|I'm no longer angry about the letter without a name. It only took nine years.
+)
+( !gedruckt
+feng9: 当时你没有印那封信。这件事我一直记着。|You didn't print that letter back then. I've always remembered that.
+)
+bild 📰 ☕ | neu9
+neu9: 报纸还在，每天早上都有。每个标题，我们都查两遍，是跟您学的！|The paper still exists, every morning. We check every headline twice, we learned that from you!
+! 看报纸的时候，你先看什么？|What do you read first in the paper?
+- 先看天气，因为天气从来 不 准|the weather first, because it's never right|froh mem|天气我们也查两遍，真的！|We check the weather twice, too. Honestly!
+- 先看小猫的那一页|the page with the cats first|froh mem|那一页是给您准备的。|We make that page just for you.

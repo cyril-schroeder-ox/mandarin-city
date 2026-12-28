@@ -11,7 +11,7 @@ const JOBS9={doc:{pic:'🩺',z:'医生',e:'doctor',at:['hosp','clinic'],w:'#e6f0
  arch:{pic:'📐',z:'建筑师',e:'architect',at:['office'],w:'#e4e6dc',f:'#8a7350',wants:'会 画画 ， 数学 好',we:'draw well, good at maths'},
  office:{pic:'📎',z:'公司 职员',e:'office worker',at:['office'],w:'#dbe3ea',f:'#5b6f86',wants:'会 安排 ， 会 合作',we:'organise well, work with others'}};
 const EPS9=PEDIA.jobs,EPK=Object.fromEntries(EPS9.map(e=>[e.k,e])),epsOf=k=>EPS9.filter(e=>e.k.replace(/\d+$/,'')==k),jobOf=k=>k.replace(/^[a-z]+_/,'').replace(/\d+$/,'');
-const MAN9=new Set('zhang9 zhao9 wu9 ming9 zhou9 cha9 qian9 gao9 shan9 le9 lebig9 xiaolong9 fix pal son papa cook friend mate prof'.split(' ')),v9=w=>MAN9.has(w)?'B':'A';
+const MAN9=new Set('nan9 sun9 he9 jin9 bba9 yye9 ke9 lv9 bai9 zhang9 zhao9 wu9 ming9 zhou9 cha9 qian9 gao9 shan9 le9 lebig9 xiaolong9 fix pal son papa cook friend mate prof'.split(' ')),v9=w=>MAN9.has(w)?'B':'A';
 for(const F of EPS9)for(const l of F.L){const p=(z,w)=>{for(const s of cut9(z))SAID9.push(v9(w)=='A'?[s]:['B',s])};if(l.k=='say'||l.k=='>')p(l.z,l.who||'');if(l.k=='!')for(const o of l.O)if(o.re)p(o.re,l.who)}
 const lines9=(z,w='')=>cut9(z).map(s=>[s,v9(w)]);
 /* "trust+5 like_doc+2 alone" */
@@ -45,9 +45,9 @@ function jobDue9(){const st=G.stage,d=G.d-G.since;if(window.noSuggest||d<1)retur
  if(CARST.includes(st)){if(!G.car)return {ev:'choose',who:st=='career'?'mama':'love',zh:'你 想 做 什么 工作 ？ 回家 我们 谈谈 。',en:'What work do you want to do? Come home and let us talk.'};const L=epsOf(G.car.k);return G.car.n<L.length&&G.d>G.car.d?{ev:'work',at:JOBS9[G.car.k].at.find(p=>STAGES[st].place[p]),who:G.car.k=='doc'?'lan9':'coll',zh:'今天 有 工作 等 你 。',en:'There is work waiting for you today.'}:null}
  if(st=='retired'&&G.car&&!G.car.f.mem&&EPK['mem_'+G.car.k])return {ev:'mem',who:'pal',zh:'有 老朋友 来 看 你 ， 快 回家 ！',en:'Old friends have come to see you, hurry home!'};return null}
 const jobReq9=e=>({k:'work9',ev:e.ev,at:e.at||HOMEP(),who:e.who,zh:e.zh,en:e.en});
-for(const s of ['teen','student',...CARST,'retired']){const old=STAGES[s].next,go=STAGES[s].enter;STAGES[s].next=()=>{const first=!G.todo,r=old();if(first||/^(exam|mile|eat|pet)$/.test(r.k)||r.k=='sleep'&&G.energy<14)return r;const e=jobDue9();return e?jobReq9(e):r};
+for(const s of ['teen','student',...CARST,'retired']){const old=STAGES[s].next,go=STAGES[s].enter;STAGES[s].next=()=>{const first=!G.todo,r=old();if(first||/^(exam|mile|eat|pet)$/.test(r.k)||r.k=='sleep'&&G.energy<14)return r;const e=jobDue9()||eatDue();return e?jobReq9(e):r};
  STAGES[s].enter=k=>G.req?.k=='work9'&&G.req.at==k?jobGo(G.req.ev):go(k)}
-async function jobGo(ev){const r=await({taste:tasteDay,major:chooseMajor,choose:chooseJob,work:workDay,mem:oldDays,house:houseDay}[ev])();if(r){need('mood',10);spend(ev=='work'||ev=='taste'?15:6);done('work9')}else done('work9');return r}
+async function jobGo(ev){const r=await({taste:tasteDay,major:chooseMajor,choose:chooseJob,work:workDay,mem:oldDays,house:houseDay,eat:eatDay}[ev])();if(r){need('mood',10);spend(ev=='work'||ev=='taste'?15:6);done('work9')}else done('work9');return r}
 /* A day with a profession. In the story it is remembered what one thought of it. */
 async function epScene(F,S,sub){let s=null;await scene('job',async()=>{const J=JOBS9[jobOf(F.k)];artH=0;art('room',null,{w:J.w,f:J.f,e:[F.pic]});ANS=null;await tell(jhead(F,sub),'Start');s=await playEp(F,S);artH=0;art('room',null,{w:J.w,f:J.f,e:[F.pic]});const E=G.eps=G.eps||{},b=E[F.k]=E[F.k]||{n:0,s:0};b.n++;b.s=Math.max(b.s,jstars(s));save();await tell(`<div class="reveal"><b>${starRow(jstars(s))}</b><p>${qz(F.zh)}</p></div>${S.k?jnum(S):''}`)});return s}
 async function tasteDay(k=tasteNext(),again){if(!k)return true;const S={f:{}},s=await epScene(EPK['taster_'+k],S);if(!again){G.tsd=G.d;if(s!=null){G.tst={...G.tst,[k]:G.d};G.like={...G.like,[k]:S['like_'+k]||0}}save()}return s!=null}

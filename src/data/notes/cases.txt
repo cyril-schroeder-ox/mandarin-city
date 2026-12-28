@@ -31,7 +31,7 @@
 地上有巧克力，还有一张纸：|There is chocolate on the floor, and a piece of paper:
 医生说我不能吃甜的，别告诉妈妈！|The doctor says I can't have sweet things, don't tell Mum!
 ? 谁写了这张纸？|Who wrote this paper?
-+ 一个会写字的人|somebody who can write
++ 会写字的人|somebody who can write
 - 小狗|the dog
 - 做蛋糕的人|the person who made the cake
 @ list|爸爸的药|Dad's medicine
@@ -57,8 +57,8 @@
 票价四元，手机支付|Fare 4 yuan, paid by phone
 ? 九点的时候，手机还在吗？|Did he still have the phone at nine?
 + 在，他用手机付钱|Yes, he paid with it
-- 不在，他用现金|No, he paid cash
-- 不知道，没有写|It doesn't say
+- 不在，他用现金付钱|No, he paid cash
+- 不在，他用银行卡付钱|No, he paid by card
 @ receipt|东北饺子馆|North-east dumpling house
 猪肉饺子一份，二十二元|One portion of pork dumplings, 22 yuan
 可乐一杯，五元|One cola, 5 yuan
@@ -194,7 +194,7 @@
 - 三号楼|to building 3
 ! 咪咪在哪儿？|Where is Mimi?
 + 在停车场的车下面|under a car in the car park
-- 在学校里|in the school
+- 在学校的车下面|under a car at the school
 - 在公园的树上|up a tree in the park
 - 在卖肉的人家里|at the butcher's home
 = 它怕狗，往北跑，在市场吃了两条鱼，然后去停车场睡觉。|She was afraid of the dog, ran north, ate two fish at the market and then went to sleep in the car park.

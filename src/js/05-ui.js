@@ -26,8 +26,13 @@ function closeAll(){closeWord();closeSheet()}
 
 /* A place: a picture, someone speaking, and rows to choose from. Words can be looked up everywhere; only the round button chooses. */
 const LEFT=Symbol('left');let askRes=null,leftEarly=false;
-async function scene(place,fn){closeAll();paused++;path=[];arrive=null;artH=0;$('art').style.height='';$('scene').className='on full';hist(1);$('body').innerHTML='';try{await fn()}catch(e){if(e!==LEFT)throw e;leftEarly=true}
- $('scene').className='';askRes=null;paused=Math.max(0,paused-1);last=performance.now();closeWord();save();hud()}
+
+/* One at a time: a scene asked for while another is on comes after its end. Two at once left the street standing still.
+   inner: called from within a scene, which goes over into this one (the door into the flat). */
+const queue9=[],goOn9=()=>{if(queue9.length&&!$('scene').classList.contains('on'))queue9.shift()()};
+function scene(place,fn,inner){return inner||!$('scene').classList.contains('on')?play1(place,fn):new Promise((res,rej)=>queue9.push(()=>play1(place,fn).then(res,rej)))}
+async function play1(place,fn){closeAll();paused++;path=[];arrive=null;artH=0;$('art').style.height='';$('scene').className='on full';hist(1);$('body').innerHTML='';try{await fn()}catch(e){if(e!==LEFT)throw e;leftEarly=true}
+ $('scene').className='';askRes=null;paused=Math.max(0,paused-1);last=performance.now();closeWord();save();hud();setTimeout(goOn9,0)}
 function art(place,who,extra){curArt=[place,who,extra];paintArt()}
 let curArt=null;
 /* A sentence with a known English gets a button for it, unless it is a choice or has one already. */
@@ -36,11 +41,23 @@ function addEN(root){for(const s of root.querySelectorAll('.zh[data-tr]')){if(!/
 /* The picture gives way when a screen would not fit: nobody should have to scroll to reach the button. It stays small for the rest of the scene,
    except when the picture itself is what to tap. */
 let artH=0;
-function fit(tapArt){const S=$('scene'),B=$('body'),a=$('art');if(!S.classList.contains('on')||getComputedStyle(a).display=='none')return;const full=S.clientHeight*(S.classList.contains('live9')?.65:S.classList.contains('close-up')?.56:.38);
- if(tapArt||!artH)artH=full;a.style.height=artH+'px';const over=B.scrollHeight-B.clientHeight;if(over>0){artH=Math.max(Math.min(96,artH),artH-over-2);a.style.height=artH+'px'}paintArt()}
+function fit(tapArt){const S=$('scene'),B=$('body'),a=$('art');if(!S.classList.contains('on'))return;if(getComputedStyle(a).display=='none'){B.style.zoom='';if(B.scrollHeight>B.clientHeight+1)squeeze();return}const full=S.clientHeight*(S.classList.contains('live9')?.65:S.classList.contains('close-up')?.56:.38);
+ if(tapArt||!artH)artH=full;a.style.height=artH+'px';B.style.zoom='';const over=()=>B.scrollHeight-B.clientHeight;let o=over();if(o>0){artH=Math.max(Math.min(96,artH),artH-o-2);a.style.height=artH+'px';if(over()>0)squeeze()}paintArt()}
+/* Still too long: a little smaller, if that is enough to bring every answer into view. Long lists stay as they are and scroll. */
+function squeeze(){const B=$('body'),a=$('art'),h=a.style.height,over=()=>B.scrollHeight>B.clientHeight+1;if(artH>72)a.style.height='72px';for(const z of ['',.95,.9,.85,.8]){B.style.zoom=z;if(!over()){if(artH>72)artH=72;return}}B.style.zoom=B.querySelectorAll('.row,.tile').length<9?.85:'';if(!B.style.zoom)a.style.height=h}
 function talk(who,z,e){const n=who&&WHO[who];return `<div class="say">${n?`<small>${zh(n)}</small>`:''}<p>${zh(z,e)}</p>${e?`<button class="en" data-en="${esc(e)}">EN</button>`:''}</div>`}
-/* rows: [html, value]. Resolves with the value. */
-function ask(top,rows,{bar='',cls='',leave=true}={}){$('leave').hidden=!leave;$('body').classList.remove('enl');$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`<button class="tile" data-i="${i}">${r[0]}</button>`:r[2]=='head'?`<h3>${r[0]}</h3>`:`<div class="row ${r[2]||''}"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="Choose">${I.go}</button></div>`).join('')+`</div>`+bar;addEN($('body'));$('body').scrollTop=0;hud();fit(!rows.length&&!bar);
+/* Words in the answers of a question, and in a question of one word, that were never met. They are shown with their meaning before it is asked:
+   nobody can choose between words they have never seen. Names, numbers and characters known from a longer word do not count. */
+const SPLIT=new Map(),HANS=/\p{Script=Han}+/gu,sum9=w=>/^[一 二 三 四 五 六 七 八 九 十 百 千 万 零 两]+$/.test(w)||/\((a |sur|given |place )?name/i.test(DICT[w][1]);
+const hanOf=t=>(t.match(HANS)||[]).flatMap(k=>SPLIT.has(k)?SPLIT.get(k).split(' '):DICT[k]?[k]:segs(k));
+function inHTML(h){const e=document.createElement('template');e.innerHTML=h;const c=e.content;for(const x of c.querySelectorAll('.gl11,.ens,rt'))x.remove();const out=[...c.querySelectorAll('.z[data-w]')].map(z=>{const w=z.dataset.w;z.remove();return w});return [...out,...hanOf(c.textContent)]}
+function unmetIn(top,rows){const T=document.createElement('template');T.innerHTML=top;const q=[...T.content.querySelectorAll('.cue .mj,.line')].map(x=>x.textContent).filter(x=>(x.match(HANS)||[]).join('').length<5).join(' '),part=new Set(Object.keys(G.sk).filter(w=>w.length>1&&taught(w)).flatMap(w=>[...w]));
+ return [...new Set([...hanOf(q),...rows.flatMap(r=>r[2]=='head'?[]:inHTML(String(r[0])))])].filter(w=>DICT[w]&&!readable(w)&&!sum9(w)&&!(w.length<2&&part.has(w)))}
+const isQuiz=(rows,o)=>!o.menu&&!o.cold&&ANS!=null&&rows.length>1&&!/glyph/.test(o.cls||'')&&rows.some(r=>r[1]===ANS||ANS=='ok'&&r[1]?.ok);
+async function firstMet(W){const keep=ANS;for(let i=0,n=W.length>6&&W.length<9?Math.ceil(W.length/2):6;i<W.length;i+=n){const L=W.slice(i,i+n);ANS=null;await tell(`<h3 class="new9">${L.length>1?'New words':'New word'}</h3><div class="cs new9">${L.map(w=>rowOf(w,DICT[w][0],meaning(w))).join('')}</div>`,'Next');L.forEach(teach)}ANS=keep}
+/* rows: [html, value]. Resolves with the value. o.menu: a list to pick from, not a question. o.cold: the caller works on the page right away. */
+function ask(top,rows,o={}){if(isQuiz(rows,o)){const W=unmetIn(top,rows);if(W.length)return firstMet(W).then(()=>askNow(top,rows.map(r=>[String(r[0]).replace(/<small class="gl11">[^<]*<\/small>/g,''),...r.slice(1)]),o))}return askNow(top,rows,o)}
+function askNow(top,rows,{bar='',cls='',leave=true}={}){$('leave').hidden=!leave;$('body').classList.remove('enl');$('body').innerHTML=top+`<div class="rows ${cls}">`+rows.map((r,i)=>r[2]=='tile'?`<button class="tile" data-i="${i}">${r[0]}</button>`:r[2]=='head'?`<h3>${r[0]}</h3>`:`<div class="row ${r[2]||''}"><div>${r[0]}</div><button class="go" data-i="${i}" aria-label="Choose">${I.go}</button></div>`).join('')+`</div>`+bar;addEN($('body'));$('body').scrollTop=0;hud();fit(!rows.length&&!bar);
  return new Promise((res,rej)=>{askRes={rows,pick:i=>res(rows[i][1]),leave:()=>rej(LEFT),next:()=>res()}})}
 const tell=(top,label='OK')=>ask(top,[],{bar:`<button class="btn red wide" data-next>${label}</button>`,leave:false});
 function answer(k,v){const a=askRes;if(!a)return;askRes=null;closeWord();a[k](v)}

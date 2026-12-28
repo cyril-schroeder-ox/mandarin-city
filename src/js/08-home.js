@@ -1,7 +1,7 @@
 /* ---------- the flat ---------- */
 const flat=()=>scene('hall',async()=>{for(;;){drawFlat();const a=await ask(`<div class="plate">${zh('我 的 家','my home')}</div>`,[[zh('睡觉','to sleep'),'sleep'],...(Object.keys(G.bag).length?[[zh('吃 东西','to eat something'),'eat']]:[]),[zh('休息 一会儿','to rest for a while'),'rest'],[zh('出 门','to go out'),'out']],{leave:false});
  if(a=='out'){G.x=16.5;G.y=6;return}if(a=='rest'){pass(60);need('energy',14);need('mood',3+G.room.length);used('休息 一会儿');continue}if(a=='eat'){await bagScene();continue}
- used('睡觉');await night();if(!G.home)return}});
+ used('睡觉');await night();if(!G.home)return}},true);
 async function bagScene(){const k=await ask('',Object.keys(G.bag).map(k=>[`${zh(k,ITEMS[k][7])}<span class="pr">×${G.bag[k]}</span>`,k]),{}).catch(e=>{if(e===LEFT)return null;throw e});if(!k)return;const t=ITEMS[k][3];if(t!='t')bagTake(k);used(k);await eat(k)}
 ARTS.flat=(c,W,H)=>{const n=G.t>18.5*60||G.t<6*60;c.fillStyle=n?'#3b4163':'#f0d9b8';c.fillRect(0,0,W,H);c.save();const s=Math.min(1.15,W/360,H/266);c.translate(W/2,(H-250*s)/2+88*s);c.scale(s,s);const t=(x0,y0,x1,y1,f,z)=>tile(c,x0,y0,x1,y1,f,z);
  t(0,0,5,5,'#c89a68');for(let i=1;i<10;i++){c.strokeStyle='rgba(110,70,35,.25)';c.beginPath();c.moveTo(...iso(0,i/2));c.lineTo(...iso(5,i/2));c.stroke()}

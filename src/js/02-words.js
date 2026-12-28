@@ -39,7 +39,8 @@ function cardHTML(k,up){if(CNOTE[k])return noteCard(k,up);const e=entry(k),plain
  ${about?`<h4>About it</h4>${clue(about)}`:''}
  ${u.length?`<h4>Used in</h4><div class="cs">${u.map(x=>rowOf(x,entry(x).py,lead(entry(x).en))).join('')}</div>`:''}
  <div class="cfoot">${e.kind=='word'?`<button class="btn ghost" data-act="again">Practise</button><button class="btn ghost" data-act="known">I know this</button>`:''}</div><button class="cx" data-act="shut" aria-label="Close">${I.x}</button>`}
-function drawCard(k,cost){onCard=k;$('pop').innerHTML=cardHTML(k,trail.at(-1))+(cost?`<div class="cost">+${cost} min</div>`:'');$('pop').classList.add('on');$('pop').scrollTop=0}
+let shown=0;   // when the card came up: the second click of a double click must not close it again
+function drawCard(k,cost){if(!onCard)shown=performance.now();onCard=k;$('pop').innerHTML=cardHTML(k,trail.at(-1))+(cost?`<div class="cost">+${cost} min</div>`:'');$('pop').classList.add('on');$('pop').scrollTop=0}
 /* Only the word tapped in a text counts as looked up; going deeper on the card is free. */
 function openWord(w){if(!entry(w))return;trail=[];let cost=0;if(DICT[w]){const k=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0,f:Date.now(),...(inBook?{p:1}:{})};const again=k.lk&&k.lk!=G.d||k.lt;
  if(again&&k.lk!=G.d&&!calm()&&!inBook){cost=LOOK;pass(LOOK)}k.lk=G.d;k.lt=1;setLv(k,0);
@@ -49,12 +50,19 @@ const closeWord=()=>{$('pop').classList.remove('on');onCard=null;trail=[]};
 /* One level up; false when the card is closed by it. */
 const cardUp=()=>{if(!trail.length){closeWord();return}drawCard(trail.pop())};
 document.addEventListener('click',e=>{const pop=e.target.closest('#pop'),c=e.target.closest('[data-chr]'),z=e.target.closest('[data-w].z');
+ /* Anywhere beside the card closes it and presses nothing underneath: #shade lies over the rest of the screen. */
+ if(e.target.id=='shade'){e.stopPropagation();if(performance.now()-shown>350)closeWord();return}
  if(c){e.stopPropagation();e.preventDefault();if(pop)peek(c.dataset.chr);else{closeWord();peek(c.dataset.chr)}return}
  if(z){e.stopPropagation();e.preventDefault();if(pop)peek(z.dataset.w);else openWord(z.dataset.w);return}
  const a=e.target.closest('[data-act]')?.dataset.act;if(a=='say'){speak(e.target.closest('[data-act]').dataset.w);return}
  if(pop&&a){if(a=='back')cardUp();else if(a=='shut')closeWord();else if(DICT[onCard]){const s=G.sk[onCard]=G.sk[onCard]||{n:1,ok:0,lk:0,f:Date.now(),p:1};if(a=='known')setLv(s,5);else{setLv(s,0);s.due=Date.now()}save();const t=trail;drawCard(onCard);trail=t;const b=$('pop').querySelector(`[data-act="${a}"]`);b.classList.add('on')}return}
  if(!pop)closeWord()},true);
-{let t0=null;$('pop').addEventListener('touchstart',e=>{t0=e.touches.length==1?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});$('pop').addEventListener('touchend',e=>{if(!t0)return;const t=e.changedTouches[0],dx=t.clientX-t0[0],dy=t.clientY-t0[1];t0=null;if(Math.abs(dx)>70&&Math.abs(dy)<Math.abs(dx)/2)cardUp()},{passive:true})}
+/* Sideways goes one card back; pulling down from the top closes it, the card following the finger. */
+{const P=$('pop');let t0=null,down=0;const rest=()=>{P.style.transform='';down=0;t0=null};
+ P.addEventListener('touchstart',e=>{t0=e.touches.length==1?[e.touches[0].clientX,e.touches[0].clientY,P.scrollTop<=0]:null;down=0;P.style.transform=''},{passive:true});
+ P.addEventListener('touchmove',e=>{if(!t0||!t0[2])return;const t=e.touches[0],dx=t.clientX-t0[0],dy=t.clientY-t0[1];if(!down){if(Math.hypot(dx,dy)<8)return;if(dy<Math.abs(dx)){t0[2]=false;return}}if(e.cancelable)e.preventDefault();down=Math.max(1,dy);P.style.transform=`translateY(${down}px)`},{passive:false});
+ P.addEventListener('touchend',e=>{if(!t0)return;const t=e.changedTouches[0],dx=t.clientX-t0[0],dy=t.clientY-t0[1],d=down;rest();if(d>90)closeWord();else if(!d&&Math.abs(dx)>70&&Math.abs(dy)<Math.abs(dx)/2)cardUp()},{passive:true});
+ P.addEventListener('touchcancel',rest)}
 
 /* ---------- speech ----------
    The game's own recordings (src/audio.py), kept on the device after the first opening so that they play without a connection.

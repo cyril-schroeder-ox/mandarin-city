@@ -56,10 +56,17 @@ function step(dt){ph+=dt;moving=false;
  if(!paused){if(!calm())acc+=dt;while(acc>=1.2){acc-=1.2;pass(1,true)}}
  for(const n of MAP.npc){n.x+=n.v*dt;n.ph+=dt*.6;n.y+=clamp(aside(n)-n.y,-dt*Math.abs(n.v),dt*Math.abs(n.v));if(n.x>(n.b||MW-1)&&n.v>0||n.x<(n.a||1)&&n.v<0)n.v*=-1}for(const v of MAP.cars){v.x+=v.v*dt;if(v.x>MW+7)v.x=-7;if(v.x<-7)v.x=MW+7}
  const L=!path.length&&!moving&&MAP.look&&MAP.look(),q=L?iso((G.x+L[0]*2)/3,(G.y+L[1]*2)/3,30):iso(G.x,G.y,30);if(!cam.free){const k=1-Math.pow(.002,dt);cam.x+=(q[0]-cam.x)*k;cam.y+=(inView(q[1])-cam.y)*k}}
-function draw(){const dpr=Math.min(devicePixelRatio||1,3);if(cv.width!=VW*dpr||cv.height!=VH*dpr){cv.width=VW*dpr;cv.height=VH*dpr}
+/* After zooming, once the hand rests, the ground is painted again for the new size. */
+let zoomed=0,zAt=0;
+function draw(){const dpr=DPR(),W=Math.round(VW*dpr),H=Math.round(VH*dpr);if(cv.width!=W||cv.height!=H){cv.width=W;cv.height=H}
+ const s=dpr*cam.z,now=performance.now();if(s!=zoomed){zoomed=s;zAt=now}else if(bg&&zAt&&now-zAt>250&&!moving){zAt=0;if(Math.abs(fitBS()-BS)>1e-6)bake()}
  const h=G.t/60,sky=h<6||h>19.5?'#1d2b4a':h<7.5?'#e2a48c':h>17.8?'#d98a6b':G.wx=='晴'?'#8cc8cf':'#9fb3b6';cx.setTransform(1,0,0,1,0,0);cx.fillStyle=sky;cx.fillRect(0,0,cv.width,cv.height);
- cx.setTransform(dpr*cam.z,0,0,dpr*cam.z,(VW/2-cam.x*cam.z)*dpr,(VH/2-cam.y*cam.z)*dpr);cx.imageSmoothingQuality='high';if(bg)cx.drawImage(bg,-OX,-OY,BW,BH);
- const Z=[...MAP.props.map(p=>[p[0]+p[1],p[2],p[4]]),...(MAP.things?MAP.things():[])],at=(x,y)=>depth(x,y,wide),wide=Z.filter(z=>z[2]);const rain=G.wx=='下雨';for(const n of MAP.npc)if(h>6&&h<23)Z.push([at(n.x,n.y),c=>person(c,n.x,n.y,n.L,{walk:1,ph:n.ph,dir:n.v>0?1:-1,umb:rain})]);for(const v of MAP.cars)if(v.x>-.5&&v.x<MW+.5)Z.push([v.x+v.y,c=>scooter(c,v)]);
+
+ /* Whole pixels, for the ground and everything on it alike. */
+ const ox=Math.round((VW/2-(cam.x+OX)*cam.z)*dpr),oy=Math.round((VH/2-(cam.y+OY)*cam.z)*dpr);
+ if(bg&&Math.abs(BS-s)<1e-6){cx.imageSmoothingEnabled=false;cx.drawImage(bg,ox,oy);cx.imageSmoothingEnabled=true}else if(bg){cx.imageSmoothingQuality='medium';cx.drawImage(bg,ox,oy,bg.width*s/BS,bg.height*s/BS)}
+ cx.setTransform(s,0,0,s,ox+OX*s,oy+OY*s);const seen=(x,y)=>{const q=iso(x,y);return Math.abs(q[0]-cam.x)<VW/2/cam.z+420&&q[1]>cam.y-VH/2/cam.z-200&&q[1]<cam.y+VH/2/cam.z+420};
+ const Z=[...MAP.props.filter(p=>seen(p[0],p[1])).map(p=>[p[0]+p[1],p[2],p[4]]),...(MAP.things?MAP.things():[])],at=(x,y)=>depth(x,y,wide),wide=Z.filter(z=>z[2]);const rain=G.wx=='下雨';for(const n of MAP.npc)if(h>6&&h<23)Z.push([at(n.x,n.y),c=>person(c,n.x,n.y,n.L,{walk:1,ph:n.ph,dir:n.v>0?1:-1,umb:rain})]);for(const v of MAP.cars)if(v.x>-.5&&v.x<MW+.5)Z.push([v.x+v.y,c=>scooter(c,v)]);
  Z.push([at(G.x,G.y),c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain&&G.bag['伞']})]);if(MAP.sprites)Z.push(...MAP.sprites(at));Z.push(...findSprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[1](cx);
  const [a,k]=shade();if(a>.01){cx.save();cx.setTransform(1,0,0,1,0,0);cx.globalCompositeOperation='multiply';const m=k.split(',').map(v=>255-(255-v)*a|0);cx.fillStyle=`rgb(${m})`;cx.fillRect(0,0,cv.width,cv.height);cx.restore();if(MAP==CITY&&(h<6.5||h>18))lights(cx,clamp(h<6.5?6.5-h:(h-18)/1.5,0,1))}
  if(MAP.over)MAP.over(cx);mark9(cx);

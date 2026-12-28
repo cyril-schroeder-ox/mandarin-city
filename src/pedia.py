@@ -97,7 +97,7 @@ def seg(s,w=None):
         if HAN.search(t):used.add(t)
     return ' '.join(T)
 # ---------- the encyclopedia ----------
-STAGE={}
+STAGE={};STAGES9='teen student travel job career married parent retired grandparent'.split()
 for l in open(S+'data/shelves.txt',encoding='utf-8'):
     if ':' in l:
         k,v=l.strip().split(':');STAGE.update({x:k for x in v.split()})
@@ -112,6 +112,15 @@ for h,L in PED:
             del FIX[w];b=look(w);py=b[0] if b else ' '.join(x[0] for x in pypinyin.pinyin(w));FIX[w]=[py,e];
             if not b:unk['?'+w+' '+py]+=1
     SETS.append(dict(k=k,zh=seg(zh),en=en,pic=pic,sh=sh,st=STAGE[k],items=items))
+# ---------- everyday expressions and sayings: each stands in its sentence as one word ----------
+PHR=[]
+for l in open(S+'data/notes/phrases.txt',encoding='utf-8'):
+    l=l.rstrip('\n')
+    if l[:2]=='# ' and '|' not in l and l[2:] in ['kid']+STAGES9:
+        SETS.append(dict(k='ph_'+l[2:],zh=seg('日常说法'),en='Expressions',pic='💬',sh='日常 说法',st=l[2:],items=[]));continue
+    if not l or l[0]=='#':continue
+    w,py,m,tip,a,ae,b,be,x,y=l.split('|');i=b.index(w);z=' '.join(t for t in (seg(b[:i]) if b[:i] else '',w,seg(b[i+len(w):]) if b[i+len(w):] else '') if t)
+    used.add(w);SETS[-1]['items'].append([w,'',m,z,be]);PHR.append(dict(w=w,st=SETS[-1]['st'],tip=tip,a=seg(a),ae=ae,z=z,e=be,no=[x,y]))
 # ---------- common words: own sentences, then sentences of the reader's texts ----------
 stage=set(json.load(open(S+'data/stagewords.json')))
 pool=[]
@@ -278,12 +287,35 @@ for b in open(S+'data/notes/trouble.txt',encoding='utf-8').read().split('\n# ')[
         else:assert 0,l
     assert len(t['S'])==3 and all(len(x['a'])==3 for x in t['S']),h
     TRB.append(t)
+# Careers: an episode is a list of steps, see the top of jobs.txt.
+JOBS=[]
+for f in ('jobs','cafe','office','house'):
+    if not os.path.exists(S+'data/notes/'+f+'.txt'):continue
+    ch=None
+    for l in open(S+'data/notes/'+f+'.txt',encoding='utf-8'):
+        l=l.rstrip('\n')
+        if not l.strip() or re.match(r'#( |$)',l) and (l.count('|')!=3 or l.split('|')[0][2:].strip().count(' ')):continue
+        if l[:2]=='# ':
+            h=l[2:].split('|');F=dict(k=h[0],pic=h[1],zh=seg(h[2]),en=h[3],L=[]);JOBS.append(F);continue
+        if l[:5]=='bild ':
+            e,_,w=l[5:].partition('|');F['L'].append(dict(k='bild',e=e.split(),who=w.strip()));continue
+        if l[0]=='(':F['L'].append(dict(k='(',c=l[1:].strip()));continue
+        if l==')':F['L'].append(dict(k=')'));continue
+        if l[:2]=='= ':F['L'].append(dict(k='=',w=l[2:].strip()));continue
+        p=[x.strip() for x in l.split('|')]
+        if l[:2]=='> ':assert len(p)==2,l;F['L'].append(dict(k='>',z=seg(p[0][2:]),e=p[1]));continue
+        if l[:2]=='? ':assert len(p)==8,l;F['L'].append(dict(k='?',z=seg(p[0][2:]),e=p[1],A=[[seg(p[i]),p[i+1]] for i in(2,4,6)]));continue
+        if l[:2]=='! ':assert len(p)==2,l;ch=dict(k='!',z=seg(p[0][2:]),e=p[1],O=[]);F['L'].append(ch);continue
+        if l[:2]=='- ':assert len(p) in(4,5),l;ch['O'].append(dict(z=seg(p[0][2:]),e=p[1],fx=p[2],**(dict(re=seg(p[3]),ren=p[4]) if p[3] else {})));ch['who']=who;continue
+        if l[:2]=='* ':assert len(p)==2,l;F['L'].append(dict(k='say',who='*',z=seg(p[0][2:]),e=p[1]));continue
+        m=re.match(r'([a-z]+9?): (.*)$',p[0]);assert m and len(p)==2,l
+        who=m[1];F['L'].append(dict(k='say',who=who,z=seg(m[2]),e=p[1]))
 HAND=''.join(sorted({ch for d in [*[d for c in CASES for d in c['docs']],*DAY,*[x for t in TRIPS for x in t['S']]] if d['t'] in('note','letter') for z in [*[x[0] for x in d['L']],d['zh']] for ch in z if ord(ch)>0x2000}))
 OPP=[l.split() for l in open(S+'data/common/pairs.txt',encoding='utf-8') if l.strip()]
 for a,b in OPP:used|={a,b}
 D={w:look(w) for w in sorted(used)}
 for w in [w for w in D if not D[w]]:unk['!'+w]+=1
-json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,story=STORY,pat=PAT,long=LONG,own=OWN,trb=TRB,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,story=STORY,pat=PAT,long=LONG,own=OWN,trb=TRB,jobs=JOBS,phr=PHR,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump({w:v for w,v in D.items() if v and (OLD.get(w)!=v or w not in GL and w not in RW)},open(S+'data/dict2.json','w'),ensure_ascii=False,indent=0)
 CH={c[0]:c for c in json.load(open(RD+'data/chars.json'))};old=json.load(open(S+'data/dict.json'))['c']
 json.dump({c:[CH[c][1].split('/')[0],CH[c][2]] for c in sorted({c for w in D if len(w)>1 for c in w}) if c in CH and c not in old},open(S+'data/chars2.json','w'),ensure_ascii=False,indent=0)

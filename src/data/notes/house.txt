@@ -1,0 +1,101 @@
+# Moving house in six episodes, for every player in the married stage.
+
+# house1|📏|家太小了|The flat is too small
+bild 📦 🛋️ | love
+* 你们的家只有一个房间。书在床下面，锅在书架上，自行车在厨房里。|Your home has only one room. The books are under the bed, the pots on the bookshelf, and the bicycle is in the kitchen.
+love: 我昨天在冰箱里找到了我的鞋。我们搬家吧！|Yesterday I found my shoes in the fridge. Let's move!
+> 小雨想要的：|What Xiaoyu wants:
+> 一定 要 有：两个房间、一个阳台|Must have: two rooms, a balcony
+> 最好有：离地铁站近|Nice to have: near an underground station
+> 不要：一楼，也不要太吵的地方|Not: the ground floor, or anywhere too noisy
+? 什么 是 一定 要 有 的？|What is a must?|阳台|a balcony|电梯|a lift|地铁站|an underground station
+> 我们的钱：|Our money:
+> 两个人一个月一共挣一万四千块。房租最好不超过三分之一。|Together we earn 14,000 yuan a month. The rent had better not be more than a third of it.
+? 房租最多多少？|What's the most the rent can be?|四千六左右|about 4,600|一万四左右|about 14,000|三千左右|about 3,000
+! 对你来说，什么最重要？|What matters most to you?
+- 安静，晚上能睡好。|Quiet, so that I can sleep at night.|quiet|对，我也怕吵。|Yes, I can't stand noise either.
+- 阳光，早上能看见太阳。|Sunlight, so that I see the sun in the morning.|sun|那我们早上就在阳台上喝茶。|Then we'll have our morning tea on the balcony.
+- 地方大，朋友 可以 来。|Space, so that friends can come.|big|那你做饭，我洗碗。|Then you cook and I'll wash up.
+
+# house2|🔎|三个广告|Three ads
+bild 📱 🏢 | love
+love: 我找到了三个广告。你觉得哪个好？|I've found three ads. Which one do you like?
+> 一、两室一厅，有阳台，四千五。六楼，没有电梯，很安静。离地铁站十分钟。|1. Two bedrooms and a living room, balcony, 4,500. Fifth floor, no lift, very quiet. Ten minutes from the underground.
+> 二、两室一厅，有大阳台，只要两千！房子非常漂亮。先付钱，再看房。|2. Two bedrooms and a living room, large balcony, only 2,000! A very beautiful flat. Pay first, view later.
+> 三、一室一厅，没有阳台，三千八。就在地铁站上面，出门很方便。|3. One bedroom and a living room, no balcony, 3,800. Right above the underground station, very convenient.
+? 哪个广告不能相信？|Which ad can't be trusted?|第二个|the second|第一个|the first|第三个|the third
+? 为什么？|Why?|还 没 看 房 就 要 付钱|They want money before you've seen it|房子太漂亮了|The flat is too beautiful|阳台太大了|The balcony is too big
+? 第三个为什么不合适？|Why doesn't the third one suit you?|没有阳台，房间也太少|No balcony and too few rooms|离地铁站太远|Too far from the underground|房租太贵|The rent is too high
+bild 📱 ☎️ | agent
+agent: 喂，您好！对，第一个房子还在。您什么时候方便来看？|Hello! Yes, the first flat is still available. When would it suit you to view it?
+? 你想星期六上午去。怎么说？|You'd like to go on Saturday morning. What do you say?|星期六上午可以吗？|Would Saturday morning be possible?|星期六上午可惜吗？|Is Saturday morning a pity?|上个 星期六 可以吗？|Would last Saturday be possible?
+agent: 可以，十点，在楼下见。请带上身份证。|Fine, at ten, see you downstairs. Please bring your identity card.
+
+# house3|🚪|看房|Viewing the flat
+bild 🚪 🪜 | agent
+agent: 到了，六楼！不好意思，没有电梯。可是您看，多安静啊！|Here we are, all the way up! Sorry, there's no lift. But listen how quiet it is!
+* 小雨打开窗户。对面是一个学校，现在是周末。|Xiaoyu opens the window. There's a school opposite, and it's the weekend.
+? 平时可能会怎么样？|What might it be like on weekdays?|白天会很吵|It will be noisy during the day|晚上会很吵|It will be noisy at night|会更安静|It will be even quieter
+* 房间很亮，墙刚刷过。可是在角落里，新的白墙下面有一块黄色的水印。|The room is bright and the walls have just been painted. But in the corner there is a yellow water stain under the new white.
+? 你应该问什么？|What should you ask?|这儿以前漏过水吗？|Has there been a leak here before?|这儿以前下过雪吗？|Has it ever snowed in here?|这面墙是谁画的？|Who drew this wall?
+agent: 哎呀，您的眼睛真好。去年楼上漏过一次水，已经修好了。|My, you do have sharp eyes. There was a leak from upstairs last year, but it has been mended.
+! 你怎么说？|What do you say?
+- 如果再漏水，谁来修？请写进合同里。|If it leaks again, who repairs it? Please put it in the contract.|clause|行，我跟房东说一下。|All right, I'll talk to the landlord.
+- 漏过水，那房租能不能便宜 一点儿？|There's been a leak, so could the rent be a bit lower?|cheap clause|我问问……房东说，四千三，再加上修水管。|Let me ask... The landlord says 4,300, and repairs included.
+bild 🚪 ☀️ | love
+love: 我喜欢这儿。站在阳台上，能看见河，还能看见你的公司！|I like it here. From the balcony you can see the river, and even where you work!
+
+# house4|🖊️|合同里有什么|What the contract says
+bild 🖊️ 📄 | agent
+agent: 这是合同。很普通的，您在最后一页签名就行。|Here's the contract. Perfectly ordinary, just sign on the last page.
+love: 先看完，再签。我们一条一条看。|First we read it, then we sign. Let's go through it line by line.
+> 第一条：房租每个月一号付。押金是一个月的房租。|1. The rent is paid on the first of each month. The deposit is one month's rent.
+> 第二条：水管、电和门窗坏了，由房东负责修。|2. If pipes, electricity, doors or windows break, the landlord has them repaired.
+> 第三条：房东可以随时进入房间，不用提前通知。|3. The landlord may enter the flat at any time without notice.
+> 第四条：要搬走，请提前一个月通知房东。|4. Anyone wanting to move out must tell the landlord one month in advance.
+> 第五条：可以养猫和狗，但是晚上要保持安静。|5. Cats and dogs are allowed, but it must be quiet at night.
+? 哪一条不合理？|Which clause isn't reasonable?|第三条|the third|第二条|the second|第五条|the fifth
+? 怎么请他改？|How do you ask for a change?|能不能改成“提前两天通知”？|Could it be changed to "two days' notice"?|能不能改成“提前两年通知”？|Could it be changed to "two years' notice"?|能不能改成“晚上随时进来”？|Could it be changed to "may come in any time at night"?
+agent: 提前两天？……房东同意了。还有别的问题吗？|Two days' notice? ...The landlord agrees. Any other questions?
+? 你们想五月 底搬走，最晚什么时候说？|You want to leave at the end of May. When must you say so at the latest?|四月 底|at the end of April|五月 底|at the end of May|三月 底|at the end of March
+* 你们两个人都签了名。钥匙很小，可是你觉得它很重。|You both sign. The key is very small, but it feels heavy in your hand.
+love: 我们的家！等一下，我们有多少个箱子？|Our home! Wait, how many boxes do we have?
+
+# house5|📦|搬家那天|Moving day
+bild 📦 🚚 | fix
+fix: 六楼？没有电梯？……一共多少个箱子？|The top floor? No lift? ...How many boxes altogether?
+love: 二十三个。里面十五个是书。|Twenty-three. Fifteen of them are books.
+> 箱子上写着：|Written on the boxes:
+> 一号：杯子和碗，小心，别摔！|No. 1: cups and bowls, careful, don't drop!
+> 二号：冬天的衣服，不着急打开|No. 2: winter clothes, no hurry to open
+> 三号：今天 晚上 就 要 用的东西|No. 3: things we need tonight
+? 先打开哪一个？|Which one do you open first?|三号|No. 3|二号|No. 2|一号|No. 1
+? 哪个箱子要轻轻地放？|Which box must be put down gently?|一号|No. 1|二号|No. 2|三号|No. 3
+bild 📦 🛋️ | love
+love: 我画了一张图。你听我说，东西放在哪儿。|I've drawn a plan. Listen to me, and I'll tell you where things go.
+= furnish 7
+bild 📦 🍜 | love
+* 晚上十点，你们坐在地上吃面。箱子就是桌子。|Ten at night. You are sitting on the floor eating noodles. A box is your table.
+! 小雨问：“你在想什么？”|Xiaoyu asks, "What are you thinking about?"
+- 这是我吃过的最好吃的面。|These are the best noodles I've ever had.|noodle|哈哈，就是楼下买的！|Haha, I just bought them downstairs!
+- 谁来打开剩下的二十二个箱子？|Who's going to open the other twenty-two boxes?|boxes|明天的事，明天再说。|That's for tomorrow.
+
+# house6|🔔|新邻居|New neighbours
+bild 🔔 📝 | love
+* 第二天早上，门上贴着一张纸。|The next morning there's a note on the door.
+> 新邻居，你们好！昨天晚上十一点以后，楼上一直有搬东西的声音，我家孩子没睡着。我知道搬家很辛苦，不过今天能不能早一点儿？谢谢！　五楼　周|Hello, new neighbours! After eleven last night we kept hearing things being moved upstairs, and our child couldn't sleep. I know moving is hard work, but could you finish a bit earlier today? Thank you! Zhou, floor below
+? 周家为什么写这张纸？|Why did the Zhous write the note?|昨晚太吵，孩子睡不着|It was too loud last night and the child couldn't sleep|他们想帮忙搬东西|They want to help carry things|他们的孩子丢了|Their child is lost
+! 你们怎么办？|What do you do?
+- 带着水果去道歉|Go and apologise with some fruit|zhou fruit|哎呀，太客气了！进来坐，喝杯茶。|Oh, you shouldn't have! Come in, sit down and have some tea.
+- 写一张回信，请他们来吃饭|Write back and invite them to dinner|zhou dinner|好啊！我带我做的饺子来。|With pleasure! I'll bring my home-made dumplings.
+bild 🔔 🥟 | nai
+nai: 我住在三楼，在这儿住了四十年了。有什么不知道的，问我。|I live on the second floor and have been here for forty years. If there's anything you don't know, ask me.
+> 奶奶告诉你们：|The old lady tells you:
+> 垃圾每天早上八点以前放到楼下，厨房的垃圾要分开。|Take the rubbish down before eight every morning, kitchen waste separately.
+> 星期三下午停水两个小时，先准备一点儿水。|On Wednesday afternoon the water is off for two hours, so get some ready.
+> 楼下的猫叫“经理”。它不属于谁，可是谁都听它的。|The cat downstairs is called "Manager". It belongs to nobody, but everybody does what it says.
+? 星期三应该做什么？|What should you do about Wednesday?|先准备一点儿水|Get some water ready|先准备一点儿钱|Get some money ready|八点以前回家|Be home before eight
+? “经理”是谁？|Who is "Manager"?|楼下的猫|The cat downstairs|三楼的奶奶|The old lady on the second floor|周家的孩子|The Zhous' child
+= furnish 5
+* 晚上，门铃响了。周家来了，奶奶来了，“经理”也来了。|In the evening the bell rings. The Zhous have come, the old lady has come, and so has "Manager".
+love: 现在，这儿真的是我们的家了。|Now this really is our home.

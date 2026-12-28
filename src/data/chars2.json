@@ -27,10 +27,6 @@
 "hū",
 "interrogative or exclamatory final particle"
 ],
-"乡": [
-"xiāng",
-"country, village; rural"
-],
 "争": [
 "zhēng",
 "to dispute, to fight, to contend, to strive"
@@ -91,10 +87,6 @@
 "dī",
 "low; to lower, to hang; to bend, to bow"
 ],
-"何": [
-"hé",
-"what, why, where, which, how"
-],
 "例": [
 "lì",
 "precedent, example, case; regulation"
@@ -107,6 +99,14 @@
 "é",
 "sudden, abrupt; used in transliterations"
 ],
+"俗": [
+"sú",
+"social customs; vulgar, unrefined"
+],
+"倍": [
+"bèi",
+"to double; to increase or multiply"
+],
 "倚": [
 "yǐ",
 "to rely on, to depend on"
@@ -114,10 +114,6 @@
 "偶": [
 "ǒu",
 "accidentally, coincidently; mate, image, idol"
-],
-"傲": [
-"ào",
-"proud, haughty, overbearing"
 ],
 "僧": [
 "sēng",
@@ -146,10 +142,6 @@
 "冲": [
 "chōng",
 "wash, rinse, flush; dash; soar"
-],
-"决": [
-"jué",
-"to decide, to determine, to judge"
 ],
 "冻": [
 "dòng",
@@ -279,6 +271,10 @@
 "xiǎng",
 "to make noise, to make sound; sound"
 ],
+"哭": [
+"kū",
+"to weep, to cry, to wail"
+],
 "唐": [
 "táng",
 "the Tang dynasty; Chinese; empty, exaggerated; surname"
@@ -339,6 +335,10 @@
 "zēng",
 "to increase; to expand; to augment; to add"
 ],
+"壮": [
+"zhuàng",
+"big, large; robust, strong; the name of a tribe"
+],
 "壳": [
 "ké",
 "casing, husk, shell"
@@ -370,6 +370,10 @@
 "妖": [
 "yāo",
 "strange, weird, supernatural; bewitching, enchanting, seductive"
+],
+"姜": [
+"jiāng",
+"ginger; surname"
 ],
 "嫉": [
 "jí",
@@ -423,10 +427,6 @@
 "shè",
 "to shoot, to eject, to emit"
 ],
-"尊": [
-"zūn",
-"to honor, to respect, to venerate"
-],
 "尚": [
 "shàng",
 "still, yet; even; fairly, rather"
@@ -447,17 +447,9 @@
 "ní",
 "Buddhist nun; used in transliterations"
 ],
-"尽": [
-"jǐn",
-"to exhaust, to use up, to deplete"
-],
 "层": [
 "céng",
 "layer, floor, story, stratum"
-],
-"展": [
-"zhǎn",
-"to open, to unfold; to extend, to stretch"
 ],
 "屠": [
 "tú",
@@ -499,6 +491,10 @@
 "dì",
 "supreme ruler, emperor; god"
 ],
+"席": [
+"xí",
+"seat, place; mat; banquet; to take a seat"
+],
 "并": [
 "bìng",
 "to combine, to annex; also, what's more"
@@ -526,6 +522,10 @@
 "彩": [
 "cǎi",
 "color, hue; prize; brilliant; variegated"
+],
+"徒": [
+"tú",
+"disciple, follower; only, merely; in vain"
 ],
 "徽": [
 "huī",
@@ -567,10 +567,6 @@
 "xī",
 "to know, to learn about, to comprehend"
 ],
-"悔": [
-"huǐ",
-"to regret, to repent, to show remorse"
-],
 "悟": [
 "wù",
 "to apprehend, to realize, to become aware"
@@ -578,6 +574,14 @@
 "悬": [
 "xuán",
 "to hang, to hoist, to suspend; hung"
+],
+"悲": [
+"bēi",
+"sorrow, sadness, grief; to be sorry"
+],
+"惹": [
+"rě",
+"to incite, to irritate, to offend, to vex"
 ],
 "慕": [
 "mù",
@@ -650,10 +654,6 @@
 "控": [
 "kòng",
 "to accuse, to charge; to control; to sue"
-],
-"推": [
-"tuī",
-"to push; to expel; to drive; to decline"
 ],
 "描": [
 "miáo",
@@ -771,6 +771,10 @@
 "liǔ",
 "willow tree; pleasure; surname"
 ],
+"栽": [
+"zāi",
+"to cultivate, to plant, to tend"
+],
 "桃": [
 "táo",
 "peach; marriage; surname"
@@ -786,6 +790,10 @@
 "档": [
 "dàng",
 "shelve, frame; files, records; grade, level"
+],
+"桩": [
+"zhuāng",
+"stake, post; matter, affair"
 ],
 "梁": [
 "liáng",
@@ -830,10 +838,6 @@
 "残": [
 "cán",
 "to injure, to ruin, to spoil; cruel, oppressive, savage; disabled, incomplete"
-],
-"毒": [
-"dú",
-"poison, venom; drug, narcotic"
 ],
 "氏": [
 "shì",
@@ -887,17 +891,9 @@
 "pài",
 "clique, faction, group, sect"
 ],
-"浆": [
-"jiāng",
-"pulp, starch, syrup; a thick fluid"
-],
 "测": [
 "cè",
 "to survey, to measure; to estimate, to conjecture"
-],
-"浪": [
-"làng",
-"breaker, wave; reckless, wasteful"
 ],
 "浮": [
 "fú",
@@ -906,10 +902,6 @@
 "涂": [
 "tú",
 "to smear, to scribble, to daub; surname"
-],
-"涕": [
-"tì",
-"tears; mucus"
 ],
 "涮": [
 "shuàn",
@@ -930,10 +922,6 @@
 "溪": [
 "xī",
 "brook, creek, stream"
-],
-"满": [
-"mǎn",
-"to fill; full, packed; satisfied"
 ],
 "演": [
 "yǎn",
@@ -1095,10 +1083,6 @@
 "zhuān",
 "tile, brick"
 ],
-"破": [
-"pò",
-"to break, to rout; to ruin, to destroy"
-],
 "础": [
 "chǔ",
 "foundation stone, plinth; basis"
@@ -1183,6 +1167,10 @@
 "fú",
 "amulet, charm; mark, tag; to correspond to"
 ],
+"筋": [
+"jīn",
+"muscles; tendons"
+],
 "筒": [
 "tǒng",
 "tube, pipe, cylinder; a thick piece of bamboo"
@@ -1194,10 +1182,6 @@
 "籍": [
 "jí",
 "register, record, list, census"
-],
-"精": [
-"jīng",
-"essence, germ, spirit"
 ],
 "糊": [
 "hú",
@@ -1279,13 +1263,13 @@
 "pìn",
 "to employ, to engage; betrothed"
 ],
-"肠": [
-"cháng",
-"intestines; emotions; sausage"
-],
 "肩": [
 "jiān",
 "shoulders; to shoulder, to bear"
+],
+"胆": [
+"dǎn",
+"gallbladder; gall, guts, courage"
 ],
 "背": [
 "bèi",
@@ -1331,10 +1315,6 @@
 "cāng",
 "dark blue; deep green; old, hoary"
 ],
-"荐": [
-"jiàn",
-"to recommend; to recur, to repeat"
-],
 "荷": [
 "hé",
 "lotus, water lily; burden, responsibility; Holland"
@@ -1371,13 +1351,13 @@
 "lǜ",
 "anxious, concerned, worried"
 ],
+"虚": [
+"xū",
+"false; worthless, hollow, empty; vain"
+],
 "虹": [
 "hóng",
 "rainbow"
-],
-"虽": [
-"suī",
-"although, even though"
 ],
 "蚊": [
 "wén",
@@ -1419,6 +1399,10 @@
 "yà",
 "amazed, surprised; to express surprise"
 ],
+"设": [
+"shè",
+"to build, to design; to establish; to offer"
+],
 "访": [
 "fǎng",
 "to visit; to inquire, to ask"
@@ -1439,10 +1423,6 @@
 "shuí",
 "who? whom? whose? anyone?"
 ],
-"谈": [
-"tán",
-"to talk, to chat; conversation; surname"
-],
 "谊": [
 "yì",
 "friendship; appropriate, suitable"
@@ -1450,6 +1430,10 @@
 "谎": [
 "huǎng",
 "to lie"
+],
+"谓": [
+"wèi",
+"to call, to say, to tell; name, title; meaning"
 ],
 "谱": [
 "pǔ",
@@ -1527,17 +1511,9 @@
 "yú",
 "to jump over; to exceed, to surpass"
 ],
-"遍": [
-"biàn",
-"everywhere, all over, throughout"
-],
 "遥": [
 "yáo",
 "distant, remote"
-],
-"邀": [
-"yāo",
-"to invite, to welcome; to intercept, to meet"
 ],
 "郊": [
 "jiāo",
@@ -1594,10 +1570,6 @@
 "闸": [
 "zhá",
 "sluice, floodgate, canal lock"
-],
-"闹": [
-"nào",
-"busy, lively; to dispute, to quarrel"
 ],
 "闺": [
 "guī",
@@ -1662,10 +1634,6 @@
 "馒": [
 "mán",
 "steamed buns; steamed dumplings"
-],
-"骄": [
-"jiāo",
-"haughty, spirited; a wild stallion"
 ],
 "鲁": [
 "lǔ",

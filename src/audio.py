@@ -56,26 +56,38 @@ def spoken(t,py):
     return ''.join(out),ch
 # A line of a dialogue may name its speaker, B: a man, C: a boy; everything else is said by the woman of the word list.
 WHO={'B':50,'C':51}
-def split(t):return (t[0],t[2:]) if t[:2] in('B:','C:') else ('',t)
-SAY={t:spoken(split(t)[1],v[0]) for t,v in W.items()};odd={t:s for t,s in SAY.items() if s[1]}
+# E: the English of the hands-free review, said by the reader's English voice.
+def split(t):return (t[0],t[2:]) if t[:2] in('B:','C:','E:') else ('',t)
+SAY={t:(t[2:],[]) if t[:2]=='E:' else spoken(split(t)[1],v[0]) for t,v in W.items()};odd={t:s for t,s in SAY.items() if s[1]}
 print(len(W),'texts,',len(odd),'with a reading put right')
 if '--check' in sys.argv:
     for t,(s,c) in odd.items():print(t,W[t][0],s)
     sys.exit()
-old,idx=clips_of(OUT);rd,_=clips_of(RA,'zh');clips=dict(old);todo=[]
+old,idx=clips_of(OUT);rd,_=clips_of(RA,'zh');re_,_=clips_of(RA,'en');clips=dict(old);todo=[]
 for t,(s,c) in SAY.items():
     k=gen.fnv(t)
     if k in clips:continue
-    if not split(t)[0] and not c and s==t and k in rd:clips[k]=rd[k]
+    if split(t)[0]=='E' and gen.fnv(s) in re_:clips[k]=re_[gen.fnv(s)]
+    elif not split(t)[0] and not c and s==t and k in rd:clips[k]=rd[k]
     else:todo.append((k,s,split(t)[0]))
+# Finished clips can be kept in a folder (REC=/path), so that a run cut short goes on where it was.
+REC=os.environ.get('REC');mine=lambda k:f'{REC}/{k}'
+if REC:
+    for x in todo:
+        if os.path.exists(mine(x[0])):clips[x[0]]=open(mine(x[0]),'rb').read()
+    todo=[x for x in todo if x[0] not in clips]
 print(len(todo),'to record',flush=True)
 WOMAN=gen.ZH_SID
-def one(x):gen.ZH_SID=WHO.get(x[2],WOMAN);return x[0],gen.synth(('zh',x[1]))[2]
+def one(x):
+    if x[2]=='E':return x[0],gen.synth(('en',x[1]))[2]
+    gen.ZH_SID=WHO.get(x[2],WOMAN);return x[0],gen.synth(('zh',x[1]))[2]
 if todo:
     lex=gen.lexicon(M,[x[1] for x in todo])
     with Pool(os.cpu_count(),initializer=gen.init,initargs=(M,lex)) as pool:
         for i,(k,b) in enumerate(pool.imap_unordered(one,todo,chunksize=4)):
-            if b:clips[k]=b
+            if b:
+                clips[k]=b
+                if REC:open(mine(k),'wb').write(b)
             else:print('nothing recorded for',{x[0]:x[1] for x in todo}[k])
             if i%500==0:print(i,flush=True)
 os.makedirs(OUT,exist_ok=True);packs=idx['packs'] if idx else [];c=idx['c'] if idx else {};cur=bytearray()

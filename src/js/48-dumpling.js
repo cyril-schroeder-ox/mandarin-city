@@ -31,5 +31,5 @@ ARCADE.rush={zh:'饺子 馆',en:'Dumpling rush',pic:'🥟',async play(){const D=
    const ws=String(s.k=='num'?'':s.k=='pack'?'':s.a).split(' ').filter(w=>DICT[w]);if(a!=s.a){q.bad++;q.p-=.16;q.shake=.4;for(const w of ws)missP(w);document.querySelector('#body .hit')?.classList.add('bad');await wait(320);continue}
    for(const w of ws)usedP(w);if(s.k=='fill'&&!q.bad)D[s.a]=(D[s.a]||0)+1;q.st++;document.querySelector('#body .hit')?.classList.add('good');await wait(110);
    if(q.st>=q.o.steps.length){done++;if(!q.bad)good++;const tip=5+Math.round(q.p*5);S.gold+=tip;bits9(S.bits,W9()*(.18+i*.32),H9()*.45,['#ffd34d','#fff3b0','#ff8a7a'],20);gone(i,-1);S.sel=-1}}
-  await wait(700);if(good>=N-1&&S.left==3)D._=lv+1}finally{stop();$('scene').classList.remove('close-up');artH=0}
+  await wait(700);if(good>=N-1&&S.left==3)D._=lv+1;else if(!S.left)D._=Math.max(0,lv-1)}finally{stop();$('scene').classList.remove('close-up');artH=0}
  return {n:good,of:N,text:`🪙 ${S.gold}`,html:wordList([...new Set(F.flatMap(f=>f[0].split(' ')))]).replace(/class="z new"/g,'class="z"')}}};

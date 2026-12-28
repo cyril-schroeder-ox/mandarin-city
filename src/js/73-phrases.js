@@ -1,0 +1,14 @@
+/* ---------- everyday expressions and sayings ----------
+   PEDIA.phr: {w, st stage, tip what it really means and when it is said, a what comes before, ae, z the answer with it, e, no two that do not fit there}.
+   They are entries of the dictionary like words (G.sk): two at a time are met on the days without a new pattern, one may be among the three new words of the day,
+   and in recall and revision they are mostly asked by the situation. */
+for(const p of PEDIA.phr){SAID9.push([p.a]);for(const s of cut9(p.z))SAID9.push(['B',s])}
+const phrNew=()=>{const a=ORDER.indexOf(G.stage);return PEDIA.phr.filter(p=>ORDER.indexOf(p.st)<=a&&!G.sk[p.w]?.in).sort((p,q)=>(q.st=='kid')-(p.st=='kid')||(q.st==G.stage)-(p.st==G.stage)).map(p=>p.w)};
+const phrTalk=(p,fill)=>`<div class="say tr9"><p>${qz(p.a)}</p><span class="nb9">${allBtn(lines9(p.a))}${enBtn(p.ae)}</span></div><div class="say me9 tr9"><p>${p.z.split(p.w).map(x=>x.trim()?qz(x.trim()):'').join(fill?`<mark>${qz(p.w)}</mark>`:'<span class="blank"></span>')}</p>${fill?`<span class="nb9">${allBtn(lines9(p.z,'papa'))}${enBtn(p.e)}</span>`:''}</div>`;
+const phrCard=w=>{const p=PHK[w];return `<div class="reveal phr9 ${w.length>6?'xl':w.length>4?'l':''}"><b>${qz(w)}</b><div class="py">${pyHTML(DICT[w][0])} <button class="ic" data-act="say" data-w="${esc(w)}" aria-label="Listen">${I.spk}</button></div><p>${esc(DICT[w][1])}</p></div><p class="ab9">${mixed(p.tip)}</p>`};
+/* By the situation, when the other two are known already; otherwise by its sound (null). */
+async function phrAsk(k,top,missed){const p=PHK[k];if(!p.no.every(taught)||Math.random()<.25)return null;$('scene').classList.add('noart');try{ANS=k;const a=await ask(top+phrTalk(p),shuffle([k,...p.no]).map(w=>[zt(w),w,'tile']),{cls:'opts zhs mid one9',cold:1}),right=a==k;if(!missed.has(k)||!right)graded(k,right);if(p.st=='kid'){const s=G.sk[k];if(s.lv>3){s.lv=3;s.due=Math.min(s.due,Date.now()+IVL[3])}}/* what helps out comes back often */speak(p.z.replace(/ /g,''),'B');
+ return {right,show:phrTalk(p,true)+(right?'':`<div class="cue"><p>${esc(DICT[k][1])}</p></div><p class="ab9">${mixed(p.tip)}</p>`)}}finally{$('scene').classList.remove('noart')}}
+async function phrMeet(W){$('scene').classList.add('noart');try{const miss=new Set();for(const w of W){ANS=null;speak(w);await tell(phrCard(w),'Next');ANS=null;await tell(phrTalk(PHK[w],true),'Next');met(w);teach(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1}G.phd=G.d;save();
+ const L=shuffle(W);while(L.length){$('scene').classList.add('noart');const w=L.shift(),{right,show}=await tileAsk(w,false,'',miss);save();if(right)await dwell(w);else{miss.add(w);L.push(w);$('scene').classList.add('noart');await tell(show,'Next')}}}finally{$('scene').classList.remove('noart')}}
+const phrTime=()=>{if(G.stage=='baby'||G.phd==G.d||G.ptd==G.d)return null;const W=phrNew().slice(0,2);return W.length?scene('today',()=>phrMeet(W)):null};

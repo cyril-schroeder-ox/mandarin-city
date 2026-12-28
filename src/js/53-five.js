@@ -12,17 +12,17 @@ async function fiveDay(){const F=five();if(!F.s)F.s=1;
  if(F.s==1){await scene('today',async()=>{art('dayat',null,'✨|'+skyHour());const W=threeNew(),miss=new Set();for(const w of W){ANS=null;if(!G.mute)speak(w);await tell(fiveRow(1)+card(w));if(stageWords().includes(w)){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1}else teach(w)}
    const L=shuffle(W);while(L.length){const w=L.shift(),{right,show}=await tileAsk(w,false,fiveRow(1),miss);save();if(right){$('leave').hidden=true;$('body').innerHTML=fiveRow(1)+show;await wait(900)}else{miss.add(w);L.push(w);await tell(fiveRow(1)+show)}}F.s=2;save()});if(F.s<2)return}
  if(F.s==2){const k=F.k=F.k||fiveGame(),n=G.best?.[k]?.n||0;await playGame(k);if((G.best?.[k]?.n||0)==n)return;F.s=3;save()}
- if(F.s==3)return scene('today',async()=>{art('dayat',stage().look,'|'+skyHour());const W=newSince();G.recAt=Date.now();F.s=4;save();ANS=null;
+ if(F.s==3)return scene('today',async()=>{art('dayat',stage().look,'|'+skyHour());const W=newSince();recapped(W);F.s=4;save();ANS=null;
    await tell(`<div class="reveal hello10"><b>${qz('今天 完成 了 ！','Done for today!')}</b><p class="fire10">🔥 ${streak()}-day streak</p>${F.of?`<p>${F.first} of ${F.of} right the first time</p>`:''}<p><b class="n9">${knownN()}</b> words known${W.length?`, ${W.length} of them new`:''}</p></div>${weekRow()}${chips(W.slice(-9))}`,'Next');await tale()}).then(revDot)}
 
 /* ---------- recap ----------
-   After a dozen new words, between two scenes: the words, how many are known in all, and a very quick recall of some. */
-G.recAt=G.recAt||Date.now();
-const RECAP=12,recapped=w=>(G.sk[w]?.f||Infinity)<=G.recAt,knownN=()=>Object.keys(G.sk).filter(w=>DICT[w]&&taught(w)).length;
-const newSince=()=>Object.keys(G.sk).filter(w=>DICT[w]&&!basic(w)&&taught(w)&&!recapped(w)).sort((a,b)=>G.sk[a].f-G.sk[b].f);
+   After a dozen new words (rc marks those already shown), between two scenes: the words, how many are known in all, and a very quick recall of some. */
+const RECAP=12,recapped=W=>{for(const w of W)G.sk[w].rc=1},knownN=()=>Object.keys(G.sk).filter(w=>DICT[w]&&taught(w)).length;
+const newSince=()=>Object.keys(G.sk).filter(w=>DICT[w]&&!basic(w)&&taught(w)&&!G.sk[w].rc).sort((a,b)=>(G.sk[a].f||0)-(G.sk[b].f||0));
+if(!G.rc){recapped(newSince());G.rc=1}
 const recapDue=()=>!window.noSuggest&&!$('scene').classList.contains('on')&&!$('sheet').classList.contains('on')&&newSince().length>=RECAP;
 const chips=W=>W.length?`<div class="chips9">${W.map(w=>`<div>${qz(w)}<span class="py">${pyHTML(DICT[w][0])}</span></div>`).join('')}</div>`:'';
-const recap=()=>scene('today',async()=>{const W=newSince().slice(0,20);G.recAt=Date.now();save();$('scene').classList.add('noart');ANS=0;
+const recap=()=>scene('today',async()=>{const W=newSince().slice(0,20);recapped(W);save();$('scene').classList.add('noart');ANS=0;
  const later=await ask(`<div class="reveal hello10 rec9"><b>${W.length} new words</b><p>You know <b class="n9">${knownN()}</b> words now</p></div>${chips(W)}`,[['Not now',1,'tile']],{bar:'<button class="btn red wide" data-next>Quick recall</button>',cls:'alt9'});if(later)return;
  const L=shuffle(W).slice(0,6),miss=new Set();let n=0;for(const [i,w] of L.entries()){const top=`<div class="score"><span></span><span>${i+1}/${L.length}</span></div>`,{right,show}=await tileAsk(w,false,top,miss);save();if(right){n++;$('leave').hidden=true;$('body').innerHTML=top+show;await wait(700)}else await tell(top+show)}
  toast(`${n} of ${L.length} right`)});

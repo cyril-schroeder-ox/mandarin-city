@@ -46,7 +46,7 @@ function metEx(s,en){if(quiet||!en||s.split(' ').filter(w=>DICT[w]).length<2)ret
  G.ex[s]={en,d:G.d,f:Date.now(),lv:0,due:Date.now()+IVL[0]};const k=Object.keys(G.ex);if(k.length>400)delete G.ex[k.sort((a,b)=>G.ex[a].f-G.ex[b].f)[0]]}
 function met(w){if(quiet||inBook)return;const s=G.sk[w]=G.sk[w]||{n:0,ok:0,lk:0,f:Date.now(),lv:0,due:Date.now()+IVL[0]};delete s.p;if(!s.n++&&isNew(w))G.newd.push(w)}
 /* Credit for acting on a text correctly, for every word in it that was not looked up today. */
-function used(zh,keep){for(const w of new Set(zh.split(' '))){if(!DICT[w])continue;const s=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0};if(!keep)delete s.p;if(s.lk!=G.d&&s.od!=G.d){dayMark();s.ok++;s.od=G.d;if(!s.lv)setLv(s,1);else if(isDue(s))setLv(s,s.lv)}}checkOpen()}
+function used(zh,keep){for(const w of new Set(zh.split(' '))){if(!DICT[w])continue;const s=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0,f:Date.now()};if(!keep)delete s.p;if(s.lk!=G.d&&s.od!=G.d){dayMark();s.ok++;s.od=G.d;if(!s.lv)setLv(s,1);else if(isDue(s))setLv(s,s.lv)}}checkOpen()}
 /* Words read without help since the street opened; base: those of the opening day. */
 const skillN=()=>Math.max(0,Object.values(G.sk).filter(s=>s.ok>0&&!s.p&&(s.od==null||s.od>=G.since)).length-(G.base||0));
 const tier=()=>OPEN.filter(o=>skillN()>=o.n).length;

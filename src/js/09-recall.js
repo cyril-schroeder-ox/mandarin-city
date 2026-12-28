@@ -28,7 +28,9 @@ const pyOf=ws=>ws.map(w=>DICT[w][0]).join(' ');
 function ranked(){const rank=k=>{const s=item(k);return (isDue(s)?0:1e15+(s.due||0))+(s.lk?0:1e3)+(s.p?2e3:0)+Math.random()*500},all=recallable().sort((a,b)=>rank(a)-rank(b));return all}   // due first, looked-up ones ahead
 function deal(){const all=ranked(),ex=all.filter(k=>G.ex[k]).slice(0,3),ws=all.filter(k=>!G.ex[k]).slice(0,HAND-ex.length);return shuffle([...ws,...ex])}
 /* Words of the same length as w, those sharing a character first; from the early stages while in them. */
-const near=(w,ok)=>{const own=calm()?[...new Set(ORDER.slice(0,ORDER.indexOf(G.stage)+1).flatMap(stageWords))].filter(x=>x!=w&&x.length==w.length):[];return (own.length>8?own:Object.keys(DICT)).filter(x=>x!=w&&x.length==w.length&&DICT[x][0].toLowerCase()!=DICT[w][0].toLowerCase()&&ok(x)).map(x=>[([...x].some(c=>w.includes(c))?.6:0)+Math.random(),x]).sort((a,b)=>b[0]-a[0]).map(x=>x[1])};
+const syl=x=>DICT[x][0].split(' ').length;
+/* Words like it for wrong answers: as many characters and as many syllables; 馅儿 is one syllable, so it also gets words of one character. */
+const near=(w,ok)=>{const n=syl(w),like=x=>x!=w&&(x.length==w.length||x.length==n)&&syl(x)==n,own=calm()?[...new Set(ORDER.slice(0,ORDER.indexOf(G.stage)+1).flatMap(stageWords))].filter(like):[];return (own.length>8?own:Object.keys(DICT)).filter(x=>like(x)&&DICT[x][0].toLowerCase()!=DICT[w][0].toLowerCase()&&ok(x)).map(x=>[([...x].some(c=>w.includes(c))?.6:0)+Math.random(),x]).sort((a,b)=>b[0]-a[0]).map(x=>x[1])};
 const keys=en=>new Set((en.toLowerCase().match(/[a-z]{3,}|\d/g)||[]).filter(x=>!['the','and','for','something'].includes(x)));
 const apart=(a,b)=>{const k=keys(a);return ![...keys(b)].some(x=>k.has(x))};
 /* Answers: {h: html, ok, w: the word it belongs to}. */

@@ -12,7 +12,7 @@ for(const s in HOSTS)HOSTS[s]=new Proxy(HOSTS[s],{set(o,p,k){o[p]=o[p]?`${o[p]} 
 const hosted=place=>{const L=shuffle((HOSTS[G.stage]?.[place]||'').split(' ').filter(k=>ARCADE[k]&&ready(k)));return L.find(k=>!found1(k))||L.find(k=>gameDue(k)&&G.fday?.[k]!=G.d)||L[0]};
 const found1=k=>!!G.fun?.[k],gameDue=k=>(G.best?.[k]?.due||0)<=Date.now(),gameRow=k=>`${ARCADE[k].pic} ${qz(ARCADE[k].zh,ARCADE[k].en)}`;
 const ready=k=>!ARCADE[k].ready||ARCADE[k].ready();
-function suggest(place){const k=hosted(place);if(!k||window.noSuggest||$('scene').classList.contains('on')||$('sheet').classList.contains('on')||G.fday?.[k]==G.d||found1(k)&&!gameDue(k))return noteTime(place);G.fday=G.fday||{};G.fday[k]=G.d;G.fun=G.fun||{};G.fun[k]=1;save();dockGames();let go=false;
+function suggest(place){if(recapDue())return recap();const k=hosted(place);if(!k||window.noSuggest||$('scene').classList.contains('on')||$('sheet').classList.contains('on')||G.fday?.[k]==G.d||found1(k)&&!gameDue(k))return noteTime(place);G.fday=G.fday||{};G.fday[k]=G.d;G.fun=G.fun||{};G.fun[k]=1;save();dockGames();let go=false;
  return scene('game',async()=>{art('game',null,ARCADE[k].pic);ANS=false;go=await ask(`<div class="reveal"><b>${qz(ARCADE[k].zh)}</b><p>${esc(ARCADE[k].en)}</p></div>`,[[qz('玩 一 次 。','Play it once.'),true],[qz('下次 吧 。','Another time.'),false]])}).then(()=>{if(go)return playGame(k)})}
 /* The day's recall: the usual tiles, or a game met before that is due. */
 const mahjong=async()=>{const L=dueNow().length<4?[]:Object.keys(ARCADE).filter(k=>found1(k)&&ready(k)&&gameDue(k)).sort((a,b)=>(G.best?.[a]?.due||0)-(G.best?.[b]?.due||0)).slice(0,3);if(!L.length)return wallGame();let pick=null;

@@ -1183,6 +1183,10 @@
 "xìn xīn",
 "confidence; faith"
 ],
+"信纸": [
+"xìn zhǐ",
+"letter paper; writing paper"
+],
 "俩": [
 "liǎ",
 "two (people)"
@@ -1538,10 +1542,6 @@
 "写下": [
 "xiě xià",
 "to write down"
-],
-"写信": [
-"xiě xìn",
-"to write a letter"
 ],
 "写出来": [
 "xiě chū lái",
@@ -2323,6 +2323,10 @@
 "fā zhǎn",
 "development; growth; to develop"
 ],
+"发抖": [
+"fā dǒu",
+"to tremble; to shake; to shiver"
+],
 "发明": [
 "fā míng",
 "to invent; an invention"
@@ -2903,6 +2907,10 @@
 "pēn",
 "to puff; to spout; to spray"
 ],
+"喷嚏": [
+"pēn tì",
+"sneeze"
+],
 "喷火": [
 "pēn huǒ",
 "to shoot flames; to erupt; flaming"
@@ -3090,6 +3098,10 @@
 "均": [
 "jūn",
 "equal; even; all"
+],
+"坏人": [
+"huài rén",
+"bad person; villain"
 ],
 "坏处": [
 "huài chu",
@@ -3631,6 +3643,10 @@
 "hǎo jiǔ bu jiàn",
 "long time no see"
 ],
+"好人": [
+"hǎo rén",
+"good person; healthy person; person who tries not to offend anyone, even at the expense of principle"
+],
 "好几": [
 "hǎo jǐ",
 "several; quite a few"
@@ -3803,9 +3819,9 @@
 "wán quán",
 "completely"
 ],
-"完成": [
-"wán chéng",
-"to complete; to accomplish"
+"完整": [
+"wán zhěng",
+"complete; intact"
 ],
 "定": [
 "dìng",
@@ -3999,6 +4015,10 @@
 "xiǎo shí hou",
 "in one's childhood"
 ],
+"小月": [
+"Xiǎo yuè",
+"Xiaoyue (a name, \"Little Moon\")"
+],
 "小朋友": [
 "xiǎo péng yǒu",
 "child"
@@ -4034,6 +4054,10 @@
 "小病": [
 "xiǎo bìng",
 "minor illness; indisposition"
+],
+"小白": [
+"Xiǎo bái",
+"Xiaobai (name of the cat, \"Little White\")"
 ],
 "小票": [
 "xiǎo piào",
@@ -4459,6 +4483,10 @@
 "chuáng dān",
 "bed sheet"
 ],
+"床头": [
+"chuáng tóu",
+"bedhead; bedside; headboard"
+],
 "床头柜": [
 "chuáng tóu guì",
 "bedside table"
@@ -4723,6 +4751,10 @@
 "kuài cān diàn",
 "fast food shop"
 ],
+"念": [
+"niàn",
+"to read; to study; to attend"
+],
 "忽然": [
 "hū rán",
 "suddenly; all of a sudden"
@@ -4758,6 +4790,10 @@
 "性别": [
 "xìng bié",
 "gender; sex"
+],
+"怪": [
+"guài",
+"bewildering; odd; strange"
 ],
 "怪物": [
 "guài wu",
@@ -4942,6 +4978,10 @@
 "手续": [
 "shǒu xù",
 "procedure; formalities"
+],
+"手里": [
+"shǒu lǐ",
+"in hand; in somebody's hands"
 ],
 "打不开": [
 "dǎ bù kāi",
@@ -5183,6 +5223,10 @@
 "ná dào",
 "to get; to obtain"
 ],
+"拿来": [
+"ná lái",
+"to bring; to fetch; to get"
+],
 "拿走": [
 "ná zǒu",
 "to take away"
@@ -5378,6 +5422,10 @@
 "摸鱼": [
 "mō yú",
 "to slack off at work"
+],
+"撕": [
+"sī",
+"to tear"
 ],
 "播放": [
 "bō fàng",
@@ -6047,6 +6095,10 @@
 "Lǐ Xiǎo lóng",
 "Bruce Lee"
 ],
+"李明": [
+"Lǐ Míng",
+"Li Ming (a name)"
+],
 "杏仁饼": [
 "xìng rén bǐng",
 "almond biscuit"
@@ -6126,6 +6178,10 @@
 "枇杷": [
 "pí pa",
 "loquat"
+],
+"林": [
+"lín",
+"woods; forest; circle"
 ],
 "果冻": [
 "guǒ dòng",
@@ -7555,6 +7611,10 @@
 "Yù lóng xuě shān",
 "Jade Dragon Snow Mountain"
 ],
+"王家": [
+"wáng jiā",
+"princely"
+],
 "玩儿": [
 "wán r",
 "to play; to have fun; to hang out"
@@ -7842,6 +7902,10 @@
 "白切鸡": [
 "bái qiē jī",
 "white cut chicken"
+],
+"白布": [
+"bái bù",
+"plain white cloth; calico"
 ],
 "白开水": [
 "bái kāi shuǐ",
@@ -8239,6 +8303,10 @@
 "jiū jìng",
 "after all; exactly"
 ],
+"穷": [
+"qióng",
+"poor; destitute; to use up"
+],
 "穷人": [
 "qióng rén",
 "poor people; the poor"
@@ -8250,6 +8318,10 @@
 "空白": [
 "kòng bái",
 "blank"
+],
+"空空": [
+"kōng kōng",
+"empty; vacuous; nothing"
 ],
 "空腹": [
 "kōng fù",
@@ -8802,6 +8874,10 @@
 "老外": [
 "lǎo wài",
 "foreigner; layman; amateur"
+],
+"老奶奶": [
+"lǎo nǎi nai",
+"father's father's mother; paternal great-grandmother; respectful form of address for an old woman"
 ],
 "老婆": [
 "lǎo pó",
@@ -9643,6 +9719,10 @@
 "rèn wéi",
 "to believe; to think; to consider"
 ],
+"认出": [
+"rèn chū",
+"recognition; to recognize"
+],
 "认得": [
 "rèn de",
 "to recognize; to remember something on seeing it; to know"
@@ -9907,6 +9987,10 @@
 "yíng dé",
 "to win; to gain"
 ],
+"走出": [
+"zǒu chū",
+"to leave; to go out through"
+],
 "走开": [
 "zǒu kāi",
 "to leave; to walk away; to beat it"
@@ -9970,6 +10054,10 @@
 "跑道": [
 "pǎo dào",
 "athletic track; track; runway"
+],
+"跟不上": [
+"gēn bu shàng",
+"not able to keep up with"
 ],
 "跟着": [
 "gēn zhe",
@@ -10166,6 +10254,10 @@
 "这位": [
 "zhè wèi",
 "this person (polite)"
+],
+"这时候": [
+"zhè shíhòu",
+"At this moment"
 ],
 "这样": [
 "zhè yàng",
@@ -10579,6 +10671,10 @@
 "Cháng shā",
 "Changsha"
 ],
+"门前": [
+"mén qián",
+"in front of the door"
+],
 "门铃": [
 "mén líng",
 "doorbell"
@@ -10646,6 +10742,10 @@
 "阿凡达": [
 "Ā fán dá",
 "Avatar (film)"
+],
+"阿嚏": [
+"ā tì",
+"a-choo"
 ],
 "阿强": [
 "Ā Qiáng",
@@ -10899,10 +10999,6 @@
 "yù yuē",
 "booking; reservation; to book"
 ],
-"领带": [
-"lǐng dài",
-"tie"
-],
 "颐和园": [
 "Yí hé yuán",
 "the Summer Palace"
@@ -11070,6 +11166,10 @@
 "骑马": [
 "qí mǎ",
 "horse riding"
+],
+"骗": [
+"piàn",
+"to cheat; to swindle; to deceive"
 ],
 "高中": [
 "gāo zhōng",

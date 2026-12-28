@@ -1,6 +1,6 @@
 /* ---------- the world, drawn in isometric projection ----------
    x runs east, y runs south, z up in pixels. One tile is 64×32. */
-const cv=$('world'),cx=cv.getContext('2d');
+const cv=$('world'),cx=cv.getContext('2d',{alpha:false});
 const iso=(x,y,z=0)=>[(x-y)*32,(x+y)*16-z];
 /* MAP is the world of the current stage of life: size, ground, props, doors (where to stand), hit boxes, free(x,y), signs, passers-by, cars. */
 let MAP=null,MW=0,MH=0,OX=0,OY=215,BW=0,BH=0;
@@ -77,7 +77,10 @@ function cityGround(c){tile(c,0,0,MW,MH,'#cdbfa9');poly(c,[iso(0,MH),iso(MW,MH),
  const q=iso(20.6,15);c.fillStyle='#5e9db0';c.beginPath();c.ellipse(q[0],q[1],58,24,0,0,7);c.fill();c.fillStyle='#86c2cf';c.beginPath();c.ellipse(q[0]-8,q[1]-4,34,11,0,0,7);c.fill();c.fillStyle='#7bb35c';for(const d of [-30,6,30]){c.beginPath();c.ellipse(q[0]+d,q[1]+8,8,3.5,0,0,7);c.fill()}
  // shadows of the buildings on the pavement
  c.globalAlpha=.14;for(const [a,b] of [[2,7],[8,13],[14,19],[20,27],[28,32],[33,38]])tile(c,a+.2,5,b+.7,5.8,'#1c2a3a');c.globalAlpha=1}
-function bake(){BS=Math.min(2.2,Math.max(1.5,(devicePixelRatio||1)*.95));RS=7;LIT=[];if(bg)bg.width=0;bg=document.createElement('canvas');bg.addEventListener('contextrestored',()=>setTimeout(repaint,0));bg.width=BW*BS;bg.height=BH*BS;const c=bg.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);
+/* The ground is painted at the very size it has on the screen, so that every frame only copies it; scaling so large a picture anew each time is what made walking choppy on a big screen. Where that would take too much memory (phones, zoomed in) it is painted smaller and scaled. */
+const DPR=()=>Math.min(devicePixelRatio||1,3);
+const fitBS=()=>{const s=DPR()*cam.z;return BW*s*BH*s<16e6&&Math.max(BW,BH)*s<8000?s:Math.min(2.2,Math.max(1.5,(devicePixelRatio||1)*.95))};
+function bake(){BS=fitBS();RS=7;LIT=[];if(bg)bg.width=0;bg=document.createElement('canvas');bg.addEventListener('contextrestored',()=>setTimeout(repaint,0));bg.width=Math.ceil(BW*BS);bg.height=Math.ceil(BH*BS);const c=bg.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);
  MAP.ground(c)}
 /* Night: warm windows and signs over the shade. */
 function lights(c,a){c.save();c.globalAlpha=a;for(const l of LIT){if(l[0]===true)south(c,l[1],5,l[4],c=>{c.fillStyle='#ffdf8e';c.fillRect(l[2],l[3],28,15)});else if(l[0]===false)east(c,l[1]+5,5,l[4],c=>{c.fillStyle='#f3c873';c.fillRect(l[2],l[3],28,15)});

@@ -1,0 +1,217 @@
+# The 214 radicals of the Kangxi dictionary.
+# number|modern form|traditional form where it differs|forms inside characters (form:place)|reading|meaning|usual name of the part|note|characters whose meaning can be guessed from it
+# places: l left, r right, t top, b bottom, o around. A form equal to the radical itself is only listed when it needs a name.
+1|一|||yī|one||A single stroke. Dictionaries file simple characters under it; it carries no meaning there.|
+2|丨|||gǔn|vertical stroke|竖|Only a stroke, no meaning of its own.|
+3|丶|||zhǔ|dot|点|Only a stroke, no meaning of its own.|
+4|丿||乀 ⺄|piě|slanting stroke|撇|Only a stroke, no meaning of its own.|
+5|乙||乚:r 乛:t|yǐ|second; bent stroke|折||
+6|亅|||jué|hook|竖钩|Only a stroke, no meaning of its own.|
+7|二|||èr|two|||
+8|亠|||tóu|lid|点横头||
+9|人||亻:l|rén|person|亻 单人旁; 人 人字头||
+10|儿|||ér|legs|儿字底|Drawn as two legs. As a word it means "son".|
+11|入|||rù|to enter|||
+12|八||丷:t|bā|eight; to divide|八字头||
+13|冂|||jiōng|open border|同字框||
+14|冖|||mì|cover|秃宝盖|Without the dot; with it, 宀, it is a roof.|
+15|冫|||bīng|ice|两点水|Two drops are ice, three (氵) are water.|冻凉凝冰
+16|几|||jī|small table|几字头|As a word it means "how many".|
+17|凵|||kǎn|open box|凶字框||
+18|刀||刂:r ⺈:t|dāo|knife|刂 立刀旁; 刀 刀字底||割剪刺削剑切
+19|力|||lì|strength|力字旁||
+20|勹|||bāo|to wrap|包字头||
+21|匕|||bǐ|spoon|||
+22|匚|||fāng|box|区字框||
+23|匸|||xì|to hide|区字框|Written like 匚 today.|
+24|十|||shí|ten|||
+25|卜||⺊:t|bǔ|to tell the future|||
+26|卩||㔾:b|jié|kneeling person; seal|单耳旁||
+27|厂|||chǎng|cliff|厂字头|As a word it means "factory".|
+28|厶|||sī|private|私字儿||
+29|又|||yòu|right hand|又字旁|As a word it means "again".|
+30|口|||kǒu|mouth|口字旁||喝吐喊唱咬吻嚼啃
+31|囗|||wéi|enclosure|国字框|Larger than 口 and always around something.|围圈囚
+32|土|||tǔ|earth|提土旁||墙堆坑塔坟坡堤
+33|士|||shì|scholar|士字头|The upper line is the longer one; in 土 it is the lower.|
+34|夂|||zhǐ|to go slowly|折文||
+35|夊|||suī|to walk slowly|折文|Written like 夂 today.|
+36|夕|||xī|evening|||
+37|大|||dà|big|大字头||
+38|女|||nǚ|woman|女字旁||妹姑婶娘媳妻嫂
+39|子|||zǐ|child|子字旁||
+40|宀|||mián|roof|宝盖头||宿宫宅室
+41|寸|||cùn|hand; inch|||
+42|小||⺌:t ⺍:t|xiǎo|small|小字头||
+43|尢||尣 兀|wāng|lame|||
+44|尸|||shī|body; house|尸字头||
+45|屮|||chè|sprout|||
+46|山|||shān|mountain|山字旁||峰岭崖峡屿
+47|巛|| 川|chuān|river|三拐儿||
+48|工|||gōng|work|工字旁||
+49|己||已 巳|jǐ|oneself|||
+50|巾|||jīn|cloth|巾字旁||帆帐幕帘
+51|干|||gān|dry; shield|||
+52|幺|||yāo|tiny thread|幺字旁||
+53|广|||guǎng|shelter|广字头|As a word it means "wide".|庙府店库
+54|廴|||yǐn|long stride|建之旁||
+55|廾|||gǒng|two hands|弄字底||
+56|弋|||yì|to shoot with a string|弋字旁||
+57|弓|||gōng|bow|弓字旁||弦弩弹
+58|彐||彑:t|jì|snout|寻字头||
+59|彡|||shān|hair; stripes; light|三撇儿||
+60|彳|||chì|step|双人旁||
+61|心||忄:l ⺗:b|xīn|heart; feelings|忄 竖心旁; 心 心字底||怒恨悲愁怕恐恼悔慌忧
+62|戈|||gē|spear|戈字旁||战戳
+63|户|戶||hù|door; household|户字头||房扇扉
+64|手||扌:l 龵:t|shǒu|hand|扌 提手旁; 手 手字底||抓推拉扔挖拍抱扶拔捡搬
+65|支|||zhī|branch|||
+66|攴||攵:r|pū|to strike; to act|攵 反文旁||
+67|文|||wén|writing|||
+68|斗|||dǒu|ladle|||
+69|斤|||jīn|axe|斤字旁|As a word it means "half a kilo".|
+70|方|||fāng|square; side|方字旁||
+71|无|無|旡:r|wú|without|||
+72|日|||rì|sun; day|日字旁||晒晴暖晚昏
+73|曰|||yuē|to say|曰字头|Wider than 日.|
+74|月|||yuè|moon|月字旁|On the left side, 月 is mostly flesh, radical 130, and only seldom the moon.|
+75|木||朩:b|mù|tree; wood|木字旁||桌椅桥杨柳松棍柜枝
+76|欠|||qiàn|open mouth; to lack|欠字旁||
+77|止|||zhǐ|to stop; foot|止字旁||
+78|歹||歺|dǎi|death|歹字旁||死残殡
+79|殳|||shū|hand with a weapon|没字边||
+80|毋||母|wú|do not||母, "mother", is counted with it.|
+81|比|||bǐ|to compare|||
+82|毛|||máo|hair; fur|毛字旁||毯毫
+83|氏|||shì|clan|||
+84|气|||qì|air; steam|气字头||
+85|水||氵:l 氺:b|shuǐ|water|氵 三点水; 水 水字底||河湖洒滴流洪渴溪浪洗
+86|火||灬:b|huǒ|fire|灬 四点底; 火 火字旁||烧炒烤炉焰烫煮蒸炸
+87|爪||爫:t|zhǎo|claw|爫 爪字头||
+88|父|||fù|father|父字头||爷爹爸
+89|爻|||yáo|crossed lines|||
+90|丬|爿|爿:l|qiáng|split wood|将字旁||
+91|片|||piàn|slice|片字旁||
+92|牙|||yá|tooth|||
+93|牛||牜:l ⺧:t|niú|ox; cow|牜 牛字旁||牧犊犀
+94|犬||犭:l|quǎn|dog; animal|犭 反犬旁||狼狮狐猿猫狸
+95|玄|||xuán|dark|||
+96|玉||王:l|yù|jade|王 王字旁|On the left, 王 is jade that lost its dot. As a word, 王 means "king".|珠珊瑚珍琥
+97|瓜|||guā|melon|||
+98|瓦|||wǎ|tile|||瓶瓷
+99|甘|||gān|sweet|||
+100|生|||shēng|life; to be born|||
+101|用|||yòng|to use|||
+102|田|||tián|field|田字旁||
+103|疋|||pǐ|roll of cloth|||
+104|疒|||nè|sickness|病字头||癌疤疹痒疯瘤
+105|癶|||bō|feet apart|登字头||
+106|白|||bái|white|白字旁||
+107|皮|||pí|skin|||
+108|皿|||mǐn|dish|皿字底||盆盘盏
+109|目|||mù|eye|目字旁||盯瞄瞪睡眨眯盲
+110|矛|||máo|spear|||
+111|矢|||shǐ|arrow|矢字旁||
+112|石|||shí|stone|石字旁||砖碑砂碟
+113|示||礻:l|shì|spirit; altar|礻 示字旁; 示 示字底|礻 has one dot at the side; clothes, 衤, have two.|祭祈祷祠祀
+114|禸|||róu|animal track|||
+115|禾|||hé|grain|禾木旁||稻秧穗
+116|穴|||xué|cave|穴宝盖||窑窟窄
+117|立|||lì|to stand|立字旁||
+118|竹||⺮:t|zhú|bamboo|⺮ 竹字头||筷笛箱篮竿箭筐
+119|米|||mǐ|rice|米字旁||粥粮糕粒
+120|糸||纟:l 糹:l|sī|silk; thread|纟 绞丝旁; 糸 系字底||线绳纱织绣绸绒缝纺
+121|缶|||fǒu|jar|缶字旁||缸罐
+122|网||罒:t ⺳:t|wǎng|net|罒 四字头||
+123|羊||⺶:t ⺷:t|yáng|sheep|羊字头||羔群
+124|羽|||yǔ|feather|羽字旁||翅翼翔
+125|老||耂:t|lǎo|old|耂 老字头||
+126|而|||ér|and; beard|||
+127|耒|||lěi|plough|耒字旁||
+128|耳|||ěr|ear|耳字旁||聋聆
+129|聿||肀 ⺻|yù|writing brush|||
+130|肉||月:l ⺼:l|ròu|meat; body|月 肉月旁|Inside characters it looks like 月, the moon. Parts of the body have it.|肝肺胃肩腰膝胸肠腹
+131|臣|||chén|official|||
+132|自|||zì|self; nose|||
+133|至|||zhì|to arrive|||
+134|臼|||jiù|mortar|||
+135|舌|||shé|tongue|舌字旁||舔
+136|舛|||chuǎn|opposite|||
+137|舟|||zhōu|boat|舟字旁||艇舰舶舱
+138|艮|||gèn|to stop; tough|||
+139|色|||sè|colour|||
+140|艸||艹:t|cǎo|grass; plant|艹 草字头||草芽蒜葱莓菊莲荷
+141|虍|||hū|tiger|虎字头||
+142|虫|||chóng|insect|虫字旁||蚊蜂蚁蝶虾蜘蟹
+143|血|||xuè|blood|||
+144|行|||xíng|to go||The other part of the character stands in the middle, as in 街.|
+145|衣||衤:l|yī|clothes|衤 衣字旁; 衣 衣字底|衤 has two dots at the side; the altar, 礻, has one.|袖袜裙袍衫袄
+146|覀||襾 西:t|yà|cover|西字头||
+147|见|見||jiàn|to see|见字旁||观览
+148|角|||jiǎo|horn|角字旁||
+149|言||讠:l 訁:l|yán|speech|讠 言字旁||诗讲谈译谎诵谚
+150|谷|||gǔ|valley|||
+151|豆|||dòu|bean|||
+152|豕|||shǐ|pig|豕字底||
+153|豸|||zhì|crouching animal|豸字旁||豹
+154|贝|貝||bèi|shell; money|贝字旁|Shells were once money.|财贷购贩赠赔
+155|赤|||chì|red|||
+156|走|||zǒu|to walk|走字旁||赶趟超
+157|足||𧾷:l|zú|foot|𧾷 足字旁||踢踩跳跪蹲踏
+158|身|||shēn|body|身字旁||躺躬躯
+159|车|車||chē|vehicle|车字旁||轮轿轨辆
+160|辛|||xīn|bitter|||
+161|辰|||chén|time; morning|||
+162|辵||辶:o ⻌:o|chuò|to walk|辶 走之底||逃追迈逛返迁
+163|邑||阝:r|yì|town|阝 右耳旁|On the right, 阝 is a town; on the left it is a hill, radical 170.|郊郡都邦
+164|酉|||yǒu|wine jar|酉字旁||醉酿酱醋
+165|釆|||biàn|to tell apart|||
+166|里|||lǐ|village; mile||As a word it also means "inside".|
+167|金||钅:l 釒:l|jīn|metal; gold|钅 金字旁||铁铜针钉锅锁锯铃
+168|长|長|镸:l|cháng|long|||
+169|门|門||mén|door|门字框||闭闸闯
+170|阜||阝:l|fù|hill|阝 左耳旁|On the left, 阝 is a hill; on the right it is a town, radical 163.|陡陵
+171|隶|||lì|to catch; servant|||
+172|隹|||zhuī|short-tailed bird|隹字旁||雀雁
+173|雨||⻗:t|yǔ|rain|雨字头||霜雹雾雷霞露
+174|青|靑||qīng|blue-green|||
+175|非|||fēi|not|||
+176|面|靣||miàn|face|||
+177|革|||gé|leather|革字旁||鞋靴鞭
+178|韦|韋||wéi|tanned leather|||
+179|韭|||jiǔ|chives|||
+180|音|||yīn|sound|||
+181|页|頁||yè|head; page|页字旁|In characters it is a head; as a word, a page.|额颈颊
+182|风|風|𠘨|fēng|wind|风字旁||飘飙
+183|飞|飛||fēi|to fly|||
+184|食||饣:l 飠:l|shí|food; to eat|饣 食字旁||饼馒饥饺饱馅
+185|首|||shǒu|head|||
+186|香|||xiāng|fragrant|||馨
+187|马|馬||mǎ|horse|马字旁||驴骑驼骆
+188|骨|||gǔ|bone|骨字旁||
+189|高|||gāo|high|||
+190|髟|||biāo|long hair|髟字头||
+191|鬥|||dòu|to fight||Simplified, it has become 斗.|
+192|鬯|||chàng|sacrificial wine|||
+193|鬲|||lì|cooking pot|||
+194|鬼|||guǐ|ghost|鬼字旁||魔魂魄
+195|鱼|魚||yú|fish|鱼字旁||鲨鲤鳄鲸
+196|鸟|鳥||niǎo|bird|鸟字旁||鸽鹰鹅鹤鸦
+197|卤|鹵||lǔ|salt|||
+198|鹿|||lù|deer|||
+199|麦|麥||mài|wheat|||
+200|麻|||má|hemp|||
+201|黄|黃||huáng|yellow|||
+202|黍|||shǔ|millet|||
+203|黑|||hēi|black|黑字旁||
+204|黹|||zhǐ|embroidery|||
+205|黾|黽||mǐn|frog|||
+206|鼎|||dǐng|bronze pot|||
+207|鼓|||gǔ|drum|||
+208|鼠|||shǔ|mouse; rat|鼠字旁||
+209|鼻|||bí|nose|||
+210|齐|齊||qí|even|||
+211|齿|齒||chǐ|tooth|齿字旁||
+212|龙|龍||lóng|dragon|||
+213|龟|龜||guī|turtle|||
+214|龠|||yuè|flute|||

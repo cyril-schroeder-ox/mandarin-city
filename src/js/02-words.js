@@ -16,8 +16,8 @@ const pyRow=ws=>pyFix(ws.filter(w=>!HAN.test(w)||DICT[w]||CHARS[w]).join(''),ws.
    Tap any Chinese for its card: meaning first, then other senses, what it is made of, a sentence and common expressions.
    Everything on a card opens its own card (expression, word, character, part), with a way back. data/cards.json comes from cards.mjs. */
 const XC=__CARDS__;let trail=[],onCard=null;
-const entry=k=>{if(CNOTE[k])return {k,py:'',en:CNOTE[k].en,kind:'note'};if(DICT[k])return {k,py:DICT[k][0],en:DICT[k][1],kind:'word'};const x=G.ex[k];if(x)return {k,py:pyRow(k.split(' ')),en:x.en,kind:'Expression',ws:k.split(' ').filter(w=>HAN.test(w))};if(XC.p[k])return {k,py:pyFix(k,XC.p[k][0].replace(/\u00a0/g,' ')),en:XC.p[k][1],kind:'Expression'};
- const c=CHARS[k]||XC.c[k];if(c&&c[0])return {k,py:c[0],en:c[1],kind:'char'};return XC.m[k]?{k,py:'',en:XC.m[k],kind:'part'}:null};
+const entry=k=>{if(CNOTE[k])return {k,py:'',en:CNOTE[k].en,kind:'note'};if(RDI[k])return RDK(k);if(DICT[k])return {k,py:DICT[k][0],en:DICT[k][1],kind:'word'};const x=G.ex[k];if(x)return {k,py:pyRow(k.split(' ')),en:x.en,kind:'Expression',ws:k.split(' ').filter(w=>HAN.test(w))};if(XC.p[k])return {k,py:pyFix(k,XC.p[k][0].replace(/\u00a0/g,' ')),en:XC.p[k][1],kind:'Expression'};
+ const c=CHARS[k]||XC.c[k];if(c&&c[0])return {k,py:c[0],en:c[1],kind:'char'};return XC.m[k]?{k,py:'',en:XC.m[k],kind:'part'}:RDK(k)};
 const lead=(t,n=2)=>t.replace(/\s*\([^()]*\)/g,'').split(/; ?/).filter(Boolean).slice(0,n).join('; ')||t;
 /* The character as it is read inside this word: 好 in 爱好 is hào. */
 const toneless=s=>s.normalize('NFD').replace(/[\u0300-\u036f\s]/g,'').toLowerCase();
@@ -32,10 +32,11 @@ let SIX=null;function sentOf(w){const own=Object.entries(G.ex).filter(([s])=>s!=
  const e=ENTRY[w];return e&&e[3]&&e[3].split(' ').includes(w)?[e[3],e[4]]:SIX.get(w)}
 const usesOf=(k,skip=[])=>(XC.u[k]||'').split(' ').filter(x=>x&&!skip.includes(x));
 const memory=k=>{const s=G.sk[k];return !s?'New':(s.lv||0)>=4?'Known':s.ok||s.lv?'Learning':'New'};
-function cardHTML(k,up){if(CNOTE[k])return noteCard(k,up);const e=entry(k),plainK=k.replace(/ /g,''),n=[...plainK].length,f=XC.f[k]||[],lv=XC.lv[k],pic=picOf(k),same=f.find(x=>!x[0]),other=f.filter(x=>x[0]);let made='';
+function cardHTML(k,up){if(CNOTE[k])return noteCard(k,up);if(RDI[k])return radPop(k,up);const e=entry(k),plainK=k.replace(/ /g,''),n=[...plainK].length,f=XC.f[k]||[],lv=XC.lv[k],pic=picOf(k),same=f.find(x=>!x[0]),other=f.filter(x=>x[0]);let made='';
  if(n>1){const L=e.ws||segs(plainK),L2=L.length>1&&L.some(x=>[...x].length>1)?L:[...plainK];made=[...new Set(L2)].filter(x=>x!=up&&HAN.test(x)).flatMap(x=>{const v=[...x].length>1?entry(x):charIn(x,plainK,e.py);return v?[rowOf(x,v.py,lead(v.en))]:[]}).join('')}
- else if(XC.b[k])made=XC.b[k].split(' ').map(q=>q.split('=')).filter(([q])=>q!=up).map(([q,py])=>rowOf(q,'',[XC.m[q]||entry(q)?.en&&lead(entry(q).en)||'',py?`lends its sound, ${py}`:''].filter(Boolean).join(' · '))).join('');
- const kin=e.kind=='part'||n==1&&GDATA.rad[k]?kinOf(k):[],u=usesOf(k,[up]).filter(entry),s=e.kind=='Expression'||e.kind=='part'?null:sentOf(k),about=ENTRY[k]?.[3]&&s?.[0]!=ENTRY[k][3]?ENTRY[k]:null,tell9=PEDIA.about[plainK];
+ else if(XC.b[k])made=XC.b[k].split(' ').map(q=>q.split('=')).filter(([q])=>q!=up).map(([q,py])=>radOwn(plainK,q)?radRow(radOwn(plainK,q),q):rowOf(q,'',[XC.m[q]||entry(q)?.en&&lead(entry(q).en)||'',py?`lends its sound, ${py}`:''].filter(Boolean).join(' · '))).join('');
+ if(n==1)made+=radRows(plainK,made);
+ const kin=e.kind=='part'||n==1&&RDF[k]?kinOf(k):[],u=usesOf(k,[up]).filter(entry),s=e.kind=='Expression'||e.kind=='part'?null:sentOf(k),about=ENTRY[k]?.[3]&&s?.[0]!=ENTRY[k][3]?ENTRY[k]:null,tell9=PEDIA.about[plainK];
  return `<div class="ctop">${up?`<button class="cback" data-act="back" lang="zh-CN">‹ ${esc(cardName(up))}</button>`:''}<span class="tag">${lv?`HSK ${lv>=7?'7–9':lv} · `:''}${e.kind=='word'?memory(k):e.kind=='char'?'Character':e.kind=='part'?'Character part':e.kind}</span></div>
  <div class="ph ${n>4?'long':''}"><b lang="zh-CN">${esc(plainK)}</b>${pic?`<span class="cpic">${pic}</span>`:''}${e.py?`<button class="ic" data-act="say" data-w="${esc(plainK)}" aria-label="Listen">${I.spk}</button>`:''}</div>
  <div class="mean">${e.py?`<div class="py">${pyHTML(e.py)}</div>`:''}<div class="m1">${esc(e.en)}</div>${same?`<div class="m2">${same[1].map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`:''}${other.map(([py,L])=>`<div class="m2"><span class="py">${pyHTML(py)}</span> ${L.map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`).join('')}</div>
@@ -53,7 +54,7 @@ function drawCard(k,cost){if(!onCard)shown=performance.now();onCard=k;$('pop').i
 function openWord(w){if(!entry(w))return;trail=[];let cost=0;if(DICT[w]){const k=G.sk[w]=G.sk[w]||{n:1,ok:0,lk:0,f:Date.now(),...(inBook?{p:1}:{})};const again=k.lk&&k.lk!=G.d||k.lt;
  if(again&&k.lk!=G.d&&!calm()&&!inBook){cost=LOOK;pass(LOOK)}k.lk=G.d;k.lt=1;setLv(k,0);
  if(!inBook&&isNew(w)&&!G.newd.includes(w))G.newd.push(w);save()}drawCard(w,cost);hist()}
-function peek(k){if(!entry(k))return;if($('pop').classList.contains('on')&&onCard)trail.push(onCard);else trail=[];drawCard(k);hist()}
+function peek(k){if(!entry(k))return;if(entry(k).kind=='part'&&RDF[k])k=RDF[k][0].k;if($('pop').classList.contains('on')&&onCard)trail.push(onCard);else trail=[];drawCard(k);hist()}
 const closeWord=()=>{$('pop').classList.remove('on');onCard=null;trail=[]};
 /* One level up; false when the card is closed by it. */
 const cardUp=()=>{if(!trail.length){closeWord();return}drawCard(trail.pop())};

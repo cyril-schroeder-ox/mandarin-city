@@ -23,20 +23,6 @@ const SIMS=GDATA.sim.split(' ').map(p=>[...p]);
 const gapOf=(a,b)=>any(ALLW.filter(w=>w.length>1&&w.length<4&&w.includes(a)&&!w.includes(b)&&!DICT[w.replace(a,b)]).sort((x,y)=>x.length-y.length||(G.sk[y]?1:0)-(G.sk[x]?1:0)).slice(0,6));
 const charPair=(a,b)=>`<div class="two2">${[a,b].map(c=>`<div class="reveal"><b class="big1">${zc(c)}</b><div class="py">${pyHTML(CHARS[c][0])}</div><p>${esc(cgl(c))}</p></div>`).join('')}</div>`;
 
-/* ---------- character builder ----------
-   Put a character together from its two parts, then guess from a part what characters are about. */
-const RADS=Object.entries(GDATA.rad).map(([r,[en,l]])=>({r,en,l:l.split(' ').map(x=>[x[0],x[1]])}));
-ARCADE.build={zh:'拼字',en:'Build a character',pic:'🧩',async play(){let n=0;const N=10,R0=shuffle(RADS).sort((x,y)=>(G.rad?.[x.r]||0)-(G.rad?.[y.r]||0)).slice(0,5);G.rad=G.rad||{};
- for(const [i,q] of R0.entries()){const [c,o]=any(q.l),w=wordsOf(c)[0]||c;let good=1;
-  const others=shuffle(RADS.filter(x=>x!=q&&!x.l.some(y=>y[1]==o))),parts=shuffle([q.r,o,...others.slice(0,2).map(x=>x.r),...others.slice(2,4).map(x=>any(x.l)[1])].filter((x,j,A)=>A.indexOf(x)==j)),got=[];
-  art('game',null,'🧩');let ok=true;while(got.length<2&&ok){ANS=[q.r,o].find(x=>!got.includes(x));const x=await ask(hudline(qz('拼字'),`${i*2+1}/${N}`)+`<div class="reveal"><div class="py">${pyHTML(CHARS[c][0])}</div>${enBtn(cgl(c))}</div><div class="line">${[0,1].map(j=>`<span class="slot">${got[j]?zt(got[j]):''}</span>`).join(' + ')}</div>${w!=c?`<div class="line sm">${zt(w.replace(c,'▢'))}</div>`:''}`,parts.map(x=>[`<span class="${got.includes(x)?'was':''}">${zt(x)}</span>`,x,'tile']),{cls:'by3 mid zhs glyph'});if(got.includes(x))continue;ok=x==q.r||x==o;if(ok)got.push(x)}
-  const how=`<p class="hint">${zc(q.r)} ${esc(q.en)} + ${zc(o)}</p>${w!=c?wline(w):''}`;if(ok){n++;if(w!=c)usedP(w);await tell(charCard(c,how))}else{good=0;await mark(false,'',charCard(c,how))}
-  /* Which of four characters has to do with …? */
-  const [a]=any(q.l.filter(x=>x[0]!=c)),has=new Set(q.l.map(x=>x[0])),wr=shuffle(RADS.filter(x=>x.en!=q.en&&!['feelings','feelings and thought'].includes(q.en)||x.en!=q.en&&!/feel/.test(x.en))).slice(0,3).map(x=>any(x.l.filter(y=>!has.has(y[0])))[0]);art('game',null,'🧩');ANS=a;
-  const x=await ask(hudline(`${zt(q.r,'part')} ?`,`${i*2+2}/${N}`)+`<div class="line sm">${esc(`Which one has to do with ${q.en}?`)}</div>`,shuffle([a,...wr]).map(y=>[zt(y),y,'tile']),{cls:'pics low zhs glyph'}),fam=`<div class="reveal"><b class="big1">${zc(q.r)}</b><p>${esc(q.en)}</p></div><div class="kin">${shuffle(q.l).slice(0,6).map(([y])=>`<div>${zc(y)}<small>${pyHTML(CHARS[y][0])}</small><i>${esc(cgl(y,1))}</i></div>`).join('')}</div>`;
-  if(x==a)n++;else good=0;await mark(x==a,'',fam);if(good)G.rad[q.r]=(G.rad[q.r]||0)+1}
- return {n,of:N}}};
-
 /* ---------- lantern riddles ----------
    Half are about a character, half about a thing from the encyclopedia. Each one solved lights a lantern. */
 const RID=[['一 加 一 ， 不 是 二 。','One plus one, but not two.'],['太阳 和 月亮 在 一起 。','The sun and the moon together.'],['两 个 月亮 在 一起 。','Two moons together.'],['一 个 人 靠 着 一 棵 树 。','A person leans on a tree.'],['女人 和 孩子 在 一起 。','A woman and a child together.'],['门 里面 有 一 张 嘴 。','A mouth inside a door.'],['山 上面 还 有 山 。','On top of the mountain, another mountain.'],['大 口 里面 有 小 口 。','A small mouth inside a big one.'],['两 个 人 坐 在 土 上面 。','Two people sit on the earth.'],['人 在 草 和 木头 的 中间 。','A person between grass and wood.'],['一百 少 了 一 。','A hundred, less one.'],['牛 在 一 根 木头 上面 走 。','An ox walks on a log.'],['三 个 人 在 太阳 上面 。','Three people above the sun.'],['十 张 嘴 ， 很 老 很 老 。','Ten mouths, very, very old.'],['两 棵 树 在 一起 。','Two trees together.'],['手 放 在 眼睛 上面 。','A hand held over the eye.'],['屋顶 下面 有 一 个 女人 。','A woman under a roof.'],['鱼 和 羊 在 一起 ， 真 好吃 。','Fish and lamb together, how tasty.'],['舌头 旁边 有 水 。','Water beside the tongue.'],['不 正 。','Not straight.'],['上面 小 ， 下面 大 。','Small on top, big below.'],['上 和 下 在 一起 。','Up and down together.'],['在 田 里 用力 。','Strength in the field.']];

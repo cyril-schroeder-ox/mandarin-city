@@ -339,6 +339,10 @@
 "bù dǎo wēng",
 "roly-poly toy; literally the old man who does not fall"
 ],
+"不值": [
+"bù zhí",
+"not worth"
+],
 "不值钱": [
 "bù zhí qián",
 "of little value"
@@ -1047,6 +1051,10 @@
 "réng rán",
 "still; as before; yet"
 ],
+"从头": [
+"cóng tóu",
+"anew; from the start"
+],
 "从小": [
 "cóng xiǎo",
 "from childhood; from a young age"
@@ -1287,10 +1295,6 @@
 "bǎo cún",
 "to conserve; to preserve; to keep"
 ],
-"保护": [
-"bǎo hù",
-"to protect; to defend; to safeguard"
-],
 "保暖": [
 "bǎo nuǎn",
 "to keep warm"
@@ -1438,6 +1442,10 @@
 "偷偷": [
 "tōu tōu",
 "stealthily; secretly; covertly"
+],
+"偷看": [
+"tōu kàn",
+"to peep; to peek; to steal a glance"
 ],
 "傻": [
 "shǎ",
@@ -1626,10 +1634,6 @@
 "关照": [
 "guān zhào",
 "to take care; to keep an eye on; to look after"
-],
-"关系": [
-"guān xi",
-"relation; relationship; to concern"
 ],
 "关键": [
 "guān jiàn",
@@ -2542,10 +2546,6 @@
 "双皮奶": [
 "shuāng pí nǎi",
 "double-skin milk"
-],
-"双胞胎": [
-"shuāng bāo tāi",
-"twins"
 ],
 "反": [
 "fǎn",
@@ -4379,6 +4379,10 @@
 "xiǎo diàn",
 "small store"
 ],
+"小弟弟": [
+"xiǎo dì di",
+"little brother; little boy; penis"
+],
 "小张": [
 "Xiǎo Zhāng",
 "Xiao Zhang (a name)"
@@ -4743,10 +4747,6 @@
 "bù",
 "cloth"
 ],
-"布老虎": [
-"bù lǎo hǔ",
-"cloth tiger, a traditional toy"
-],
 "布达拉宫": [
 "Bù dá lā gōng",
 "the Potala Palace"
@@ -5059,6 +5059,10 @@
 "xíng róng cí",
 "adjective"
 ],
+"彩票": [
+"cǎi piào",
+"lottery ticket"
+],
 "彩虹": [
 "cǎi hóng",
 "rainbow"
@@ -5106,10 +5110,6 @@
 "得意": [
 "dé yì",
 "pleased with oneself"
-],
-"微波炉": [
-"wēi bō lú",
-"microwave"
 ],
 "微笑": [
 "wēi xiào",
@@ -6383,6 +6383,10 @@
 "shì de",
 "yes, that's right"
 ],
+"显摆": [
+"xiǎn bai",
+"to show off"
+],
 "晒太阳": [
 "shài tài yáng",
 "to be in the sun; to put something in the sun"
@@ -6402,6 +6406,10 @@
 "普洱茶": [
 "Pǔ ěr chá",
 "Pu'er tea"
+],
+"普通人": [
+"pǔ tōng rén",
+"ordinary person; private citizen; people"
 ],
 "普遍": [
 "pǔ biàn",
@@ -6879,10 +6887,6 @@
 "liǔ shù",
 "willow"
 ],
-"柿子": [
-"shì zi",
-"persimmon"
-],
 "柿子饼": [
 "shì zi bǐng",
 "persimmon cake"
@@ -7002,10 +7006,6 @@
 "梨园": [
 "lí yuán",
 "Pear Garden (= the opera)"
-],
-"梳子": [
-"shū zi",
-"comb"
 ],
 "检票": [
 "jiǎn piào",
@@ -7807,10 +7807,6 @@
 "huá xuě",
 "skiing"
 ],
-"滚": [
-"gǔn",
-"to roll"
-],
 "满月": [
 "mǎn yuè",
 "full moon; whole month; baby's one-month old birthday"
@@ -8487,10 +8483,6 @@
 "diàn fēng shàn",
 "electric fan"
 ],
-"电饭锅": [
-"diàn fàn guō",
-"rice cooker"
-],
 "男人": [
 "nán rén",
 "a man; a male; men"
@@ -8815,6 +8807,10 @@
 "zhēn shi",
 "really (is)"
 ],
+"真是的": [
+"zhēn shi de",
+"Really!"
+],
 "真棒": [
 "zhēn bàng",
 "super!; really great; wonderful"
@@ -8890,10 +8886,6 @@
 "石榴汁": [
 "shí liu zhī",
 "pomegranate juice"
-],
-"码": [
-"mǎ",
-"weight; number; code"
 ],
 "码头": [
 "mǎ tóu",
@@ -9178,10 +9170,6 @@
 "笔试": [
 "bǐ shì",
 "written exam"
-],
-"笛子": [
-"dí zi",
-"bamboo flute"
 ],
 "符合": [
 "fú hé",
@@ -9783,10 +9771,6 @@
 "féi",
 "fat; fertile; loose-fitting or large"
 ],
-"肩膀": [
-"jiān bǎng",
-"shoulder"
-],
 "肯定": [
 "kěn dìng",
 "surely; certain"
@@ -9827,6 +9811,10 @@
 "hú jiāo",
 "pepper"
 ],
+"胡说": [
+"hú shuō",
+"to talk nonsense; drivel"
+],
 "胶带": [
 "jiāo dài",
 "sticky tape"
@@ -9854,10 +9842,6 @@
 "脆": [
 "cuì",
 "crispy"
-],
-"脖子": [
-"bó zi",
-"neck"
 ],
 "脚下": [
 "jiǎo xià",
@@ -9938,10 +9922,6 @@
 "至少": [
 "zhì shǎo",
 "at least; least"
-],
-"舅舅": [
-"jiù jiu",
-"mother's brother"
 ],
 "舍不得": [
 "shě bu de",
@@ -10338,10 +10318,6 @@
 "街道": [
 "jiē dào",
 "street; subdistrict; residential district"
-],
-"衣架": [
-"yī jià",
-"clothes hanger"
 ],
 "衣柜": [
 "yī guì",

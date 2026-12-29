@@ -37,7 +37,8 @@ const near=(w,ok,any)=>{const n=syl(w),mine=setOf(w),kin=new Set(mine?mine.items
 const keys=en=>new Set((en.toLowerCase().match(/[a-z]{3,}|\d/g)||[]).filter(x=>!['the','and','for','something'].includes(x)));
 const apart=(a,b)=>{const k=keys(a);return ![...keys(b)].some(x=>k.has(x))};
 /* Syllables that sound like one: the same in another tone, or with the same beginning or end, taken from words already met. */
-const toneOf=y=>{const n=y.normalize('NFD');return /\u0304/.test(n)?1:/\u0301/.test(n)?2:/\u030c/.test(n)?3:/\u0300/.test(n)?4:0},flatPy=y=>y.normalize('NFD').replace(/[\u0300\u0301\u0304\u030c]/g,'').normalize('NFC').toLowerCase();
+const memo8=f=>{const M=new Map();return y=>{let r=M.get(y);if(r===undefined)M.set(y,r=f(y));return r}};
+const toneOf=memo8(y=>{const n=y.normalize('NFD');return /\u0304/.test(n)?1:/\u0301/.test(n)?2:/\u030c/.test(n)?3:/\u0300/.test(n)?4:0}),flatPy=memo8(y=>y.normalize('NFD').replace(/[\u0300\u0301\u0304\u030c]/g,'').normalize('NFC').toLowerCase());
 let SYLS=null;const allSyl=()=>SYLS=SYLS||new Set(Object.values(DICT).flatMap(d=>d[0].toLowerCase().split(' ')).filter(y=>/^[a-zà-ǜ]+$/.test(y)));
 const ends9=y=>{const m=/^(zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?(.*)$/.exec(flatPy(y));return [m[1]||'',m[2]]};
 function sylLike(y,n=3){const me=y.toLowerCase(),b=flatPy(me),[a,e]=ends9(me),tones=shuffle([...allSyl()].filter(x=>x!=me&&flatPy(x)==b&&toneOf(x)&&toneOf(me))),met9=new Set(Object.keys(G.sk).filter(w=>DICT[w]&&readable(w)).flatMap(w=>DICT[w][0].toLowerCase().split(' ')).filter(x=>allSyl().has(x)&&x!='r'&&flatPy(x)!=b&&toneOf(x)));

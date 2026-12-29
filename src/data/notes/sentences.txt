@@ -68,14 +68,14 @@ C 那我们在家看书吧。|Then let's read at home.
 - 如果下雨，我们就不去了。|If it rains, we won't go.||就: 才 又 还
 @ 作业|Homework|📚
 A 你数学作业做完了吗？|Have you finished your maths homework?
-B 还没有，第五题太难了。|Not yet, question five is too difficult.
+B 还没呢，第五题太难了。|Not yet, question five is too difficult.
 A 我教你吧。|I'll show you.
 B 太好了！我请你喝奶茶。|Great! The milk tea is on me.
 ? 他为什么没做完作业？|Why hasn't he finished his homework?|第五题太难|他忘了带书|他在喝奶茶
 @ 看电影|Going to the cinema|🎬
 A 星期五晚上你有空吗？|Are you free on Friday evening?
 B 星期五我要学钢琴。星期六呢？|On Friday I have piano. What about Saturday?
-A 可以。六点在电影院门口见。|That works. Six o'clock at the entrance of the cinema.
+A 行，六点电影院门口见。|That works. Six o'clock at the entrance of the cinema.
 B 好，别迟到！|OK, don't be late!
 ? 他们什么时候看电影？|When are they going to watch the film?|星期六六点|星期五六点|星期六五点
 @ 迟到|Late|⏰
@@ -248,7 +248,7 @@ A 我帮你叫个外卖吧。|I'll order you something.
 ? 报告什么时候要用？|When is the report needed?|明天早上|今天晚上|明天晚上
 @ 换工作|Changing jobs|🧳
 A 听说你要换工作？|I hear you're changing jobs?
-B 是的，新公司离家很近。|Yes, the new company is close to home.
+B 对啊，新公司离家近。|Yes, the new company is close to home.
 A 工资高吗？|Is the pay good?
 B 跟现在一样，但是不用加班。|The same as now, but no working late.
 ? 新公司有什么好处？|What is good about the new company?|离家近，不用加班|工资高很多|可以去北京出差

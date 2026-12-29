@@ -44,7 +44,7 @@
 - 没到。|Not there yet.
 > 小王，表格做好了吗？|Xiao Wang, is the table ready?
 < 差不多了，下班以前发您。|Almost, I'll send it before the end of the day.
-- 差不多了，上班以前睡您。|Almost, I'll sleep you before work.
+- 差不多了，上班以前打您。|Almost, I'll hit you before work.
 - 差不多了，去年发您。|Almost, I'll send it last year.
 > 辛苦了。|Thanks for your work.
 < 应该的。|It's my job.
@@ -88,7 +88,7 @@
 > 有家新开的网红店，去不去？|There's a new place that's famous online. Are you in?
 < 走！别踩雷就行。|Let's go! As long as it's not a dud.
 - 走！别踩我就行。|Let's go! As long as you don't step on me.
-- 走 ！ 别 开门 就 行 。|Let's go! As long as they don't open.
+- 走！别开门就行。|Let's go! As long as they don't open.
 # 外卖到了|The delivery is here|外卖小哥|job
 > 您好，外卖到了，楼下的门打不开。|Hello, your food is here, but the door downstairs won't open.
 < 不好意思，我马上下来。|Sorry, I'll be right down.

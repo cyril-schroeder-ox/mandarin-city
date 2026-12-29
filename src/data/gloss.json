@@ -1688,7 +1688,7 @@
 "two hundred"
 ],
 "中国人": [
-"zhōng guó rén",
+"Zhōng guó rén",
 "Chinese person"
 ],
 "二十": [
@@ -1736,7 +1736,7 @@
 "pick-up code"
 ],
 "四川": [
-"sì chuān",
+"Sì chuān",
 "Sichuan (province known for spicy food)"
 ],
 "大杯": [
@@ -1776,7 +1776,7 @@
 "horror film"
 ],
 "成龙": [
-"chéng lóng",
+"Chéng Lóng",
 "Jackie Chan"
 ],
 "打游戏": [
@@ -1796,7 +1796,7 @@
 "a little; somewhat"
 ],
 "李白": [
-"lǐ bái",
+"Lǐ Bái",
 "Li Bai (Tang dynasty poet)"
 ],
 "柠檬": [
@@ -2644,7 +2644,7 @@
 "old town"
 ],
 "哈尔滨": [
-"hā ěr bīn",
+"Hā ěr bīn",
 "Harbin"
 ],
 "喝酒": [
@@ -3508,7 +3508,7 @@
 "to drink water"
 ],
 "四川人": [
-"sì chuān rén",
+"Sì chuān rén",
 "person from Sichuan"
 ],
 "失物招领": [
@@ -6150,5 +6150,81 @@
 "盖": [
 "gài",
 "to build; to cover; lid"
+],
+"躲猫猫": [
+"duǒ māo māo",
+"peekaboo; hide and seek"
+],
+"躲": [
+"duǒ",
+"to hide"
+],
+"影子": [
+"yǐng zi",
+"shadow"
+],
+"灯台": [
+"dēng tái",
+"lampstand, for an oil lamp"
+],
+"喵": [
+"miāo",
+"meow"
+],
+"叽里咕噜": [
+"jī li gū lū",
+"the sound of tumbling or mumbling"
+],
+"白兔": [
+"bái tù",
+"white rabbit"
+],
+"竖": [
+"shù",
+"to stand up straight"
+],
+"蹦蹦跳跳": [
+"bèng bèng tiào tiào",
+"hopping and skipping"
+],
+"扑通": [
+"pū tōng",
+"splash; thump"
+],
+"糕": [
+"gāo",
+"cake"
+],
+"儿歌": [
+"ér gē",
+"nursery rhyme"
+],
+"萝卜": [
+"luó bo",
+"radish, white radish"
+],
+"果": [
+"guǒ",
+"fruit"
+],
+"拨浪鼓": [
+"bō làng gǔ",
+"rattle drum, a toy with two little balls"
+],
+"布老虎": [
+"bù lǎo hǔ",
+"cloth tiger, a traditional toy"
+],
+"不倒翁": [
+"bù dǎo wēng",
+"roly-poly toy; literally the old man who does not fall"
+],
+"翁": [
+"wēng",
+"old man"
+],
+"咚咚": [
+"dōng dōng",
+"dong dong (the sound of a drum)"
 ]
 }

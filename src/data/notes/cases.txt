@@ -4,7 +4,7 @@
 @ receipt|好味蛋糕店|Good Taste cake shop
 生日蛋糕，巧克力，一个|Birthday cake, chocolate, one
 一百二十八元|128 yuan
-下午两点四十分|2.40 pm
+下午三点|3 pm
 请放在冰箱里，今天吃完|Keep in the fridge, eat today
 ? 这是什么蛋糕？|What kind of cake is it?
 + 巧克力蛋糕|a chocolate cake

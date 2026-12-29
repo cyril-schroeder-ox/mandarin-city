@@ -185,7 +185,7 @@ d 火车来了，又走了。他没有说话。|A train comes and goes. He doesn
 #14|每天晚上|Every evening|💡
 d 我把半张照片还给陈老师。|I give the half photo back to Teacher Chen.
 d “您为什么把照片撕开了？”|"Why did you tear the photo in two?"
-d “一人一半。她拿着我，我拿着她。”|"Half each. She has me… and I have her hand."
+d “一人一半。我有她的手，她有我的手。”|"Half each. I have her hand, and she has mine."
 d 照片后面 的 话只有一半。|Only half of the sentence is on the back.
 d “后面写了什么？” 李明 问。|"What did the rest say?" asks Li Ming.
 d 陈老师看着火车，慢慢地说。|Teacher Chen watches the trains and speaks slowly.

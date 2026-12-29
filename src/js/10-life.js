@@ -93,7 +93,7 @@ const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypo
 
 /* ---------- days in the calm stages ---------- */
 function plan(){if(!calm()||G.req||!G.seenIntro)return;if(recapDue()){if(paused)return void setTimeout(plan,1500);recap().then(plan);return}G.req=stage().next();hud();save();sayReq()}
-function done(k){if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req&&(G.req.k==k||!k)){if(!G.req.bad)used(G.req.zh);G.req=null}hud();setTimeout(plan,500*PACE)}
+function done(k){if(G.stage=='baby'){const b=G.bg9=G.bg9||{};b[k]=(b[k]||0)+1}if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req&&(G.req.k==k||!k)){if(!G.req.bad)used(G.req.zh);G.req=null}hud();setTimeout(plan,500*PACE)}
 async function sleep(){const ws=[...new Set(G.newd)].filter(w=>DICT[w]&&!G.sk[w]?.rc&&(G.sk[w].in||stageWords().includes(w))),p=prog();G.t=21.5*60;await tell(`<h2>${zh('晚安','good night')}</h2><div class="prog"><b>${p.n}</b> of ${p.all} words read without help<i><u style="width:${p.part*100}%"></u></i></div>${ws.length?`<h3>New today</h3>${wordList(ws)}`:''}`,'Sleep');
  G.newd=[];G.fresh=0;G.d++;G.energy=100;G.food=clamp(G.food,45,100);G.t=480;G.todo=null;G.req=null;save();setTimeout(()=>festTime().then(plan),500)}
 

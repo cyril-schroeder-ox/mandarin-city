@@ -34,7 +34,7 @@
 袋鼠|🦘|kangaroo|住在澳大利亚，会跳，妈妈的肚子上有一个口袋。|Lives in Australia, jumps, the mother has a pouch.
 考拉|🐨|koala|住在澳大利亚的树上，每天睡二十个小时。|Lives in Australian trees, sleeps twenty hours a day.
 鳄鱼|🐊|crocodile|牙很多，在水里等着，很危险。|Many teeth, waits in the water, very dangerous.
-蛇|🐍|snake|没有脚，长长的，有的有毒。|No feet, long, some are poisonous.
+蛇|🐍|snake|没有脚，长长的，有的有毒。|No feet, long, some are venomous.
 青蛙|🐸|frog|绿色的，会跳，小时候是蝌蚪。|Green, jumps, is a tadpole when small.
 老鼠|🐭|mouse, rat|很小，怕猫，十二生肖的第一个。|Small, fears cats, first of the twelve zodiac animals.
 松鼠|🐿️|squirrel|尾巴很大，住在树上，爱吃核桃。|A big tail, lives in trees, loves walnuts.
@@ -61,7 +61,7 @@
 蚊子|🦟|mosquito|夏天晚上咬你，很痒。|Bites you on summer nights and it itches.
 苍蝇|🪰|fly|喜欢停在吃的东西上，很脏。|Likes to sit on food, dirty.
 蜘蛛|🕷️|spider|有八条腿，会做网。|Has eight legs and makes webs.
-蜻蜓|🪰|dragonfly|有四个长翅膀，飞得低就要下雨。|Four long wings, when it flies low it will rain.
+蜻蜓|🪰|dragonfly|有四只长长的翅膀，飞得低就要下雨。|Four long wings, when it flies low it will rain.
 蝉|🪲|cicada|夏天在树上一直叫。|Calls from the trees all summer.
 蚕|🐛|silkworm|白色的虫，吃桑叶，给我们丝绸。|A white caterpillar that eats mulberry leaves and gives us silk.
 蜗牛|🐌|snail|背着家走，非常非常慢。|Carries its house, very, very slow.

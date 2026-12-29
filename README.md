@@ -7,7 +7,7 @@ Live: https://cyril-schroeder-ox.github.io/mandarin-city/
 It shares no progress with Dú. It covers many of the same words and sentences, and plays Dú's recorded clips when they are already on the device.
 
 - `src/js/10-life.js`: the stages of life with their word lists, progress, and the learning rounds the games share.
-- `src/js/11-baby.js`: the family home and its games. `12-kid.js`: the school lane. `13-school.js`: lessons and the exam. `14-more.js`: animals, clothes, sky, hobbies, buses, geography, science, music, time.
+- `src/js/11-baby.js`: the family home and its games; nine calm ones (bubbles, shadows, bedtime, stacking cubes …) are in `79-calm.js`. `12-kid.js`: the school lane. `13-school.js`: lessons and the exam. `14-more.js`: animals, clothes, sky, hobbies, buses, geography, science, music, time.
 - `src/js/15-grown.js`: shared parts of the later stages (word sentences, day plan, milestone, chats, notices, streets built from a list). `16-teen.js`, `17-student.js`, `18-travel.js`, `19-career.js`, `20-family.js` (married, parent), `21-elder.js` (retired, grandparent, the album and a new life): their words, streets and games.
 - `src/js/03-world.js` to `08-home.js`: isometric drawing, walking, and the city street.
 - `src/js/09-recall.js`: the journal, and blocks, homework or mahjong, where journal words come back at growing intervals.
@@ -31,7 +31,7 @@ It shares no progress with Dú. It covers many of the same words and sentences, 
       node src/cards.mjs          # after new words: what the word cards show (senses, expressions, parts) from Dú's dictionary
       python3 src/pedia.py        # after changing the encyclopedia; needs jieba, pypinyin and CC-CEDICT
       sh src/assets.sh            # after adding characters: fonts and icons
-      node src/words.mjs w.json && python3 src/audio.py w.json <kokoro-multi-lang-v1_0>   # after new words: the voice for the listen button, into audio/; OLD=<the previous w.json> also records again what is read differently since
+      node src/words.mjs w.json && python3 src/audio.py w.json <kokoro-multi-lang-v1_0>   # after new words: the voice for the listen button, into audio/; OLD=<the previous w.json> also records again what is read differently since; VOICE=1 also records again the clauses the voice misreads by itself (it is then given the sounds)
       npm install playwright && node tests/run.mjs
 
 Fonts: Noto Sans SC, LXGW WenKai and Zhi Mang Xing (SIL Open Font License), subset. Meanings from CC-CEDICT (CC BY-SA 4.0), characters from Make Me a Hanzi. The outline of the map is from Natural Earth (public domain). Stroke data in `src/data/strokes.json` from hanzi-writer-data (Arphic Public License).

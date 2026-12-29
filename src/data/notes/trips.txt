@@ -225,7 +225,7 @@
 ? 地铁站怎么走？|How do you get to the metro?
 + 先坐电梯上楼|first take the lift up
 - 先坐电梯下楼|first take the lift down
-- 先走路上楼|first walk up the stairs
+- 先过马路|first cross the road
 @ 🌉|sign|洪崖洞|Hongya Cave
 : 晚上，洪崖洞的灯都亮了，十一层的老楼像动画片里的地方。|At night the lights of Hongya Cave go on, and the eleven-storey old building looks like a place in an animated film.
 开灯：十九点，关灯：二十三点|Lights on: 19 h, lights off: 23 h
@@ -307,7 +307,7 @@
 越秀公园：五羊石像|Yuexiu Park: statue of the five goats
 ? 广州也叫什么？|What else is Guangzhou called?
 + 羊城|City of Goats
-- 花城市场|Flower City Market
+- 牛城|City of Cows
 - 马城|City of Horses
 % 早茶 点心 虾饺 叉烧包 凉茶
 # 杭州|lake and tea|🍃|#3d8a7a|高铁

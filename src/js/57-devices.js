@@ -22,6 +22,7 @@ const SYNC=makeSync({name:'life1',file:'mandarin-city.json',title:'Rénshēng pr
 let ours9=null,life9=false;   // life9: the life in the other window got further, so it is not touched from here
 meet9=there=>{let t,b=null;try{t=JSON.parse(there);b=JSON.parse(behind9?ours9:wrote9)}catch(e){}if(!t?.v)return JSON.stringify(G);const here=split9(JSON.parse(JSON.stringify(G))),m=mergeState(here,split9(t),b?.v?split9(b):null,{rules:RULES9,newer:'here'});fix9(m);
  if(life9)m.life=split9(t).life;else if(!mergeState.eq(m.life,here.life))life9=true;if(!mergeState.eq(m,here))behind9=true;ours9=JSON.stringify(G);return JSON.stringify(whole9(m))};
+window.busy8=()=>hold9||paused||$('scene').classList.contains('on')||$('sheet').classList.contains('on')||$('pop').classList.contains('on');
 const open9=()=>{if(hold9||$('load')||paused||$('scene').classList.contains('on')||$('sheet').classList.contains('on'))return;let s;try{s=localStorage.getItem(GKEY)}catch(e){return}if(s!=null&&s!==wrote9)save();if(behind9){hold9=true;location.reload()}};
 addEventListener('focus',open9);addEventListener('blur',()=>{if(!$('load'))save()});document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='visible')open9()});setInterval(()=>{if(document.hasFocus())open9()},4000);
 navigator.storage?.persist?.().catch(()=>{});

@@ -19,12 +19,12 @@ const stageWords=k=>Object.values(STAGES[k||G.stage].words||{}).flat();
 /* Read without help on two days, or once when every character is a basic one. */
 const learned=w=>{const s=G.sk[w];return !!s&&(s.ok>=(basic(w)?1:2)||s.lv>=2)};
 const GROW=.85;   // share of the words that ends a stage
-const prog=()=>{const w=stageWords(),n=w.filter(learned).length;return {n,all:w.length,part:clamp(n/(w.length*GROW),0,1),ready:n>=w.length*GROW}};
+const prog=()=>{const w=stageWords(),n=w.filter(learned).length,ready=n>=w.length*GROW,way=w.filter(x=>!learned(x)&&(G.sk[x]?.ok||G.sk[x]?.lv)).length;return {n,all:w.length,part:ready?1:clamp((n+way/2)/(w.length*GROW),0,.97),ready}}/* a word on the way moves the bar by half */;
 /* Whoever has lived the whole life (or a new one after it) may go to any stage of it. Nothing learned is lost. */
 const freeLife=()=>!!(G.album||G.lives||G.free);
 const lifeLine=()=>(setTimeout(()=>document.querySelector('.life .on')?.scrollIntoView({inline:'center',block:'nearest'}),0),`<div class="life">${ORDER.map((k,i)=>`<div ${freeLife()&&k!=G.stage?`data-stage="${k}" role="button" tabindex="0"`:''} class="${k==G.stage?'on':freeLife()||i<ORDER.indexOf(G.stage)?'was':''}"><b>${STAGES[k].pic}</b>${zh(...STAGES[k].name)}</div>`).join('')}</div>`);
 function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,100);G.t=480+(100-G.energy)*6.6}
-function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.zh,r&&r.open].join();if(k==hudKey)return;hudKey=k;const say=r&&WHO[r.who];
+function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,p.part,G.food|0,G.energy|0,G.mood|0,r&&r.zh,r&&r.open].join();if(k==hudKey)return;hudKey=k;const say=r&&WHO[r.who];
  $('clock').innerHTML=`<b class="face">${stage().pic}</b><div class="grow">${zh(...stage().name)}<i role="img" aria-label="${p.n} of ${p.all} words"><u style="width:${p.part*100}%"></u></i></div>`;$('money').innerHTML='';
  $('needs').innerHTML=[['food',G.food,'Food'],['bolt',G.energy,'Energy'],['heart',G.mood,'Mood']].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0} of 100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join('');
  $('bph').hidden=$('bbag').hidden=true;$('task').hidden=!r;$('task').classList.remove('min');if(r)$('task').innerHTML=`<div>${say?`<small>${zh(say)}</small>`:''}${r.ear&&!r.open?`<span class="hear9"><button class="h9 en" data-h9 aria-label="Listen">${I.spk}</button><button class="en" data-t9>Text</button></span>`:zh(r.zh,r.en)}</div>`;addEN($('task'))}

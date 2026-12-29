@@ -1,6 +1,6 @@
 /* ---------- everyday expressions and sayings ----------
    PEDIA.phr: {w, st stage, tip what it really means and when it is said, a what comes before, ae, z the answer with it, e, no two that do not fit there}.
-   They are entries of the dictionary like words (G.sk): two at a time are met on the days without a new pattern, one may be among the three new words of the day,
+   They are entries of the dictionary like words (G.sk): two at a time are met on the days without a new pattern, one may be among the new words of the day,
    and in recall and revision they are mostly asked by the situation. */
 for(const p of PEDIA.phr){SAID9.push([p.a]);for(const s of cut9(p.z))SAID9.push(['B',s])}
 const phrNew=()=>{const a=ORDER.indexOf(G.stage);return PEDIA.phr.filter(p=>ORDER.indexOf(p.st)<=a&&!G.sk[p.w]?.in).sort((p,q)=>(q.st=='kid')-(p.st=='kid')||(q.st==G.stage)-(p.st==G.stage)).map(p=>p.w)};

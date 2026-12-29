@@ -80,7 +80,7 @@ const mapSVG=()=>`<div class="cmap"><svg viewBox="196 96 420 432" role="group" a
 
 /* ---------- finds: three pictures a day lie about the street ---------- */
 function findList(){if(!G.seenIntro||!MAP||G.stage=='baby'&&G.d<2)return [];if(G.fd&&G.fd.d==G.d&&G.fd.s==G.stage)return G.fd.L;
- const a=ORDER.indexOf(G.stage),rank=s=>a-ORDER.indexOf(s.st),L=shuffle(PEDIA.sets.filter(s=>!isCommon(s)&&rank(s)>=0)).sort((x,y)=>rank(x)-rank(y)).flatMap(s=>s.items.filter(e=>e[1]&&!got(e[0])).sort((x,y)=>taught(y[0])-taught(x[0])).slice(0,2)).slice(0,14),out=[];
+ const a=ORDER.indexOf(G.stage),rank=s=>a-ORDER.indexOf(s.st),L=shuffle(PEDIA.sets.filter(s=>!isCommon(s)&&rank(s)>=0)).sort((x,y)=>rank(x)-rank(y)).flatMap(s=>s.items.filter(e=>e[1]&&!got(e[0])).sort((x,y)=>taught(x[0])-taught(y[0])).slice(0,2)).slice(0,14),out=[];
  for(let i=0;i<400&&out.length<3&&L.length;i++){const x=1+rnd(MAP.w*2-3)/2,y=1+rnd(MAP.h*2-3)/2;if(free(x,y)&&Math.hypot(x-G.x,y-G.y)>3&&out.every(o=>Math.hypot(o[0]-x,o[1]-y)>4)&&Object.values(MAP.door).every(d=>Math.hypot(d[0]-x,d[1]-y)>1.200))out.push([x,y,L.splice(rnd(L.length),1)[0][0]])}
  G.fd={d:G.d,s:G.stage,L:out};return out}
 const findSprites=()=>findList().map(([x,y,w],i)=>[x+y,c=>{const p=iso(x,y),z=24+Math.sin(ph*2.500+i)*3;c.fillStyle='rgba(20,30,20,.25)';c.beginPath();c.ellipse(p[0],p[1],11,5,0,0,7);c.fill();c.fillStyle='#fff8dc';c.strokeStyle='#f2b632';c.lineWidth=3;c.beginPath();c.arc(p[0],p[1]-z,16,0,7);c.fill();c.stroke();c.font='19px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillStyle='#000';c.fillText(PICP[w],p[0],p[1]-z+1)}]);

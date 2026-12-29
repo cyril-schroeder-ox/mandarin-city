@@ -1,16 +1,23 @@
 /* ---------- the five-minute day ----------
-   The first opening of a day leads through a few reviews, three new words and one short game to an end that is meant: what was learned, and one
+   The first opening of a day leads through a few reviews, some new words and one short game to an end that is meant: what was learned, and one
    line of a story that goes on tomorrow. Leaving in between keeps the place; the journal goes on from there. */
 const fresh5=()=>({d:dkey(0),s:0}),five=()=>G.five?.d==dkey(0)?G.five:(G.five=fresh5()),fiveDone=()=>G.five?.d==dkey(0)&&G.five.s>3;
 const fiveRow=s=>`<div class="five9">${['🔁','✨','🎮','📖'].map((e,i)=>`<span class="${i<s?'was':i==s?'now':''}">${i<s?'✓':e}</span>`).join('')}</div>`;
-/* Three words that belong to this stage of life. */
-function threeNew(){const A=shuffle(stageWords().filter(w=>DICT[w]&&!readable(w))),B=gameWords(20).filter(w=>!readable(w));return [...new Set([...focusNew().slice(0,2),...phrNew().slice(0,1),...A,...B])].slice(0,3)}
+/* The new words of the day, eight unless changed on the start screen. In time every word of the encyclopedia comes up here, so none waits to be looked for:
+   those of this stage first, then what earlier ones left, then later ones; general words (the most frequent first) take turns with those of a topic. */
+const unmet8=w=>DICT[w]&&!readable(w),GRP9=4;
+/* A sentence with the word in it, where the card has no picture and no sentence of its own. */
+const example9=w=>{const e=ENTRY[w];return e&&!PHK[w]&&!picOf(w)&&e[3]?.split(' ').includes(w)?lineEn(e[3],e[4]):''};
+function newWords(n=G.rset.nw){const a=ORDER.indexOf(G.stage),far=s=>{const d=a-ORDER.indexOf(s.st);return d<0?20-d:d},no=s=>+s.k.replace(/\D/g,'')||0,left=ok=>shuffle(PEDIA.sets.filter(ok)).sort((x,y)=>far(x)-far(y)||(isCommon(x)?no(x)-no(y):0)).flatMap(s=>s.items.map(e=>e[0]).filter(unmet8).slice(0,2)),
+ C=left(s=>s.sh==COMMON),T=left(s=>!isCommon(s)),mix=[];for(let i=0;i<Math.max(C.length,T.length);i++)mix.push(...[C[i],T[i]].filter(Boolean));
+ const own=shuffle(stageWords().filter(unmet8)),first=[...focusNew().slice(0,Math.ceil(n/4)),...phrNew().filter(unmet8).slice(0,1),...own.slice(0,1)];return [...new Set([...first,...mix,...own,...left(s=>s.sh==SAYS9)])].slice(0,n)}
 /* Short games only. Listening and sentences take turns with the ones that are due. */
 const SHORT9='pairs odd spot domino tones search chain dish radio slang type build'.split(' ');
 function fiveGame(){const n=Object.keys(G.days).length;if(G.stage=='baby')return n%2?'listen':'pairs';if(n%3<2)return n%3?'make':'listen';const L=SHORT9.filter(k=>ready(k)&&(found1(k)||TRYALL)&&(!calm()||'pairs odd spot build'.includes(k)));return shuffle(L).sort((a,b)=>(G.best?.[a]?.due||0)-(G.best?.[b]?.due||0))[0]||'listen'}
 async function fiveDay(){const F=five();if(!F.s)F.s=1;
- if(F.s==1){await scene('today',async()=>{art('dayat',null,'✨|'+skyHour());const W=threeNew(),miss=new Set();for(const w of W){ANS=null;if(!G.mute)speak(w);await tell(fiveRow(1)+card(w));if(stageWords().includes(w)){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1}else teach(w)}
-   const L=shuffle(W);while(L.length){const w=L.shift(),{right,show}=await tileAsk(w,false,fiveRow(1),miss);save();if(right){$('leave').hidden=true;$('body').innerHTML=fiveRow(1)+show;await dwell(w)}else{miss.add(w);L.push(w);await tell(fiveRow(1)+show)}}F.s=2;save()});if(F.s<2)return}
+ if(F.s==1){await scene('today',async()=>{art('dayat',null,'✨|'+skyHour());/* In groups of four, each asked right after. The list is kept, so that leaving in between loses nothing. */F.w=F.w||newWords();const N=F.w.length,top=w=>`${fiveRow(1)}<div class="score"><span></span><span>${F.w.indexOf(w)+1}/${N}</span></div>`;
+   for(F.g=F.g||0;F.g<N;F.g+=GRP9){const W=F.w.slice(F.g,F.g+GRP9),miss=new Set();save();for(const w of W){if(taught(w))continue;ANS=null;if(!G.mute)speak(w);await tell(top(w)+card(w)+example9(w));if(stageWords().includes(w)){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1}else teach(w)}
+    const L=shuffle(W);while(L.length){const w=L.shift(),{right,show}=await tileAsk(w,false,fiveRow(1),miss);save();if(right){$('leave').hidden=true;$('body').innerHTML=fiveRow(1)+show;await dwell(w)}else{miss.add(w);L.push(w);await tell(fiveRow(1)+show)}}}F.s=2;save()});if(F.s<2)return}
  if(F.s==2){const k=F.k=F.k||fiveGame(),n=G.best?.[k]?.n||0;await playGame(k);if((G.best?.[k]?.n||0)==n)return;F.s=3;save()}
  if(F.s==3)return scene('today',async()=>{art('dayat',stage().look,'|'+skyHour());const W=newSince();recapped(W);F.s=4;save();ANS=null;
    await tell(`<div class="reveal hello10"><b>${qz('今天 完成 了 ！','Done for today!')}</b><p class="fire10">🔥 ${streak()}-day streak</p>${F.of?`<p>${F.first} of ${F.of} right the first time</p>`:''}<p><b class="n9">${knownN()}</b> words known${W.length?`, ${W.length} of them new`:''}</p></div>${weekRow()}${chips(W.slice(-9))}`,'Next');await tale()}).then(revDot)}

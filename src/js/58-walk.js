@@ -24,8 +24,8 @@ function mark9(c){if(!keyed9||paused||moving)return;const r=reach9();if(!r)retur
 addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||!idle9())return;if(KEYS9[e.code]){e.preventDefault();keyed9=true;if(!e.repeat)down9.add(e.code)}
  else if((e.code=='Enter'||e.code=='Space')&&keyed9&&!e.repeat){const r=reach9();if(r){e.preventDefault();document.activeElement?.blur();path=[];arrive=null;r[4]()}}});
 /* Escape closes the word card, then the panel, as their crosses do. It never leaves a place or a game: that would lose a round by accident. */
-addEventListener('keydown',e=>{if(e.key!='Escape'||e.repeat||e.isComposing)return;if($('pop').classList.contains('on')){e.preventDefault();closeWord()}
- else if($('sheet').classList.contains('on')&&$('sheet').querySelector('.close')?.offsetParent){e.preventDefault();if(sheetUp)sheetUp();else closeAll()}},true);
+addEventListener('keydown',e=>{if(e.key!='Escape'||e.isComposing)return;if(e.repeat){if(someOpen())e.preventDefault();return}if($('pop').classList.contains('on')){e.preventDefault();closeWord()}
+ else if($('sheet').classList.contains('on')&&$('sheet').querySelector('.close')?.offsetParent){e.preventDefault();if(sheetUp)sheetUp();else closeAll()}else if(someOpen())e.preventDefault()/* the browser would take it for the back button */},true);
 addEventListener('keyup',e=>down9.delete(e.code));addEventListener('blur',()=>{down9.clear();pull9=null;knob9()});
 /* the joystick */
 const TOUCH9=matchMedia('(pointer:coarse)');

@@ -67,10 +67,16 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-en]');if(b
  if(e.target.closest('[data-enl]')){$('body').classList.toggle('enl');return}
  if(e.target.closest('[data-close]')||e.target==$('dim'))closeAll()});
 
-/* Android back closes the word, then the panel, then leaves the place. */
-function hist(){try{if(!history.state?.g)history.pushState({g:1},'')}catch(e){}}
-addEventListener('popstate',()=>{if($('pop').classList.contains('on')){cardUp();hist();return}if($('sheet').classList.contains('on')){if(sheetUp){sheetUp();hist();return}closeAll();if($('scene').classList.contains('on'))hist();return}
- if($('scene').classList.contains('on')){if(!$('leave').hidden)$('leave').click();else hist()}});
+/* Android back goes one level up: the word, then the panel, then out of the place; with nothing open it leaves the app.
+   A CloseWatcher is there for exactly this. Entries in the history are not enough: Chrome's back button skips a page that added an entry
+   without a tap, and going one card up needs a new entry just then, so the next press closed the app. One watcher at a time, renewed at
+   once, is always allowed. The history stays as the way for browsers without it. */
+const someOpen=()=>['pop','sheet','scene'].some(k=>$(k).classList.contains('on'));
+function upOne(){if($('pop').classList.contains('on'))cardUp();else if($('sheet').classList.contains('on')){if(sheetUp)sheetUp();else closeAll()}else if($('scene').classList.contains('on')&&!$('leave').hidden)$('leave').click()}
+let guard9=null;const watch9=()=>{if(!someOpen()){guard9?.destroy();guard9=null}else if(!guard9){guard9=new CloseWatcher();guard9.onclose=()=>{guard9=null;upOne();watch9()}}};
+if(window.CloseWatcher)for(const k of ['pop','sheet','scene'])new MutationObserver(watch9).observe($(k),{attributes:true,attributeFilter:['class']});
+function hist(){if(window.CloseWatcher)return;try{if(!history.state?.g)history.pushState({g:1},'')}catch(e){}}
+addEventListener('popstate',()=>{if(window.CloseWatcher||!someOpen())return;upOne();if(someOpen())hist()});
 
 /* ---------- scene pictures ---------- */
 const ac=$('art'),A=ac.getContext('2d');

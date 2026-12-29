@@ -293,3 +293,4 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .rhy9{margin:0 0 10px}.rhy9 .line{margin:6px 0;font-size:20px}.rhy4{grid-template-columns:repeat(4,1fr)}.rhy4 .tile{min-height:92px;padding:4px}.rhy4 .pt{font-size:44px}.now9{color:#c8281f}
 .close-up .cue{margin:4px 0 8px}.close-up .cue .py{margin-top:8px}
 @media (max-height:600px){#body{padding-top:10px;padding-bottom:12px}#body>.say{margin-bottom:10px}}
+.cloth9{display:block;width:44px;height:30px;margin:0 auto 4px;border-radius:8px;border:2px dashed rgba(255,255,255,.7);box-shadow:0 0 0 1px rgba(0,0,0,.15)}

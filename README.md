@@ -7,7 +7,7 @@ Live: https://cyril-schroeder-ox.github.io/mandarin-city/
 It shares no progress with Dú. It covers many of the same words and sentences, and plays Dú's recorded clips when they are already on the device.
 
 - `src/js/10-life.js`: the stages of life with their word lists, progress, and the learning rounds the games share.
-- `src/js/11-baby.js`: the family home and its games; nine calm ones (bubbles, shadows, bedtime, stacking cubes …) are in `79-calm.js`. `12-kid.js`: the school lane. `13-school.js`: lessons and the exam. `14-more.js`: animals, clothes, sky, hobbies, buses, geography, science, music, time.
+- `src/js/11-baby.js`: the family home and its games; nine calm ones (bubbles, shadows, bedtime, stacking cubes …) are in `79-calm.js`, the cloth tiger in `80-tiger.js`. `12-kid.js`: the school lane. `13-school.js`: lessons and the exam. `14-more.js`: animals, clothes, sky, hobbies, buses, geography, science, music, time.
 - `src/js/15-grown.js`: shared parts of the later stages (word sentences, day plan, milestone, chats, notices, streets built from a list). `16-teen.js`, `17-student.js`, `18-travel.js`, `19-career.js`, `20-family.js` (married, parent), `21-elder.js` (retired, grandparent, the album and a new life): their words, streets and games.
 - `src/js/03-world.js` to `08-home.js`: isometric drawing, walking, and the city street.
 - `src/js/09-recall.js`: the journal, and blocks, homework or mahjong, where journal words come back at growing intervals.

@@ -6,7 +6,9 @@ const SRC=path.dirname(fileURLToPath(import.meta.url)),RD=path.join(SRC,'..','..
 const W=new Map(rd(path.join(RD,'words.json')).map((x,i)=>[x[0],{f:x[1],lv:x[2],r:i}]).reverse()),CH=new Map(rd(path.join(RD,'chars.json')).map(x=>[x[0],x])),USES=rd(path.join(RD,'uses.json')),PARTS=rd(path.join(RD,'parts.json'));
 /* Meanings of single characters and parts written for a learner (data/chars.txt, data/parts.txt). */
 const own=f=>Object.fromEntries(fs.readFileSync(path.join(SRC,'data',f),'utf8').trim().split(/\||\n/).filter(Boolean).map(l=>{const [,k,m]=l.match(/^(\S+) (.+)$/s);return [k.split('@')[0],m]})),OWNC=own('chars.txt'),OWNP=own('parts.txt');
-const {d,c}=my('dict.json'),DICT={...my('dict2.json'),...d},CHARS={...my('chars2.json'),...c},GM=my('games.json');
+const {d,c}=my('dict.json'),DICT={...my('dict2.json'),...d},CHARS={...my('chars2.json'),...c},RAD=my('radicals.json');
+/* What the forms of the radicals mean, and which radical a character stands under: that part never counts as the one that lends its sound. */
+const RADM={};for(const r of RAD)for(const f of r.f)if(!'巳已西兀川母'.includes(f[0]))RADM[f[0]]??=r.en;Object.assign(RADM,{月:'body; moon',阝:'hill (left), town (right)',王:'jade; king'});const under=(q,x)=>RAD.some(r=>r.a.includes(x)&&r.f.some(f=>f[0]==q));
 /* The reader's cleaning of senses (its 02-word-knowledge.js): brackets become a side note, noise goes. */
 const SKIPS=/^(variant|old variant|surname|abbr\.|CL:|see |also pr|Taiwan pr|also written|used in|\(bound form\)$)/i,NOISE=/^(loanword|bound form|coll\.?|colloquial|literary|dialect|slang|old|archaic|onom\.|(also |Taiwan )pr\..*|abbr\..*)$/i;
 const tidy=t=>t.replace(/\s*\[[^\]]*\]/g,'').replace(/,?\s*\betc\b\.?/g,'').replace(/\bsth\b/g,'something').replace(/\bsb\b/g,'somebody').replace(/\s+/g,' ').replace(/^[\s,;:.]+|[\s,;:]+$/g,'').trim();
@@ -30,10 +32,13 @@ const uses={},phr={};for(const w of keys){const dw=[];for(const k of list){if(k.
 for(const k of Object.keys(phr))for(let i=0;i<k.length;i++)for(let L=2;L<k.length;L++){const x=k.slice(i,i+L);if(x.length==L&&!DICT[x]&&!phr[x]&&W.get(x)?.lv&&!RUDE.test(W.get(x).f[0][1]))phr[x]=[W.get(x).f[0][0],short(W.get(x).f[0][1])]}
 for(const k in phr)if(OWNW[k])phr[k][1]=OWNW[k];
 const C={};for(const s of [...keys,...Object.keys(phr)])for(const x of s)if(CH.has(x)&&!C[x])C[x]=CH.get(x);
+/* The characters shown with the radicals: a card, but no expressions. */
+for(const x of new Set(RAD.flatMap(r=>[...(r.g+' '+r.b).split(' ').flatMap(s=>/^.[a-zA-Z-]/u.test(s)?[[...s][0]]:[...s].slice(0,2)),...r.f.flatMap(f=>f[3].split(' ').slice(0,8).map(s=>[...s][0]))])))if(x&&CH.has(x)&&!C[x])C[x]=CH.get(x);
 const PL=Object.fromEntries([...fs.readFileSync(path.join(RD,'..','app/js/27-parts.js'),'utf8').matchAll(/\['(.{1,2})','([^']+)'\]/gu)].map(m=>[m[1],m[2]])),STROKE=/[丶丿乚亅丨乛丷⺀⺈⺍⺌⺊亠冂冖一乂]/u;
 /* What a part does: its meaning if it is a common one, or that it lends its sound. A character cut into bare strokes is not worth showing. */
 const syl=x=>plain((CH.get(x)?.[1]||'').split('/')[0]),alike=(a,b)=>a&&b&&(a==b||a.replace(/^(zh|ch|sh|[^aeiouü])/,'')==b.replace(/^(zh|ch|sh|[^aeiouü])/,''));
-const lack={},parts={},pm={};for(const x in C){if(!CHARS[x])lack[x]=[C[x][1].split('/')[0],OWNC[x]||C[x][2]];const p=PARTS.p[x];if(p&&p.length>1&&p.length<5&&!p.some(q=>STROKE.test(q))){const L=p.map(q=>{const m=GM.rad[q]?.[0]||PL[q]||(DICT[q]||CHARS[q]?short((DICT[q]||CHARS[q])[1]):'');if(OWNP[q])pm[q]=OWNP[q];if(!GM.rad[q]&&alike(syl(q),syl(x)))return q+'='+CH.get(q)[1].split('/')[0];if(m&&!/^\(/.test(m))pm[q]=m;else if(OWNP[q])pm[q]=OWNP[q];return q});if(L.some(q=>q.includes('=')||pm[q]))parts[x]=L.join(' ')}}
+const lack={},parts={},pm={};for(const x in C){if(!CHARS[x])lack[x]=[C[x][1].split('/')[0],OWNC[x]||C[x][2]];const p=PARTS.p[x];if(p&&p.length>1&&p.length<5&&!p.some(q=>STROKE.test(q))){const L=p.map(q=>{const m=RADM[q]||PL[q]||(DICT[q]||CHARS[q]?short((DICT[q]||CHARS[q])[1]):'');if(OWNP[q])pm[q]=OWNP[q];if(!under(q,x)&&alike(syl(q),syl(x)))return q+'='+CH.get(q)[1].split('/')[0];if(m&&!/^\(/.test(m))pm[q]=m;else if(OWNP[q])pm[q]=OWNP[q];return q});if(L.some(q=>q.includes('=')||pm[q]))parts[x]=L.join(' ')}}
+for(const r of RAD)if(!CHARS[r.m]&&!lack[r.m])lack[r.m]=[r.py,r.en];
 /* How common words are, for the candidates when typing: the game's words among the reader's first 3000, commonest first. */
 const freq=[...W].filter(([w,e])=>e.r<4000&&(DICT[w]||CHARS[w])).sort((a,b)=>a[1].r-b[1].r).map(x=>x[0]).join(' ');
 const J=JSON.stringify,f={},lv={};for(const w of [...keys,...Object.keys(lack)]){const s=senses(w);if(s.length)f[w]=s;const l=W.get(w)?.lv;if(l)lv[w]=l}

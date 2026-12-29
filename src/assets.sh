@@ -4,7 +4,7 @@
 set -e
 cd "$(dirname "$0")"
 A=../../mandarin-reader/src/assets/fonts
-cat js/*.js data/about.txt data/dict.json data/dict2.json data/chars2.json data/pedia.json data/cards.json data/games.json | python3 -c "import sys;print(''.join(sorted({c for c in sys.stdin.read() if ord(c)>0x2000 and ord(c)<0x1f000}|set('‹，。！？：“”·–×−…—♥'))))" > /tmp/city-chars.txt
+cat js/*.js data/about.txt data/dict.json data/dict2.json data/chars2.json data/pedia.json data/cards.json data/games.json data/radicals.json | python3 -c "import sys;print(''.join(sorted({c for c in sys.stdin.read() if ord(c)>0x2000 and not 0x1f000<ord(c)<0x20000}|set('‹，。！？：“”·–×−…—♥'))))" > /tmp/city-chars.txt
 N=/tmp/city-noto.ttf
 [ -f $N ] || curl -sSfL -o $N 'https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf'
 pyftsubset $N --text-file=/tmp/city-chars.txt --unicodes=U+0020-007E --output-file=/tmp/city-sub.ttf

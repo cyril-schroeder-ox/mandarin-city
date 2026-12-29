@@ -27,7 +27,7 @@ function newWish(){const eatW=menuNow().map(d=>['e'==d[5]?'吃':'喝',d[0],d[8]]
 /* End of the day: the words met for the first time. */
 async function night(){const late=G.t>=24*60,ws=[...new Set(G.newd)].filter(w=>!G.sk[w]?.rc).slice(0,24),n=Object.values(G.sk).filter(s=>s.od==G.d).length;art('flat');
  if(ws.length||n)await tell(`<h2>${zh(day(G.d))}</h2><p class="mute">${n} words read without help today</p>${ws.length?`<h3>New today</h3>${wordList(ws)}`:''}`,'Sleep');
- G.newd=[];G.energy=late?75:100;if(G.food>30)need('mood',4+G.room.length*2);morning();G.x=16.5;G.y=6;save();tick(true);setTimeout(festTime,900)}
+ G.newd=[];G.energy=late?75:100;if(G.food>30)need('mood',4+G.room.length*2);morning();G.x=16.5;G.y=6;save();tick(true);setTimeout(()=>festTime().then(twTime),900)}
 async function faint(){if(paused)return;G.energy=Math.max(G.energy,5);need('mood',-15);const c=Math.min(G.money,30);G.money-=c;if(!G.home){G.home=true;doneTask('home')}
  await scene('hall',async()=>{art('flat');await tell(`<p class="big">${zh('太 累 了 ！','Too tired!')}</p><p>A taxi took you home. −${c} ${zh('元')}</p>`);await night()})}
 

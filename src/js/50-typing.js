@@ -7,7 +7,7 @@ const typeReady=k=>!G.ex[k]&&/^[\u4e00-\u9fff]{1,4}$/.test(k)&&reads(k)>=(k.leng
 const toType=L=>{const W=typeShare()?L.filter(typeReady):[];return new Set(shuffle(W).slice(0,Math.ceil(W.length*typeShare())))};
 const pyKey=x=>x.normalize('NFD').toLowerCase().replace(/u:|ü|u\u0308/g,'v').replace(/[^a-z1-5]/g,''),pyAbc=x=>pyKey(x).replace(/\d/g,''),pyNum=py=>String(py).normalize('NFC').split(/[\s'’]+/).filter(Boolean).map(s=>pyAbc(s)+(pyAbc(s)?tone(s):'')).join('');
 let TIDX=null;
-function typeIdx(){if(TIDX)return TIDX;const at={};XC.q.split(' ').forEach((w,i)=>at[w]=i);TIDX=[];const add=(w,py)=>{if(!/^[\u4e00-\u9fff]{1,4}$/.test(w)||!py)return;for(const p of new Set([py,...(XC.f[w]||[]).map(f=>f[0]).filter(Boolean)])){const k=pyAbc(p);if(k)TIDX.push([k,w,at[w]??9999,pyNum(p)])}};for(const w in DICT)add(w,DICT[w][0]);for(const c in CHARS)if(!DICT[c])add(c,CHARS[c][0]);return TIDX.sort((a,b)=>a[2]-b[2])}
+function typeIdx(){if(TIDX)return TIDX;const at={};XC.q.split(' ').forEach((w,i)=>at[w]=i);TIDX=[];const add=(w,py)=>{if(!/^[\u4e00-\u9fff]{1,4}$/.test(w)||!py)return;for(const p of new Set([py,say3(w,py)||py,/[\u4e00\u4e0d]/.test(w)?py.replace(/\by[\u00ed\u00ec](?= |$)/g,'y\u012b').replace(/b\u00fa(?= |$)/g,'b\u00f9'):py,...(XC.f[w]||[]).map(f=>f[0]).filter(Boolean)])){const k=pyAbc(p);if(k)TIDX.push([k,w,at[w]??9999,pyNum(p)])}};for(const w in DICT)add(w,DICT[w][0]);for(const c in CHARS)if(!DICT[c])add(c,CHARS[c][0]);return TIDX.sort((a,b)=>a[2]-b[2])}
 const toneFits=v=>[...v].map((ch,i)=>/\d/.test(ch)?ch:ch+(/\d/.test(v[i+1]||'')?'':'[1-5]?')).join('');
 /* Candidates for what was typed: [word, letters it uses up]. */
 function typeCands(val,q){const v=pyKey(val),ix=typeIdx(),exact=[],pre=[],seen=new Set();if(!v)return [];

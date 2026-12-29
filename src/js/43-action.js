@@ -8,7 +8,7 @@ const drawBits9=(c,L,dt)=>{for(let i=L.length;i--;){const p=L[i];p.t+=dt;p.vy+=6
 const lives9=(c,n)=>{for(let i=0;i<3;i++)txt(c,i<n?'❤️':'🖤',24+i*25,24,17,'#000')};
 
 /* Tone catcher: fruit with a word on it comes flying, the voice says it, and each character is cut with the shape of its tone. */
-const TSHAPE={1:[[0,.32],[1,.32]],2:[[0,.8],[1,.12]],3:[[0,.3],[.46,.86],[1,.16]],4:[[0,.12],[1,.86]]},THUE={1:'#ff5a4d',2:'#4ecb71',3:'#5b9bff',4:'#c77dff'};
+const TSHAPE={1:[[0,.32],[1,.32]],2:[[0,.8],[1,.12]],3:[[0,.3],[.46,.86],[1,.16]],4:[[0,.12],[1,.86]]},THUE={1:'#ff5a4d',2:'#4ecb71',3:'#74c8ff',4:'#c77dff'};
 function toneLine(c,t,x,y,w,h,to=1){const P=TSHAPE[t],q=P.map(p=>[x+p[0]*w,y+p[1]*h]);c.save();c.beginPath();c.rect(x-14,y-14,w*to+28*to,h+28);c.clip();c.beginPath();c.moveTo(...q[0]);if(t==3){c.quadraticCurveTo(x+w*.2,y+h*.95,q[1][0],q[1][1]);c.quadraticCurveTo(x+w*.75,y+h*.85,...q[2])}else c.lineTo(...q[1]);c.stroke();c.restore()}
 const toneIcon=t=>`<svg class="tone9" viewBox="0 0 44 34" aria-hidden="true"><path d="${{1:'M5 11H39',2:'M6 28L38 6',3:'M5 9Q13 31 20 28Q32 25 39 6',4:'M6 6L38 28'}[t]}" stroke="${THUE[t]}"/></svg>`;
 /* What a finger drew: 1 to 4, or 0 when it is too short to tell. */

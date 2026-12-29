@@ -8,7 +8,19 @@ const LOOK=5;
 const READ9=__READ9__.map(([p,r])=>[new RegExp(r,'g'),p]);
 /* t: the text, py: its syllables, one for each character. */
 function pyFix(t,py){const at=[],cs=t.split('');let n=0;for(const c of cs)at.push(/[\u4e00-\u9fff]/.test(c)?n++:-1);if(n<2)return py;const S=py.split(/([\s\u00a0'’·,，/]+)/);if((S.length+1)/2!=n||S.some(x=>!x))return py;let hit=0;
- for(const [r,p] of READ9)for(const m of t.matchAll(r)){const i=at[m.index];if(i>=0&&S[2*i].toLowerCase()!=p){S[2*i]=p;hit=1}}return hit?S.join(''):py}
+ for(const [r,p] of READ9)for(const m of t.matchAll(r)){const i=at[m.index];if(i>=0&&S[2*i].toLowerCase()!=p){S[2*i]=p;hit=1}}
+ for(let x=0;x<cs.length;x++)if(at[x]>=0&&(cs[x]=='\u4e00'||cs[x]=='\u4e0d')){const i=2*at[x],y=yiBu(cs[x],S[i].toLowerCase(),cs[x-2]==cs[x]?'':cs[x-1],at[x+1]>=0?cs.slice(x+1,x+4).join(''):'',S[i+2]);if(y!=S[i].toLowerCase()){S[i]=/^\p{Lu}/u.test(S[i])?y[0].toUpperCase()+y.slice(1):y;hit=1}}return hit?S.join(''):py}
+/* 一 and 不 are written with the tone they have beside the next syllable: yí gè, yì tiān, bú huì. As a figure or at the end, 一 stays yī. */
+function yiBu(c,y,prev='',next,ny){if(!next)return y;const twice=prev&&prev==next[0];if(c=='\u4e0d')return y=='bu'?y:twice?'bu':tone(ny||'')==4?'b\u00fa':'b\u00f9';
+ if(!/^y[\u012b\u00ed\u00ec]$/.test(y)||/[\u3007\u96f6\u4e00\u4e8c\u4e09\u56db\u4e94\u516d\u4e03\u516b\u4e5d\u5341\u7b2c\u521d\u4e24]/.test(prev)||/^(?:[\u4e8c\u4e09\u56db\u4e94\u516d\u4e03\u516b\u4e5d\u3007\u96f6]|\u6708(?!\u4eba)|\u53f7|\u697c|\u5e74\u7ea7|\u7b49\u5ea7|\u7b49\u5956)/.test(next))return y=='yi'?y:'y\u012b';return twice?'yi':tone(ny||'')>3?'y\u00ed':'y\u00ec'}
+/* What is said for two third tones in a row: the first becomes a second tone. The card and the pinyin keep the written tone, as in every dictionary.
+   Of three in one word the first two change, unless the last two belong together (小老虎). Gives null when nothing changes. */
+const UP8={'\u01ce':'\u00e1','\u011b':'\u00e9','\u01d0':'\u00ed','\u01d2':'\u00f3','\u01d4':'\u00fa','\u01da':'\u01d8'},up8=s=>s.replace(/[\u01ce\u011b\u01d0\u01d2\u01d4\u01da]/,c=>UP8[c]);
+function say3(k,py){const S=py.normalize('NFC').split(' '),T=S.map(tone),c=[...k];let hit=0;if(S.length!=c.length)return null;for(let i=S.length-2;i>=0;i--)if(T[i]==3&&T[i+1]==3){S[i]=up8(S[i]);T[i]=2;hit=1}else if(T[i]==3&&T[i+1]==2&&tone(py.split(' ')[i+1])==3&&DICT[c[i]+c[i+1]]&&!DICT[c.slice(i+1,i+3).join('')]){S[i]=up8(S[i]);T[i]=2}return hit?S.join(' '):null}
+/* On the card of a word: the tone a character has by itself, and why it is another one here. */
+function said8(k,py){const S=py.split(' '),c=[...k],out=[],three=say3(k,py);if(three)out.push(`Spoken <span class="py">${pyHTML(three)}</span><br>Two third tones in a row: the first is said as a second tone.`);if(S.length==c.length)for(const [i,x] of c.entries()){const own=x=='\u4e00'?'y\u012b':x=='\u4e0d'?'b\u00f9':'',y=S[i].toLowerCase();if(own&&y!=own&&tone(y)<5){out.push(`<span lang="zh-CN">${x}</span> is <span class="py">${pyHTML(own)}</span> by itself and <span class="py">${pyHTML(y)}</span> before ${tone(y)==2?'a fourth tone':'the other tones'}.`);break}}
+ return out.length?`<div class="said8">${out.join('<br>')}</div>`:''}
+for(const w in DICT)if(w.length>1&&/[\u4e00\u4e0d]/.test(w))DICT[w][0]=pyFix(w,DICT[w][0]);
 /* The reading of words in a row, such as a sentence. */
 const pyRow=ws=>pyFix(ws.filter(w=>!HAN.test(w)||DICT[w]||CHARS[w]).join(''),ws.map(w=>DICT[w]?.[0]||CHARS[w]?.[0]||'').filter(Boolean).join(' '));
 
@@ -21,7 +33,7 @@ const entry=k=>{if(CNOTE[k])return {k,py:'',en:CNOTE[k].en,kind:'note'};if(RDI[k
 const lead=(t,n=2)=>t.replace(/\s*\([^()]*\)/g,'').split(/; ?/).filter(Boolean).slice(0,n).join('; ')||t;
 /* The character as it is read inside this word: 好 in 爱好 is hào. */
 const toneless=s=>s.normalize('NFD').replace(/[\u0300-\u036f\s]/g,'').toLowerCase();
-function charIn(c,w,py){const e=entry(c),i=[...w].indexOf(c),y=py.split(/\s+/)[i]||'';if(!e)return null;if(y&&toneless(y)!='r'&&y.toLowerCase()!=e.py){const o=(XC.f[c]||[]).find(f=>f[0]&&f[0].toLowerCase()==y.toLowerCase());if(o)return {py:o[0],en:o[1].map(x=>x[0]).join('; ')};if(toneless(y)==toneless(e.py))return {py:y.toLowerCase(),en:e.en}}return e};
+function charIn(c,w,py){const e=entry(c),i=[...w].indexOf(c),y=py.split(/\s+/)[i]||'';if(!e)return null;if(/[\u4e00\u4e0d]/.test(c))return e;/* its own tone; the change belongs to the word */if(y&&toneless(y)!='r'&&y.toLowerCase()!=e.py){const o=(XC.f[c]||[]).find(f=>f[0]&&f[0].toLowerCase()==y.toLowerCase());if(o)return {py:o[0],en:o[1].map(x=>x[0]).join('; ')};if(toneless(y)==toneless(e.py))return {py:y.toLowerCase(),en:e.en}}return e};
 function segs(k){const cs=[...k],out=[];for(let i=0;i<cs.length;){let L=Math.min(4,cs.length-i);for(;L>1;L--){const x=cs.slice(i,i+L).join('');if(x!=k&&(DICT[x]||XC.p[x]))break}out.push(cs.slice(i,i+L).join(''));i+=L}return out}
 const rowOf=(k,py,en)=>`<div class="cr" data-chr="${esc(k)}" role="button" tabindex="0"><b lang="zh-CN">${esc(k.replace(/ /g,''))}</b><span>${py?`<span class="py">${pyHTML(py)}</span> `:''}<i>${esc(en)}</i></span>${I.go}</div>`;
 /* Characters with a certain part, those met in words first. */
@@ -39,7 +51,7 @@ function cardHTML(k,up){if(CNOTE[k])return noteCard(k,up);if(RDI[k])return radPo
  const kin=e.kind=='part'||n==1&&RDF[k]?kinOf(k):[],u=usesOf(k,[up]).filter(entry),s=e.kind=='Expression'||e.kind=='part'?null:sentOf(k),about=ENTRY[k]?.[3]&&s?.[0]!=ENTRY[k][3]?ENTRY[k]:null,tell9=PEDIA.about[plainK];
  return `<div class="ctop">${up?`<button class="cback" data-act="back" lang="zh-CN">‹ ${esc(cardName(up))}</button>`:''}<span class="tag">${lv?`HSK ${lv>=7?'7–9':lv} · `:''}${e.kind=='word'?memory(k):e.kind=='char'?'Character':e.kind=='part'?'Character part':e.kind}</span></div>
  <div class="ph ${n>4?'long':''}"><b lang="zh-CN">${esc(plainK)}</b>${pic?`<span class="cpic">${pic}</span>`:''}${e.py?`<button class="ic" data-act="say" data-w="${esc(plainK)}" aria-label="Listen">${I.spk}</button>`:''}</div>
- <div class="mean">${e.py?`<div class="py">${pyHTML(e.py)}</div>`:''}<div class="m1">${esc(e.en)}</div>${same?`<div class="m2">${same[1].map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`:''}${other.map(([py,L])=>`<div class="m2"><span class="py">${pyHTML(py)}</span> ${L.map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`).join('')}</div>
+ <div class="mean">${e.py?`<div class="py">${pyHTML(e.py)}</div>`:''}${n>1&&n<5?said8(plainK,e.py):''}<div class="m1">${esc(e.en)}</div>${same?`<div class="m2">${same[1].map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`:''}${other.map(([py,L])=>`<div class="m2"><span class="py">${pyHTML(py)}</span> ${L.map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`).join('')}</div>
  ${tell9?`<p class="ab9">${mixed(tell9)}</p>`:''}
  ${made?`<div class="cs">${made}</div>`:''}
  ${talkPart(plainK)}

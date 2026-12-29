@@ -56,7 +56,7 @@
 饿死了|我非常饿|I'm starving|o||饿死了，快吃饭吧！|I'm starving, let's eat!
 笑死我了|这很好笑|That's hilarious|o|In messages also 笑死 or 哈哈哈.|笑死我了，再说一次！|Hilarious, say that again!
 太棒了|非常好|Awesome!|o||你考上了？太棒了！|You got in? Awesome!
-牛|很厉害|Impressive!|o|Literally "ox". 牛 is fine, its longer form is rude.|三天看完？你真牛！|Read it in three days? Impressive!
+牛|很厉害|Impressive!|o|Literally "ox". Short for 牛逼 (niúbī), about "bloody brilliant". The long form is vulgar, for close friends only; 牛 alone offends nobody.|三天看完？你真牛！|Read it in three days? Impressive!
 厉害|很好|Well done, wow|o|Said about people and what they can do.|你会说中文？厉害！|You speak Chinese? Wow!
 绝了|非常好|Out of this world|w||这家的面，绝了！|The noodles here are out of this world!
 无语|我不知道说什么|I'm speechless|w|When something is stupid or annoying.|又停电了，真无语。|Another power cut, I'm speechless.
@@ -67,7 +67,7 @@
 我的天|真没想到|Oh my!|o|Also 天哪 or 妈呀.|我的天，这么贵！|Oh my, so expensive!
 糟了|有问题了|Oh no!|o||糟了，忘带钥匙了！|Oh no, I forgot my keys!
 没意思|很无聊|Boring|o||这个电影没意思。|This film is boring.
-吃醋|嫉妒|jealous (in love)|o|Literally "to eat vinegar".|他是不是吃醋了？|Is he jealous?
+吃醋|嫉妒|jealous (in love)|o|Literally "to eat vinegar". An old story tells of a wife who would rather drink poison than share her husband. The cup held only vinegar.|他是不是吃醋了？|Is he jealous?
 
 # say|这样说更自然|Said more naturally|💬
 老公|丈夫|husband|o|丈夫 is for forms and the news.|这是我老公。|This is my husband.
@@ -102,20 +102,20 @@
 # net|网上和微信|Online and in messages|📱
 加个微信|留个电话号码|Let's connect on WeChat|o|People swap WeChat, hardly ever numbers.|加个微信吧，我扫你。|Let's connect on WeChat, I'll scan yours.
 在吗|你有时间吗|Are you there?|w|Many find it annoying. Say what you want at once.|在吗？有个事儿。|Are you there? There's something.
-哈哈哈|很好笑|Hahaha|w|The more 哈, the funnier. 呵呵 is cold, avoid it.|哈哈哈，你太逗了！|Hahaha, you're too funny!
-666|你真厉害|Brilliant!|w|六六六, first used by gamers.|你的中文666！|Your Chinese is brilliant!
+哈哈哈|很好笑|Hahaha|w|The more 哈, the funnier. 呵呵 is a forced laugh and sounds cold.|哈哈哈，你太逗了！|Hahaha, you're too funny!
+666|你真厉害|Brilliant!|w|Read liù liù liù. It sounds like 溜 (liù), "skilful". First used by gamers.|你的中文666！|Your Chinese is brilliant!
 88|再见|Bye-bye|w|八八 sounds like 拜拜. A little old-fashioned now.|我睡了，88。|Off to bed, bye-bye.
-520|我爱你|I love you|w|Read 五二零. Also a day for flowers: 20 May.|520，老婆！|Love you!
+520|我爱你|I love you|w|Read wǔ èr líng, which sounds a little like 我爱你. So 20 May is a day for flowers.|520，老婆！|Love you!
 打工人|上班的人|working stiff|w|How office workers joke about themselves.|早安，打工人！|Good morning, fellow workers!
-摸鱼|上班的时候不工作|slacking off at work|w|Literally "to feel for fish". Not to your boss!|他上班老摸鱼。|He's always slacking off at work.
+摸鱼|上班的时候不工作|slacking off at work|w|Literally "to feel for fish", as in muddy water, where nobody sees what your hands are doing.|他上班老摸鱼。|He's always slacking off at work.
 内卷|竞争太多|rat race|w|Everybody works harder and nobody gains.|现在的学校太卷了。|Schools are such a rat race now.
-躺平|不想努力了|to opt out, lie flat|w|The answer to 内卷.|太累了，我想躺平。|So tired, I just want to lie flat.
-社死|非常尴尬|to die of embarrassment|w|Short for "social death".|叫错老师的名字，社死了。|I got the teacher's name wrong and died of embarrassment.
+躺平|不想努力了|to opt out, lie flat|w|Literally "to lie flat": to stop competing and do only what is needed.|太累了，我想躺平。|So tired, I just want to lie flat.
+社死|非常尴尬|to die of embarrassment|w|Literally "social death": so embarrassed that you never want to be seen again.|叫错老师的名字，社死了。|I got the teacher's name wrong and died of embarrassment.
 社恐|怕跟人说话|shy, socially anxious|w||我社恐，不想打电话。|I'm shy, I don't want to phone.
 吃货|喜欢吃的人|foodie|o||他是个吃货，什么都知道。|He's a foodie, he knows every place.
-种草|让人想买|to make someone want something|w|拔草 is finally buying or trying it.|这家店，我被种草了。|Now I really want to go to that shop.
+种草|让人想买|to make someone want something|w|Literally "to plant grass": the wish grows. 拔草, "to pull it out", is finally buying it.|这家店，我被种草了。|Now I really want to go to that shop.
 踩雷|买了不好的东西|to pick a dud|w|Literally "to step on a mine".|这家别去，踩雷了。|Don't go there, it was a dud.
-给力|很好，很有用|great, it delivers|w|Around since 2010 and still understood.|今天的天气真给力！|The weather is really great today!
+给力|很好，很有用|great, it delivers|w|Literally "gives strength". Around since 2010 and still understood.|今天的天气真给力！|The weather is really great today!
 网红|网上有名的人|internet famous|o|People, shops and cakes can all be 网红.|这是一家网红店。|This shop is famous online.
 朋友圈|微信上的照片和文字|WeChat Moments|o|发朋友圈 is to post there.|别发朋友圈啊！|Don't post that on Moments!
 单身狗|没有男朋友或者女朋友的人|single person, jokingly|w|Said about oneself, not about others.|情人节，单身狗在加班。|On Valentine's Day the singles work late.

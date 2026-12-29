@@ -4,8 +4,9 @@
    data/radicals.json comes from radicals.py: n number, m main form, py reading, en meaning, nm [form, name, reading], nt note, c how many common
    characters stand under it, f [form, main/variant/traditional, place, examples], g characters whose meaning it gives away, written like examples, b what it is put together
    with, a the characters under it, i characters it can be seen in. An example is a character, the place of the radical in it (a capital when the radical
-   carries the meaning) and where it ends, in percent. G.rd: due dates by key. */
-const RDATA=__RADS__,RDI={},RDF={},NRMAX=10;for(const r of RDATA){r.k='部'+r.n;RDI[r.k]=r;for(const f of r.f)(RDF[f[0]]=RDF[f[0]]||[]).push(r);const cut=(t,f)=>t.split(' ').filter(Boolean).map(s=>{const [c,p,...n]=[...s];return {c,p:p.toLowerCase(),m:p!='-'&&p!=p.toLowerCase(),at:+n.join('')||0,f}});r.x=r.f.flatMap(f=>cut(f[3],f[0]));r.gx=cut(r.g,'')}
+   carries the meaning). After the examples of a form: how far it lies from the middle, a character to take its picture from, and the box of the rest of
+   that character. z: the outline of the radical in each example (radcut.py). G.rd: due dates by key. */
+const RDATA=__RADS__,RDI={},RDF={},NRMAX=10;for(const r of RDATA){r.k='部'+r.n;RDI[r.k]=r;for(const f of r.f)(RDF[f[0]]=RDF[f[0]]||[]).push(r);r.Z={};for(const s of r.z.split(' '))if(s){const c=[...s][0];r.Z[c]=s.slice(c.length)}const cut=(t,f)=>t.split(' ').filter(Boolean).map(s=>{const [c,p]=[...s];return {c,p:p.toLowerCase(),m:p!='-'&&p!=p.toLowerCase(),z:r.Z[c],f}});r.x=r.f.flatMap(f=>cut(f[3],f[0]));r.gx=cut(r.g,'')}
 RDF['\u2ebc']=[RDI.部130];G.rd=G.rd||{};
 const RDK=k=>{const r=RDI[k]||RDF[k]?.[0];return r?{k,py:r.py,en:r.en,kind:RDI[k]?'Radical':'part'}:null},radOf=c=>RDATA.find(r=>r.a.includes(c));
 /* The radical a character stands under, when q is the part of it. */
@@ -15,11 +16,14 @@ const radRow=(r,q=r.m)=>`<div class="cr" data-chr="${r.k}" role="button" tabinde
 /* On the card of a character: the radical it is, and the one it stands under when none of its parts named it. */
 const radRows=(c,made)=>{const me=RDATA.find(r=>r.f.some(f=>f[0]==c&&f[1]!='t')&&r.m==c),r=radOf(c);return (me?radRow(me,c):'')+(r&&r!=me&&!made.includes(`data-chr="${r.k}"`)?radRow(r,(r.x.find(x=>x.c==c)||{f:r.m}).f):'')};
 /* A form, in the place where it stands. */
-const formBox=(f,big)=>{const p=f[1]=='t'||!/left|right|top|bottom/.test(f[2])||f[2]=='around'?'':f[2];return `<span class="rf9 ${p} ${big?'big':''} ${f[1]=='t'?'old':''}"><b lang="zh-CN" style="transform:translate(${-f[4]}%,${-f[5]}%)">${f[0]}</b>${p?'<i></i>':''}</span>`};
+const CORN8=[...Array(94)].map((_,i)=>String.fromCharCode(33+i)).filter(c=>!'\\<"\'`$&~|'.includes(c)).join('');
+const cut8=z=>`--z:url(data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${CORN8.length-1} ${CORN8.length-1}" preserveAspectRatio="none"><path fill="${G.rset.cb?'#d98200':'#c8281f'}" fill-rule="evenodd" d="${z.split('~').map(t=>'M'+t.replace(/../g,q=>CORN8.indexOf(q[0])+' '+CORN8.indexOf(q[1])+' ')+'Z').join('')}"/></svg>`).replace(/[()']/g,q=>'%'+q.charCodeAt(0).toString(16))})`;
+/* The form as it is printed in a character with it; a dashed box is where the rest of that character stands. */
+const formBox=(f,big,at=f[1]!='m')=>{const z=at&&f[6]&&RDF[f[0]].map(r=>r.Z[f[6]]).find(Boolean),b=f[7];return `<span class="rf9 ${big?'big':''} ${f[1]=='t'?'old':''}" role="img" aria-label="${f[0]}">${z?`<b class="part8" lang="zh-CN" style="${cut8(z)}">${f[6]}<i style="left:${b[0]}%;top:${b[1]}%;width:${b[2]-b[0]}%;height:${b[3]-b[1]}%"></i></b>`:`<b lang="zh-CN" style="transform:translate(${-f[4]}%,${-f[5]}%)">${f[0]}</b>`}</span>`};
 const PLACE9={left:'on the left',right:'on the right',top:'on top',bottom:'at the bottom',around:'around the rest',middle:'in the middle'};
-const formRow=r=>`<div class="rfs9">${r.f.map(f=>`<div>${formBox(f)}<small>${f[1]=='t'?'traditional':f[2]&&(f[1]=='v'||r.f.length<2||f[3])?PLACE9[f[2]]:'on its own'}</small></div>`).join('')}</div>`;
+const formRow=r=>{const L=r.f.flatMap(f=>f[1]=='t'?[[f,0,'traditional']]:f[1]=='m'?[...(f[6]&&!DICT[r.m]&&r.f.length<2?[]:[[f,0,'on its own']]),...(f[6]?[[f,1,PLACE9[f[2]]||'']]:[])]:[[f,1,PLACE9[f[2]]||'']]);return `<div class="rfs9 ${L.length>3?'many8':''}">${L.map(([f,at,t])=>`<div>${formBox(f,0,at)}${t?`<small>${t}</small>`:''}</div>`).join('')}</div>`};
 /* A character with its radical in red. */
-const lit9=(c,x,cls='')=>`<b class="zh zc lit8 ${x&&'lrtb'.includes(x.p)&&x.p&&x.at?x.p:''} ${cls}" lang="zh-CN" data-chr="${c}" role="button"${x?.at?` style="--p:${x.at}%"`:''}>${c}</b>`;
+const lit9=(c,x,cls='')=>`<b class="zh zc lit8 ${x?.z?'cut8':''} ${cls}" lang="zh-CN" data-chr="${c}" role="button"${x?.z?` style="${cut8(x.z)}"`:''}>${c}</b>`;
 const inC=(r,c)=>r.i.includes(c),metC=c=>knowsC(c),
  /* where the first meaning of the word is not the one that fits beside a radical */SHORT9R={钟:'clock',拍:'to pat',照:'to shine',只:'only',着:'to touch',把:'to hold','\u677e':'pine tree',点:'dot',烟:'smoke',码:'yard',条:'strip',根:'root'},short9=c=>{const e=entry(c);if(SHORT9R[c])return SHORT9R[c];return e?lead(e.en.replace(/, /g,'; '),1):''};
 /* Characters to show for it: met ones first, those it gives a meaning to, all of its forms in turn. */
@@ -44,7 +48,7 @@ function radGraded(r,right){const s=G.rd[r.k]=G.rd[r.k]||{lv:0,due:0,f:Date.now(
 let radSays='';
 const RQ={mean:['这个 部首 是 什么 意思 ？','What does this radical mean?'],find:['这个 字 的 部首 是 哪个 ？','Which one is the radical of this character?'],form:['这 是 哪个 部首 ？','Which radical is this a form of?'],guess:['这个 字 和 什么 有 关系 ？','What does this character have to do with?']};
 /* One question. Gives what the revision needs: right, and what to show afterwards. */
-async function radAsk(r,top,missed,flash,kind){const lv=G.rd[r.k]?.lv||0,F=formsOf(r,lv);let k=kind||any(radKinds(r,lv)),f=any(F),c='',x=null;radSays='';$('scene').classList.add('noart');
+async function radAsk(r,top,missed,flash,kind){const M=again8(missed),was=missed.has(r.k)&&M[r.k],lv=was?was.lv:G.rd[r.k]?.lv||0,F=formsOf(r,lv);let k=was?was.k:kind||any(radKinds(r,lv)),f=any(F),c='',x=null;radSays='';$('scene').classList.add('noart');
  const done=(right)=>{if(!missed.has(r.k)||!right)radGraded(r,right);return right};
  if(flash){ANS=null;await ask(`${top}${radTag()}<div class="cue fc9" data-turn>${formBox(f,1)}</div>`,[],{bar:'<button class="btn red wide" data-next>Show answer</button>',menu:1});ANS=true;const p=ask(top+radCard(r,3),[[known9(),false,'tile'],[knew9(),true,'tile']],{cls:'say2',menu:1,cold:1});saySyl(r);return {right:done(await p)}}
  const Y=new Map();let q,O,cls='opts glyph9 glyph';const by=(L,h)=>shuffle(L).map(y=>[h(y),y,'tile']),glyph=y=>`<span class="zh" lang="zh-CN">${y}</span>`;
@@ -52,6 +56,7 @@ async function radAsk(r,top,missed,flash,kind){const lv=G.rd[r.k]?.lv||0,F=forms
  else if(k=='find'){const L=seenIn(r),M=L.filter(e=>metC(e.c));x=any(M.length?M:L.slice(0,6));c=x.c;q=lit9(c,null,'xl8');const W=wrongR(r,y=>!inC(y,c));O=by([r,...W],y=>{const g=y==r?x.f:any(y.f.filter((h,i)=>h[1]!='t'&&(h[3]||!i)))[0];Y.set(y,g);return glyph(g)});cls='pics low glyph zhs four9'}
  else if(k=='guess'){const L=guessOf(r),N=L.filter(e=>!metC(e));c=any(N.length?N:L);x=r.x.find(e=>e.c==c)||r.gx.find(e=>e.c==c);q=lit9(c,null,'xl8');O=by([r,...wrongR(r,y=>!inC(y,c))],y=>esc(y.en))}
  else{q=formBox(f,1);O=by([r,...wrongR(r)],y=>esc(y.en))}
+ /* missed before: the same question, its answers in another order */if(was)({q,O,cls,f,c,x}=was),O=shuffle(O),was.Y.forEach((v,y)=>Y.set(y,v));else M[r.k]={lv,k,q,O,cls,f,c,x,Y};
  ANS=r;const a=await ask(`${top}${radTag()}<div class="rq9">${q}</div><div class="line sm rl9">${qz(...RQ[k])}</div>`,O,{cls,cold:1}),right=done(a==r);
  if(c){radSays=c;const e=entry(c),fx=x?.f||(r.f.find(h=>h[1]=='v'&&h[3])||r.f[0])[0];return {right,show:`${radTag()}<div class="reveal rad9 rs9">${lit9(c,x,'xl8')}<div class="py">${pyHTML(e.py.split('/')[0])} ${spk9(c)}</div><p>${esc(short9(c))}</p></div><div class="cs">${radRow(r,fx)}${right?'':radRow(a,Y.get(a))}</div>`}}
  saySyl(r);return {right,show:`${radTag()}${formRow(r)}<div class="reveal rad9"><p class="rm9">${esc(r.en)}</p><div class="py">${pyHTML(r.py)} ${radSpk(r)}</div></div>${right?'':`<div class="cs">${radRow(a)}</div>`}`}}
@@ -65,7 +70,7 @@ async function radDay(F){const L=(F.r||[]).map(k=>RDI[k]).filter(Boolean),top=i=
   if(right){$('leave').hidden=true;$('body').innerHTML=fiveRow(1)+show;await dwell(radSays)}else{miss.add(r.k);W.splice(Math.min(2,W.length),0,[r,k]);await tell(fiveRow(1)+show)}}F.rd=1}finally{$('scene').classList.remove('noart')}}
 /* In the revision: those that are due, one to four words. */
 const radDue=()=>RDATA.filter(r=>G.rd[r.k]&&isDue(G.rd[r.k])).sort((a,b)=>G.rd[a.k].due-G.rd[b.k].due);
-const radMix=W=>{const D=radDue().slice(0,Math.max(2,Math.ceil(W.length/4))).map(r=>r.k),out=[...W];D.forEach((k,i)=>out.splice(Math.min(out.length,3+i*5),0,k));return out};
+const radMix=(W,D=radDue().slice(0,Math.max(2,Math.ceil(W.length/4))).map(r=>r.k))=>{const out=[...W];D.forEach((k,i)=>out.splice(Math.min(out.length,3+i*5),0,k));return out};
 
 /* ---------- in the encyclopedia ---------- */
 const radShelf=()=>`<h3>${qz('部首')} <span>Radicals</span></h3><div class="sets">${nCard('data-rads','🧩','部首','What characters are built on',RDATA.filter(r=>G.rd[r.k]?.lv).length,RDATA.length)}</div>`;

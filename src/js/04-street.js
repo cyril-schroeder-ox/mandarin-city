@@ -85,7 +85,7 @@ function pace9(raw){if(!moving||raw>.25){slowT=slowN=0;return}slowT+=raw;if(++sl
    needs no more than 60 pictures a second, whatever the screen can do. */
 let rest0=0;
 function loop(t){const scene=$('scene').classList;if(paused||scene.contains('full')){if(!scene.contains('full')&&t-rest0>400){rest0=t;step(0);draw()}last=t;return void setTimeout(()=>loop(performance.now()),50)}
- if(!moving&&t-last<12)return void requestAnimationFrame(loop);const raw=(t-last)/1000||0;last=t;if(!scene.contains('full')){let d=clamp(raw,0,.15);do{const k=d>.05?d/Math.ceil(d/.05):d;step(k);d-=k}while(d>1e-4&&!paused&&!scene.contains('full'));pace9(raw);draw()}requestAnimationFrame(loop)}
+ if(!moving&&t-last<10)return void requestAnimationFrame(loop);const raw=(t-last)/1000||0;last=t;if(!scene.contains('full')){let d=clamp(raw,0,.15);do{const k=d>.05?d/Math.ceil(d/.05):d;step(k);d-=k}while(d>1e-4&&!paused&&!scene.contains('full'));pace9(raw);draw()}requestAnimationFrame(loop)}
 function size(){VW=innerWidth;VH=innerHeight}
 addEventListener('resize',size);
 /* A phone may drop the memory of canvases while another app is in front: paint the ground and the scene picture anew on the way back. */

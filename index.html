@@ -818,7 +818,7 @@ function pace9(raw){if(!moving||raw>.25){slowT=slowN=0;return}slowT+=raw;if(++sl
    needs no more than 60 pictures a second, whatever the screen can do. */
 let rest0=0;
 function loop(t){const scene=$('scene').classList;if(paused||scene.contains('full')){if(!scene.contains('full')&&t-rest0>400){rest0=t;step(0);draw()}last=t;return void setTimeout(()=>loop(performance.now()),50)}
- if(!moving&&t-last<12)return void requestAnimationFrame(loop);const raw=(t-last)/1000||0;last=t;if(!scene.contains('full')){let d=clamp(raw,0,.15);do{const k=d>.05?d/Math.ceil(d/.05):d;step(k);d-=k}while(d>1e-4&&!paused&&!scene.contains('full'));pace9(raw);draw()}requestAnimationFrame(loop)}
+ if(!moving&&t-last<10)return void requestAnimationFrame(loop);const raw=(t-last)/1000||0;last=t;if(!scene.contains('full')){let d=clamp(raw,0,.15);do{const k=d>.05?d/Math.ceil(d/.05):d;step(k);d-=k}while(d>1e-4&&!paused&&!scene.contains('full'));pace9(raw);draw()}requestAnimationFrame(loop)}
 function size(){VW=innerWidth;VH=innerHeight}
 addEventListener('resize',size);
 /* A phone may drop the memory of canvases while another app is in front: paint the ground and the scene picture anew on the way back. */
@@ -1106,7 +1106,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 901af94</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version b6e1a40</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;localStorage.removeItem(ALT);save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 

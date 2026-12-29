@@ -3,11 +3,13 @@ const hhmm=t=>{t=((t%1440)+1440)%1440;return `${t/60|0}:${String(t%60|0).padStar
 const day=d=>DAYS[d%7];
 function toast(s){const t=document.createElement('div');t.className='toast';t.innerHTML=s;$('toasts').append(t);setTimeout(()=>t.remove(),3600)}
 let hudKey='';
-function hud(){if(calm())return lifeHud();const k=[G.d,G.t|0,G.money,G.food|0,G.energy|0,G.mood|0,G.wx,G.msgs.filter(m=>!m.read).length,G.tasks.map(t=>t.zh).join(),Object.keys(G.bag).length,G.wish&&G.wish.w,G.ill&&G.ill.i].join();if(k==hudKey)return;hudKey=k;
- $('clock').innerHTML=`<b>${hhmm(G.t)}</b>${zh(day(G.d))}<span class="wxi">${I[WX[G.wx]]}</span>`;$('money').innerHTML=`<b>${G.money}</b>${zh('元')}`;
- $('needs').innerHTML=[['food',G.food,'Food'],['bolt',G.energy,'Energy'],['heart',G.mood,'Mood']].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0} of 100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join('');
- const un=G.msgs.filter(m=>!m.read).length;$('bph').innerHTML=I.phone+(un?`<em>${un}</em>`:'');$('bbag').innerHTML=I.bag+(Object.keys(G.bag).length?`<em class="q">${Object.values(G.bag).reduce((a,b)=>a+b,0)}</em>`:'');
- const th=[];if(G.ill)th.push(`<div>${zh('我 '+(ILL[G.ill.i][0]=='感冒'?'感冒 了':ILL[G.ill.i][0])+' 。',ILL[G.ill.i][1])}</div>`);for(const t of [...G.tasks].sort((a,b)=>(b.k=='send')-(a.k=='send')))th.push(`<div>${zh(t.zh,t.en)}</div>`);if(G.wish)th.push(`<div class="w">${zh(wishZh(),G.wish.en)}</div>`);$('task').innerHTML=th.join('');addEN($('task'));$('task').hidden=!th.length}
+/* Only what has changed is written again: a new layout every game minute can be felt while walking. */
+const HUD9={};function put9(id,h){if(HUD9[id]===h)return false;HUD9[id]=h;$(id).innerHTML=h;return true}
+function hud(){if(calm())return lifeHud();if(!hudKey)for(const k in HUD9)delete HUD9[k];const k=[G.d,G.t|0,G.money,G.food|0,G.energy|0,G.mood|0,G.wx,G.msgs.filter(m=>!m.read).length,G.tasks.map(t=>t.zh).join(),Object.keys(G.bag).length,G.wish&&G.wish.w,G.ill&&G.ill.i].join();if(k==hudKey)return;hudKey=k;
+ put9('clock',`<b>${hhmm(G.t)}</b>${zh(day(G.d))}<span class="wxi">${I[WX[G.wx]]}</span>`);put9('money',`<b>${G.money}</b>${zh('元')}`);
+ put9('needs',[['food',G.food,'Food'],['bolt',G.energy,'Energy'],['heart',G.mood,'Mood']].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0} of 100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join(''));
+ const un=G.msgs.filter(m=>!m.read).length;put9('bph',I.phone+(un?`<em>${un}</em>`:''));put9('bbag',I.bag+(Object.keys(G.bag).length?`<em class="q">${Object.values(G.bag).reduce((a,b)=>a+b,0)}</em>`:''));
+ const th=[];if(G.ill)th.push(`<div>${zh('我 '+(ILL[G.ill.i][0]=='感冒'?'感冒 了':ILL[G.ill.i][0])+' 。',ILL[G.ill.i][1])}</div>`);for(const t of [...G.tasks].sort((a,b)=>(b.k=='send')-(a.k=='send')))th.push(`<div>${zh(t.zh,t.en)}</div>`);if(G.wish)th.push(`<div class="w">${zh(wishZh(),G.wish.en)}</div>`);if(put9('task',th.join('')))addEN($('task'));$('task').hidden=!th.length}
 const wishZh=()=>`我 想 ${G.wish.v} ${G.wish.w} 。`;
 /* Time passes and needs run down. */
 function pass(m,street){if(calm())return hud();G.t+=m;const h=m/60;G.food=clamp(G.food-6.5*h,0,100);G.energy=clamp(G.energy-(G.food<=0?11:5)*h,0,100);G.mood=clamp(G.mood-(G.food<20||G.ill?4:1)*h,0,100);

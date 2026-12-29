@@ -80,8 +80,22 @@ function cityGround(c){tile(c,0,0,MW,MH,'#cdbfa9');poly(c,[iso(0,MH),iso(MW,MH),
 /* The ground is a picture of its own behind the street: painted once and then only moved, so that walking costs no more on a big screen. It is painted at the very size it has on the screen, unless that would take too much memory (phones, zoomed in): then smaller, and scaled. */
 const DPR=()=>Math.min(devicePixelRatio||1,3);
 const fitBS=()=>{const s=DPR()*cam.z;return BW*s*BH*s<16e6&&Math.max(BW,BH)*s<8000?s:Math.min(2.2,Math.max(1.5,(devicePixelRatio||1)*.95))};
-function bake(){BS=fitBS();RS=7;LIT=[];bg.width=Math.ceil(BW*BS);bg.height=Math.ceil(BH*BS);bg.style.width=bg.width/BS+'px';bg.style.height=bg.height/BS+'px';const c=bg.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);
+function bake(){BS=fitBS();RS=7;STILL.clear();lampS=0;LIT=[];bg.width=Math.ceil(BW*BS);bg.height=Math.ceil(BH*BS);bg.style.width=bg.width/BS+'px';bg.style.height=bg.height/BS+'px';const c=bg.getContext('2d');c.setTransform(BS,0,0,BS,OX*BS,OY*BS);
  MAP.ground(c)}
+/* Things that never move (trees, lamps, furniture) are painted once each, at the size they have on the screen, and then only copied: on a phone, copying a small picture costs far less than painting its shapes again in every frame. At most one is painted per frame. What moves has live=1; what changes now and then tells in what state it is (state). */
+const STILL=new Map(),probe=document.createElement('canvas'),WP9=350,HP9=260;let stillS=0,stillN=0;
+function outline(f,x,y){probe.width=WP9;probe.height=HP9;const c=probe.getContext('2d',{willReadFrequently:true}),q=iso(x,y),X=q[0]-WP9,Y=q[1]-HP9*1.5;c.setTransform(.5,0,0,.5,-X/2,-Y/2);f(c);const D=c.getImageData(0,0,WP9,HP9).data;let a=WP9,b=HP9,d=-1,e=-1;for(let j=0,i=3;j<HP9;j++)for(let k=0;k<WP9;k++,i+=4)if(D[i]){if(k<a)a=k;if(k>d)d=k;if(j<b)b=j;e=j}
+ return d<0||!a||!b||d==WP9-1||e==HP9-1?null:[X+a*2-3,Y+b*2-3,X+d*2+5,Y+e*2+5]}
+/* c is set to the world (scale s, origin at ox+OX*s); the copy lies on whole pixels, exactly where the shapes would be. */
+function still(c,f,x,y,s,ox,oy){if(f.live)return f(c);const st=f.state?f.state():0;let p=STILL.get(f);if(!p||p.st!==st){if(stillN)return f(c);stillN=1;const b=outline(f,x,y);p={st};if(b){const l=Math.floor((b[0]+OX)*s),t=Math.floor((b[1]+OY)*s),k=document.createElement('canvas');k.width=Math.ceil((b[2]+OX)*s)-l;k.height=Math.ceil((b[3]+OY)*s)-t;const g=k.getContext('2d');g.setTransform(s,0,0,s,OX*s-l,OY*s-t);f(g);Object.assign(p,{k,l,t})}STILL.set(f,p)}
+ if(!p.k)return f(c);c.setTransform(1,0,0,1,0,0);c.drawImage(p.k,ox+p.l,oy+p.t);c.setTransform(s,0,0,s,ox+OX*s,oy+OY*s)}
+/* A font that came late, or a phone that dropped its pictures while the game was in the background. */
+document.fonts?.addEventListener?.('loadingdone',()=>STILL.clear());document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='visible')STILL.clear()});bg.addEventListener('contextrestored',()=>{if(MAP)bake()});
+/* The lights of the night are a picture of their own too, over the dusk, moved along with the ground; dusk and dawn only change how strong it is. */
+const lampC=$('lamps');let lampS=0,lampA=-1;
+function lampsOn(a,ox,oy,dpr){if(lampC.hidden==a>0)lampC.hidden=!(a>0);if(!(a>0)){if(lampS){lampS=0;lampC.width=lampC.height=1}return}
+ if(!lampS){const s=lampS=devicePixelRatio>2?Math.min(BS,1.6):BS;lampC.width=Math.ceil(BW*s);lampC.height=Math.ceil(BH*s);lampC.style.width=lampC.width/s+'px';lampC.style.height=lampC.height/s+'px';const c=lampC.getContext('2d');c.setTransform(s,0,0,s,OX*s,OY*s);lights(c,1)}
+ if(a!=lampA)lampC.style.opacity=lampA=a;lampC.style.transform=`translate(${ox/dpr}px,${oy/dpr}px) scale(${cam.z})`}
 /* Night: warm windows and signs over the shade. */
 function lights(c,a){c.save();c.globalAlpha=a;for(const l of LIT){if(l[0]===true)south(c,l[1],5,l[4],c=>{c.fillStyle='#ffdf8e';c.fillRect(l[2],l[3],28,15)});else if(l[0]===false)east(c,l[1]+5,5,l[4],c=>{c.fillStyle='#f3c873';c.fillRect(l[2],l[3],28,15)});
   else if(l[0]=='n'){south(c,9,5.7,84,c=>txt(c,'面馆',60,16,25,'#ffe08a','center','"City Brush",'+FN));south(c,8,5,58,c=>{c.fillStyle='rgba(255,205,110,.75)';c.fillRect(80,35,40,23);c.fillRect(12,24,60,16);c.fillRect(128,24,60,16)});for(const lx of [8.2,9.1,11.9,12.8]){const p=iso(lx,5.8,42);glow(c,p[0],p[1],34,'255,90,50')}}

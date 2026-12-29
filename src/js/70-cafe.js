@@ -47,7 +47,6 @@ ARTS.cafe9=(c,W,H,{S,run=0,wx,who}={})=>{const u=H/230,fl=H*.76;c.fillStyle='#f1
  if(S?.f?.pflanze)emo9(c,'🪴',W*.95,fl+H*.16,38*u)};
 Object.assign(JOBS9.cafe,{at:['noodle'],num:['ruf','名声','reputation'],neu:()=>({...CAFE.neu(),team:null}),art:(S,who)=>art('cafe9',null,{S,who})});
 const cafArt=(S,o={})=>art('cafe9',null,{S,...o}),toCAFE=S=>({...S,team:S.team?[S.team]:[],karte:S.karte,lager:S.lager});
-const cSay=(who,...P)=>P.map(([z,e])=>jsay(who,z,e)).join('');
 /* A name: one of these, or one's own. */
 PART9.name=async S=>{const L=shuffle(CAFN9).slice(0,3);cafArt(S);ANS=L[0];S.name=(await ask(`<h3 class="sq9">What is your café called?</h3>`,L.map(n=>[qz(...n),n,'tile']),{cls:'opts zhs mid one9',menu:1}))[0];cafArt(S);ANS=null;await tell(`<div class="reveal"><b>${qz(S.name)}</b></div>`)};
 /* Five things for the menu, then how dear they are. */

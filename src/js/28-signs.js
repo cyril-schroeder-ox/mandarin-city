@@ -5,7 +5,7 @@ const LETTER={neon:'Neon',plaque:'Carved plaque',chalk:'Chalk',cute:'Rounded',bo
 const signBox=(z,st,up=false,rtl=false)=>`<span class="sg ${st} ${up?'up':''}" lang="zh-CN">${rtl?[...z].reverse().join(''):z}</span>`;
 const plainOf=x=>x[0].replace(/ /g,''),shownOf=x=>x[2]||plainOf(x);
 function letter(x){const z=shownOf(x),n=[...z].length,cjk=!/[A-Z]/.test(z),st=any(Object.keys(LETTER));return signBox(z,st,cjk&&n<7&&(st=='cloth'||Math.random()<.2),st=='plaque'&&n<6&&cjk&&Math.random()<.3)}
-const signCard=(x,h)=>`<div class="sgw">${h}</div><div class="reveal"><b>${qz(x[0])}</b><div class="py">${pyHTML(x[0].split(' ').map(w=>DICT[w]?.[0]||w).join(' '))}</div><p>${esc(x[1])}</p></div>`;
+const signCard=(x,h)=>`<div class="sgw">${h}</div><div class="reveal"><b>${qz(x[0])}</b><div class="py">${pyHTML(pyFix(plain(x[0]),x[0].split(' ').map(w=>DICT[w]?.[0]||w).join(' ')))}</div><p>${esc(x[1])}</p></div>`;
 const SIGNX=PEDIA.signs.flatMap(s=>s[2]),likeSign=x=>{const z=plainOf(x);return shuffle(SIGNX.filter(y=>plainOf(y)!=z)).sort((a,b)=>kinZ(plainOf(b),z)-kinZ(plainOf(a),z)).slice(0,3)},kinZ=(a,b)=>[...a].filter(c=>b.includes(c)).length*2-Math.abs(a.length-b.length);
 ARCADE.signs={zh:'街 上 的 招牌',en:'Signs in real lettering',pic:'🏮',async play(){const D=G.sgn=G.sgn||{},S=shuffle(PEDIA.signs.map((s,i)=>i)).sort((a,b)=>(D[a]||0)-(D[b]||0)),N=9;let n=0;
  for(let i=0;i<N;i++){const s=PEDIA.signs[S[i]],x=any(s[2]);art('street9',null,s[0]);let ok,h;

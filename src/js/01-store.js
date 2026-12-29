@@ -12,12 +12,14 @@ const fresh=()=>({v:1,stage:'baby',age:[],since:1,d:1,t:9*60,money:200,food:38,e
   wx:'晴',wx2:'阴',wish:null,ill:null,med:null,friends:{},newd:[],seenIntro:false,lastReq:0,lastMeet:0,
   days:null,frozen:{},frz:0,rev:null,rset:{by:'n',n:20,min:10,blk:0}});   // real days: words read right on each, days saved by a freeze, freezes in hand, the last day of revision, its size
 let G=fresh();
-try{const j=JSON.parse(localStorage.getItem(GKEY));if(j&&j.v)G=Object.assign(fresh(),j)}catch(e){}
+/* A second copy, renewed when the page opens on another day; it takes over when the first cannot be read or is gone. */
+const ALT=GKEY+'-alt',read1=k=>{try{const j=JSON.parse(localStorage.getItem(k));return j&&j.v?j:null}catch(e){return null}};
+{const a=read1(GKEY),b=read1(ALT),D=new Date().toDateString();if(a||b)G=Object.assign(fresh(),a||b);if(a&&(!b||b.d!=a.d||b.stage!=a.stage||b.alt!=D))try{localStorage.setItem(ALT,JSON.stringify({...a,alt:D}))}catch(e){}delete G.alt}
 let afterSave=()=>{},hold9=false;   // hold9: progress of another device was stored and the page is about to open again
 /* What this window last read or stored. When something else is found there, another window of this browser has played on: meet9 puts both together. */
 let wrote9=null,behind9=false,meet9=s=>s;   // behind9: what is stored is ahead of what this window shows
 try{wrote9=localStorage.getItem(GKEY)}catch(e){}
-function save(){if(hold9)return;try{const there=localStorage.getItem(GKEY);let s=JSON.stringify(G);if(there!=null&&(behind9||there!==wrote9))s=meet9(there);try{localStorage.setItem(GKEY,s)}catch(e){/* no room: the copy from before the first sync goes first */localStorage.removeItem('life1before');localStorage.setItem(GKEY,s)}wrote9=s}catch(e){}afterSave()}
+function save(){if(hold9)return;try{const there=localStorage.getItem(GKEY);let s=JSON.stringify(G);if(there!=null&&(behind9||there!==wrote9))s=meet9(there);try{localStorage.setItem(GKEY,s)}catch(e){/* no room: the copy from before the first sync goes first */localStorage.removeItem('life1before');try{localStorage.setItem(GKEY,s)}catch(e){localStorage.removeItem(ALT);localStorage.setItem(GKEY,s)}}wrote9=s}catch(e){}afterSave()}
 
 /* ---------- word knowledge ----------
    A word counts as known when it was read unaided on three days, recalled at three spaced intervals, or when all its characters are basic ones. */

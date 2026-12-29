@@ -52,7 +52,7 @@ const stars=k=>`<span class="pr stars">${'★'.repeat(Math.min(5,G.hob?.[k]||0))
 const HOBBY={踢足球:'⚽',打篮球:'🏀',打乒乓球:'🏓',游泳:'🏊',弹钢琴:'🎹',下棋:'♟️',骑自行车:'🚴',放风筝:'🪁',做手工:'✂️',看书:'📖',唱歌:'🎤',跳舞:'💃',画画:'🎨',爬山:'🧗',拍照:'📸',做饭:'🍳',钓鱼:'🎣',旅游:'🧳'};
 Object.assign(PIC,{鸭子:'🦆',狮子:'🦁',长颈鹿:'🦒',企鹅:'🐧',蛇:'🐍',熊:'🐻',玩具:'🧸',汽车:'🚗',火车:'🚂',飞机:'✈️',船:'⛴️',星星:'⭐',云:'☁️',雪:'❄️',帽子:'🧢',裤子:'👖',袜子:'🧦',裙子:'👗',手套:'🧤',外套:'🧥',剪刀:'✂️',眼镜:'👓',钥匙:'🔑',手机:'📱',电脑:'💻',箱子:'📦',
  ...HOBBY,公交车:'🚌',地铁:'🚇',自行车:'🚲',出租车:'🚕',摩托车:'🏍️',高铁:'🚄',中国:'🇨🇳',美国:'🇺🇸',墨西哥:'🇲🇽',英国:'🇬🇧',法国:'🇫🇷',德国:'🇩🇪',日本:'🇯🇵',西班牙:'🇪🇸',地球:'🌍',春天:'🌸',夏天:'🏖️',秋天:'🍂',冬天:'⛄',医院:'🏥',银行:'🏦',图书馆:'📚',机场:'🛫',电影院:'🎬',公园:'🌳',超市:'🛒',火车站:'🚉'});
-const KIDS=['小明','小红','小李'],HB=Object.keys(HOBBY);
+const KIDS=['小明','小红','小李'];
 async function likes(w){if(unmet(w))return false;const [a,b]=shuffle(KIDS),n=any(STAGES.kid.words.hobby.filter(x=>x!=w)),v=any([[`${a} 喜欢 ${w} ， ${b} 喜欢 ${n} 。`,`${EN2[a]} likes ${ing(w)}, ${EN2[b]} likes ${ing(n)}.`],[`${b} 喜欢 ${n} ， ${a} 不 喜欢 ${n} ， 喜欢 ${w} 。`,`${EN2[b]} likes ${ing(n)}. ${EN2[a]} does not like ${ing(n)} but likes ${ing(w)}.`],[`${b} 不 喜欢 ${w} 。 ${a} 喜欢 ${w} ， 不 喜欢 ${n} 。`,`${EN2[b]} does not like ${ing(w)}. ${EN2[a]} likes ${ing(w)}, not ${ing(n)}.`]]),q=`${a} 喜欢 什么 ？`;
  ANS=w;const a1=await ask(`<div class="lines">${zh(v[0],v[1])}</div>${talk('',q,`What does ${EN2[a]} like?`)}`,tiles(shuffle([w,n,...shuffle(STAGES.kid.words.hobby.filter(x=>x!=w&&x!=n)).slice(0,2)]),x=>picture(x,'pt')),{cls:'pics'});if(a1==w)used(v[0]);return mark(a1==w,w)}
 const EN2={小明:'Xiao Ming',小红:'Xiao Hong',小李:'Xiao Li'},ing=w=>meaning(w).replace(/^to /,'');

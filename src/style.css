@@ -228,7 +228,6 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 /* the taxi ride */
 .cab9{display:flex;align-items:center;justify-content:space-between;gap:8px}.cab9 p{flex:1}.cab9 .nb9{flex:none;white-space:nowrap}.tail9{text-align:center;font-size:22px;margin:4px 0 12px}.tail9 b{font-size:30px;letter-spacing:3px}.yen9{font-size:26px}
 #body h3.new9{margin:14px 0 8px;font-size:17px}#body .cs.new9 .cr{min-height:52px}
-.cue .x9{opacity:.6;margin-top:6px}
 .lvbar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:2px 0 14px}.lvbar u{display:block;height:100%;background:var(--red)}.foot{flex-wrap:wrap}.intro~.btn+.btn{margin-top:10px}
 .bag9{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0 8px}.bag9 b{font:600 19px/1.2 var(--zf);background:#fff6d8;color:#241d1a;border:1px solid #d9b45a;border-radius:7px;padding:5px 9px}.bag9 .off{opacity:.4}
 .rota9{width:100%;border-collapse:collapse;table-layout:fixed;margin:0 0 12px;font:600 17px/1.2 var(--zf);background:var(--card)}.rota9 td,.rota9 th{border:1px solid var(--line);padding:7px 1px;text-align:center}.rota9 tr:first-child th{font-size:24px}.rota9 tr>:first-child{color:#c8281f;font-size:16px}.rota9 .on{background:#ffe58a;color:#241d1a}

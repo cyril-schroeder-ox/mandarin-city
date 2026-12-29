@@ -19,7 +19,16 @@ let afterSave=()=>{},hold9=false;   // hold9: progress of another device was sto
 /* What this window last read or stored. When something else is found there, another window of this browser has played on: meet9 puts both together. */
 let wrote9=null,behind9=false,meet9=s=>s;   // behind9: what is stored is ahead of what this window shows
 try{wrote9=localStorage.getItem(GKEY)}catch(e){}
-function save(){if(hold9)return;try{const there=localStorage.getItem(GKEY);let s=JSON.stringify(G);if(there!=null&&(behind9||there!==wrote9))s=meet9(there);try{localStorage.setItem(GKEY,s)}catch(e){/* no room: the copy from before the first sync goes first */localStorage.removeItem('life1before');try{localStorage.setItem(GKEY,s)}catch(e){localStorage.removeItem(ALT);localStorage.setItem(GKEY,s)}}wrote9=s}catch(e){}afterSave()}
+const wrote0=wrote9;
+function save(){if(hold9)return;try{const there=localStorage.getItem(GKEY);let s=JSON.stringify(G);if(there!=null&&(behind9||there!==wrote9))s=meet9(there);try{localStorage.setItem(GKEY,s)}catch(e){/* no room: the copy from before the first sync goes first */localStorage.removeItem('life1before');try{localStorage.setItem(GKEY,s)}catch(e){localStorage.removeItem(ALT);localStorage.setItem(GKEY,s)}}wrote9=s;safe8(s)}catch(e){}afterSave()}
+/* The browser writes localStorage to the disk only now and then, and loses the last minute when the phone closes it. So every save also goes to a
+   database that is written at once; at the start the newer of the two counts. Nothing goes in before that is settled. */
+const ATKEY='life1at',at8=+(()=>{try{return localStorage.getItem(ATKEY)}catch(e){}})()||0;let db8=null,open8=false,next8=null,busy8=false;
+function safe8(s){const t=Date.now();try{localStorage.setItem(ATKEY,t)}catch(e){}next8={s,t};put8()}
+function put8(){if(!db8||!open8||busy8||!next8||hold9)return;busy8=true;const r=next8;next8=null;const end=()=>{busy8=false;put8()};try{const x=db8.transaction('save','readwrite');x.objectStore('save').put(r,'now');x.oncomplete=end;x.onerror=x.onabort=()=>{busy8=false}}catch(e){busy8=false}}
+try{const q=indexedDB.open('life1',1);q.onupgradeneeded=()=>q.result.createObjectStore('save');q.onsuccess=()=>{db8=q.result;db8.onversionchange=()=>db8.close();const g=db8.transaction('save').objectStore('save').get('now');g.onerror=()=>{open8=true};
+ g.onsuccess=()=>{const r=g.result;let ok=false;if(r?.s&&r.t>at8&&!hold9&&r.s!==wrote0)try{ok=!!JSON.parse(r.s)?.v}catch(e){}
+  if(ok)try{localStorage.setItem(GKEY,r.s);localStorage.setItem(ATKEY,r.t);if(localStorage.getItem(GKEY)===r.s){hold9=true;return location.reload()}}catch(e){}open8=true;put8()}};q.onerror=()=>{}}catch(e){}
 
 /* ---------- word knowledge ----------
    A word counts as known when it was read unaided on three days, recalled at three spaced intervals, or when all its characters are basic ones. */

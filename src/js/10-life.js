@@ -19,12 +19,12 @@ const stageWords=k=>Object.values(STAGES[k||G.stage].words||{}).flat();
 /* Read without help on two days, or once when every character is a basic one. */
 const learned=w=>{const s=G.sk[w];return !!s&&(s.ok>=(basic(w)?1:2)||s.lv>=2)};
 const GROW=.85;   // share of the words that ends a stage
-const prog=()=>{const w=stageWords(),n=w.filter(learned).length;return {n,all:w.length,part:clamp(n/(w.length*GROW),0,1),ready:n>=w.length*GROW}};
+const prog=()=>{const w=stageWords(),n=w.filter(learned).length,ready=n>=w.length*GROW,way=w.filter(x=>!learned(x)&&(G.sk[x]?.ok||G.sk[x]?.lv)).length;return {n,all:w.length,part:ready?1:clamp((n+way/2)/(w.length*GROW),0,.97),ready}}/* a word on the way moves the bar by half */;
 /* Whoever has lived the whole life (or a new one after it) may go to any stage of it. Nothing learned is lost. */
 const freeLife=()=>!!(G.album||G.lives||G.free);
 const lifeLine=()=>(setTimeout(()=>document.querySelector('.life .on')?.scrollIntoView({inline:'center',block:'nearest'}),0),`<div class="life">${ORDER.map((k,i)=>`<div ${freeLife()&&k!=G.stage?`data-stage="${k}" role="button" tabindex="0"`:''} class="${k==G.stage?'on':freeLife()||i<ORDER.indexOf(G.stage)?'was':''}"><b>${STAGES[k].pic}</b>${zh(...STAGES[k].name)}</div>`).join('')}</div>`);
 function spend(e){G.energy=clamp(G.energy-e,0,100);G.food=clamp(G.food-e*.9,0,100);G.t=480+(100-G.energy)*6.6}
-function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,G.food|0,G.energy|0,G.mood|0,r&&r.zh,r&&r.open].join();if(k==hudKey)return;hudKey=k;const say=r&&WHO[r.who];
+function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,p.part,G.food|0,G.energy|0,G.mood|0,r&&r.zh,r&&r.open].join();if(k==hudKey)return;hudKey=k;const say=r&&WHO[r.who];
  $('clock').innerHTML=`<b class="face">${stage().pic}</b><div class="grow">${zh(...stage().name)}<i role="img" aria-label="${p.n} of ${p.all} words"><u style="width:${p.part*100}%"></u></i></div>`;$('money').innerHTML='';
  $('needs').innerHTML=[['food',G.food,'Food'],['bolt',G.energy,'Energy'],['heart',G.mood,'Mood']].map(([i,v,n])=>`<div class="need ${v<25?'low':''}" role="img" aria-label="${n} ${v|0} of 100">${I[i]}<i><u style="width:${v}%"></u></i></div>`).join('');
  $('bph').hidden=$('bbag').hidden=true;$('task').hidden=!r;$('task').classList.remove('min');if(r)$('task').innerHTML=`<div>${say?`<small>${zh(say)}</small>`:''}${r.ear&&!r.open?`<span class="hear9"><button class="h9 en" data-h9 aria-label="Listen">${I.spk}</button><button class="en" data-t9>Text</button></span>`:zh(r.zh,r.en)}</div>`;addEN($('task'))}
@@ -71,14 +71,16 @@ function dwell(w,most=2400){cand9=null;const [t,el,L]=told9(w),n=chars9(t),B=$('
   const end=()=>{if(gone)return;gone=true;clearInterval(a);removeEventListener('click',go,true);removeEventListener('keydown',go,true);r()};
   const go=e=>{if(e.timeStamp<=t0)return;/* the tap that gave the answer */const key=e.type=='keydown';if(key&&!NEXT9.includes(e.key)||$('pop').classList.contains('on'))return;if(!key&&e.target.closest?.('.ic,[data-hp],[data-hw],[data-say9],[data-line]')){left=Math.max(left,900*PACE);return}if(!key&&e.target.closest?.('.z,.en,[data-chr],[data-en],#leave'))return;e.preventDefault();e.stopImmediatePropagation();if(e.repeat)return;hush();end()};
   let at=t0;const a=setInterval(()=>{const now=performance.now(),d=now-at;at=now;if($('pop').classList.contains('on'))return;left-=d;if(left<=0&&(quick||!busy&&!talking9()||now-t0>12000*PACE))end()},quick?5:40);addEventListener('click',go,true);addEventListener('keydown',go,true);
-  if(busy)(async()=>{if(said)await new Promise(r=>setTimeout(r,400*PACE));else{const L=await clips9(t)||DICT[w]&&await clips9(bare(w));if(L)for(const x of L){if(gone||!await sayLine(x))break}}busy=false})().catch(()=>{busy=false})})}
+  if(busy)(async()=>{if(said)await new Promise(r=>setTimeout(r,400*PACE));else{const L=await clips9(t)||DICT[w]&&await clips9(bare(w));if(L&&!still8([t])&&!still8(L))for(const x of L){if(gone||!await sayLine(x))break}}busy=false})().catch(()=>{busy=false})})}
 /* Games that run on without a pause: the right answer is heard while they do. used() tells that it was right, mark() and dwell() say it themselves. */
 let cand9=null;const NEXT9=[' ','Enter','ArrowRight'];
-const sayOn9=(t,w)=>{if(t&&PACE>.2&&!G.mute&&!HEAR&&performance.now()-spoke9>400)clips9(t).then(async L=>{L=L||DICT[w]&&await clips9(bare(w));for(const x of L||[])if(!await sayLine(x))break}).catch(()=>{})};
-const chosen9=()=>{const t=byEar||HEAR?'':told9('',1)[0];cand9=t?{t,at:performance.now()}:null},right9=()=>{const c=cand9;if(!c||c.on||performance.now()-c.at>900)return;c.on=1;setTimeout(()=>{if(cand9==c)sayOn9(c.t)},120)};
+const sayOn9=(t,w,right=0)=>{if(t&&!(right&&still8([t]))&&PACE>.2&&!G.mute&&!HEAR&&performance.now()-spoke9>400)clips9(t).then(async L=>{L=L||DICT[w]&&await clips9(bare(w));if(right&&L&&still8(L))return;for(const x of L||[])if(!await sayLine(x))break}).catch(()=>{})},
+ /* After an answer: always when it was wrong. */
+ sayEnd9=(z,ok)=>{if(!ok||!still8([z]))speak(plain(z))};
+const chosen9=()=>{const t=byEar||HEAR?'':told9('',1)[0];cand9=t?{t,at:performance.now()}:null},right9=()=>{const c=cand9;if(!c||c.on||performance.now()-c.at>900)return;c.on=1;setTimeout(()=>{if(cand9==c)sayOn9(c.t,'',1)},120)};
 addEventListener('keydown',e=>{if(!NEXT9.includes(e.key)||e.ctrlKey||e.metaKey||e.altKey||askRes?.rows?.length!==0||$('pop').classList.contains('on')||/^(INPUT|TEXTAREA|SELECT|BUTTON|A)$/.test(e.target.tagName||'')&&e.target.id!='body')return;const b=[...$('body').querySelectorAll('[data-next]')];if(b.length!=1||!b[0].offsetParent)return;e.preventDefault();e.stopImmediatePropagation();if(!e.repeat)b[0].click()});
 /* Marks the chosen answer; a wrong one shows what the word was. more: a card with the same line comes next, which is where it is said. */
-async function mark(ok,w,extra='',more=0){cand9=null;document.querySelector('#body .hit')?.classList.add(ok?'good':'bad');if(ok&&(byEar||more)){if(more&&!byEar)sayOn9(told9(w)[0],w);await wait(300)}else if(ok)await dwell(w);else await wait(260);if(!ok)await tell(extra||card(w));return ok}
+async function mark(ok,w,extra='',more=0){cand9=null;document.querySelector('#body .hit')?.classList.add(ok?'good':'bad');if(ok&&(byEar||more)){if(more&&!byEar)sayOn9(told9(w)[0],w,1);await wait(300)}else if(ok)await dwell(w);else await wait(260);if(!ok)await tell(extra||card(w));return ok}
 /* Three wrong answers beside w, words already met before others. */
 const three=(w,pool,key=x=>x)=>{const seen=new Set([key(w)]),old=x=>typeof x!='string'||!DICT[x]||readable(x)?0:1;return shuffle(pool).sort((a,b)=>old(a)-old(b)).filter(x=>{const k=key(x),q=typeof x=='string'&&(PIC[x]||PICP[x]);if(!k||seen.has(k)||q&&(seen.has(q)||q==(PIC[w]||PICP[w])))return false;seen.add(k);if(q)seen.add(q);return true}).slice(0,3)};
 const big=(s,en)=>`<div class="line">${zh(s,en)}</div>`,tiles=(ws,html)=>ws.map(w=>[html(w),w,'tile']),han=w=>`<span lang="zh-CN" class="zh">${esc(w.replace(/ /g,''))}</span>`;

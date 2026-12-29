@@ -105,8 +105,11 @@ let slow9=1;   // below 1 while a line is said again more slowly
 const RATE=()=>(G.rate||.8)*slow9;
 const dial=()=>`<label class="dial9">🐢<input type="range" min=".5" max="1.3" step=".05" value="${G.rate||.8}" aria-label="Speed"><b>${G.rate||.8}×</b></label>`;
 document.addEventListener('input',e=>{if(!e.target.closest?.('.dial9'))return;G.rate=Math.round(e.target.value*20)/20;for(const d of document.querySelectorAll('.dial9')){d.lastChild.textContent=G.rate+'×';if(d.children[0]!=e.target)d.children[0].value=G.rate}if(aud)aud.playbackRate=G.rate;save()});
+/* What was said lately. A right answer is not said again when it was heard in the same question or in the last half minute; Settings can make that always or never. */
+const SAID8=new Map(),aKey8=t=>t.replace(/[^\u4e00-\u9fff0-9]/g,'');let asked9=[-1e9,-1e9];
+const still8=L=>{const s=G.rset.sa||0;if(s)return s==2;const from=Math.min(asked9[0],performance.now()-3e4);return L.every(t=>{const k=aKey8(t);if(!k)return false;for(const [h,at] of SAID8)if(at>=from&&(h==k||k.length>1&&h.includes(k)))return true;return false})};
 let spoke9=-1e9;   // when something was last said aloud
-async function speak(t,who=''){spoke9=performance.now();const b=await clip(t,who)||who&&await clip(t);if(b){aud=aud||new Audio();aud.preservesPitch=true;aud.defaultPlaybackRate=RATE();if(aud.src)URL.revokeObjectURL(aud.src);aud.src=URL.createObjectURL(b);aud.playbackRate=RATE();await aud.play().catch(()=>{});return}
+async function speak(t,who=''){spoke9=performance.now();if(SAID8.size>300)SAID8.clear();SAID8.set(aKey8(t),spoke9);const b=await clip(t,who)||who&&await clip(t);if(b){aud=aud||new Audio();aud.preservesPitch=true;aud.defaultPlaybackRate=RATE();if(aud.src)URL.revokeObjectURL(aud.src);aud.src=URL.createObjectURL(b);aud.playbackRate=RATE();await aud.play().catch(()=>{});return}
  if(t[1]==':')return; try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='zh-CN';u.rate=RATE();const v=speechSynthesis.getVoices().find(v=>/^zh[-_]CN/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
 
 const svg=(p,v=24)=>`<svg viewBox="0 0 ${v} ${v}" aria-hidden="true">${p}</svg>`;

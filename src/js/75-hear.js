@@ -12,4 +12,4 @@ new MutationObserver(M=>{for(const m of M)for(const n of m.addedNodes)if(n.nodeT
 /* After an answer in the revision: the other answers, each to listen to. */
 const others9=(O,a)=>`<div class="oth9">${O.map(o=>`<button ${o.p&&!o.w?`data-hp="${esc(o.p)}"`:`data-hw="${esc((o.w||'').replace(/ /g,''))}"`} class="${o===a?'no':''}" aria-label="Listen">${I.spk}<span>${o.p?pyHTML(o.p):`<b lang="zh-CN">${esc(bare(o.w))}</b>`}</span></button>`).join('')}</div>`;
 const spk9=k=>`<button class="ic" data-hw="${esc(k.replace(/ /g,''))}" aria-label="Listen">${I.spk}</button>`;
-const sayIt9=k=>{if(!G.mute&&!quiet9)sayAll([[k.replace(/ /g,''),'']])};
+const sayIt9=(k,right)=>{if(!G.mute&&!quiet9&&!(right&&still8([k])))sayAll([[k.replace(/ /g,''),'']])};

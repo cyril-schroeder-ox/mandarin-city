@@ -39,14 +39,15 @@ function homeGround(c){const wood=(x0,y0,x1,y1,k,l)=>{tile(c,x0,y0,x1,y1,k);c.st
 /* Low inner walls, drawn in short pieces so people pass in front of and behind them. */
 const WALL=[];for(const [x0,y0,x1,y1] of [[7,0,7.2,2.5],[7,4.7,7.2,5.8],[7,6,7.2,8.2],[7,10.5,7.2,12],[0,5.6,2.5,5.8],[4.9,5.6,9.1,5.8],[11.1,5.6,14,5.8]]){const h=x1-x0>y1-y0,n=Math.ceil((h?x1-x0:y1-y0)/.6);for(let i=0;i<n;i++){const a=h?[x0+(x1-x0)*i/n,y0,x0+(x1-x0)*(i+1)/n,y1]:[x0,y0+(y1-y0)*i/n,x1,y0+(y1-y0)*(i+1)/n];WALL.push([(a[0]+a[2])/2,(a[1]+a[3])/2,c=>box(c,...a,0,20,'#fffaf0','#e8d9b8','#d3c19a')])}}
 let yay=0;   // seconds left of a small cheer over the head
-const HOME={w:14,h:12,zoom:.82,look:()=>{const r=G.req,o=r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);return o&&[o.x,o.y]},ground:homeGround,props:WALL,door:{积木:[5.4,10.900]},hit:[],signs:[],npc:[],cars:[],free:(x,y)=>x>.4&&y>.7&&x<13.6&&y<11.7&&!SOLID.some(([a,b,c,d])=>x>a&&x<c&&y>b&&y<d),
+const HOME={w:14,h:12,zoom:.82,look:()=>{const r=G.req,o=r&&(r.kind=='show'||r.kind=='find'&&r.bad>1)&&things().find(o=>o.w==r.w);return o&&[o.x,o.y]},ground:homeGround,props:WALL,door:{积木:[5.4,10.900]},hit:[],signs:[],npc:[],cars:[],free:(x,y)=>x>.4&&y>.7&&x<13.6&&y<11.7&&!SOLID.some(([a,b,c,d])=>x>a&&x<c&&y>b&&y<d),
  things:()=>OBJ.filter(o=>o.w!='窗户'&&o.w!='门').map(o=>[o.x+o.y+(o.dz||0),o.draw,o.b,[o.x,o.y]]),sprites:at=>folk().map((f,i)=>[at(f.x,f.y),c=>person(c,f.x,f.y,LOOKS[f.L],{dir:(i+G.d)%2?1:-1})]),
  tap(p){let b=null,d=1.35;for(const o of things()){const q=iso(o.x,o.y,o.z),e=Math.hypot(p[0]-q[0],p[1]-q[1])/o.r;if(e<d){d=e;b=o}}
   if(b){const [x,y]=b.near||[b.x,b.y+.6];walkNear(x,y,()=>touch(b));return}const [x,y]=unIso(...p);cam.free=0;arrive=null;path=route(clamp(x,0,14),clamp(y,0,12))},
- over(c){const r=G.req;if(label9&&(label9.end??=performance.now()+label9.t*1000)<performance.now())label9=null;const o=label9?.o||r&&(r.kind=='show'||r.bad>1)&&things().find(o=>o.w==r.w);if(o){const q=iso(o.x,o.y,o.z),y=q[1]-o.r*.7-14+Math.sin(ph*5)*4,W=o.w.length*18+20;rr(c,q[0]-W/2,y-26,W,28,8,'#fffdf8');poly(c,[[q[0]-7,y+1],[q[0]+7,y+1],[q[0],y+10]],'#fffdf8');txt(c,o.w,q[0],y-11,18,'#c8281f')}
+ over(c){const r=G.req;if(label9&&(label9.end??=performance.now()+label9.t*1000)<performance.now())label9=null;const o=label9?.o||r&&(r.kind=='show'||r.kind=='find'&&r.bad>1)&&things().find(o=>o.w==r.w);if(o){const q=iso(o.x,o.y,o.z),y=q[1]-o.r*.7-14+Math.sin(ph*5)*4,W=o.w.length*18+20;rr(c,q[0]-W/2,y-26,W,28,8,'#fffdf8');poly(c,[[q[0]-7,y+1],[q[0]+7,y+1],[q[0],y+10]],'#fffdf8');txt(c,o.w,q[0],y-11,18,'#c8281f')}
   if(yay>0){yay-=.016;const q=iso(G.x,G.y,58);c.globalAlpha=clamp(yay,0,1);c.font='24px sans-serif';c.textAlign='center';c.fillText('❤️',q[0]+8,q[1]-(1.2-yay)*22);c.globalAlpha=1}}};
 
-/* What someone in the family says next. */
+/* What someone in the family says next. Clothes, shoes and the like are many things in English; in Chinese 这 是 stays the same. */
+const MANY8=new Set(['衣服','鞋','积木','玩具']);
 const EN1={妈妈:'Mum',爸爸:'Dad',爷爷:'Grandpa',奶奶:'Grandma'},theEn=w=>EN1[w]||'the '+meaning(w);
 const FIND=[['@ 在 哪里 ？','Where is @?'],['宝宝 ， 去 找 @ 。','Baby, go and find @.'],['你 看 ， @ 在 那边 ！','Look, @ is over there!']];
 const DUTY={meal:['桌子','来 吃饭 ！','Come and eat!'],bath:['浴缸','洗澡 了 ！','Bath time!'],book:['书','我们 看 书 吧 ！',"Let's read a book!"],toys:['玩具','我们 看 小 动物 吧 ！',"Let's look at the little animals!"],sky:['窗户','你 看 窗户 外边 ！','Look out of the window!'],dress:['衣服','穿 衣服 了 ！','Time to get dressed!'],blocks:['积木','我们 玩 积木 吧 ！',"Let's play with the blocks!"],sleep:['床','宝宝 困 了 ， 去 睡觉 吧 。','Baby is sleepy, off to bed.'],party:['桌子','宝宝 一 岁 了 ！ 生日 快乐 ！ 来 桌子 这边 。','Baby is one year old! Happy birthday! Come over to the table.']};
@@ -55,13 +56,15 @@ function babyNext(){if(prog().ready)return duty('party');if(G.energy<14)return d
  if(!G.todo){G.todo=babyTodo();if(dueNow().length>=4)G.todo.splice(1,0,'blocks')}
  G.turn=(G.turn||0)+1;if(G.turn%3==0&&G.todo.length)return duty(G.todo[0]);
  const pool=[...STAGES.baby.words.home,...STAGES.baby.words.people.slice(0,4)].filter(w=>w!=G.lastW),w=pickWords(pool,1)[0];if(G.sk[w]?.od==G.d&&G.todo.length)return duty(G.todo[0]);if(G.sk[w]?.od==G.d)return duty('sleep');G.lastW=w;
- const who=any(FOLK.filter(f=>f[0]!=w))[1];if(unmet(w))return {kind:'show',k:'word',w,who,zh:`这 是 ${w} 。`,en:`This is ${theEn(w)}.`};
- const f=any(FIND);return {kind:'find',k:'word',w,who,ear:hearNow(w)?1:0,zh:f[0].replace('@',w),en:f[1].replace('@',theEn(w))}}
-function touch(o){const r=G.req;if(r&&r.w==o.w){
+ const who=any(FOLK.filter(f=>f[0]!=w))[1];if(unmet(w))return {kind:'show',k:'word',w,who,zh:`这 是 ${w} 。`,en:MANY8.has(w)?`These are ${theEn(w)}.`:`This is ${theEn(w)}.`};
+ const f=any(FIND);return {kind:'find',k:'word',w,who,ear:hearNow(w)?1:0,zh:f[0].replace('@',w),en:(MANY8.has(w)?f[1].replace('Where is','Where are').replace('@ is','@ are'):f[1]).replace('@',theEn(w)).replace(/^the /,'The ')}}
+/* Who calls can be tapped as well as the thing it is about: both start what was asked for. */
+const callsMe=o=>{const r=G.req;return r?.kind=='go'&&FOLK.some(f=>f[0]==o.w&&f[1]==r.who)};
+function touch(o){const r=G.req;if(callsMe(o))return babyGo(r.k);if(r&&r.w==o.w){
   if(r.kind=='show'){met(o.w);G.sk[o.w].in=1;G.fresh=(G.fresh||0)+1;G.req=null;spend(2);if(!G.mute)speak(o.w);sheet(card(o.w)).then(()=>setTimeout(plan,300));return}
   if(r.kind=='find'){if(r.bad){miss(o.w);G.req=null}else{if(r.ear&&!r.open){heardRight(o.w);label9={w:o.w,o,t:2.2}}else used(r.zh);G.req=null;yay=1.2;need('mood',3)}spend(4);hud();save();setTimeout(plan,900*PACE);return}
   return babyGo(r.k)}
- if(r&&r.kind=='find')r.bad=(r.bad||0)+1;
+ if(r&&r.kind!='show')r.bad=(r.bad||0)+1;
  sheet(card(o.w)+(o.go?`<button class="btn red wide" id="ogo">${han({meal:'吃饭',bath:'洗澡',book:'看 书',blocks:'玩 积木',toys:'看 动物',sky:'看 外边',dress:'穿 衣服',sleep:'睡觉'}[o.go]||CALM9[o.go][3])}</button>`:''));if(o.go)$('ogo').onclick=()=>{closeSheet();babyGo(o.go)}}
 function babyGo(k){if(CALM9[k])return calmPlay(k);return ({meal,bath,toys,sky:window1,dress:dressing,book:storybook,blocks:async()=>{const n=G.d;await mahjong();done('blocks')},积木:()=>babyGo('blocks'),table:()=>babyGo('blocks'),sleep:()=>scene('bed',async()=>{art('night');await sleep()}),party:birthday})[k]()}
 

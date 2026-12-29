@@ -18,4 +18,4 @@ const levelCheck=()=>scene('level',async()=>{const from=ORDER.indexOf(G.stage),e
  if(i==from)return tell(`<div class="reveal"><span class="pic">${stage().pic}</span><p>This stage is the right one for you.</p></div>`);
  const L=[...new Set([i,i-1,from])].filter(x=>x>=from).map(x=>ORDER[x]);ANS=L[0];const k=await ask('<h2>Where would you like to go on?</h2>',L.map(k=>[`${STAGES[k].pic} ${zt(STAGES[k].name[0].replace(/ /g,''))} <small class="mute">${esc(STAGES[k].name[1])}</small>`,k]),{leave:false,menu:1});
  if(k!=G.stage){levelSkip(k,bad);await grow(k)}}).then(()=>setTimeout(plan,300));
-$('bbk').addEventListener('click',()=>{if(ORDER.indexOf(G.stage)>=ORDER.length-1)return;$('over').insertAdjacentHTML('beforebegin','<button class="btn ghost" id="jlevel">Level check</button>');$('jlevel').addEventListener('click',()=>{closeAll();levelCheck()})});
+$('bbk').addEventListener('click',()=>{if(ORDER.indexOf(G.stage)>=ORDER.length-1)return;$('sheet').querySelector('.life').insertAdjacentHTML('afterend','<button class="btn wide" id="jlevel">Level check: skip ahead</button>');$('jlevel').addEventListener('click',()=>{closeAll();levelCheck()})});

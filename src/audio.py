@@ -107,8 +107,25 @@ def same(w,ph,P):
     if None in want or ph is None:return True
     if ph.translate(ARROW).replace(' ','')!=''.join(x.translate(ARROW).replace(' ','') for x in want):return w in('儿','哦','嗯','哟','唔')or len(w)>1 and w[-1]=='儿'
     q=[x for x in ph.split() if x in '→↗↓↘'];need=[(c,SIGN[t]) for c,(b,t) in zip(w,P) if t!=5]
-    if len(q)!=len(need):return len(q)!=len(w) or all(c in '一不儿' or t==5 or a==SIGN[t] for a,c,(b,t) in zip(q,w,P))
-    return all(a==b or c in '一不' for a,(c,b) in zip(q,need))
+    if len(q)!=len(need):return len(q)!=len(w) or all(c=='儿' or t==5 or a==SIGN[t] for a,c,(b,t) in zip(q,w,P))
+    return all(a==b for a,(c,b) in zip(q,need))
+def flow(t,P):
+    """The tones as they are said: of two third tones in a row the first becomes a second one, inside a word first, then from word to word as long as
+    the next syllable is still a third (wó hén hǎo stays wǒ hén hǎo). 一 and 不 come from the game with the tone they have there."""
+    H=[c for c in t if HAN.match(c) or c.isdigit()]
+    if len(H)!=len(P):return P
+    T=[p[1] for p in P];i=0
+    for x in re.findall('[\u4e00-\u9fff0-9]+',t):
+        W0=[];j=i
+        for w in jieba.cut(x):W0.append((j,j+len(w)));j+=len(w)
+        for a,b in W0:
+            full=T[a:b]
+            for k in range(b-2,a-1,-1):
+                if T[k]==3 and (T[k+1]==3 or full[k+1-a]==3 and b-a==3 and k==a and t and ''.join(H[a:a+2]) in LEX and ''.join(H[a+1:b]) not in LEX):T[k]=2
+        for (a,b),(c,_) in reversed(list(zip(W0,W0[1:]))):
+            if T[b-1]==3 and T[c]==3:T[b-1]=2
+        i=j
+    return [(b,t) for (b,_),t in zip(P,T)]
 def voice(s,P):
     """Clauses of s that need FIX: {clause: sounds}."""
     out={};i=0;L=ChainFix
@@ -121,9 +138,6 @@ def voice(s,P):
             else:
                 bad=True
                 for k,(c,(b,t)) in enumerate(zip(w,q)):
-                    nx=p[j+k+1][1] if j+k+1<len(p) else 0
-                    if c=='不' and t in(4,5):t=2 if nx==4 else 4
-                    if c=='一' and nx and w[k-1:k]!='第':t=2 if nx in(4,5) else 4
                     ph.append(sound(b,t))
             j+=len(w)
         if bad:out[x]=' '.join(ph)
@@ -138,10 +152,12 @@ for turn in range(4):
     new={}
     for t,(s,c) in SAY.items():
         if t[:2] in('E:','P:'):continue
-        for x,ph in voice(s,wanted(split(t)[1] if t[:2]!='L:' else W[t][2],W[t][0])).items():new[x]=ph;NEED.setdefault(t,set()).add(x)
+        for x,ph in voice(s,flow(*(lambda x:(x,wanted(x,W[t][0])))(split(t)[1] if t[:2]!='L:' else W[t][2]))).items():new[x]=ph;NEED.setdefault(t,set()).add(x)
     if not new:break
     FIX.update(new)
 print(len(FIX),'clauses the voice would misread, in',len(NEED),'texts')
+# DUMP=/path keeps what the voice is told for every text; AGAIN=/path records the texts listed there again.
+if os.environ.get('DUMP'):json.dump({t:sorted((x,FIX[x]) for x in L) for t,L in NEED.items()},open(os.environ['DUMP'],'w'),ensure_ascii=False)
 if '--voice' in sys.argv:
     for x,ph in FIX.items():print(x,ph)
 if '--check' in sys.argv:
@@ -152,6 +168,9 @@ old,idx=clips_of(OUT);rd,_=clips_of(RA,'zh');re_,_=clips_of(RA,'en');clips=dict(
 OLD=os.environ.get('OLD');again=set()
 if os.environ.get('VOICE'):
     again={gen.fnv(t) for t in NEED}
+    for k in again:clips.pop(k,None);(idx or {'c':{}})['c'].pop(k,None)
+if os.environ.get('AGAIN'):
+    again|={gen.fnv(t) for t in json.load(open(os.environ['AGAIN']))}
     for k in again:clips.pop(k,None);(idx or {'c':{}})['c'].pop(k,None)
 if OLD:
     O=json.load(open(OLD));again|={gen.fnv(t) for t in SAY if t in O and t[:2]!='P:' and say(t,O[t])[0]!=SAY[t][0]};print(len(again),'read differently now')

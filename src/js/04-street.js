@@ -73,8 +73,8 @@ function draw(){const dpr=DPR()*fine9,W=Math.round(VW*dpr),H=Math.round(VH*dpr);
  Z.push([at(G.x,G.y),c=>person(c,G.x,G.y,myLook(),{walk:moving,ph,dir:mdir,back:mback&&moving,umb:rain&&G.bag['伞']})]);if(MAP.sprites)Z.push(...MAP.sprites(at));Z.push(...petSprite(at),...findSprites());Z.sort((a,b)=>a[0]-b[0]);for(const z of Z)z[3]?still(cx,z[1],z[3][0],z[3][1],s,ox,oy):z[1](cx);
  const [a,k]=shade(),dusk=a>.01?`rgb(${k.split(',').map(v=>255-(255-v)*a|0)})`:'',lit=dusk&&MAP==CITY&&(h<6.5||h>18),wish=G.wish&&!paused&&!moving;if(dusk!=dusk0){$('dusk').hidden=!dusk;$('dusk').style.background=dusk0=dusk}
  /* The lights, and rain and marks, on pictures of their own that are only there when needed. */
- lampsOn(lit?clamp(h<6.5?6.5-h:(h-18)/1.5,0,1):0,ox,oy,dpr);const front=!!(rain||wish||keyed9&&!moving||MAP.over&&(G.stage=='baby'||!moving));if(fx.hidden==front)fx.hidden=!front;if(!front)return;world(fc);
- if(MAP.over)MAP.over(fc);mark9(fc);
+ lampsOn(lit?clamp(h<6.5?6.5-h:(h-18)/1.5,0,1):0,ox,oy,dpr);const way=wayNow8(now),front=!!(way||rain||wish||keyed9&&!moving||MAP.over&&(G.stage=='baby'||!moving));if(fx.hidden==front)fx.hidden=!front;if(!front)return;world(fc);
+ if(MAP.over)MAP.over(fc);if(way)wayDraw8(fc,way);mark9(fc);
  if(wish){const p=iso(G.x,G.y,72);rr(fc,p[0]-14,p[1]-14,28,18,9,'#fff');fc.fillStyle='#2a211c';for(const d of [-6,0,6]){fc.beginPath();fc.arc(p[0]+d,p[1]-5,1.9,0,7);fc.fill()}}
  if(rain){fc.setTransform(dpr,0,0,dpr,0,0);fc.strokeStyle='rgba(220,235,245,.4)';fc.lineWidth=1.2;fc.beginPath();for(let i=0;i<90;i++){const x=(i*97+ph*60)%VW,y=(i*53+ph*900*(1+i%3*.2))%VH;fc.moveTo(x,y);fc.lineTo(x-3,y+13)}fc.stroke()}}
 /* Slow frames are walked in several short steps, so that people keep their speed on a slow phone; after a real stop the rest is let go.

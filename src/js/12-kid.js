@@ -28,7 +28,7 @@ const LANE={w:45,h:16,zoom:.92,ground:laneGround,props:LANE_PROPS,door:{home:[3.
  npc:[{L:LOOKS.nai,x:5,y:7.9,v:.35,ph:1},{L:LOOKS.kid2,x:26,y:7.4,v:-.7,ph:3},{L:LOOKS.x3,x:16,y:8.2,v:.5,ph:5}],cars:[],
  free:(x,y)=>!(x<.4||y<5.3||x>40.3||y>15.6)&&!(x>23.4&&x<33.500&&y>9.4)&&!(x>16.700&&x<19.7&&y>11&&y<12.200),
  sprites:at=>kidRun.map(([x,y,L],i)=>[at(x,y),c=>person(c,x+Math.sin(ph*.8+i*2)*.7,y,LOOKS[L],{walk:1,ph,dir:Math.cos(ph*.8+i*2)>0?1:-1})]),
- over(c){if(!G.req||moving||paused)return;const H=LANE.hit.find(h=>h[0]==G.req.at);if(!H||G.d-G.since>0)return;const q=iso((H[1]+H[3])/2,(H[2]+H[4])/2,H[5]+46),y=q[1]+Math.sin(ph*5)*4;poly(c,[[q[0]-12,y-14],[q[0]+12,y-14],[q[0],y+4]],'#c8281f')}};
+ over(c){if(!G.req||moving||paused)return;const H=LANE.hit.find(h=>h[0]==G.req.at);if(!H||way8||G.d-G.since>0)return;const q=iso((H[1]+H[3])/2,(H[2]+H[4])/2,H[5]+46),y=q[1]+Math.sin(ph*5)*4;poly(c,[[q[0]-12,y-14],[q[0]+12,y-14],[q[0],y+4]],'#c8281f')}};
 
 /* What is on today: two lessons, something to do outside, homework when words are due. Weakest topics come first. */
 const LESSON={geo:['地理','geography','map'],sci:['科学','science','seasons'],music:['音乐','music','hobby'],maths:['数学','maths','num'],art:['画画','art','colour'],lang:['语文','Chinese','school'],pe:['体育','PE','move']};

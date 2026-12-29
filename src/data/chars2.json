@@ -19,10 +19,6 @@
 "chuàn",
 "string; relatives; to conspire"
 ],
-"丹": [
-"dān",
-"cinnabar, red, vermilion; pellet, powder"
-],
 "乎": [
 "hū",
 "interrogative or exclamatory final particle"
@@ -151,10 +147,6 @@
 "fán",
 "any, every, all; common, ordinary"
 ],
-"凤": [
-"fèng",
-"male phoenix; symbol of joy"
-],
 "凭": [
 "píng",
 "to lean on; to rely on"
@@ -254,6 +246,10 @@
 "启": [
 "qǐ",
 "to open; to begin, to commence; to explain"
+],
+"吹": [
+"chuī",
+"to blow, to puff; to brag, to boast"
 ],
 "呢": [
 "né",
@@ -655,6 +651,10 @@
 "tāo",
 "to take out; to pull out; to clean out"
 ],
+"接": [
+"jiē",
+"to connect, to join; to receive, to meet, to answer the phone"
+],
 "控": [
 "kòng",
 "to accuse, to charge; to control; to sue"
@@ -674,6 +674,10 @@
 "摄": [
 "shè",
 "to absorb, to take in; to photograph; to act on behalf of"
+],
+"摆": [
+"bǎi",
+"to arrange, to display; pendulum, swing"
 ],
 "摊": [
 "tān",
@@ -698,10 +702,6 @@
 "整": [
 "zhěng",
 "neat, orderly, whole; to repair, to mend"
-],
-"斗": [
-"dòu",
-"to struggle, to fight, to contend; measuring cup"
 ],
 "断": [
 "duàn",
@@ -731,6 +731,10 @@
 "yìng",
 "to project; to reflect; to shine"
 ],
+"显": [
+"xiǎn",
+"clear, evident; prominent; to show"
+],
 "晨": [
 "chén",
 "dawn, early morning"
@@ -758,14 +762,6 @@
 "杜": [
 "dù",
 "to prevent, to restrict, to stop; surname"
-],
-"杨": [
-"yáng",
-"willow, poplar, aspen; surname"
-],
-"枝": [
-"zhī",
-"branches, limbs; to branch off"
 ],
 "染": [
 "rǎn",
@@ -795,6 +791,10 @@
 "dàng",
 "shelve, frame; files, records; grade, level"
 ],
+"桥": [
+"qiáo",
+"bridge; beam, crosspiece"
+],
 "桩": [
 "zhuāng",
 "stake, post; matter, affair"
@@ -806,10 +806,6 @@
 "梨": [
 "lí",
 "pear; opera"
-],
-"梳": [
-"shū",
-"brush, comb"
 ],
 "棉": [
 "mián",
@@ -858,10 +854,6 @@
 "泊": [
 "pō",
 "to anchor; to moor"
-],
-"波": [
-"bō",
-"waves, ripples, breakers; undulations"
 ],
 "泪": [
 "lèi",
@@ -963,10 +955,6 @@
 "jiǔ",
 "to cauterize; moxibustion"
 ],
-"炉": [
-"lú",
-"fireplace, furnace, oven, stove"
-],
 "炖": [
 "dùn",
 "stew; to cook stew"
@@ -994,10 +982,6 @@
 "煲": [
 "bāo",
 "to heat, to boil; saucepan"
-],
-"熨": [
-"yùn",
-"to press, to iron; an iron"
 ],
 "熬": [
 "áo",
@@ -1167,10 +1151,6 @@
 "jìng",
 "finally, after all, at last; indeed; unexpected"
 ],
-"笛": [
-"dí",
-"bamboo flute; whistle"
-],
 "符": [
 "fú",
 "amulet, charm; mark, tag; to correspond to"
@@ -1271,10 +1251,6 @@
 "pìn",
 "to employ, to engage; betrothed"
 ],
-"肩": [
-"jiān",
-"shoulders; to shoulder, to bear"
-],
 "胆": [
 "dǎn",
 "gallbladder; gall, guts, courage"
@@ -1287,33 +1263,37 @@
 "shèng",
 "victory; to excel, to truimph"
 ],
-"胞": [
-"bāo",
-"womb, placenta, fetal membrane"
+"脏": [
+"zàng",
+"organs, viscera; dirty, filthy"
 ],
-"脖": [
-"bó",
-"neck"
+"脚": [
+"jiǎo",
+"leg, foot; foundation, base"
 ],
 "脱": [
 "tuō",
 "to take off, to shed; to escape from"
 ],
+"脸": [
+"liǎn",
+"face, cheek; reputation"
+],
 "脾": [
 "pí",
 "spleen, pancreas; temper, disposition"
 ],
-"膀": [
-"bǎng",
-"shoulder, upper arm, wing"
+"腰": [
+"yāo",
+"waist, lower back; middle; pocket"
+],
+"腿": [
+"tuǐ",
+"legs, thighs"
 ],
 "臭": [
 "chòu",
 "to reek, to smell, to stink"
-],
-"舅": [
-"jiù",
-"mother's brother, uncle"
 ],
 "船": [
 "chuán",
@@ -1330,10 +1310,6 @@
 "莫": [
 "mò",
 "cannot; do not; is not; negative"
-],
-"莲": [
-"lián",
-"lotus, water lily; paradise"
 ],
 "菌": [
 "jūn",
@@ -1635,6 +1611,10 @@
 "xū",
 "beard; must; necessary"
 ],
+"饿": [
+"è",
+"hungry; greedy"
+],
 "馒": [
 "mán",
 "steamed buns; steamed dumplings"
@@ -1662,10 +1642,6 @@
 "鸽": [
 "gē",
 "pigeon, dove; Columba species (various)"
-],
-"鹤": [
-"hè",
-"crane; Grus species (various)"
 ],
 "麦": [
 "mài",

@@ -81,7 +81,11 @@ function draw(){const dpr=DPR()*fine9,W=Math.round(VW*dpr),H=Math.round(VH*dpr);
    When walking stays below about 45 frames a second, the street is drawn with fewer pixels, a step at a time; the next time the page opens it tries one step more again. Where fewer pixels do not help (a phone that saves power), the last step is taken back and that is that. */
 const FINE9='life1fine';let fine9=1,slowT=0,slowN=0,slow0=0;try{fine9=clamp((+localStorage.getItem(FINE9)||1)/.8,.5,1)}catch(e){}
 function pace9(raw){if(!moving||raw>.25){slowT=slowN=0;return}slowT+=raw;if(++slowN<45)return;const f=slowT/slowN;slowT=slowN=0;let q=fine9;if(slow0>0&&f>slow0*.93){q/=.8;slow0=-1}else if(slow0>=0&&f>.0222&&DPR()*q*.8>1.4){slow0=f;q*=.8}else if(slow0>0)slow0=0;if(q!=fine9){fine9=q;try{localStorage.setItem(FINE9,q)}catch(e){}}}
-function loop(t){const raw=(t-last)/1000||0,scene=$('scene').classList;last=t;if(!scene.contains('full')){let d=clamp(raw,0,.15);do{const k=d>.05?d/Math.ceil(d/.05):d;step(k);d-=k}while(d>1e-4&&!paused&&!scene.contains('full'));pace9(raw);draw()}requestAnimationFrame(loop)}
+/* Behind an open page the street is painted now and then only, and not at all under a scene that covers it: that saves the battery. Someone who stands
+   needs no more than 60 pictures a second, whatever the screen can do. */
+let rest0=0;
+function loop(t){const scene=$('scene').classList;if(paused||scene.contains('full')){if(!scene.contains('full')&&t-rest0>400){rest0=t;step(0);draw()}last=t;return void setTimeout(()=>loop(performance.now()),50)}
+ if(!moving&&t-last<10)return void requestAnimationFrame(loop);const raw=(t-last)/1000||0;last=t;if(!scene.contains('full')){let d=clamp(raw,0,.15);do{const k=d>.05?d/Math.ceil(d/.05):d;step(k);d-=k}while(d>1e-4&&!paused&&!scene.contains('full'));pace9(raw);draw()}requestAnimationFrame(loop)}
 function size(){VW=innerWidth;VH=innerHeight}
 addEventListener('resize',size);
 /* A phone may drop the memory of canvases while another app is in front: paint the ground and the scene picture anew on the way back. */

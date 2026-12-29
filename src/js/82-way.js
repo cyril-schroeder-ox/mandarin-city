@@ -24,7 +24,7 @@ document.addEventListener('click',e=>{const b=e.target.closest?.('[data-stage]')
 
 /* ---------- settings ---------- */
 const PAUSE8=[[0,'Short'],[1,'Long'],[2,'Until I tap']];
-const settings8=()=>`<h2>Settings</h2><h3>Revision</h3>${revForm(1)}<h3>After a right answer</h3>${tabs9('pw',G.rset.pw||0,PAUSE8)}<h3>Colours</h3>${tabs9('cb',G.rset.cb||0,[[0,'Standard'],[1,'Colour-blind']])}<p class="tones8">${[['mā',1],['má',2],['mǎ',3],['mà',4]].map(([s,t])=>`<span class="t${t}">${s}</span>`).join(' ')}</p>`;
+const settings8=()=>`<h2>Settings</h2><h3>Revision</h3>${revForm(1)}<h3>After a right answer</h3>${tabs9('pw',G.rset.pw||0,PAUSE8)}<h3>Colours</h3>${tabs9('cb',G.rset.cb||0,[[0,'Standard'],[1,'Colour-blind']])}<p class="tones8">${[['mā',1],['má',2],['mǎ',3],['mà',4]].map(([s,t])=>`<span class="t${t}">${s}</span>`).join(' ')}</p><h3>Crude words</h3>${tabs9('cr',G.rset.cr||0,[[0,'Off'],[1,'On']])}<p class="mute">Swear words and slang, only to understand them. They have a page in the encyclopedia.</p>`;
 const colours8=()=>document.documentElement.classList.toggle('cb8',!!G.rset.cb);colours8();
-$('sheet').addEventListener('click',e=>{const b=e.target.closest('.tabs[data-set] button');if(!b||b.closest('.form10'))return;const T=b.parentElement;G.rset[T.dataset.set]=+b.dataset.v;save();colours8();for(const x of T.children)x.setAttribute('aria-pressed',x==b)});
+$('sheet').addEventListener('click',e=>{const b=e.target.closest('.tabs[data-set] button');if(!b||b.closest('.form10'))return;const T=b.parentElement;G.rset[T.dataset.set]=+b.dataset.v;save();colours8();crudeSync();for(const x of T.children)x.setAttribute('aria-pressed',x==b)});
 $('bbk').addEventListener('click',()=>{$('sheet').querySelector('.voice9').insertAdjacentHTML('beforebegin','<div class="row"><div>Settings</div><button class="go" id="jset" aria-label="Go">'+I.go+'</button></div>');$('jset').addEventListener('click',()=>sheet(settings8(),'tall set8'))});

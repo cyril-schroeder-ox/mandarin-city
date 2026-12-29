@@ -9,9 +9,11 @@ const hudline=(a,b)=>`<div class="score"><span>${a}</span><span>${b}</span></div
 const ALLW=Object.keys(DICT),wordsOf=(c,max=3)=>ALLW.filter(w=>w.length>1&&w.length<=max&&w.includes(c)).sort((a,b)=>(G.sk[b]?.ok?1:0)-(G.sk[a]?.ok?1:0)||a.length-b.length);
 const wline=w=>`<p class="hint">${zc(w)} ${pyHTML(DICT[w][0])} ${esc(DICT[w][1].split(';')[0])}</p>`;
 
-/* ---------- odd one out ---------- */
+/* ---------- odd one out ----------
+   AKIN: subjects too close to each other for one of them to stand out. */
+const AKIN=['tea drink breakfast','dish snack staple breakfast food8 meat','sea meat','living bed study kitchen bath electric clean tools','clothes carry','pets wild birds','sea wild','city sight region places land world','transport places','culture invention people story festival fun','fun sport','body health feel','materials colours','spice veg'].map(g=>g.split(' '));
 ARCADE.odd={zh:'找 不同',en:'Odd one out',pic:'🔍',async play(){const a=ORDER.indexOf(G.stage),A=PEDIA.sets.filter(s=>!isCommon(s)&&s.items.length>9&&ORDER.indexOf(s.st)<=Math.max(1,a)),know=e=>{const s=G.sk[e[0]];return s?isDue(s)?0:1:2},N=8;let n=0;
- for(const [i,s] of shuffle(A).slice(0,N).entries()){const t=any(A.filter(x=>i<4?x.sh!=s.sh:x!=s)),inS=new Set(s.items.map(e=>e[0])),pickOf=(L,k)=>shuffle(L).sort((x,y)=>know(x)-know(y)).slice(0,k+3),three=shuffle(pickOf(s.items.filter(e=>e[0].length<5),3)).slice(0,3).map(e=>e[0]),odd=any(pickOf(t.items.filter(e=>!inS.has(e[0])&&e[0].length<5),1))[0];
+ for(const [i,s] of shuffle(A).slice(0,N).entries()){const t=any(A.filter(x=>(i<4?x.sh!=s.sh:x!=s)&&!AKIN.some(g=>g.includes(x.k)&&g.includes(s.k)))),inS=new Set(s.items.map(e=>e[0])),pickOf=(L,k)=>shuffle(L).sort((x,y)=>know(x)-know(y)).slice(0,k+3),three=shuffle(pickOf(s.items.filter(e=>e[0].length<5),3)).slice(0,3).map(e=>e[0]),odd=any(pickOf(t.items.filter(e=>!inS.has(e[0])&&e[0].length<5),1))[0];
   art('game',null,'🔍');ANS=odd;const x=await ask(hudline(qz('哪个 不一样 ？','Which one is different?'),`${i+1}/${N}`),shuffle([...three,odd]).map(w=>[zt(w)+gloss(w),w,'tile']),{cls:'opts zhs mid'}),ok=x==odd;if(ok){n++;usedP(odd);three.forEach(usedP)}else missP(odd);
   await mark(ok,'',`<div class="reveal"><p>${esc(s.en)}</p></div>${wordList(three)}<div class="reveal"><p>${esc(t.en)}</p></div>${wordList([odd])}`.replace(/class="z new"/g,'class="z"'))}
  return {n,of:N}}};

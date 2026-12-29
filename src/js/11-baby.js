@@ -51,7 +51,7 @@ const FIND=[['@ 在 哪里 ？','Where is @?'],['宝宝 ， 去 找 @ 。','Baby
 const DUTY={meal:['桌子','来 吃饭 ！','Come and eat!'],bath:['浴缸','洗澡 了 ！','Bath time!'],book:['书','我们 看 书 吧 ！',"Let's read a book!"],toys:['玩具','我们 看 小 动物 吧 ！',"Let's look at the little animals!"],sky:['窗户','你 看 窗户 外边 ！','Look out of the window!'],dress:['衣服','穿 衣服 了 ！','Time to get dressed!'],blocks:['积木','我们 玩 积木 吧 ！',"Let's play with the blocks!"],sleep:['床','宝宝 困 了 ， 去 睡觉 吧 。','Baby is sleepy, off to bed.'],party:['桌子','宝宝 一 岁 了 ！ 生日 快乐 ！ 来 桌子 这边 。','Baby is one year old! Happy birthday! Come over to the table.']};
 const duty=k=>({kind:'go',k,w:DUTY[k][0],who:any(['mama','papa','nai','ye']),zh:DUTY[k][1],en:DUTY[k][2]});
 function babyNext(){if(prog().ready)return duty('party');if(G.energy<14)return duty('sleep');if(G.food<38)return duty('meal');
- if(!G.todo){G.todo=shuffle([...shuffle(['toys','sky','dress','bath','book']).slice(0,4),'meal']);if(dueNow().length>=4)G.todo.splice(1,0,'blocks')}
+ if(!G.todo){G.todo=babyTodo();if(dueNow().length>=4)G.todo.splice(1,0,'blocks')}
  G.turn=(G.turn||0)+1;if(G.turn%3==0&&G.todo.length)return duty(G.todo[0]);
  const pool=[...STAGES.baby.words.home,...STAGES.baby.words.people.slice(0,4)].filter(w=>w!=G.lastW),w=pickWords(pool,1)[0];if(G.sk[w]?.od==G.d&&G.todo.length)return duty(G.todo[0]);if(G.sk[w]?.od==G.d)return duty('sleep');G.lastW=w;
  const who=any(FOLK.filter(f=>f[0]!=w))[1];if(unmet(w))return {kind:'show',k:'word',w,who,zh:`这 是 ${w} 。`,en:`This is ${theEn(w)}.`};
@@ -61,8 +61,8 @@ function touch(o){const r=G.req;if(r&&r.w==o.w){
   if(r.kind=='find'){if(r.bad){miss(o.w);G.req=null}else{if(r.ear&&!r.open){heardRight(o.w);label9={w:o.w,o,t:2.2}}else used(r.zh);G.req=null;yay=1.2;need('mood',3)}spend(4);hud();save();setTimeout(plan,900*PACE);return}
   return babyGo(r.k)}
  if(r&&r.kind=='find')r.bad=(r.bad||0)+1;
- sheet(card(o.w)+(o.go?`<button class="btn red wide" id="ogo">${han({meal:'吃饭',bath:'洗澡',book:'看 书',blocks:'玩 积木',toys:'看 动物',sky:'看 外边',dress:'穿 衣服',sleep:'睡觉'}[o.go])}</button>`:''));if(o.go)$('ogo').onclick=()=>{closeSheet();babyGo(o.go)}}
-function babyGo(k){return ({meal,bath,toys,sky:window1,dress:dressing,book:storybook,blocks:async()=>{const n=G.d;await mahjong();done('blocks')},积木:()=>babyGo('blocks'),table:()=>babyGo('blocks'),sleep:()=>scene('bed',async()=>{art('night');await sleep()}),party:birthday})[k]()}
+ sheet(card(o.w)+(o.go?`<button class="btn red wide" id="ogo">${han({meal:'吃饭',bath:'洗澡',book:'看 书',blocks:'玩 积木',toys:'看 动物',sky:'看 外边',dress:'穿 衣服',sleep:'睡觉'}[o.go]||CALM9[o.go][3])}</button>`:''));if(o.go)$('ogo').onclick=()=>{closeSheet();babyGo(o.go)}}
+function babyGo(k){if(CALM9[k])return calmPlay(k);return ({meal,bath,toys,sky:window1,dress:dressing,book:storybook,blocks:async()=>{const n=G.d;await mahjong();done('blocks')},积木:()=>babyGo('blocks'),table:()=>babyGo('blocks'),sleep:()=>scene('bed',async()=>{art('night');await sleep()}),party:birthday})[k]()}
 
 /* Meal: someone names a food, or shows one. */
 const foodSay=w=>`宝宝 ， ${w=='水'||w=='牛奶'?'喝':'吃'} ${w} ！`;

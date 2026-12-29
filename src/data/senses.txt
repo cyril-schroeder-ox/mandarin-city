@@ -396,3 +396,4 @@
 红||popular, famous (网红, internet star)
 绿色||green, good for the environment
 小时||(counts with 个: 一个小时)
+搭||to build (with blocks)

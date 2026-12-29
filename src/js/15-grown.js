@@ -3,8 +3,9 @@
    of that place, then plays its game. A milestone at one place, open once enough words are read, leads to the next stage. */
 const SENT={};
 const say=(g,o)=>{for(const w in o)SENT[w]=[...o[w],g]};
-/* A sentence with one word missing; the choices come from the same group. */
-async function gapTest(w,pool){const [z,e]=SENT[w],o=shuffle([w,...shuffle(pool.filter(x=>x!=w&&!z.split(' ').includes(x))).slice(0,3)]);ANS=w;const Z=z.split(' '),i=Z.indexOf(w),a=Z.slice(0,i),b=Z.slice(i+1);
+/* A sentence with one word missing; the choices come from the same group. FITS: words that would be right there as well, never offered as wrong ones. */
+const FITS=Object.fromEntries('复习:努力 成绩:笔记,答案,作业 作业:笔记,答案 考试:复习 笔记:作业,答案 错误:答案 大杯:加冰,去冰 开心:紧张,害羞 难过:生气,担心 生气:难过,担心 紧张:害怕,担心,难过 担心:害怕,紧张,生气,难过 害怕:紧张,担心 害羞:紧张,生气,开心 无聊:难过 密码:消息 打游戏:聊天,上网 聊天:打游戏,上网 上网:聊天,打游戏 跑步:比赛 动作片:喜剧,爱情片,恐怖片 爱情片:恐怖片,喜剧,动作片 同学:男朋友 男朋友:同学 女朋友:同学 约会:帮忙 素菜:豆腐,土豆,西红柿 辣:咸 还书:借书 小说:杂志 快递:包裹 包裹:快递 收到:打开 咳嗽:发烧 感冒:发烧,咳嗽 面试:打工 护照:行李,签证 签证:护照 检票口:窗口,站台 路口:红绿灯,桥 对面:附近 附近:对面 马路:路口,桥,红绿灯 偷:丢 买单:打包 开会:加班 合同:计划 加班:开会 出差:开会 计划:合同 邮件:附件,文件 文件:附件 签字:回复 发送:回复 取钱:贷款 身份证:信用卡 客厅:卧室 卧室:客厅 手术:检查 内科:急诊 外科:急诊 急诊:内科 聪明:认真 认真:聪明 减肥:健身 坚持:健身,瑜伽,减肥 丈夫:公公,亲戚,岳父 妻子:婆婆,亲戚,岳母 沙发:地毯 油:葱,姜,大蒜,盐 盐:酱油 大蒜:葱,姜,醋 停水:漏水 洗碗:做家务 做家务:洗碗 抱:哄 辅导:批评,表扬 照顾:陪 陪:照顾,孝顺 海边:沙滩 沙滩:海边 野餐:露营 露营:野餐 散步:锻炼 拐杖:眼镜 新闻:报纸 天气预报:新闻,报纸,记者 报纸:新闻,天气预报 收音机:新闻,天气预报 蝴蝶:蜜蜂 古镇:寺庙 寺庙:古镇 国王:王子'.split(' ').map(x=>x.split(':')).map(([w,l])=>[w,l.split(',')]));
+async function gapTest(w,pool){const [z,e]=SENT[w],o=shuffle([w,...shuffle(pool.filter(x=>x!=w&&!z.split(' ').includes(x)&&!FITS[w]?.includes(x))).slice(0,3)]);ANS=w;const Z=z.split(' '),i=Z.indexOf(w),a=Z.slice(0,i),b=Z.slice(i+1);
  const r=await ask(`<div class="say"><p>${a.length?zh(a.join(' ')):''}<span class="blank"></span>${b.length?zh(b.join(' ')):''}</p><button class="en" data-en="${esc(e)}">EN</button></div>`,tiles(o,han),{cls:'pics words'});if(r==w)used(z);return mark(r==w,w,talk('',z,e)+card(w))}
 const wordGame=(w,pool)=>{const n=G.sk[w]?.ok||0;return SENT[w]&&(n>0||PIC[w]==null&&Math.random()<.5)?gapTest(w,pool):wordTest(w,pool)};
 const groupOf=w=>Object.values(stage().words).find(g=>g.includes(w))||stageWords();

@@ -47,7 +47,7 @@ async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){cons
    where there is neither. A tap anywhere (not on a word, EN or a speaker), Space, Enter or the right arrow goes on at once. */
 const chars9=t=>(String(t||'').match(/\p{Script=Han}/gu)||[]).length,YES9=/^不?(对|是|可以)的?$/;
 const bareOf=(el,fill='')=>{const c=el.cloneNode(true);for(const b of c.querySelectorAll('.blank'))b.textContent=fill;for(const x of c.querySelectorAll('button,small,time,h3,h5,rt,.ens,.hlp9,.py'))x.remove();return c.textContent.replace(/\s+/g,'')};
-const pyLine=t=>pyHTML(seg9(t).map(w=>DICT[w]?.[0]||CHARS[w]?.[0]||'').filter(Boolean).join(' '));
+const pyLine=t=>pyHTML(pyRow(seg9(t)));
 /* The sentence to take in: the one completed, the one chosen, or the one asked about. */
 function told9(w,look){const B=$('body'),b=B.querySelector('.hit'),A=b&&!b.querySelector('.py,[class^="t"]')?bareOf(b):'',L=[...B.querySelectorAll('.cue,.line,.say,.q9,.board1,.slip,.bub')].filter(x=>!x.closest('.tile')&&(chars9(bareOf(x))||x.querySelector('.blank'))).pop();
  if(L?.querySelector('.blank')&&chars9(A)){const t=bareOf(L,A);if(!look)for(const g of L.querySelectorAll('.blank')){g.textContent=A;g.classList.add('full9')}return [t,L]}

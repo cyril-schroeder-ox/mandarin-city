@@ -25,13 +25,15 @@ for(const s of [...PED.sets.flatMap(s=>[s.zh,...s.items.flatMap(i=>[i[0],i[3]])]
 for(const [c,v] of Object.entries(JSON.parse(rd('data/chars2.json'))))K[c]??=v;
 /* Meanings written for a learner come before the dictionaries' (data/words.txt; data/chars.txt, where 佛@fó also corrects the reading). */
 for(const l of rd('data/words.txt').trim().split('\n')){const [,w,m]=l.match(/^(\S+) (.+)$/);if(D[w]&&!GLOSS[w])D[w]=[D[w][0],m]}
+/* Readings put right by hand (data/fix.txt) come before the dictionaries'. */
+for(const l of rd('data/fix.txt').trim().split('\n')){const [w,p,m]=l.split('|');if(D[w]&&p&&!GLOSS[w]&&D[w][0]!=p)D[w]=[p,rd('data/words.txt').includes(` ${w} `)?D[w][1]:m]}
 for(const l of rd('data/chars.txt').trim().split(/\||\n/).filter(Boolean)){const [,c,p,m]=l.match(/^(.)(?:@(\S+))? (.+)$/su);if(K[c])K[c]=[p||K[c][0],m];if(D[c]&&!GLOSS[c]&&!/^\(in/.test(m))D[c]=[p||D[c][0],m]}
 for(const c of GC)if(!K[c]){console.error('No character entry:',c);process.exit(1)}
 const lack=[...words].filter(w=>!D[w]&&!DRAWN.has(w));if(lack.length){console.error('Run with --dict. Missing:',lack.join(' '));process.exit(1)}
 /* What a dish, place, festival or figure is, in a sentence or two, for its word card (data/about.txt). */
 PED.about=Object.fromEntries(rd('data/about.txt').trim().split('\n').map(l=>l.split('|')));for(const p of PED.phr)PED.about[p.w]=p.tip;for(const w in PED.about)if(!D[w]){console.error('about.txt: no entry for',w);process.exit(1)}
 const lit=o=>JSON.stringify(o).replace(/</g,'\\u003c');
-let html=src.replace('__DICT__',()=>lit(D)).replace('__CHARS__',()=>lit(K)).replace('__STROKES__',()=>rd('data/strokes.json').trim()).replace('__CARDS__',()=>rd('data/cards.json').trim().replace(/</g,'\\u003c')).replace('__GAMES__',()=>lit({rad:GM.rad,sim:GM.sim,rid:GM.rid,join:GM.join})).replace('__PEDIA__',()=>lit(PED)).replace('__MAP__',()=>rd('data/map.json').trim());const VER=crypto.createHash('sha1').update(html).digest('hex').slice(0,7);html=html.replace('@@VER',VER);
+let html=src.replace('__DICT__',()=>lit(D)).replace('__READ9__',()=>lit(rd('data/readings.txt').trim().split('\n').map(l=>[l.slice(0,l.indexOf(' ')),l.slice(l.indexOf(' ')+1)]))).replace('__CHARS__',()=>lit(K)).replace('__STROKES__',()=>rd('data/strokes.json').trim()).replace('__CARDS__',()=>rd('data/cards.json').trim().replace(/</g,'\\u003c')).replace('__GAMES__',()=>lit({rad:GM.rad,sim:GM.sim,rid:GM.rid,join:GM.join})).replace('__PEDIA__',()=>lit(PED)).replace('__MAP__',()=>rd('data/map.json').trim());const VER=crypto.createHash('sha1').update(html).digest('hex').slice(0,7);html=html.replace('@@VER',VER);
 fs.mkdirSync(path.join(OUT,'dist','claude','fonts'),{recursive:true});fs.writeFileSync(path.join(OUT,'dist','claude','index.html'),html); // Claude artifact version
 const head=`<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#c8281f">\n<link rel="icon" href="life-192.png">\n<link rel="apple-touch-icon" href="life-mask-192.png">\n<meta name="mobile-web-app-capable" content="yes">\n`;
 /* Same update rules as the reader: check on open and on return; reload at once when just opened or hidden, otherwise on the next return. */

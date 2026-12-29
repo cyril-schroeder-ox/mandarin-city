@@ -11,10 +11,11 @@ const vague9=w=>!/[a-z]/i.test((DICT[w]?.[1]||'').replace(/\([^()]*\)/g,''));   
 const ASK9={how:'How would you say:',what:'What does',as:'mean, as in:',mean:'mean?'},ZHQ={how:'用 中文 怎么 说 ？',what:'是 什么 意思 ？',as:'是 什么 意思 ？ 比如 ：'};
 for(const k in ZHQ)SAID9.push([ZHQ[k]]);
 /* Sentences for a word: recorded ones first, else one is added to the recordings. */
-const CTX9=new Map();{const A=[...Object.values(SENT).map(v=>[v[0],v[1]]),...PEDIA.sets.flatMap(s=>s.items.map(i=>[i[3],i[4]]))].filter(x=>x[0]&&x[1]&&x[0].length<48),add=(w,x)=>CTX9.get(w)?CTX9.get(w).push(x):CTX9.set(w,[x]);for(const s of SAID9)if(!s[1])LINES[bare(s[0])]??=s[0].replace(/ /g,'');
- for(const x of A){const T=new Set(x[0].split(' '));if(T.size>3)for(const w of T)if(DICT[w])add(w,x)}const has=x=>LINES[bare(x[0])]?0:1;
- for(const [w,L] of CTX9){const M=L.map(x=>[has(x)*100+Math.abs(x[0].length-20),x]).sort((a,b)=>a[0]-b[0]).map(m=>m[1]),R=M.filter(x=>!has(x)).slice(0,6);if(!R.length){R.push(M[0]);SAID9.push([M[0][0]]);LINES[bare(M[0][0])]=M[0][0].replace(/ /g,'')}CTX9.set(w,R)}}
-const ctx9=w=>{const n=x=>{const O=x[0].split(' ').filter(y=>HAN.test(y)&&y!=w);return O.filter(y=>!taught(y)).length/O.length},L=(CTX9.get(w)||[]).map(x=>[n(x),x]).filter(x=>x[0]<.35);if(!L.length)return null;const m=Math.min(...L.map(x=>x[0]));return any(L.filter(x=>x[0]==m))[1]};
+let CTX9=null;const ctxAll9=()=>{if(CTX9)return CTX9;CTX9=new Map();const A=[...Object.values(SENT).map(v=>[v[0],v[1]]),...PEDIA.sets.flatMap(s=>s.items.map(i=>[i[3],i[4]]))].filter(x=>x[0]&&x[1]&&x[0].length<48),add=(w,x)=>CTX9.get(w)?CTX9.get(w).push(x):CTX9.set(w,[x]);for(const s of SAID9)if(!s[1])LINES[bare(s[0])]??=s[0].replace(/ /g,'');
+ for(const x of A){const T=new Set(x[0].split(' '));if(T.size>3)for(const w of T)if(DICT[w])add(w,x)}const K9=new Map(A.map(x=>[x,bare(x[0])])),has=x=>LINES[K9.get(x)]?0:1;
+ for(const [w,L] of CTX9){const M=L.map(x=>[has(x)*100+Math.abs(x[0].length-20),x]).sort((a,b)=>a[0]-b[0]).map(m=>m[1]),R=M.filter(x=>!has(x)).slice(0,6);if(!R.length){R.push(M[0]);SAID9.push([M[0][0]]);LINES[bare(M[0][0])]=M[0][0].replace(/ /g,'')}CTX9.set(w,R)}return CTX9};
+{const t=setInterval(()=>{if($('load')||moving&&!CTX9)return;clearInterval(t);ctxAll9()},700)}   // it takes a moment: not while the page opens, nor while someone walks
+const ctx9=w=>{const n=x=>{const O=x[0].split(' ').filter(y=>HAN.test(y)&&y!=w);return O.filter(y=>!taught(y)).length/O.length},L=(ctxAll9().get(w)||[]).map(x=>[n(x),x]).filter(x=>x[0]<.35);if(!L.length)return null;const m=Math.min(...L.map(x=>x[0]));return any(L.filter(x=>x[0]==m))[1]};
 /* One endless stream: clips go through an AudioContext into a single playing <audio>, so a locked phone never has to start anything new. As in the reader. */
 const AU9={ac:null,dst:null,el:null,wake:null};
 function unlock9(){try{if(!AU9.ac){AU9.ac=new AudioContext();AU9.dst=AU9.ac.createMediaStreamDestination();AU9.el=new Audio();AU9.el.srcObject=AU9.dst.stream}AU9.ac.resume().catch(()=>{});AU9.el.play().catch(()=>{})}catch(e){}}

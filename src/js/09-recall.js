@@ -15,7 +15,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
  <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version @@VER</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
- $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
+ $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;localStorage.removeItem(ALT);save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
 /* ---------- spaced recall: mahjong in the city, homework at school age, building blocks for the baby ----------
    Each tile is a word or short expression from the journal. A right answer puts it in the hand; a missed one goes back into the wall until it is right.
@@ -25,7 +25,7 @@ const shuffle=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1])
 const sense=w=>DICT[w][1].split('; ').slice(0,2).join('; ');
 const bare=s=>{const p=s.replace(/[^\p{Script=Han}]/gu,'');if(s.includes(' '))SPLIT.set(p,s);return p};
 const parts=k=>G.ex[k]?k.split(' ').filter(w=>DICT[w]):[k];
-const pyOf=ws=>ws.map(w=>DICT[w][0]).join(' ');
+const pyOf=ws=>pyRow(ws);
 function ranked(){const rank=k=>{const s=item(k),f=G.focus?.length&&DICT[k]&&focusOn(k);return (isDue(s)?0:f&&s.due-Date.now()<IVL[s.lv||0]/2?100:1e15+(s.due||0))-(f?900:0)+(s.lk?0:1e3)+(s.p?2e3:0)+Math.random()*500},all=recallable().sort((a,b)=>rank(a)-rank(b));return all}   // due first, looked-up ones ahead
 function deal(){const all=ranked(),ex=all.filter(k=>G.ex[k]).slice(0,3),ws=all.filter(k=>!G.ex[k]).slice(0,HAND-ex.length);return shuffle([...ws,...ex])}
 /* Words of the same length as w, those sharing a character first; from the early stages while in them. */

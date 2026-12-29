@@ -3,7 +3,7 @@
    every place that fits the sentence counts. */
 const HOUSE9={pic:'🏠',z:'搬家',e:'moving house',w:'#efe3d0',f:'#b08a5e'};
 const FURN9=[['🛋️','沙发','sofa'],['🛏️','床','bed'],['📺','电视','television'],['🪴','花','plant'],['📚','书架','bookshelf'],['💡','灯','lamp'],['🪑','椅子','chair'],['📦','箱子','box'],['🧊','冰箱','fridge'],['🎹','钢琴','piano'],['🚲','自行车','bicycle']];
-const PW=4,PH=4,WIN9=[1,2],DOOR9=3,xy9=i=>[i%PW,i/PW|0],f9of=k=>FURN9.find(f=>f[1]==k);
+const PW=4,PH=4,WIN9=[1,2],xy9=i=>[i%PW,i/PW|0],f9of=k=>FURN9.find(f=>f[1]==k);
 /* kind: [needs a thing standing there (number), the sentence, English, does it fit] ; P: thing -> cell */
 const PUT9={left:[1,(x,a)=>`把 ${x} 放 在 ${a} 的 左边 。`,(x,a)=>`Put the ${x} to the left of the ${a}.`,(i,P,a)=>i==P[a]-1&&P[a]%PW>0],right:[1,(x,a)=>`把 ${x} 放 在 ${a} 的 右边 。`,(x,a)=>`Put the ${x} to the right of the ${a}.`,(i,P,a)=>i==P[a]+1&&i%PW>0],
  mid:[2,(x,a,b)=>`把 ${x} 放 在 ${a} 和 ${b} 中间 。`,(x,a,b)=>`Put the ${x} between the ${a} and the ${b}.`,(i,P,a,b)=>{const [p,q]=[xy9(P[a]),xy9(P[b])],m=xy9(i);return (p[1]==q[1]&&Math.abs(p[0]-q[0])==2||p[0]==q[0]&&Math.abs(p[1]-q[1])==2)&&m[0]*2==p[0]+q[0]&&m[1]*2==p[1]+q[1]}],

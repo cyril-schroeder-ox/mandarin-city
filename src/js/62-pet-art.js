@@ -52,4 +52,3 @@ function followPet(q,px,py,dt,free=()=>true){const dx=px-q.x,dy=py-q.y,d=Math.hy
 /* Needs, 0 to 100. A day costs something, but never below the floor: a neglected pet is grumpy, not ill or dead. */
 const PETDAY={food:20,joy:14,clean:9},PETFLOOR=12;
 function petDay(p,days=1){for(const k in PETDAY)p[k]=Math.max(PETFLOOR,(p[k]??80)-PETDAY[k]*Math.min(days,3));return p}
-const petLow=p=>Object.keys(PETDAY).sort((a,b)=>(p[a]??80)-(p[b]??80))[0];

@@ -84,6 +84,11 @@ if '--check' in sys.argv:
     for t,(s,c) in odd.items():print(t,W[t][0],s)
     sys.exit()
 old,idx=clips_of(OUT);rd,_=clips_of(RA,'zh');re_,_=clips_of(RA,'en');clips=dict(old);todo=[]
+# OLD=/path/to/the/previous/words.json: what is read differently since then is recorded again.
+OLD=os.environ.get('OLD');again=set()
+if OLD:
+    O=json.load(open(OLD));again={gen.fnv(t) for t in SAY if t in O and t[:2]!='P:' and say(t,O[t])[0]!=SAY[t][0]};print(len(again),'read differently now')
+    for k in again:clips.pop(k,None);(idx or {'c':{}})['c'].pop(k,None)
 for t,(s,c) in SAY.items():
     k=gen.fnv(t)
     if k in clips:continue
@@ -94,7 +99,7 @@ for t,(s,c) in SAY.items():
 REC=os.environ.get('REC');mine=lambda k:f'{REC}/{k}'
 if REC:
     for x in todo:
-        if os.path.exists(mine(x[0])):clips[x[0]]=open(mine(x[0]),'rb').read()
+        if os.path.exists(mine(x[0])) and not(x[0] in again and os.path.getmtime(mine(x[0]))<os.path.getmtime(OLD)):clips[x[0]]=open(mine(x[0]),'rb').read()
     todo=[x for x in todo if x[0] not in clips]
 print(len(todo),'to record',flush=True)
 WOMAN=gen.ZH_SID

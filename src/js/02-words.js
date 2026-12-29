@@ -4,12 +4,19 @@ function zh(s,en){metEx(s,en);return `<span class="zh" lang="zh-CN"${en?` data-t
 const tone=s=>{const n=s.normalize('NFD');return /\u0304/.test(n)?1:/\u0301/.test(n)?2:/\u030c/.test(n)?3:/\u0300/.test(n)?4:5};
 const pyHTML=p=>p.split(/\s+/).map(s=>`<span class="t${tone(s)}">${esc(s)}</span>`).join(' ');
 const LOOK=5;
+/* Characters with two readings, by what stands around them (data/readings.txt); everywhere else the reading of the word card holds. */
+const READ9=__READ9__.map(([p,r])=>[new RegExp(r,'g'),p]);
+/* t: the text, py: its syllables, one for each character. */
+function pyFix(t,py){const at=[],cs=t.split('');let n=0;for(const c of cs)at.push(/[\u4e00-\u9fff]/.test(c)?n++:-1);if(n<2)return py;const S=py.split(/([\s\u00a0'’·,，/]+)/);if((S.length+1)/2!=n||S.some(x=>!x))return py;let hit=0;
+ for(const [r,p] of READ9)for(const m of t.matchAll(r)){const i=at[m.index];if(i>=0&&S[2*i].toLowerCase()!=p){S[2*i]=p;hit=1}}return hit?S.join(''):py}
+/* The reading of words in a row, such as a sentence. */
+const pyRow=ws=>pyFix(ws.filter(w=>!HAN.test(w)||DICT[w]||CHARS[w]).join(''),ws.map(w=>DICT[w]?.[0]||CHARS[w]?.[0]||'').filter(Boolean).join(' '));
 
 /* ---------- word cards ----------
    Tap any Chinese for its card: meaning first, then other senses, what it is made of, a sentence and common expressions.
    Everything on a card opens its own card (expression, word, character, part), with a way back. data/cards.json comes from cards.mjs. */
 const XC=__CARDS__;let trail=[],onCard=null;
-const entry=k=>{if(CNOTE[k])return {k,py:'',en:CNOTE[k].en,kind:'note'};if(DICT[k])return {k,py:DICT[k][0],en:DICT[k][1],kind:'word'};const x=G.ex[k];if(x)return {k,py:k.split(' ').map(w=>DICT[w]?.[0]||'').join(' ').trim(),en:x.en,kind:'Expression',ws:k.split(' ').filter(w=>HAN.test(w))};if(XC.p[k])return {k,py:XC.p[k][0].replace(/\u00a0/g,' '),en:XC.p[k][1],kind:'Expression'};
+const entry=k=>{if(CNOTE[k])return {k,py:'',en:CNOTE[k].en,kind:'note'};if(DICT[k])return {k,py:DICT[k][0],en:DICT[k][1],kind:'word'};const x=G.ex[k];if(x)return {k,py:pyRow(k.split(' ')),en:x.en,kind:'Expression',ws:k.split(' ').filter(w=>HAN.test(w))};if(XC.p[k])return {k,py:pyFix(k,XC.p[k][0].replace(/\u00a0/g,' ')),en:XC.p[k][1],kind:'Expression'};
  const c=CHARS[k]||XC.c[k];if(c&&c[0])return {k,py:c[0],en:c[1],kind:'char'};return XC.m[k]?{k,py:'',en:XC.m[k],kind:'part'}:null};
 const lead=(t,n=2)=>t.replace(/\s*\([^()]*\)/g,'').split(/; ?/).filter(Boolean).slice(0,n).join('; ')||t;
 /* The character as it is read inside this word: 好 in 爱好 is hào. */

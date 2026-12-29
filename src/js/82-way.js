@@ -1,15 +1,16 @@
-/* ---------- the way to something new ----------
-   The first time someone is asked for an activity or a place, a dotted line leads there and an arrow stands over it, until it was done once. Later
-   it comes back only after a wrong try. G.led: places found, by stage and name; the baby's games are counted in G.bg9. */
-G.led=G.led||{};
+/* ---------- the way there ----------
+   Whoever does not get on for two minutes sees a dotted line to where the request leads, with an arrow over it. Only time in the street or at home
+   counts, not an open page or another app, and it starts again once the request changes or a part of it is done. */
+const WAY9={after:12e4,t:0,id:'',at:0};
 const CITYWAY={home:()=>'b2',eat:()=>'noodle',buy:t=>t.need?.every(w=>G.bag[w])?t.b:'shop',meet:()=>'metro',face:()=>'metro',send:()=>null};
 /* Where to go now: [key, x, y of the spot to stand on, x, y, height of the arrow]. */
 function wayTo8(){const r=G.req;if(paused||!G.seenIntro)return null;
- if(MAP==HOME){if(r?.kind!='go'||!r.bad&&(G.bg9?.[r.k]||G.led['baby:'+r.k]))return null;const o=OBJ.find(o=>o.w==r.w);if(!o)return null;const n=o.near||[o.x,o.y+.6];return ['baby:'+r.k,n[0],n[1],o.x,o.y,(o.z||0)+o.r*.7+8]}
- const at=calm()?r?.at:(()=>{for(const t of G.tasks){const k=CITYWAY[t.k]?.(t);if(k&&!G.led[G.stage+':'+k])return k}})(),key=G.stage+':'+at,d=MAP.door[at],h=MAP.hit.find(h=>h[0]==at);if(!at||!d||!h||G.led[key])return null;return [key,d[0],d[1],(h[1]+h[3])/2,(h[2]+h[4])/2,h[5]+40]}
+ if(MAP==HOME){if(r?.kind!='go')return null;const o=OBJ.find(o=>o.w==r.w);if(!o)return null;const n=o.near||[o.x,o.y+.6];return ['baby:'+r.k,n[0],n[1],o.x,o.y,(o.z||0)+o.r*.7+8]}
+ const at=calm()?r?.at:(()=>{for(const t of G.tasks){const k=CITYWAY[t.k]?.(t);if(k)return k}})(),key=G.stage+':'+at,d=MAP.door[at],h=MAP.hit.find(h=>h[0]==at);if(!at||!d||!h)return null;return [key,d[0],d[1],(h[1]+h[3])/2,(h[2]+h[4])/2,h[5]+40]}
 let way8=null,wayAt8=0,wayP8=null;
 /* The line is worked out again while someone stands, now and then; on the way its first part is dropped as it is walked. */
-function wayNow8(now){const t=wayTo8();if(!t){way8=null;return null}
+function wayNow8(now){const dt=clamp(now-WAY9.at,0,250);WAY9.at=now;if(paused){way8=null;return null}const t=wayTo8(),id=t?[t[0],G.tasks?.length,Object.keys(G.bag||{}).length,G.bg9?.[G.req?.k],G.req?.zh].join():'';
+ if(id!=WAY9.id){WAY9.id=id;WAY9.t=0}else WAY9.t+=dt;if(!t||WAY9.t<WAY9.after){way8=null;return null}
  if(way8?.[0]!=t[0]||!moving&&now-wayAt8>1500&&wayP8&&Math.hypot(wayP8.x-G.x,wayP8.y-G.y)>.6){const px=path,ar=arrive;way8=[...t,route(t[1],t[2])];path=px;arrive=ar;wayAt8=now;wayP8={x:G.x,y:G.y}}
  return way8}
 function wayDraw8(c,w){const L=[...w[6]];let b=0,m=1e9;L.forEach((p,i)=>{const d=Math.hypot(p[0]-G.x,p[1]-G.y);if(d<m-.01&&clear([G.x,G.y],p)){m=d;b=i}});const P=[[G.x,G.y],...L.slice(b)],D=.42;let left=.75;c.fillStyle='#fff';c.strokeStyle='#c8281f';c.lineWidth=2;
@@ -17,8 +18,6 @@ function wayDraw8(c,w){const L=[...w[6]];let b=0,m=1e9;L.forEach((p,i)=>{const d
  const q=iso(w[3],w[4],w[5]),y=q[1]+Math.sin(ph*5)*4;poly(c,[[q[0]-13,y-16],[q[0]+13,y-16],[q[0],y+4]],'#c8281f');
  /* beyond the screen: an arrow at its edge */
  const X=(q[0]-cam.x)*cam.z,Y=(q[1]-cam.y)*cam.z,hw=VW/2-26,top=-VH/2+170,bot=VH/2-40;if(Math.abs(X)<hw+10&&Y>top-20&&Y<bot+20)return;const ex=clamp(X,-hw,hw-(Y>-40?56:0)),ey=clamp(Y,top,bot),t=Math.atan2(Y-ey||0,X-ex||0),g=t;c.save();c.translate(cam.x+ex/cam.z,cam.y+ey/cam.z);c.rotate(g);c.scale(1/cam.z,1/cam.z);c.fillStyle='#fff';c.beginPath();c.arc(0,0,19,0,7);c.fill();poly(c,[[-7,-10],[12,0],[-7,10]],'#c8281f');c.restore()}
-/* A place counts as found once it was entered while it was asked for. */
-{const go=enter8=>async k=>{const w=way8?.[0];if(w&&w==G.stage+':'+k)G.led[w]=1;return enter8(k)};for(const k of ORDER){const S=STAGES[k];S.enter=go(S.enter)}}
 /* A stage of life to go to, for whoever has seen them all. */
 document.addEventListener('click',e=>{const b=e.target.closest?.('[data-stage]');if(!b||!$('sheet').contains(b))return;const k=b.dataset.stage;closeAll();if(k!=G.stage&&!paused){G.free=1;grow(k)}});
 

@@ -327,3 +327,4 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 #body .tile{text-wrap:balance}@media(max-height:600px){.sgw .sg.up{font-size:28px;padding:10px 8px}}
 
 .gx8{display:grid;gap:12px;margin:4px 0 14px}.gx8>div{border-left:3px solid #f2b632;padding-left:11px}.gx8>.no{border-color:var(--line,#8886);opacity:.72}.gx8 small{display:block;font-size:14px;color:var(--mute)}.gx8 p{margin:1px 0;font:500 21px/1.45 var(--zf)}.gx8 mark{background:rgba(242,182,50,.35);color:inherit;border-radius:4px}.gx8 i{font-style:normal;font-size:16px;line-height:1.35;color:var(--mute)}.gx8 i{display:flex;align-items:center;gap:8px}.gx8 .ic{flex:none;width:34px;height:34px;position:relative}.gx8 .ic::after{content:'';position:absolute;inset:-6px}.gx8 .ic svg{width:17px;height:17px}
+.step10 button:disabled{opacity:.4}

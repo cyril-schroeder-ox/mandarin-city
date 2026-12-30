@@ -18,7 +18,7 @@ const patDueL=()=>{const now=Date.now();return patHas().filter(k=>{const s=G.pt[
 function patPick(k,build){const p=PATK[k],u=G.pt[k].u=G.pt[k].u||[],L=p.s.map((s,i)=>[(u[i]||0)*10+strange(patZ(s)).length*2+Math.random(),i]).filter(([,i])=>!build||p.s[i][5]).sort((a,b)=>a[0]-b[0]);const i=L[0][1];u[i]=(u[i]||0)+1;return p.s[i]}
 async function patAsk(k,top=''){const p=PATK[k],m=G.pt[k],build=(m.lv||0)>1&&p.s.some(s=>s[5])&&Math.random()<.6,s=patPick(k,build),z=patZ(s);let ok,show=patLine(s,true);$('scene').classList.add('noart');
  try{if(build){const r=await askOrder(top+`<div class="pat9q"><div class="bub me say19">${esc(s[3])}</div></div>`,{z,e:s[3]});ok=r.ok;if(!ok&&r.got)show+=`<p class="also9">✗ ${zt(r.got)}</p>`}
-  else{ANS=s[1];const a=await ask(top+patLine(s,false),shuffle([s[1],...s[4]]).map(w=>[han(w),w,'tile']),{cls:'opts zhs mid',cold:1});ok=a==s[1];if(ok)await mark(true,z)}
+  else{ANS=s[1];const a=await ask(top+patLine(s,false),shuffle([s[1],...s[4]]).map(w=>[han(w),w,'tile']),{cls:'opts zhs mid',cold:1,idk:1});ok=a==s[1];if(ok)await mark(true,z)}
   if(ok)m.r=(m.r||0)+1;setLv(m,ok?(m.lv||0)+1:0);tried(patKeys(p),ok);if(ok)for(const w of new Set(z.split(' ')))if(DICT[w]&&G.sk[w])usedP(w);save();sayEnd9(z,ok);if(!ok||build)await tell(show+(ok?'':patExp(p)),'Next')}finally{$('scene').classList.remove('noart')}return ok}
 async function patMeet(p){G.pt=G.pt||{};const s=p.s[2];$('scene').classList.add('noart');try{ANS=null;await tell(patCard(p),'Next');for(const w of new Set(p.s.flatMap(x=>[x[1],...x[4]])))if(DICT[w])teach(w);G.pt[p.k]={lv:0,f:Date.now(),u:[1,1]};setLv(G.pt[p.k],0);G.ptd=G.d;save();await patAsk(p.k)}finally{$('scene').classList.remove('noart')}}
 /* After a place: something new when it is time, otherwise nothing. */

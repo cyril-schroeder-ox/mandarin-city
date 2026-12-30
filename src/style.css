@@ -318,3 +318,4 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .crl9{display:grid;gap:6px;margin-top:10px}.cr9{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:none;color:inherit;font:inherit}.cr9 b{font-size:1.2em}.cr9 i{font-style:normal;color:var(--mute);font-size:.9em}.boss9{text-align:center;margin:.6em 0}
 .hid8>:nth-child(-n+2){display:none}
 .all10{white-space:nowrap}.step10 .all10{padding-inline:10px}
+.idk8{display:block;margin:6px auto 0;min-height:46px;padding:8px 18px;border-radius:21px;color:var(--mute);font-size:15px;font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}.idk8:disabled{visibility:hidden}.ord9~.idk8,.ime9~.idk8{margin:4px auto 8px}

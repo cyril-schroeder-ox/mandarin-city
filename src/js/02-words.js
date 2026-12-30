@@ -1,10 +1,17 @@
 /* ---------- Chinese text and look-ups ---------- */
 /* Text with spaces between words → tappable words. en is the English; expressions with one go into the journal. */
-/* Words stay whole at the end of a line, also in a text without spaces. A text of one word is left alone: a narrow tile may have to break it. */
-function whole8(t){if(/[<&]/.test(t))return t;const H=t.match(/\p{Script=Han}+/gu)||[],all=H.join('');if(all.length<5)return t;const W=SPLIT.has(all)?SPLIT.get(all).split(' '):H.flatMap(k=>DICT[k]?[k]:segs(k));let out='',at=0;for(const w of W){if(w.length<2||w.length>4||!HAN.test(w))continue;const i=t.indexOf(w,at);if(i<0)continue;out+=t.slice(at,i)+`<span class="nb8">${w}</span>`;at=i+w.length}return out+t.slice(at)}
-function zh(s,en){metEx(s,en);return `<span class="zh" lang="zh-CN"${en?` data-tr="${esc(en)}"`:''}>`+s.split(' ').map((w,i,S)=>{if(!DICT[w]){if(HAN.test(w))console.warn('no entry: '+w);return (/^[a-z]/i.test(w)&&/[a-z]$/i.test(S[i-1]||'')?' ':'')+esc(w)}met(w);return `<span class="z ${isNew(w)?'new':''}" data-w="${esc(w)}"${w.length>4?' style="white-space:normal"':''}>${esc(w)}</span>`}).join('')+'</span>'}
+/* Words stay whole at the end of a line, also in a text without spaces. words8() makes the letters smaller where a tile is too narrow. */
+/* Streets that are no entries but are read as one. */
+const ONE8=/(\u548c\u5e73\u8def|\u4e2d\u5c71\u8def)/;
+function whole8(t){if(/[<&]/.test(t))return t;const H=t.match(/\p{Script=Han}+/gu)||[],all=H.join('');if(all.length<2)return t;const W=all.length<5?H:SPLIT.has(all)?SPLIT.get(all).split(' '):H.flatMap(k=>DICT[k]?[k]:k.split(ONE8).filter(Boolean).flatMap(x=>ONE8.test(x)?[x]:segs(x)));let out='',at=0;for(const w of W){if(w.length<2||w.length>4||!HAN.test(w))continue;const i=t.indexOf(w,at);if(i<0)continue;out+=t.slice(at,i)+`<span class="nb8">${w}</span>`;at=i+w.length}return out+t.slice(at)}
+function zh(s,en){metEx(s,en);return `<span class="zh" lang="zh-CN"${en?` data-tr="${esc(en)}"`:''}>`+glue8(s.split(' ').map((w,i,S)=>{if(!DICT[w]){if(HAN.test(w))console.warn('no entry: '+w);return (/^[a-z]/i.test(w)&&/[a-z]$/i.test(S[i-1]||'')?' ':'')+esc(w)}met(w);return `<span class="z ${isNew(w)?'new':''}" data-w="${esc(w)}"${w.length>4?' style="white-space:normal"':''}>${w.length>4?whole8(w):esc(w)}</span>`}),s.split(' '))+'</span>'}
+/* A number of several words, 十 五, is one at the end of a line too. */
+const NUM8=/^[\u4e00\u4e8c\u4e24\u4e09\u56db\u4e94\u516d\u4e03\u516b\u4e5d\u5341\u767e\u5343\u4e07\u96f6]$/,glue8=(H,W)=>{let o='';for(let i=0;i<H.length;){let n=i;while(n<H.length&&NUM8.test(W[n]))n++;if(n-i>1&&n-i<6){o+=`<span class="nb8">${H.slice(i,n).join('')}</span>`;i=n}else o+=H[i++]}return o};
 const tone=s=>{const n=s.normalize('NFD');return /\u0304/.test(n)?1:/\u0301/.test(n)?2:/\u030c/.test(n)?3:/\u0300/.test(n)?4:5};
-const pyHTML=p=>p.split(/\s+/).map(s=>`<span class="t${tone(s)}">${esc(s)}</span>`).join(' ');
+/* The syllables of a word stay together at the end of a line (GB/T 16159 would want a hyphen between them); of a row of words, each word. */
+const pyLong=p=>p.split(/\s+/).map(s=>`<span class="t${tone(s)}">${esc(s)}</span>`).join(' ');
+const pyHTML=p=>{const n=p.split(/\s+/).length;return n>1&&n<5?`<span class="pw8">${pyLong(p)}</span>`:pyLong(p)};
+const pyWords=(ws,p=pyRow(ws))=>{const S=p.split(/\s+/),L=ws.map(w=>DICT[w]?.[0]||CHARS[w]?.[0]||'').filter(Boolean).map(y=>y.split(/\s+/).length);if(L.length<2||L.reduce((a,b)=>a+b,0)!=S.length)return pyHTML(p);return L.map(n=>pyHTML(S.splice(0,n).join(' '))).join(' ')};
 const LOOK=5;
 /* Characters with two readings, by what stands around them (data/readings.txt); everywhere else the reading of the word card holds. */
 const READ9=__READ9__.map(([p,r])=>[new RegExp(r,'g'),p]);

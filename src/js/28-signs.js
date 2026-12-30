@@ -2,7 +2,7 @@
    The same words as they hang in the street: neon, plaque, chalk, cloth, handwriting, vertical, old plaques from right to left,
    traditional characters. The lettering fonts hold only the characters of these signs (assets.sh). */
 const LETTER={neon:'Neon',plaque:'Carved plaque',chalk:'Chalk',cute:'Rounded',box:'Light box',cloth:'Cloth banner',serif:'Printed serif',paper:'Written by hand'};
-const signBox=(z,st,up=false,rtl=false)=>`<span class="sg ${st} ${up?'up':''}" lang="zh-CN">${rtl?[...z].reverse().join(''):z}</span>`;
+const signBox=(z,st,up=false,rtl=false)=>`<span class="sg ${st} ${up?'up':''}" lang="zh-CN">${rtl?[...z].reverse().join(''):up?z:whole8(z)}</span>`;
 const plainOf=x=>x[0].replace(/ /g,''),shownOf=x=>x[2]||plainOf(x);
 function letter(x){const z=shownOf(x),n=[...z].length,cjk=!/[A-Z]/.test(z),st=any(Object.keys(LETTER));return signBox(z,st,cjk&&n<7&&(st=='cloth'||Math.random()<.2),st=='plaque'&&n<6&&cjk&&Math.random()<.3)}
 const signCard=(x,h)=>`<div class="sgw">${h}</div><div class="reveal"><b>${qz(x[0])}</b><div class="py">${pyHTML(pyFix(plain(x[0]),x[0].split(' ').map(w=>DICT[w]?.[0]||w).join(' ')))}</div><p>${esc(x[1])}</p></div>`;

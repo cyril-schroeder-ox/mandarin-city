@@ -39,7 +39,7 @@ function lookPaint(){const cv=$('lk0');if(!cv)return;const [c,W,H]=lookCtx(cv);c
 function lookCtx(cv){const d=Math.min(devicePixelRatio||1,3),W=cv.clientWidth,H=cv.clientHeight;cv.width=W*d;cv.height=H*d;const c=cv.getContext('2d');c.setTransform(d,0,0,d,0,0);return [c,W,H]}
 let lkTab=0,lkSaid=null;
 const lkRows=()=>[HAIRS,HAIRC,SKINS.map(()=>null),WEARC,extras9()][lkTab],lkOn=i=>{const l=G.look;return lkTab==4?l.x.includes(extras9()[i][0]):l['hcsw'[lkTab]]==i};
-function lookDraw(){const w=lkSaid,R=lkRows();$('lkt').innerHTML=LOOKTABS.map(([z],i)=>`<button data-lt="${i}" aria-pressed="${i==lkTab}" lang="zh-CN">${z}</button>`).join('');$('lkw').innerHTML=w?`${qz(...w)}<span class="py">${pyHTML(w[0].split(' ').map(x=>DICT[x][0]).join(' '))}</span><i>${esc(w[1])}</i>`:'';
+function lookDraw(){const w=lkSaid,R=lkRows();$('lkt').innerHTML=LOOKTABS.map(([z],i)=>`<button data-lt="${i}" aria-pressed="${i==lkTab}" lang="zh-CN">${z}</button>`).join('');$('lkw').innerHTML=w?`${qz(...w)}<span class="py">${pyWords(w[0].split(' '))}</span><i>${esc(w[1])}</i>`:'';
  $('lkg').className=lkTab==0?'four':'';$('lkg').innerHTML=R.map((r,i)=>`<button data-lk="${i}" aria-pressed="${lkOn(i)}"${r?'':` aria-label="Skin ${i+1}"`}><canvas></canvas>${r?`<span lang="zh-CN">${bare(r[0])}</span>`:''}</button>`).join('');
  [...$('lkg').children].forEach((b,i)=>{const [c,W,H]=lookCtx(b.firstChild),l=G.look,x=l.x,L={hair:HAIRC[l.c][2],skin:SKINS[l.s],top:WEARC[l.w][2],hs:l.h,ex:[...x]};
   if(lkTab==0){L.hs=i;L.ex=[]}if(lkTab==1)L.hair=HAIRC[i][2];if(lkTab==2)L.skin=SKINS[i];if(lkTab==3){L.top=WEARC[i][2]}if(lkTab==4)L.ex=[extras9()[i][0]];L.bun=L.hs==4;

@@ -80,7 +80,7 @@ const wallGame=()=>scene('table',async()=>{const T=stage().recall,pay=!calm(),wa
  const size=wall.length,hand=[],missed=new Set(),inEn=new Set(shuffle(wall).slice(0,Math.floor(size*ENGLISH+Math.random())));let run=0,best=0,won=0;const write=toType(wall),ear=toHear(wall,write);
  const top=()=>`<div class="hand">${Array.from({length:size},(_,i)=>hand[i]?face(hand[i],'sm'):'<span class="mj sm back"></span>').join('')}</div><div class="score"><span>${run>1?`${run} in a row`:''}</span><span>${pay?`+${won} 元`:''}</span></div>`;
  while(wall.length){const k=wall.shift(),en=inEn.has(k)&&!(calm()&&G.ex[k]),{right,show}=write.has(k)?await tileType(k,top(),missed):ear.has(k)?await tileHear(k,top(),missed):await tileAsk(k,en,top(),missed);pass(1);save();
-  if(right){run++;best=Math.max(best,run);if(!missed.has(k))won+=run>=5?3:2;hand.push(k);G.block=hand.length;paintArt();$('leave').hidden=true;$('body').innerHTML=top()+show;await dwell(k)}
+  if(right){run++;best=Math.max(best,run);if(!missed.has(k))won+=run>=5?3:2;hand.push(k);G.block=hand.length;paintArt();$('body').innerHTML=top()+show;await dwell(k)}
   else{run=0;missed.add(k);wall.splice(Math.min(2,wall.length),0,k);await tell(top()+show)}}
  if(!missed.size)won+=10;if(pay)G.money+=won;else spend(10);need('mood',12);checkOpen();
  const again=dueNow().length;await ask(`<div class="hand">${hand.map(k=>face(k,'sm')).join('')}</div><div class="reveal"><b>${zh(T.done)}</b><p>${pay?`+${won} ${zh('元')} · `:''}best run ${best}</p></div>`,[...(again>=4?[[zh('再 来 一 次 。','One more time.'),1]]:[]),[zh('再见 ！'),0]],{leave:false}).then(v=>{if(v)setTimeout(wallGame,0)})});

@@ -1,14 +1,14 @@
 /* ---------- grammar and small words ----------
-   PEDIA.pat: patterns {k, st from this stage on, t type, z what it looks like, n its name, x one line of explanation, s sentences [before, gap, after, English, [two wrong words], may be built]}.
+   PEDIA.pat: patterns {k, st from this stage on, t type, z what it looks like, n its name, explained in PEDIA.gram, s sentences [before, gap, after, English, [two wrong words], may be built]}.
    One is introduced at a time, on a card with two examples, every second day of the game at most. From then on it has a due date of its own, like a word (G.pt), and comes back
    as a single question after a visit or a game, never twice running, and with a few others at the end of the revision. First the gap; once that sits, the sentence is put together. */
 const PAT9=PEDIA.pat,PATK=Object.fromEntries(PAT9.map(p=>[p.k,p])),PTYPE={g:['语法','Grammar'],l:['连词','Linking words'],p:['介词','Prepositions'],s:['副词','Small words'],m:['量词','Measure words']},PHK=Object.fromEntries(PEDIA.phr.map(p=>[p.w,p]));
 const patZ=s=>[s[0],s[1],s[2]].filter(Boolean).join(' '),patOn=k=>G.pt?.[k],patStage=()=>ORDER.indexOf(G.stage);
-for(const p of PAT9)for(const s of p.s)SAID9.push([patZ(s)]);
+for(const p of PAT9)for(const s of p.s)SAID9.push([patZ(s)]);for(const g of PEDIA.gram)for(const [,z,,no] of g.e)if(!no)SAID9.push([z]);
 const patLine=(s,fill)=>`<div class="say pat9s"><p>${s[0]?qz(s[0]):''}${fill?`<mark>${qz(s[1])}</mark>`:'<span class="blank"></span>'}${s[2]?qz(s[2]):''}</p><span class="nb9">${fill?`<button class="ic" data-line="${plain(patZ(s))}" data-who="A" aria-label="Listen">${I.spk}</button>`:''}${enBtn(s[3])}</span></div>`;
 const patT=z=>zt(plain(z).replace(/\+/g,' + ').replace(/\//g,' / '));
 const patHead=p=>`<div class="path9"><small>${PTYPE[p.t][1]}</small><b lang="zh-CN">${patT(p.z)}</b><p>${esc(p.n)}</p></div>`;
-const patExp=p=>`<p class="patx9">${mixed(p.x)}</p>`,patCard=p=>patHead(p)+patExp(p)+p.s.slice(0,2).map(s=>patLine(s,true)).join('');
+const patExp=p=>gram8(GRAMP[p.k]),patCard=p=>patHead(p)+patExp(p);
 /* The next one to meet: what belongs to an earlier stage first, a chosen focus before everything else. */
 const patNext=()=>{const a=patStage();return PAT9.filter(p=>!patOn(p.k)&&ORDER.indexOf(p.st)<=a).map((p,i)=>[(focusOn(p)?0:100)+i,p]).sort((x,y)=>x[0]-y[0])[0]?.[1]};
 const patHas=()=>Object.keys(G.pt||{}).filter(k=>PATK[k]);
@@ -20,7 +20,7 @@ async function patAsk(k,top=''){const p=PATK[k],m=G.pt[k],build=(m.lv||0)>1&&p.s
  try{if(build){const r=await askOrder(top+`<div class="pat9q"><div class="bub me say19">${esc(s[3])}</div></div>`,{z,e:s[3]});ok=r.ok;if(!ok&&r.got)show+=`<p class="also9">✗ ${zt(r.got)}</p>`}
   else{ANS=s[1];const a=await ask(top+patLine(s,false),shuffle([s[1],...s[4]]).map(w=>[han(w),w,'tile']),{cls:'opts zhs mid',cold:1,idk:1});ok=a==s[1];if(ok)await mark(true,z)}
   if(ok)m.r=(m.r||0)+1;setLv(m,ok?(m.lv||0)+1:0);tried(patKeys(p),ok);if(ok)for(const w of new Set(z.split(' ')))if(DICT[w]&&G.sk[w])usedP(w);save();sayEnd9(z,ok);if(!ok||build)await tell(show+(ok?'':patExp(p)),'Next')}finally{$('scene').classList.remove('noart')}return ok}
-async function patMeet(p){G.pt=G.pt||{};const s=p.s[2];$('scene').classList.add('noart');try{ANS=null;await tell(patCard(p),'Next');for(const w of new Set(p.s.flatMap(x=>[x[1],...x[4]])))if(DICT[w])teach(w);G.pt[p.k]={lv:0,f:Date.now(),u:[1,1]};setLv(G.pt[p.k],0);G.ptd=G.d;save();await patAsk(p.k)}finally{$('scene').classList.remove('noart')}}
+async function patMeet(p){G.pt=G.pt||{};const s=p.s[2];$('scene').classList.add('noart');try{ANS=null;await tell(patCard(p),'Next');for(const w of new Set(p.s.flatMap(x=>[x[1],...x[4]])))if(DICT[w])teach(w);G.pt[p.k]={lv:0,f:Date.now(),u:[]};setLv(G.pt[p.k],0);G.ptd=G.d;save();await patAsk(p.k)}finally{$('scene').classList.remove('noart')}}
 /* After a place: something new when it is time, otherwise nothing. */
 function patTime(){if(window.noSuggest||G.stage=='baby'||$('scene').classList.contains('on')||$('sheet').classList.contains('on')||G.d-G.since<1&&G.stage=='kid')return null;const p=G.ptd!=null&&G.d>=G.ptd&&G.d-G.ptd<2?null:patNext();return p?scene('today',()=>patMeet(p)):phrTime()}
 /* One question at the end of something else, every second time. */
@@ -55,5 +55,5 @@ $('bbk').addEventListener('click',()=>{const v=$('sheet').querySelector('.voice9
  $('jfoc').addEventListener('click',openFocus);$('jpat')?.addEventListener('click',openPats)});
 function openPats(){sheet('','tall');const list=()=>{page(`<h2>${qz('语法')} <span class="mute">Grammar and small words</span></h2>${Object.keys(PTYPE).map(t=>{const L=PAT9.filter(p=>p.t==t&&patOn(p.k));return L.length?`<h3>${PTYPE[t][1]}</h3>${L.map(p=>`<button class="pgo9" data-pat="${p.k}"><b lang="zh-CN">${patT(p.z)}</b><small>${esc(p.n)}</small></button>`).join('')}`:''}).join('')}`)};patList=list;list()}
 let patList=null;
-$('sheet').addEventListener('click',e=>{const b=e.target.closest('[data-pat]');if(!b)return;const p=PATK[b.dataset.pat];page(patHead(p)+patExp(p)+p.s.filter((_,i)=>i<2||G.pt[p.k]?.u?.[i]).map(s=>patLine(s,true)).join(''),patList)});
+$('sheet').addEventListener('click',e=>{const b=e.target.closest('[data-pat]');if(!b)return;const p=PATK[b.dataset.pat];page(patHead(p)+patExp(p)+p.s.filter((_,i)=>G.pt[p.k]?.u?.[i]).map(s=>patLine(s,true)).join(''),patList)});
 $('sheet').addEventListener('click',e=>{const b=e.target.closest('[data-line]');if(b)sayLine(b.dataset.line,b.dataset.who);else if(e.target.closest('.back')&&!inBook)sheetUp&&sheetUp()});

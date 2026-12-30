@@ -21,23 +21,23 @@
 ],
 "了": [
 "le",
-"(shows that something has happened or changed)"
+"(it is done, or it is different now)"
 ],
 "吗": [
 "ma",
-"(turns a sentence into a yes/no question)"
+"(turns a sentence into a yes-or-no question)"
 ],
 "吧": [
 "ba",
-"(suggestion: let us, how about)"
+"(let’s, or: I suppose)"
 ],
 "呢": [
 "ne",
-"(and what about …?)"
+"(and you? what about …?)"
 ],
 "的": [
 "de",
-"(links a description or owner to a noun)"
+"(links a description or an owner to a thing, like ’s in \"Mum’s phone\")"
 ],
 "住在": [
 "zhù zài",
@@ -241,7 +241,7 @@
 ],
 "太": [
 "tài",
-"too (much); extremely"
+"too (much); so"
 ],
 "好": [
 "hǎo",
@@ -253,7 +253,7 @@
 ],
 "就": [
 "jiù",
-"then; just"
+"then; just; as early as"
 ],
 "层": [
 "céng",
@@ -265,7 +265,7 @@
 ],
 "很": [
 "hěn",
-"very"
+"very; often just links a person and a quality"
 ],
 "快": [
 "kuài",
@@ -497,7 +497,7 @@
 ],
 "在": [
 "zài",
-"at; in; to be at; (action in progress)"
+"at; in; to be at; (right now doing)"
 ],
 "晚": [
 "wǎn",
@@ -513,7 +513,7 @@
 ],
 "给": [
 "gěi",
-"to give; for"
+"to give; for; to (someone)"
 ],
 "前": [
 "qián",
@@ -985,7 +985,7 @@
 ],
 "得": [
 "de",
-"(links a verb to how it is done)"
+"(after an action: how well, how fast, how much)"
 ],
 "它": [
 "tā",
@@ -1117,7 +1117,7 @@
 ],
 "才": [
 "cái",
-"only then"
+"only then; not until"
 ],
 "说": [
 "shuō",
@@ -1165,7 +1165,7 @@
 ],
 "对": [
 "duì",
-"right; correct"
+"right; correct; towards (a person)"
 ],
 "开始": [
 "kāi shǐ",
@@ -1885,7 +1885,7 @@
 ],
 "们": [
 "men",
-"(makes a plural for people)"
+"(more than one person: we, they)"
 ],
 "咸": [
 "xián",
@@ -1917,11 +1917,11 @@
 ],
 "啊": [
 "a",
-"(softens the sentence)"
+"(adds feeling: surprise, warmth, urging)"
 ],
 "啦": [
 "la",
-"(like 了, friendlier)"
+"(it is different now, said with feeling)"
 ],
 "度": [
 "dù",
@@ -1941,7 +1941,7 @@
 ],
 "把": [
 "bǎ",
-"(puts the object before the verb)"
+"(takes a thing and does something with it: take the door and close it)"
 ],
 "投": [
 "tóu",
@@ -2025,7 +2025,7 @@
 ],
 "第": [
 "dì",
-"(makes first, second …)"
+"(makes three into third)"
 ],
 "篇": [
 "piān",
@@ -2157,7 +2157,7 @@
 ],
 "过": [
 "guò",
-"(shows past experience); to pass"
+"to pass; to spend (time); (after an action: have done it before)"
 ],
 "密码": [
 "mì mǎ",
@@ -2309,7 +2309,7 @@
 ],
 "着": [
 "zhe",
-"(shows that something is going on)"
+"(how something stays: the door is open, he is sitting)"
 ],
 "相机": [
 "xiàng jī",
@@ -2357,7 +2357,7 @@
 ],
 "地": [
 "dì",
-"ground; floor; read de: (how something is done)"
+"ground; floor; (read de: slow becomes slowly)"
 ],
 "一万": [
 "yī wàn",
@@ -2917,7 +2917,7 @@
 ],
 "从来": [
 "cóng lái",
-"always; (with 没) never"
+"always (with a “not”: never)"
 ],
 "份": [
 "fèn",
@@ -3189,7 +3189,7 @@
 ],
 "越": [
 "yuè",
-"the more ... (越 A 越 B: the more A, the more B)"
+"the more … the more"
 ],
 "过节": [
 "guò jié",
@@ -6228,20 +6228,79 @@
 "dong dong (the sound of a drum)"
 ],
 "部首": [
-"bùshǒu",
+"bù shǒu",
 "radical, the part of a character that dictionaries sort it by"
 ],
 "钟": [
 "zhōng",
 "clock; bell"
-],"龙凤胎":["lóng fèng tāi","twins, a boy and a girl"],
-"粗话":["cū huà","crude words"],
-"滚":["gǔn","to roll"],
-"还行":["hái xíng","not bad, all right"],
-"可":["kě","but, though; may"],
-"不太":["bú tài","not very"],
-"咱们":["zán men","we, you and me"],
-"头上":["tóu shang","on one's head"],
-"没事儿":["méi shìr","it's nothing, never mind"],
-"是不是":["shì bu shì","is it so?, isn't it?"]
+],
+"龙凤胎": [
+"lóng fèng tāi",
+"twins, a boy and a girl"
+],
+"粗话": [
+"cū huà",
+"crude words"
+],
+"滚": [
+"gǔn",
+"to roll"
+],
+"还行": [
+"hái xíng",
+"not bad, all right"
+],
+"可": [
+"kě",
+"but, though; may"
+],
+"不太": [
+"bú tài",
+"not very"
+],
+"咱们": [
+"zán men",
+"we, you and me"
+],
+"头上": [
+"tóu shang",
+"on one's head"
+],
+"没事儿": [
+"méi shìr",
+"it's nothing, never mind"
+],
+"是不是": [
+"shì bu shì",
+"is it so?, isn't it?"
+],
+"被": [
+"bèi",
+"by (someone: it was eaten by the dog); quilt"
+],
+"连": [
+"lián",
+"even (with 都 or 也 after it)"
+],
+"呀": [
+"ya",
+"(adds feeling: surprise, warmth, urging)"
+],
+"嘛": [
+"ma",
+"(as you know, that is obvious)"
+],
+"一边": [
+"yī biān",
+"one side; (twice: two things at the same time)"
+],
+"反正": [
+"fǎn zhèng",
+"anyway; in any case"
+],
+"既": [
+"jì",
+"since; both … and …"
+]
 }

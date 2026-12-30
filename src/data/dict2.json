@@ -399,14 +399,6 @@
 "bú dà",
 "not big; not very"
 ],
-"不太": [
-"bù tài",
-"Not too"
-],
-"不太好": [
-"bù tài hǎo",
-"not so good; not too well"
-],
 "不好": [
 "bù hǎo",
 "no good"
@@ -2561,7 +2553,7 @@
 ],
 "反正": [
 "fǎn zhèng",
-"anyway; in any case; to come over from the enemy's side"
+"anyway; in any case"
 ],
 "反而": [
 "fǎn ér",
@@ -3067,10 +3059,6 @@
 "yǎo",
 "to bite; to nip"
 ],
-"咱们": [
-"zán men",
-"we or us (including both the speaker and the person spoken to)"
-],
 "咳": [
 "ké",
 "to cough"
@@ -3213,7 +3201,7 @@
 ],
 "嘛": [
 "ma",
-"modal particle indicating that something is obvious; particle indicating a pause for emphasis"
+"(as you know, that is obvious)"
 ],
 "嘛嘛档": [
 "mā ma dàng",
@@ -3362,6 +3350,10 @@
 "在吗": [
 "zài ma",
 "Are you there?"
+],
+"地": [
+"dì",
+"ground; floor; read de: (how something is done)"
 ],
 "地三鲜": [
 "dì sān xiān",
@@ -3902,10 +3894,6 @@
 "失败是成功之母": [
 "shī bài shì chéng gōng zhī mǔ",
 "failure is the mother of success"
-],
-"头上": [
-"tóu shàng",
-"overhead; above"
 ],
 "头像": [
 "tóu xiàng",
@@ -6245,7 +6233,7 @@
 ],
 "既": [
 "jì",
-"already; since; both..."
+"since; both … and …"
 ],
 "既然": [
 "jì rán",
@@ -6370,10 +6358,6 @@
 "昨晚": [
 "zuó wǎn",
 "yesterday evening; last night"
-],
-"是不是": [
-"shì bù shì",
-"is or isn't; yes or no; whether or not"
 ],
 "是否": [
 "shì fǒu",
@@ -9179,6 +9163,10 @@
 "bèn",
 "stupid; foolish; silly"
 ],
+"第": [
+"dì",
+"(makes first, second …)"
+],
 "第一条": [
 "dì yī tiáo",
 "first clause"
@@ -10410,10 +10398,6 @@
 "西餐": [
 "xī cān",
 "Western-style food"
-],
-"要不": [
-"yào bù",
-"how about; or else"
 ],
 "要不然": [
 "yào bù rán",

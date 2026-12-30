@@ -9,7 +9,7 @@ for(const z of [...RADIO9,...PEDIA.typed.map(t=>t[0]),...SENTS.filter(x=>!x[1]).
 
 /* Says a line and waits until it is over. Another line, or leaving, ends the wait. */
 let said9=0;
-async function sayLine(z,who=''){const id=++said9;await speak(z.replace(/ /g,''),who=='A'?'':who);const on=aud&&!aud.paused&&!aud.ended,t0=Date.now(),most=(on?14:bare(z).length*.32+.6)/RATE()*1000*PACE;while(id==said9&&Date.now()-t0<most&&(!on||!aud.ended&&!aud.paused))await new Promise(r=>setTimeout(r,60));return id==said9}
+async function sayLine(z,who=''){if(quit9)return false;const id=++said9;await speak(z.replace(/ /g,''),who=='A'?'':who);const on=aud&&!aud.paused&&!aud.ended,t0=Date.now(),most=(on?14:bare(z).length*.32+.6)/RATE()*1000*PACE;while(id==said9&&Date.now()-t0<most&&(!on||!aud.ended&&!aud.paused))await new Promise(r=>setTimeout(r,60));return id==said9}
 const hush=()=>{said9++;aud?.pause();try{speechSynthesis.cancel()}catch(e){}};
 /* What is played on the screen now: lines [z, who], and the text that shows once they were heard. */
 let HEAR=null;
@@ -65,7 +65,7 @@ ARCADE.listen={zh:'听力',en:'Listen',pic:'🎧',async play(){await meetHelp();
    $('scene').classList.add('noart');try{await mark(ok,'',dlgCard(d),1);if(ok)await tell(dlgCard(d),'Next')}finally{$('scene').classList.remove('noart')}}}
  hush();step9('listen',step,n,of);return {n,of}}};
 const dlgCard=d=>`<p class="q9">${qz(d.q[0])}</p><div class="line sm">${zt(plain(d.A[0]))}</div><div class="chat dlg9">${d.L.map(([w,z,e])=>`<div class="bub ${w=='A'?'':'me'}">${qz(z)}<button class="ic" data-line="${plain(z)}" data-who="${w}" aria-label="Listen">${I.spk}</button><button class="en" data-en="${esc(e)}">EN</button></div>`).join('')}</div>`;
-$('body').addEventListener('click',e=>{const b=e.target.closest('[data-line]');if(b)sayLine(b.dataset.line,b.dataset.who)});
+for(const x of ['body','pop'])$(x).addEventListener('click',e=>{const b=e.target.closest('[data-line]');if(b)sayLine(b.dataset.line,b.dataset.who)});
 
 ARCADE.make={zh:'造句',en:'Make sentences',pic:'🧱',async play(){const step=await stepsOf('make',['造 一个 句子','Make a sentence'],[['排 顺序','In order'],['填 空','Fill in'],['写 句子','Write']]),name=qz(...[['排 顺序','put in order'],['填 空','fill in'],['写 句子','write']][step]),L=pick9('make',SENT9,step>1?5:7,step),of=L.length;let n=0;
  for(const [i,x] of L.entries()){await learnFirst(x);const top=hudline(name,`${i+1}/${of}`),mean=`<div class="bub me say19">${esc(x.e)}</div>`;let r;artH=0;art('phone');

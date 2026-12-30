@@ -47,7 +47,7 @@ for l in open(os.path.join(HERE,'data/radicals.txt'),encoding='utf8'):
     by=collections.OrderedDict();pos=collections.Counter()
     for c in mine:
         if c=='才': continue   # filed under the hand, but no hand to be seen
-        if c==m: continue
+        if c==m or m+c in ('冂最','黄谨','黄勤'): continue   # nothing of it to be seen in print
         if c not in D: continue
         r=D[c]['radical'];t=tree(D[c]['decomposition'])
         f=next((x for x in cand if x==r),None) or next((x for x in cand if holds(t,x)),None)
@@ -67,7 +67,7 @@ for x in out:
             for deep in (0,1):
               for c in FREQ:
                 if len(own)>11: break
-                if c!=x['m'] and c not in own and c in D and holds(tree(D[c]['decomposition']),f,deep): x['by'].setdefault(f,[]).append([c,'',0]);own.add(c)
+                if c!=x['m'] and x['m']+c not in ('冂最','黄谨','黄勤') and c not in own and c in D and holds(tree(D[c]['decomposition']),f,deep): x['by'].setdefault(f,[]).append([c,'',0]);own.add(c)
     for a,b in LIKE.items():
         if a in x['by']: x['by'][b]=x['by'].get(b,[])+x['by'].pop(a) if b!='羊' or b in x['by'] else x['by'].pop(a)
     if x['n']==157: x['by']['𧾷']=[c for c in x['by']['足'] if c[1]=='l'];x['by']['足']=[c for c in x['by']['足'] if c[1]!='l']

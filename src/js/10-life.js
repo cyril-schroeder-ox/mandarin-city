@@ -31,7 +31,7 @@ function lifeHud(){const p=prog(),r=G.req,k=[G.stage,p.n,p.part,G.food|0,G.energ
 
 /* ---------- learning rounds ---------- */
 let ANS=null,PACE=1;   // the right answer and the speed of pauses, for the tests
-const wait=ms=>new Promise(r=>setTimeout(r,ms*PACE));
+const wait=ms=>new Promise(r=>{const a=setInterval(()=>quit9&&end(),60),b=setTimeout(()=>end(),ms*PACE),end=()=>{clearInterval(a);clearTimeout(b);r()}});
 const meaning=w=>DICT[w][1].split('; ')[0];
 const unmet=w=>!basic(w)&&!G.sk[w]?.in&&!G.sk[w]?.ok;
 function miss(w){if(!DICT[w])return;graded(w in G.sk?w:(met(w),w),false);G.sk[w].lk=G.d}
@@ -71,7 +71,7 @@ function dwell(w,most=2400){cand9=null;const [t,el,L]=told9(w),n=chars9(t),B=$('
  return new Promise(r=>{const said=performance.now()-spoke9<400||talking9(),t0=performance.now();const slow=G.rset.pw||0;let left=(shown||n&&!el?Math.min(most+700,850+n*110):600)*(slow==1?2:1)*PACE,quick=PACE<.2/* the tests */;if(slow==2&&!quick){left=Infinity;B.insertAdjacentHTML('beforeend',`<div class="tap8">${I.go}</div>`)}let busy=!G.mute&&n>0&&!quick,gone=false;
   const end=()=>{if(gone)return;gone=true;clearInterval(a);removeEventListener('click',go,true);removeEventListener('keydown',go,true);r()};
   const go=e=>{if(e.timeStamp<=t0)return;/* the tap that gave the answer */const key=e.type=='keydown';if(key&&!NEXT9.includes(e.key)||$('pop').classList.contains('on'))return;if(!key&&e.target.closest?.('.ic,[data-hp],[data-hw],[data-say9],[data-line]')){left=Math.max(left,900*PACE);return}if(!key&&e.target.closest?.('.z,.en,[data-chr],[data-en],#leave'))return;e.preventDefault();e.stopImmediatePropagation();if(e.repeat)return;hush();end()};
-  let at=t0;const a=setInterval(()=>{const now=performance.now(),d=now-at;at=now;if($('pop').classList.contains('on'))return;left-=d;if(left<=0&&(quick||!busy&&!talking9()||now-t0>12000*PACE))end()},quick?5:40);addEventListener('click',go,true);addEventListener('keydown',go,true);
+  let at=t0;const a=setInterval(()=>{const now=performance.now(),d=now-at;at=now;if(quit9)return end();if($('pop').classList.contains('on'))return;left-=d;if(left<=0&&(quick||!busy&&!talking9()||now-t0>12000*PACE))end()},quick?5:40);addEventListener('click',go,true);addEventListener('keydown',go,true);
   if(busy)(async()=>{if(said)await new Promise(r=>setTimeout(r,400*PACE));else{const L=await clips9(t)||DICT[w]&&await clips9(bare(w));if(L&&!still8([t])&&!still8(L))for(const x of L){if(gone||!await sayLine(x))break}}busy=false})().catch(()=>{busy=false})})}
 /* Games that run on without a pause: the right answer is heard while they do. used() tells that it was right, mark() and dwell() say it themselves. */
 let cand9=null;const NEXT9=[' ','Enter','ArrowRight'];
@@ -84,7 +84,7 @@ addEventListener('keydown',e=>{if(!NEXT9.includes(e.key)||e.ctrlKey||e.metaKey||
 async function mark(ok,w,extra='',more=0){cand9=null;document.querySelector('#body .hit')?.classList.add(ok?'good':'bad');if(ok&&(byEar||more)){if(more&&!byEar)sayOn9(told9(w)[0],w,1);await wait(300)}else if(ok)await dwell(w);else await wait(260);if(!ok)await tell(extra||card(w));return ok}
 /* Three wrong answers beside w, words already met before others. */
 const three=(w,pool,key=x=>x)=>{const seen=new Set([key(w)]),old=x=>typeof x!='string'||!DICT[x]||readable(x)?0:1;return shuffle(pool).sort((a,b)=>old(a)-old(b)).filter(x=>{const k=key(x),q=typeof x=='string'&&(PIC[x]||PICP[x]);if(!k||seen.has(k)||q&&(seen.has(q)||q==(PIC[w]||PICP[w])))return false;seen.add(k);if(q)seen.add(q);return true}).slice(0,3)};
-const big=(s,en)=>`<div class="line">${zh(s,en)}</div>`,tiles=(ws,html)=>ws.map(w=>[html(w),w,'tile']),han=w=>`<span lang="zh-CN" class="zh">${esc(w.replace(/ /g,''))}</span>`;
+const big=(s,en)=>`<div class="line">${zh(s,en)}</div>`,tiles=(ws,html)=>ws.map(w=>[html(w),w,'tile']),han=w=>`<span lang="zh-CN" class="zh">${whole8(esc(w.replace(/ /g,'')))}</span>`;
 async function wordToPic(w,pool,line){ANS=w;const o=shuffle([w,...three(w,pool.filter(x=>PIC[x]),x=>PIC[x])]),a=await ask(typeof line=='string'?line:earTalk(...(line||['',w,'']),w),tiles(o,x=>picture(x,'pt')),{cls:'pics'});return mark(a==w,w)}
 async function picToWord(w,pool){ANS=w;const o=shuffle([w,...three(w,pool.filter(x=>PIC[x]),x=>PIC[x])]),a=await ask(`<div class="line">${picture(w)}</div>`,tiles(o,han),{cls:'pics words'});return mark(a==w,w)}
 async function wordToPinyin(w){ANS='ok';const a=await ask(big(w),pinyinAnswers(w).map(o=>[o.h,o,'tile']),{cls:'opts py4'});return mark(!!a.ok,w)}

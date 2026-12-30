@@ -30,6 +30,8 @@ const XC=JSON.parse(rd('data/cards.json'));
 for(const l of rd('data/fix.txt').trim().split('\n')){const [w,p,m]=l.split('|');if(D[w]&&p&&!GLOSS[w]&&D[w][0]!=p)D[w]=[p,rd('data/words.txt').includes(` ${w} `)?D[w][1]:m]}
 for(const l of rd('data/chars.txt').trim().split(/\||\n/).filter(Boolean)){const [,c,p,m]=l.match(/^(.)(?:@(\S+))? (.+)$/su);if(K[c])K[c]=[p||K[c][0],m];if(XC.c[c])XC.c[c]=[p||XC.c[c][0],m];if(D[c]&&!GLOSS[c]&&!/^\(in/.test(m))D[c]=[p||D[c][0],m]}
 for(const c of GC)if(!K[c]){console.error('No character entry:',c);process.exit(1)}
+/* A syllable for each character, or two are coloured as one (r of 儿 may hang on to the syllable before it). */
+const glued=[...words].filter(w=>{const h=(w.match(/[\u4e00-\u9fff]/g)||[]).length,n=D[w]?.[0].trim().split(/\s+/).length;return D[w]&&h==w.length&&n!=h&&!(w.includes('\u513f')&&n==h-1)});if(glued.length){console.error('Pinyin without a space:',glued.join(' '));process.exit(1)}
 const lack=[...words].filter(w=>!D[w]&&!DRAWN.has(w));if(lack.length){console.error('Run with --dict. Missing:',lack.join(' '));process.exit(1)}
 /* What a dish, place, festival or figure is, in a sentence or two, for its word card (data/about.txt). */
 PED.about=Object.fromEntries(rd('data/about.txt').trim().split('\n').map(l=>l.split('|')));for(const p of PED.phr)PED.about[p.w]=p.tip;for(const w in PED.about)if(!D[w]){console.error('about.txt: no entry for',w);process.exit(1)}

@@ -67,7 +67,7 @@ const newRads=()=>{const n=G.rset.nr;return n?RDATA.filter(r=>!G.rd[r.k]).slice(
 async function radDay(F){const L=(F.r||[]).map(k=>RDI[k]).filter(Boolean),top=i=>`<div class="score rs8"><span></span><span>${i}/${L.length}</span></div>`;if(!L.length||F.rd)return;$('scene').classList.add('noart');try{
  for(const [i,r] of L.entries())if(!G.rd[r.k]){ANS=null;saySyl(r);await tell(top(i+1)+radCard(r,3));G.rd[r.k]={lv:0,due:Date.now(),f:Date.now()};save()}
  const miss=new Set(),W=[...shuffle(L).map((r,i)=>[r,formsOf(r).length>1?'form':'mean']),...shuffle(L).map(r=>[r,seenIn(r).length?'find':'mean'])];while(W.length){const [r,k]=W.shift(),{right,show}=await radAsk(r,fiveRow(1),miss,0,k);save();
-  if(right){$('leave').hidden=true;$('body').innerHTML=fiveRow(1)+show;await dwell(radSays)}else{miss.add(r.k);W.splice(Math.min(2,W.length),0,[r,k]);await tell(fiveRow(1)+show)}}F.rd=1}finally{$('scene').classList.remove('noart')}}
+  if(right){$('body').innerHTML=fiveRow(1)+show;await dwell(radSays)}else{miss.add(r.k);W.splice(Math.min(2,W.length),0,[r,k]);await tell(fiveRow(1)+show)}}F.rd=1}finally{$('scene').classList.remove('noart')}}
 /* In the revision: those that are due, one to four words. */
 const radDue=()=>RDATA.filter(r=>G.rd[r.k]&&isDue(G.rd[r.k])).sort((a,b)=>G.rd[a.k].due-G.rd[b.k].due);
 const radMix=(W,D=radDue().slice(0,Math.max(2,Math.ceil(W.length/4))).map(r=>r.k))=>{const out=[...W];D.forEach((k,i)=>out.splice(Math.min(out.length,3+i*5),0,k));return out};
@@ -84,5 +84,5 @@ ARCADE.build={zh:'拼字',en:'Build a character',pic:'🧩',async play(){let n=0
   /* 杏 and 呆 are made of the same parts; the reading and the meaning say which one is wanted. */
   let ok=true;while(got.length<2&&ok){art('game',null,'🧩');ANS=[f,o].find(x=>!got.includes(x));const x=await ask(hudline(qz('拼字'),`${i*2+1}/${N}`)+`<div class="reveal"><div class="py">${pyHTML(entry(c).py.split('/')[0])}</div>${enBtn(short9(c))}</div><div class="line">${[0,1].map(j=>`<span class="slot">${got[j]?zt(got[j]):''}</span>`).join(' + ')}</div>${w!=c?`<div class="line sm">${zt(w.replace(c,'▢'))}</div>`:''}`,parts.map(x=>[`<span class="${got.includes(x)?'was':''}">${zt(x)}</span>`,x,'tile']),{cls:'by3 mid zhs glyph'});if(got.includes(x))continue;ok=x==f||x==o;if(ok)got.push(x)}
   const e=entry(c),how=`<div class="reveal"><b class="big1">${zc(c)}</b><div class="py">${pyHTML(e.py.split('/')[0])} ${spk9(c)}</div><p>${esc(short9(c))}</p></div><div class="cs">${radRow(r,f)}${rowOf(o,'',short9(o))}</div>`;if(ok){n++;if(w!=c)usedP(w);await tell(how)}else await mark(false,'',how);
-  const hud9=hudline('',`${i*2+2}/${N}`),{right,show}=await radAsk(r,hud9,miss,0,guessOf(r).length?'guess':'find');save();if(right){n++;$('leave').hidden=true;$('body').innerHTML=hud9+show;await dwell(radSays)}else await tell(hud9+show)}}finally{$('scene').classList.remove('noart')}
+  const hud9=hudline('',`${i*2+2}/${N}`),{right,show}=await radAsk(r,hud9,miss,0,guessOf(r).length?'guess':'find');save();if(right){n++;$('body').innerHTML=hud9+show;await dwell(radSays)}else await tell(hud9+show)}}finally{$('scene').classList.remove('noart')}
  return {n,of:N}}};

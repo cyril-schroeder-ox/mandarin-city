@@ -53,7 +53,7 @@ function dayStart(force){revDot();const on=revOpen();if(force&&!on&&!fiveDone()&
 const known9=()=>`<span class="kn9 no">✕</span> Didn’t know`,knew9=()=>`<span class="kn9">✓</span> Knew it`;
 async function tileFlash(k,top,missed){const en=G.ex[k]?.en||sense(k),front=Math.random()<.5&&!vague9(k)?`<p>${esc(en)}</p>`:face(k),c=G.ex[k]?null:ctx9(k);
  $('scene').classList.add('noart');ANS=null;await ask(`${top}<div class="cue fc9" data-turn>${front}</div>`,[],{bar:'<button class="btn red wide" data-next>Show answer</button>',menu:1});
- ANS=true;const p=ask(`${top}<div class="cue fc9">${face(k,'ok')}<div class="py">${pyHTML(pyOf(parts(k)))} ${spk9(k)}</div><p>${esc(G.ex[k]?.en||DICT[k][1])}</p>${c?`<div class="say exf9"><p>${qz(c[0])}</p>${enBtn(c[1])}</div>`:''}</div>`,[[known9(),false,'tile'],[knew9(),true,'tile']],{cls:'say2',menu:1,cold:1});sayIt9(k);const right=await p;cand9=null;hush();if(!missed.has(k)||!right)graded(k,right);return {right}}
+ ANS=true;const p=ask(`${top}<div class="cue fc9">${face(k,'ok')}<div class="py">${pyWords(parts(k))} ${spk9(k)}</div><p>${esc(G.ex[k]?.en||DICT[k][1])}</p>${c?`<div class="say exf9"><p>${qz(c[0])}</p>${enBtn(c[1])}</div>`:''}</div>`,[[known9(),false,'tile'],[knew9(),true,'tile']],{cls:'say2',menu:1,cold:1});sayIt9(k);const right=await p;cand9=null;hush();if(!missed.has(k)||!right)graded(k,right);return {right}}
 $('body').addEventListener('click',e=>{if(e.target.closest('[data-turn]'))answer('next')});
 addEventListener('keydown',e=>{const r=document.querySelector('#body .rows.say2');if(!r||$('pop').classList.contains('on')||!/^Arrow(Left|Right)$/.test(e.key))return;e.preventDefault();e.stopImmediatePropagation();/* a key held down since the front must not grade */if(!e.repeat)r.children[e.key=='ArrowRight'?1:0].click()},true);
 /* How a card is asked is settled once a day, so that one that was missed comes back with the same question until it is right. */
@@ -79,7 +79,7 @@ async function revise(day,list,extra){const s=G.rset;if(list||!revOpen()){const 
   bar:`<button class="btn red wide" data-next>${day?'Go on':'OK'}</button>`});
  if(a=='again8')return revise(day,[...missed]);if(a=='more8')return revise(day,null,1);return day?'five':a}
 /* What was missed, a line each. The pinyin of a sentence opens its card, where it can be heard. */
-const missList=S=>S.size?`<h3>To remember</h3>${[...S].map(k=>RDI[k]?radRow(RDI[k]):G.ex[k]?`<div class="exr8">${qz(k)}<span class="py" data-chr="${esc(k)}" role="button">${pyHTML(pyOf(parts(k)))}</span><i>${esc(G.ex[k].en)}</i></div>`:wordList([k])).join('')}`:'';
+const missList=S=>S.size?`<h3>To remember</h3>${[...S].map(k=>RDI[k]?radRow(RDI[k]):G.ex[k]?`<div class="exr8">${qz(k)}<span class="py" data-chr="${esc(k)}" role="button">${pyWords(parts(k))}</span><i>${esc(G.ex[k].en)}</i></div>`:wordList([k])).join('')}`:'';
 /* Coming back. The time of the last touch is kept on this device; after an hour without one there is a short greeting, on a new day the full start.
    Every sign of the player counts, as a window left open over night fires neither focus nor visibilitychange. A game or a panel that is open is
    never interrupted: the short greeting is then left out, the start of the day follows as soon as the street is free. */

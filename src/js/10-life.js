@@ -50,10 +50,10 @@ async function drill(ws,test){const q=[...ws],bad=new Set(),off={};while(q.lengt
    where there is neither. A tap anywhere (not on a word, EN or a speaker), Space, Enter or the right arrow goes on at once. */
 const chars9=t=>(String(t||'').match(/\p{Script=Han}/gu)||[]).length,YES9=/^不?(对|是|可以)的?$/;
 const bareOf=(el,fill='')=>{const c=el.cloneNode(true);for(const b of c.querySelectorAll('.blank'))b.textContent=fill;for(const x of c.querySelectorAll('button,small,time,h3,h5,rt,.ens,.hlp9,.py'))x.remove();return c.textContent.replace(/\s+/g,'')};
-const pyLine=t=>pyHTML(pyRow(seg9(t)));
+const pyLine=t=>pyWords(seg9(t));
 /* The sentence to take in: the one completed, the one chosen, or the one asked about. */
 function told9(w,look){const B=$('body'),b=B.querySelector('.hit'),A=b&&!b.querySelector('.py,[class^="t"]')?bareOf(b):'',L=[...B.querySelectorAll('.cue,.line,.say,.q9,.board1,.slip,.bub')].filter(x=>!x.closest('.tile')&&(chars9(bareOf(x))||x.querySelector('.blank'))).pop();
- if(L?.querySelector('.blank')&&chars9(A)){const t=bareOf(L,A);if(!look)for(const g of L.querySelectorAll('.blank')){g.textContent=A;g.classList.add('full9')}return [t,L]}
+ if(L?.querySelector('.blank')&&chars9(A)){const t=bareOf(L,A);if(!look)for(const g of L.querySelectorAll('.blank')){g.innerHTML=whole8(esc(A));g.classList.add('full9')}return [t,L]}
  if(chars9(A)&&!YES9.test(A.replace(/[^\u4e00-\u9fff]/g,'')))return [A,b,L];if(L)return [bareOf(L),L];return [String(w||'').replace(/\s/g,''),null]}
 /* Its recordings, in one piece or sentence by sentence; none when a part has none. */
 async function clips9(t,who='',words=0){const w=LINES[t.replace(/[^\u4e00-\u9fff]/g,'')];for(const L of [[w||t],cut9(t),[t.replace(/[^\u4e00-\u9fff]/g,'')]]){if(!L.length)continue;const ok=await Promise.all(L.map(x=>clip(x,who).then(b=>b||who&&clip(x))));if(ok.every(Boolean))return L}
@@ -66,7 +66,7 @@ const count9=n=>n<100?numZh(n):n<1000?`${numZh(n/100|0)} 百${n%100?(n%100<10?' 
 const words9=x=>x.split(/(\d+)/).filter(Boolean).flatMap(p=>/^\d+$/.test(p)?p.length>4||p[0]=='0'?[...p].map(d=>numZh(+d)):count9(+p).split(' '):seg9(p.replace(/[^\u4e00-\u9fff]/g,' ').trim()).filter(Boolean));
 const talking9=()=>!!aud&&!aud.paused&&!aud.ended;
 function dwell(w,most=2400){cand9=null;const [t,el,L]=told9(w),n=chars9(t),B=$('body');let shown=0;
- const under=(el,t)=>{const k=chars9(t);if(!el||!k||k>30)return;const p=document.createElement('div'),q=!el.matches('.tile')&&el.querySelector(':scope>p');p.className='py after9';p.innerHTML=pyLine(t);(q||el).insertAdjacentElement(q?'afterend':'beforeend',p);shown+=k;p.scrollIntoView({block:'nearest'})};
+ const under=(el,t)=>{const k=chars9(t);if(!el||!k||k>30)return;const p=document.createElement('div'),q=!el.matches('.tile')&&el.querySelector(':scope>p');p.className='py after9';p.innerHTML=pyLine(t);(q||el).insertAdjacentElement(q?'afterend':'beforeend',p);if(!q)words8(el.parentElement);shown+=k;p.scrollIntoView({block:'nearest'})};
  if([...B.querySelectorAll('.py')].some(x=>x.offsetParent)){if(el?.querySelector('.py'))shown=n}else{if(L)under(L,bareOf(L));under(el,t)}
  return new Promise(r=>{const said=performance.now()-spoke9<400||talking9(),t0=performance.now();const slow=G.rset.pw||0;let left=(shown||n&&!el?Math.min(most+700,850+n*110):600)*(slow==1?2:1)*PACE,quick=PACE<.2/* the tests */;if(slow==2&&!quick){left=Infinity;B.insertAdjacentHTML('beforeend',`<div class="tap8">${I.go}</div>`)}let busy=!G.mute&&n>0&&!quick,gone=false;
   const end=()=>{if(gone)return;gone=true;clearInterval(a);removeEventListener('click',go,true);removeEventListener('keydown',go,true);r()};

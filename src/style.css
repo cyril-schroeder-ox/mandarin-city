@@ -320,3 +320,4 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .all10{white-space:nowrap}.step10 .all10{padding-inline:10px}
 .idk8{display:block;margin:6px auto 0;min-height:46px;padding:8px 18px;border-radius:21px;color:var(--mute);font-size:15px;font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}.idk8:disabled{visibility:hidden}.ord9~.idk8,.ime9~.idk8{margin:4px auto 8px}
 .exr8{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:21px}.exr8 .py{font-size:16px}.exr8 i{font-style:normal;color:var(--mute);font-size:15px}
+.wl.fl8{display:block}.wl.fl8>*{display:flex;flex-wrap:wrap;gap:0 12px}.fl8 i{overflow-wrap:break-word;min-width:0}

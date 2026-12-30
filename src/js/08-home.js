@@ -18,7 +18,9 @@ ARTS.flat=(c,W,H)=>{const n=G.t>18.5*60||G.t<6*60;c.fillStyle=n?'#3b4163':'#f0d9
  person(c,2.6,4.1,LOOKS.me,{dir:1});c.restore()};
 const drawFlat=()=>art('flat');
 
-const wordList=ws=>`<div class="wl">${ws.map(w=>`<div><span>${zh(w)}</span><span class="py">${pyHTML(DICT[w][0])}</span><i>${esc(DICT[w][1])}</i></div>`).join('')}</div>`;
+/* Words, pinyin and English in columns; where these would not fit side by side, the English goes below. */
+const long8=ws=>{const m=f=>Math.max(0,...ws.map(f));return m(w=>w.length>4?w.length*21:w.length*21.5)+m(w=>DICT[w][0].length*9.2)+m(w=>Math.max(...DICT[w][1].split(/[\s-]+/).map(x=>x.length))*8)+28>Math.min(innerWidth,500)-26};
+const wordList=ws=>`<div class="wl${long8(ws)?' fl8':''}">${ws.map(w=>`<div><span>${zh(w)}</span><span class="py">${pyHTML(DICT[w][0])}</span><i>${esc(DICT[w][1])}</i></div>`).join('')}</div>`;
 
 /* ---------- days ---------- */
 function morning(){G.d++;G.t=7*60;G.food=clamp(G.food-18,5,100);G.wx=G.wx2;G.wx2=any(['晴','晴','阴','下雨','刮风']);if((G.wet||0)>40&&!G.ill)G.ill={i:any([2,3])};else if(!G.ill&&G.d>4&&Math.random()<.12)G.ill={i:0};G.wet=0;

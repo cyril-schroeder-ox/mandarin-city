@@ -1,6 +1,8 @@
 /* ---------- Chinese text and look-ups ---------- */
 /* Text with spaces between words → tappable words. en is the English; expressions with one go into the journal. */
-function zh(s,en){metEx(s,en);return `<span class="zh" lang="zh-CN"${en?` data-tr="${esc(en)}"`:''}>`+s.split(' ').map((w,i,S)=>{if(!DICT[w]){if(HAN.test(w))console.warn('no entry: '+w);return (/^[a-z]/i.test(w)&&/[a-z]$/i.test(S[i-1]||'')?' ':'')+esc(w)}met(w);return `<span class="z ${isNew(w)?'new':''}" data-w="${esc(w)}">${esc(w)}</span>`}).join('')+'</span>'}
+/* Words stay whole at the end of a line, also in a text without spaces. A text of one word is left alone: a narrow tile may have to break it. */
+function whole8(t){if(/[<&]/.test(t))return t;const H=t.match(/\p{Script=Han}+/gu)||[],all=H.join('');if(all.length<5)return t;const W=SPLIT.has(all)?SPLIT.get(all).split(' '):H.flatMap(k=>DICT[k]?[k]:segs(k));let out='',at=0;for(const w of W){if(w.length<2||w.length>4||!HAN.test(w))continue;const i=t.indexOf(w,at);if(i<0)continue;out+=t.slice(at,i)+`<span class="nb8">${w}</span>`;at=i+w.length}return out+t.slice(at)}
+function zh(s,en){metEx(s,en);return `<span class="zh" lang="zh-CN"${en?` data-tr="${esc(en)}"`:''}>`+s.split(' ').map((w,i,S)=>{if(!DICT[w]){if(HAN.test(w))console.warn('no entry: '+w);return (/^[a-z]/i.test(w)&&/[a-z]$/i.test(S[i-1]||'')?' ':'')+esc(w)}met(w);return `<span class="z ${isNew(w)?'new':''}" data-w="${esc(w)}"${w.length>4?' style="white-space:normal"':''}>${esc(w)}</span>`}).join('')+'</span>'}
 const tone=s=>{const n=s.normalize('NFD');return /\u0304/.test(n)?1:/\u0301/.test(n)?2:/\u030c/.test(n)?3:/\u0300/.test(n)?4:5};
 const pyHTML=p=>p.split(/\s+/).map(s=>`<span class="t${tone(s)}">${esc(s)}</span>`).join(' ');
 const LOOK=5;

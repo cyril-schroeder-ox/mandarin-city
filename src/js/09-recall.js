@@ -65,7 +65,9 @@ function englishAnswers(k){const x=G.ex[k],me=x?x.en:sense(k);if(x||/[?!.]$/.tes
  for(const [e,w] of pool)if(out.length<4&&got.every(g=>apart(g,e))){got.push(e);out.push({h:esc(e),w})}return shuffle(out)}
 /* What asks says so: the tile and its answers end in a question mark, an exclamation in its own. */
 const ends8=k=>{const e=G.ex[k]?.en||DICT[k]?.[1].split('; ')[0]||'',m=/[?!]$/.exec(e.trim())?.[0]||{'？':'?','！':'!'}[k.trim().slice(-1)];return m||''},endZh=k=>({'?':'？','!':'！'}[ends8(k)]||'');
-const face=(k,c='')=>`<span class="mj ${bare(k).length>3?'long':''} ${c}" lang="zh-CN" ${/ok|no/.test(c)?`data-chr="${esc(k)}"`:''}>${esc(bare(k))}${endZh(k)?`<i class="end8">${endZh(k)}</i>`:''}</span>`;
+/* The text of a card in one box, for the card is a grid. Words stay whole, and the mark stays with the last one. */
+const inCard8=(k,tiny)=>{const m=endZh(k)?`<i class="end8">${endZh(k)}</i>`:'',W=k.split(' ').map(bare).filter(Boolean);if(tiny||W.length<2&&!m)return `<span>${esc(bare(k))}${m}</span>`;return `<span>${W.map((w,i)=>`<span class="${w.length<5?'nb8':''}">${esc(w)}${i==W.length-1?m:''}</span>`).join('')}</span>`};
+const face=(k,c='')=>`<span class="mj ${bare(k).length>3?'long':''} ${c}" lang="zh-CN" ${/ok|no/.test(c)?`data-chr="${esc(k)}"`:''}>${inCard8(k,/sm/.test(c))}</span>`;
 /* The question a card was asked with, kept as long as its list of missed cards: after a mistake it is the same one again, the answers in another order. */
 const MEMO8=new WeakMap(),again8=missed=>{let m=MEMO8.get(missed);if(!m)MEMO8.set(missed,m={});return m};
 /* One tile to read: asks, grades it unless it was missed before, and gives what to show. */

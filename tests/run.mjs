@@ -304,6 +304,12 @@ await closePages();
   q('input').value=80;q('input').dispatchEvent(new Event('change',{bubbles:true}));out.typed=val()=='47'&&G.rset.n==47;q('[data-by="-1"]').click();q('[data-all]').click();out.all=q('.all10').getAttribute('aria-pressed')=='true'&&val()=='47'&&q('[data-by="1"]').disabled;q('[data-by="-1"]').click();out.fromAll=val()=='42';
   out.real=[0,47,60].every(n=>T.dayCards(n).length==47&&new Set(T.dayCards(n)).size==47)&&T.dayCards(20).length==20&&T.dayCards(20).filter(k=>G.rd[k]).length==4;
   for(const w in G.sk)G.sk[w].due=9e15;out.few=T.revMax()==T.dayCards(0).length;return out});ok('no more cards can be chosen than there are',Object.values(r).every(Boolean),JSON.stringify(r));await p.context().close()}
+/* The number of cards of a day stands from its first minute on: hours later there are as many, unless somebody played. */
+{const p=await open({viewport:{width:300,height:545}});await p.click('.intro .btn');await p.click('#sheet>.btn');await p.waitForTimeout(300);
+ const r=await p.evaluate(()=>{const T=cityTest,G=T.G,out={},now=Date.now,H=36e5,day=new Date(2027,2,10).getTime();T.closeAll();G.sk={};G.ex={};G.rd={};const W=Object.keys(T.dict).filter(w=>w.length==2).slice(0,80);
+  W.forEach((w,i)=>G.sk[w]={n:5,ok:3,lk:0,in:1,lv:i%4,f:1,due:day+(i*37%48)*H+1});T.RDATA.slice(0,8).forEach((x,i)=>G.rd[x.k]={lv:i%3,f:1,due:day+i*6*H+1});
+  try{const at=[0,6,9.5,15,23.9].map(h=>{Date.now=()=>day+h*H+5;const D=Date;return T.revMax()});out.same=new Set(at).size==1&&at[0]>30&&at[0]<88;out.at=at.join();out.all=T.dayCards(0).length==at[0]}finally{Date.now=now}return out});
+ ok('the number of cards does not grow while nobody plays',r.same&&r.all,JSON.stringify(r));await p.context().close()}
 /* The cross: on every screen of a game, also where something is only told; what is running then stops at once. */
 {const p=await open({viewport:{width:300,height:545}});await p.click('.intro .btn');await p.click('#sheet>.btn');await p.evaluate(()=>{window.noSuggest=true});await p.waitForTimeout(400);
  const r=await p.evaluate(async()=>{const T=cityTest,nap=n=>new Promise(r=>setTimeout(r,n)),S=document.getElementById('scene'),X=document.getElementById('leave'),B=document.getElementById('body'),out={};for(const w in T.dict)T.G.sk[w]={n:3,in:1,ok:1,lk:0,lv:1,f:1,due:1};

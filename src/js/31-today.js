@@ -18,11 +18,13 @@ const revDone=()=>G.rev==dkey(0);
 const REVFEW=10;{const s=G.rset;s.en??=20;s.fp??=30;if(!s.v){s.v=2;if(!s.n)s.n=30}}
 const urgent9=k=>{const s=item(k);return (Date.now()-(s.due||0))/IVL[s.lv||0]*(s.lk?1.3:1)*(G.focus?.length&&DICT[k]&&focusOn(k)?3:1)};
 /* More for whoever wants more: what is due and was not asked yet today (G.rvk). */
-const asked8=()=>new Set(G.rvk?.d==dkey(0)?G.rvk.k:[]),left8=()=>{const A=asked8();return [...dueNow(),...radDue().map(r=>r.k)].filter(k=>!A.has(k))};
-function dayCards(n,extra){const A=extra?asked8():new Set(),all=recallable().filter(k=>!A.has(k)),D=all.filter(k=>isDue(item(k))).map(k=>[Math.min(1e6,urgent9(k))+Math.random()*.2,k]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);if(D.length<4&&!extra)D.push(...all.filter(k=>!D.includes(k)).sort((a,b)=>item(a).due-item(b).due).slice(0,REVFEW-D.length));
+/* The ten minutes after a miss or a first meeting are for the games; the revision counts these cards at once, or its number would rise by itself. */
+const live8=k=>{const s=item(k);return !s.lv||isDue(s)},dueRev=()=>recallable().filter(live8);
+const asked8=()=>new Set(G.rvk?.d==dkey(0)?G.rvk.k:[]),left8=()=>{const A=asked8();return [...dueRev(),...radDue().map(r=>r.k)].filter(k=>!A.has(k))};
+function dayCards(n,extra){const A=extra?asked8():new Set(),all=recallable().filter(k=>!A.has(k)),D=all.filter(live8).map(k=>[Math.min(1e6,urgent9(k))+Math.random()*.2,k]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);if(D.length<4&&!extra)D.push(...all.filter(k=>!D.includes(k)).sort((a,b)=>item(a).due-item(b).due).slice(0,REVFEW-D.length));
  const Q=radDue().filter(r=>!A.has(r.k)),m=Math.min(n||1e9,D.length+Q.length),/* a fifth radicals, more only when the words run out */R=Q.slice(0,Math.max(m-D.length,Math.min(Math.max(2,Math.ceil(m/5)),m-1))).map(r=>r.k);return radMix(D.slice(0,m-R.length),R)}
 /* As many as a round over everything really holds. */
-const revMax=()=>{const d=dueNow().length;return (d<4?Math.min(REVFEW,recallable().length):d)+radDue().length};
+const revMax=()=>{const d=dueRev().length;return (d<4?Math.min(REVFEW,recallable().length):d)+radDue().length};
 const weekRow=flame=>{const L=[6,5,4,3,2,1,0];return `<div class="week10 ${flame?'':'mid10'}">${flame?`<b>🔥 ${streak()}</b>`:''}${L.map(o=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()-o);const k=dkey(o),st=G.days[k]?'on':G.frozen[k]?'ice':'';return `<span class="${st} ${o?'':'now'}" role="img" aria-label="${k}${st=='on'?', studied':st?', freeze used':''}"><i>${st=='ice'?'❄️':st?'✓':''}</i><small lang="zh-CN">${'日 一 二 三 四 五 六'.split(' ')[d.getDay()]}</small></span>`}).join('')}</div>`};
 const skyHour=()=>clamp(Math.round((new Date().getHours()-5)/16*12),1,12);
 const revDot=()=>$('bbk').classList.toggle('dot10',!fiveDone()&&recallable().length>3);

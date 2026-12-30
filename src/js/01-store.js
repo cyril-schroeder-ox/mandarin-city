@@ -41,7 +41,9 @@ const isNew=w=>HAN.test(w)&&(G.sk[w]?.ok||0)<3&&(G.sk[w]?.lv||0)<3&&!basic(w);
 const MIN=6e4,DAY=1440*MIN,IVL=[10*MIN,DAY,3*DAY,7*DAY,16*DAY,35*DAY,90*DAY];
 const item=k=>G.ex[k]||G.sk[k];
 const setLv=(s,l)=>{s.lv=clamp(l,0,IVL.length-1);s.due=Date.now()+IVL[s.lv]};
-const isDue=s=>(s.due||0)<=Date.now();
+/* Intervals of a day and more end with the morning of their last day, not at the minute, so the cards of a day are there from its start
+   and their number does not grow while nobody plays. */
+const isDue=s=>(s.due||0)<=(s.lv?new Date(Date.now()).setHours(23,59,59,999):Date.now());
 /* Expressions short enough to recall: one clause of up to six characters, no numbers. Longer sentences only stay in the journal. */
 const short=s=>/^[\p{Script=Han} ]+[。！？]?$/u.test(s)&&s.replace(/[^\p{Script=Han}]/gu,'').length<=6;
 /* Met: shown with its meaning, looked up, asked and answered right, or read on three days. Having stood in a sentence that was got through (ok) is not

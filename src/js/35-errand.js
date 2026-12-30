@@ -50,7 +50,7 @@ ARCADE.errand={zh:'办事',en:'Lost in the city',pic:'🧭',async play(){const D
  $('scene').classList.remove('close-up');full3('inside9',null,E.pic+'|'+'你 要 办事'.replace(/ /g,''));ANS=true;await ask(`${qtalk('你',E.z+' 。',E.e+'.')}${qtalk('朋友',`去 ${st(to)} ， 在 ${mark9[0]} 旁边 。`,`Go to the station "${names[to][1]}", it is next to the ${mark9[1]}.`)}`,[[qz('出发 ！'),true]]);
  /* Along a street until the right door is opened. */
  const walk=async(T,right,back)=>{for(;;){$('scene').classList.add('close-up');full3('street3',null,{shops:T.S.slice(T.p*3,T.p*3+3)});const pg=T.at/3|0;ANS=right==null?'back':pg==T.p?T.S[T.at]:pg<T.p?'L':'R';
-   const v=await askBoth(clock()+goal,[...(T.p>0?[[`<span>‹ ${qz('往 左 走')}</span>`,'L','tile']]:[]),...(T.p<2?[[`<span>${qz('往 右 走')} ›</span>`,'R','tile']]:[]),...(back?[[qz('回 地铁站'),'back','tile']]:[])],{cls:'pics low walk9'},(x,y,W,H)=>y>H*.12&&y<H*.9?T.S[T.p*3+Math.min(2,Math.floor(x/W*3))]:null);
+   const v=await askBoth(clock()+goal,[...(T.p>0?[[`<span>‹ ${qz('往 左 走')}</span>`,'L','tile']]:[]),...(T.p<2?[[`<span>${qz('往 右 走')} ›</span>`,'R','tile']]:[]),...(back?[[qz('回 地铁站'),'back','tile']]:[])],{cls:'pics low walk9',idk:0},(x,y,W,H)=>y>H*.12&&y<H*.9?T.S[T.p*3+Math.min(2,Math.floor(x/W*3))]:null);
    if(v=='L'||v=='R'){T.p+=v=='L'?-1:1;min+=2;continue}if(v=='back')return 'back';if(right!=null&&v==T.S[T.at]){min+=2;return v}
    min+=4;wrong++;if(v.metro){if(back)return 'back';continue}ANS=null;$('scene').classList.remove('close-up');full3('inside9',null,'🤷|'+plainOf(v.x));await tell(signCard(v.x,signBox(v.t,v.st)))}};
  await walk(A,1);used2('地铁站');

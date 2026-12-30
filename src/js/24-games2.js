@@ -3,7 +3,7 @@
 const GDATA=__GAMES__;
 /* A character's meaning in short. */
 const cgl=(c,n=2)=>DICT[c]&&!/^\(/.test(DICT[c][1])?DICT[c][1].split(/; ?/).slice(0,n).join('; '):CHARS[c][1].split(/[;,] ?/).slice(0,n).join(', ');
-const zc=w=>`<span class="zh zc" lang="zh-CN" data-chr="${esc(w)}" role="button">${w}</span>`,zt=(w,n='')=>`<span class="zh ${n}" lang="zh-CN">${w}</span>`,charCard=(c,extra='')=>`<div class="reveal"><b class="big1">${zc(c)}</b><div class="py">${pyHTML(CHARS[c][0])}</div><p>${esc(cgl(c))}</p>${extra}</div>`;
+const zc=w=>`<span class="zh zc" lang="zh-CN" data-chr="${esc(w)}" role="button">${w}</span>`,zt=(w,n='')=>`<span class="zh ${n}" lang="zh-CN">${whole8(String(w))}</span>`,charCard=(c,extra='')=>`<div class="reveal"><b class="big1">${zc(c)}</b><div class="py">${pyHTML(CHARS[c][0])}</div><p>${esc(cgl(c))}</p>${extra}</div>`;
 const hudline=(a,b)=>`<div class="score"><span>${a}</span><span>${b}</span></div>`;
 /* Words with a character in them, well known and short ones first. */
 const ALLW=Object.keys(DICT),wordsOf=(c,max=3)=>ALLW.filter(w=>w.length>1&&w.length<=max&&w.includes(c)).sort((a,b)=>(G.sk[b]?.ok?1:0)-(G.sk[a]?.ok?1:0)||a.length-b.length);

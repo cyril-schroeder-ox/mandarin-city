@@ -53,7 +53,7 @@ const bareOf=(el,fill='')=>{const c=el.cloneNode(true);for(const b of c.querySel
 const pyLine=t=>pyWords(seg9(t));
 /* The sentence to take in: the one completed, the one chosen, or the one asked about. */
 function told9(w,look){const B=$('body'),b=B.querySelector('.hit'),A=b&&!b.querySelector('.py,[class^="t"]')?bareOf(b):'',L=[...B.querySelectorAll('.cue,.line,.say,.q9,.board1,.slip,.bub')].filter(x=>!x.closest('.tile')&&(chars9(bareOf(x))||x.querySelector('.blank'))).pop();
- if(L?.querySelector('.blank')&&chars9(A)){const t=bareOf(L,A);if(!look)for(const g of L.querySelectorAll('.blank')){g.textContent=A;g.classList.add('full9')}return [t,L]}
+ if(L?.querySelector('.blank')&&chars9(A)){const t=bareOf(L,A);if(!look)for(const g of L.querySelectorAll('.blank')){g.innerHTML=whole8(esc(A));g.classList.add('full9')}return [t,L]}
  if(chars9(A)&&!YES9.test(A.replace(/[^\u4e00-\u9fff]/g,'')))return [A,b,L];if(L)return [bareOf(L),L];return [String(w||'').replace(/\s/g,''),null]}
 /* Its recordings, in one piece or sentence by sentence; none when a part has none. */
 async function clips9(t,who='',words=0){const w=LINES[t.replace(/[^\u4e00-\u9fff]/g,'')];for(const L of [[w||t],cut9(t),[t.replace(/[^\u4e00-\u9fff]/g,'')]]){if(!L.length)continue;const ok=await Promise.all(L.map(x=>clip(x,who).then(b=>b||who&&clip(x))));if(ok.every(Boolean))return L}

@@ -1,0 +1,392 @@
+Function words and patterns: what each does, when to use it, and the same thing said with and without it.
+Head: words that get this on their card|key in patterns.txt, or -|short meaning on the card, or - to keep the old one.
+Then paragraphs, then examples: > label|Chinese|English. A label starting with ✗ marks a sentence nobody says.
+
+# 在|在|at; in; to be at; (right now doing)
+在 says where. On its own it means "to be at a place". When someone does something there, the place comes first and the action after it, the other way round from English.
+Before an action without a place, 在 means it is going on right now.
+> Being there|妈妈在厨房。|Mum is in the kitchen.
+> Doing something there|妈妈在厨房做饭。|Mum is cooking in the kitchen.
+> Right now|妈妈在做饭。|Mum is cooking.
+> ✗ Wrong order|妈妈做饭在厨房。|(English order)
+
+# 的|的|(links a description or an owner to a thing, like ’s in "Mum’s phone")
+的 stands between a description and the thing. Before it comes the owner, a quality, or a whole little sentence; after it comes the thing itself.
+If it is clear what is meant, the thing can be left out: 我的 is "mine", 红色的 "the red one". With close family 的 is usually dropped: 我妈妈.
+> Owner|这是妈妈的手机。|This is Mum’s phone.
+> Quality|我喜欢红色的帽子。|I like the red hat.
+> A whole sentence|这是妈妈买的帽子。|This is the hat that Mum bought.
+> Thing left out|这个手机是我的。|This phone is mine.
+
+# 不 没 没有|不没|-
+Both mean "not". 不 is for what you don’t do as a rule, don’t want or won’t do, and for what something is not like. 没 is for what did not happen or has not happened yet.
+有 (to have) always takes 没: 没有, never 不有.
+> 不: a habit or a wish|我不吃肉。|I don’t eat meat.
+> 没: it did not happen|我今天没吃肉。|I did not eat meat today.
+> 没 with 有|我没有钱。|I have no money.
+
+# 个 本 张 条 杯 辆 件 双|量词|-
+Chinese can’t say "three books" directly. Between the number and the thing goes a counting word, as in "three sheets of paper" or "two cups of tea", but for everything.
+Which one depends on the thing: 本 for books, 只 for most animals, 张 for flat things, 条 for long ones, 辆 for vehicles, 把 for things you hold by a handle. If you don’t know it, say 个: people will understand.
+The same goes after 这, 那 and 几: 这本书, 那只猫, 几个人.
+> With a number|我买了三本书。|I bought three books.
+> With 这|这只猫很可爱。|This cat is cute.
+> ✗ Without|我买了三书。|(three book)
+
+# 也 都|也都|-
+也 means "also", 都 means "all" or "both". Unlike English "too", 也 can’t go to the end of the sentence. Both stand after the person and right before the action.
+都 looks back: it sums up the people or things named before it. If both are there, it is 也都.
+> Without|我喜欢猫。|I like cats.
+> With 也|我也喜欢猫。|I like cats too.
+> With 都|我们都喜欢猫。|We all like cats.
+> ✗ At the end|我喜欢猫也。|(English order)
+
+# 跟 和|跟|-
+跟 means "with". The person you do it with comes before the action, not after it.
+和 mostly joins two people or things: 爸爸和妈妈. It does not join two sentences; for those just use a comma.
+> Alone|我去公园。|I go to the park.
+> With someone|我跟朋友去公园。|I go to the park with a friend.
+> 和 joins things|我喜欢猫和狗。|I like cats and dogs.
+> ✗ Wrong order|我去公园跟朋友。|(English order)
+
+# 了|了|(it is done, or it is different now)
+了 has two jobs. Right after the action word it says that the thing is done: 吃了 "ate". At the end of the sentence it says that something is different now from before: 下雨了 "it has started to rain".
+It is not a past tense. It can stand with tomorrow, and habits in the past go without it. If something did not happen, use 没 and leave 了 out.
+> Without|我吃两个包子。|I’ll have two buns.
+> Done|我吃了两个包子。|I ate two buns.
+> Different now|下雨了。|It has started to rain.
+> Did not happen|我没吃包子。|I did not eat any buns.
+
+# 因为 所以|因为|-
+因为 gives the reason, 所以 the result. English uses "because" or "so"; Chinese often says both, one in each half. In everyday talk one of the two can be dropped.
+> Both|因为下雨，所以我没去。|Because it rained, I didn’t go.
+> Only the result word|下雨了，所以我没去。|It rained, so I didn’t go.
+
+# 过|过|to pass; to spend (time); (after an action: have done it before)
+After an action word, 过 says that you have had this experience at least once in your life. When it was does not matter. Use it for "have you ever …?"
+了 is about one particular time, 过 about experience. "Never" is 没 … 过.
+> 了: that one time|我昨天吃了火锅。|I ate hotpot yesterday.
+> 过: ever in my life|我吃过火锅。|I have had hotpot before.
+> Never|我没吃过火锅。|I have never had hotpot.
+> A question|你去过北京吗？|Have you ever been to Beijing?
+
+# 得|得|(after an action: how well, how fast, how much)
+得 links an action to a judgement about it: first what someone does, then 得, then how. Use it where English says "well", "fast" or "late" after the action.
+If a thing belongs to the action, say the action twice: 他说中文说得很好. In front of an action, 得 is read děi and means "must".
+> Only the fact|他跑步。|He runs.
+> How he does it|他跑得很快。|He runs fast.
+> With a thing|他说中文说得很好。|He speaks Chinese well.
+> ✗ Without 得|他跑很快。|(he run very fast)
+
+# 给|给|to give; for; to (someone)
+By itself 给 means "to give". Before another action it means "for" or "to" someone, and that person comes before the action.
+> To give|妈妈给我一个苹果。|Mum gives me an apple.
+> For someone|妈妈给我做饭。|Mum cooks for me.
+> To someone|我给妈妈打电话。|I call Mum on the phone.
+
+# 从 到|从到|-
+从 marks where or when something starts, 到 where or when it ends. The whole "from … to …" goes before the action.
+> Places|从我家到学校很近。|It is not far from my home to school.
+> Times|我从八点到十点上课。|I have class from eight to ten.
+> Only the start|我从学校来。|I come from school.
+
+# 比|比|than; compared with
+To compare two things, name the first, then 比, then the second, then the quality. There is no word for "more": 比 does it all. So no 很 before the quality.
+How big the difference is goes to the very end.
+> No comparison|他很高。|He is tall.
+> Comparison|他比我高。|He is taller than me.
+> How much|他比我高一点。|He is a little taller than me.
+> ✗ With 很|他比我很高。|(he is than me very tall)
+
+# 虽然 但是 可是|虽然|-
+虽然 opens the half that you admit, 但是 or 可是 the half that counts. English says "although" or "but", Chinese is happy with both together. In everyday talk 虽然 is often dropped.
+> Both|虽然下雨，但是我们去了公园。|Although it was raining, we went to the park.
+> Only "but"|下雨了，但是我们去了公园。|It was raining, but we went to the park.
+
+# 就 才|就才|-
+Both stand after a time or a number and before the action, and show what you think of it. 就: that is early, quick or little. 才: that is late, slow or a lot of trouble.
+The facts are the same, the feeling is the opposite. After 才 there is no 了.
+> Just the fact|他八点来了。|He came at eight.
+> 就: so early|他八点就来了。|He was here as early as eight.
+> 才: so late|他八点才来。|He didn’t come until eight.
+
+# 还 再 又|还再又|-
+All three can be "again" or "still" in English. 又: it happened again. 再: do it again later, it has not happened yet. 还: it is still going on, or there is more to come.
+> 又: happened again|他又来了。|He came again.
+> 再: another time, later|明天再来。|Come again tomorrow.
+> 还: still|他还在这儿。|He is still here.
+> 还: in addition|我还要一个。|I want one more.
+
+# 着|着|(how something stays: the door is open, he is sitting)
+着 after an action word says that the result stays as it is. Not the moving is meant, but the picture you see: the door stands open, someone is sitting, a coat is being worn.
+Put before a second action, it says in what position or how you do that one.
+> The moment|他坐下了。|He sat down.
+> The picture|他坐着。|He is sitting.
+> A thing|门开着。|The door is open.
+> While doing it|他站着吃饭。|He eats standing up.
+
+# 把|把|(takes a thing and does something with it: take the door and close it)
+Use 把 when you do something with a certain thing and it ends up different or somewhere else: closed, eaten up, put on the table. Think of "take the door and close it": first the person, then 把 and the thing, then what is done.
+The action can’t stand alone at the end. Say what comes of it too: 关上, 吃完, 放在桌子上. And the thing must be a certain one, "the door", not just any door.
+When you only like, see or have something, nothing happens to it, so there is no 把.
+把 also counts things with a handle: 一把雨伞, one umbrella.
+> Without 把|我吃了蛋糕。|I ate cake.
+> With 把|我把蛋糕吃完了。|I ate up the cake.
+> It ends up somewhere|我把书放在桌子上。|I put the book on the table.
+> Asking someone|请 把 门 关上。|Please close the door.
+> ✗ Nothing happens to it|我把猫喜欢。|(I take the cat and like it)
+
+# 完 懂 见|结果|-
+Chinese says separately what you do and what comes of it. The action word names the attempt, a second word right after it the result: 完 finished, 懂 understood, 见 noticed, 到 managed to, 好 done and ready.
+So looking and seeing are not the same. The negative takes 没: 没看见.
+> Only the attempt|我看了，没看见。|I looked but didn’t see it.
+> Finished|我看完了这本书。|I have finished this book.
+> Understood|我看懂了这本书。|I understood this book.
+> Ready|饭做好了。|The food is ready.
+
+# 对|对|right; correct; towards (a person)
+By itself 对 means "right". Before a person or a thing it says who your behaviour or feeling is directed at. That person comes before the action or quality.
+> Right|你说得对。|You are right.
+> Towards a person|老师对我很好。|The teacher is good to me.
+> Interested in|我对中文感兴趣。|I am interested in Chinese.
+
+# 如果 要是|如果|-
+如果 opens the condition, 就 in the second half says what follows from it. 就 stands after the person, right before the action. 要是 means the same and is what friends say.
+> The facts|明天下雨，我不去。|It will rain tomorrow, I am not going.
+> The condition|如果明天下雨，我就不去。|If it rains tomorrow, I won’t go.
+
+# 时候 以前 以后|的时候|-
+English puts "when", "before" and "after" at the beginning, Chinese puts them at the end of that half: first what happens, then 的时候, 以前 or 以后.
+> When|我吃饭的时候不说话。|I don’t talk when I eat.
+> Before|吃饭以前要洗手。|Wash your hands before you eat.
+> After|吃饭以后我去公园。|After eating I go to the park.
+> ✗ At the beginning|以前吃饭要洗手。|(English order)
+
+# 是|是的|-
+是 links two things: A is B. Before a quality there is no 是 but usually 很: 他很高.
+是 … 的 is something else. Everyone knows that it happened; now you ask or say when, where, how or with whom. 是 goes before that detail, 的 to the end.
+> A is B|他是老师。|He is a teacher.
+> News|他昨天来了。|He came yesterday.
+> The detail|他是昨天来的。|It was yesterday that he came.
+> Asking for it|你是怎么来的？|How did you get here?
+
+# 来 去|来去|-
+By themselves 来 is "come" and 去 is "go". After another action they show the direction, seen from the person who speaks: 来 towards me, 去 away from me.
+A place goes in the middle: 回家去, not 回去家.
+> I am inside|你进来吧。|Come in.
+> I am outside|你进去吧。|Go in.
+> With a place|他回家去了。|He went home.
+
+# 离 往|离往|-
+离 is for the distance between two places: A 离 B, then far or near. Nobody moves. 往 is for the direction in which someone moves, and it goes before the action.
+> Distance|我家离学校很远。|My home is far from the school.
+> Direction|往左走。|Go left.
+
+# 会 能 可以|能会可以|-
+All three are "can". 会: you have learned how. 能: nothing stops you, you are able to at the moment. 可以: you are allowed to.
+会 also means that something will probably happen: 明天会下雨.
+> 会: learned it|我会游泳。|I can swim.
+> 能: able to now|我今天不能游泳，我病了。|I can’t swim today, I am ill.
+> 可以: allowed|这里可以游泳吗？|Is swimming allowed here?
+
+# 被|被|by (someone: it was eaten by the dog); quilt
+被 turns the view round: first the person or thing something happened to, then 被 and who did it, then the action and what came of it. Who did it can be left out.
+It is used mostly for bad luck: eaten, stolen, broken, scolded. If all is well, just say it without 被.
+> Who did it comes first|狗吃了我的蛋糕。|The dog ate my cake.
+> What it happened to first|我的蛋糕被狗吃了。|My cake was eaten by the dog.
+> Nobody named|我的手机被偷了。|My phone was stolen.
+
+# 不了|得不|-
+Between an action and its result you can put 得 (it works) or 不 (it does not work): 听懂 "understand", 听得懂 "able to understand", 听不懂 "not able to". 了, read liǎo here, is the result "to manage it": 吃不了 "can’t eat that much".
+Use this instead of 不能: 不能 sounds as if someone forbids it.
+> It works|我听得懂。|I can understand it.
+> It does not work|我听不懂。|I can’t understand it.
+> Too much|我吃不了。|I can’t eat all that.
+
+# 除了|除了|-
+除了 covers two opposite things, and the small word in the second half decides. With 还 or 也: that too, and more. With 都: all but that one.
+> As well|除了中文，他还会英语。|Besides Chinese he also speaks English.
+> All but one|除了他，我们都去。|We are all going except him.
+
+# 已经 刚 正在 快要|时间词|-
+These say how far something has got, and they stand right before the action. 已经: already done. 刚: only just done. 正在: in the middle of it. 快要: about to start.
+已经 and 快要 usually have 了 at the end, 正在 never.
+> About to|快要下雨了。|It is about to rain.
+> In the middle|外面正在下雨。|It is raining outside right now.
+> Only just|我刚到家。|I just got home.
+> Already|他已经走了。|He has already left.
+
+# 只要 只有|只要只有|-
+只要 … 就: this is enough, it is easy. 只有 … 才: nothing else will do, it is hard. They look alike but say almost the opposite.
+> This is enough|只要你来，我就高兴。|As long as you come, I am happy.
+> Nothing else will do|只有你来，我才高兴。|Only if you come will I be happy.
+
+# 为 为了|为|-
+为了 names the goal: why you take the trouble. It usually opens the sentence. 为 goes with a person: you do it for them, or feel something for them.
+因为 looks back at the reason, 为了 looks ahead to the goal.
+> The goal|为了学中文，我 去 了北京。|I went to Beijing to learn Chinese.
+> For a person|我为你高兴。|I am happy for you.
+
+# 不但 而且|不但|-
+不但 opens the first fact, 而且 adds one that goes even further. Without the pair you have two plain facts; with it the second one is the surprise.
+> Two facts|他会说中文，也会写。|He can speak Chinese and write it.
+> The second goes further|他不但会说中文，而且会写。|He can not only speak Chinese but even write it.
+
+# 除非 否则 不然|除非|-
+除非 names the only thing that would change the result. 否则, or 不然 in everyday talk, means "if not" and says what happens otherwise. 不然 also works alone.
+> Unless|除非你去，否则我不去。|I am not going unless you go.
+> Otherwise|快走，不然要迟到了。|Hurry up, or we’ll be late.
+
+# 越|越|the more … the more
+One quality that keeps growing: 越来越 + quality. Two things that grow together: 越 before each of them. 越 already says "more", so 很 has no place there.
+> Now|天气很冷。|It is cold.
+> Growing|天气越来越冷。|It is getting colder and colder.
+> Two together|他越吃越胖。|The more he eats, the fatter he gets.
+
+# 让 请 叫|让|-
+First who gets asked or told, then what that person does. 让: make or let someone. 请: ask politely. 叫: tell someone to.
+"Not" goes before 让, because it is the letting that does not happen.
+> Alone|我洗碗。|I do the dishes.
+> Someone makes me|妈妈让我洗碗。|Mum makes me do the dishes.
+> Not allowed|妈妈不让我出去。|Mum won’t let me go out.
+
+# 一就|一就|-
+一 before the first action and 就 before the second: hardly has one happened, the other follows. 一 has nothing to do with the number here.
+> One after the other|他到家以后吃饭。|He eats after he gets home.
+> At once|他一到家就吃饭。|He eats as soon as he gets home.
+
+# 连|连|even (with 都 or 也 after it)
+连 stands before the most surprising example, and 都 or 也 follows it before the action. What you mean is: if even that is so, then everything else is too.
+> Plain|他不会写名字。|He can’t write his name.
+> Surprising|他连名字都不会写。|He can’t even write his name.
+
+# 地|地|ground; floor; (read de: slow becomes slowly)
+Read de, 地 stands between how and the action: 慢慢地走 "walk slowly". It describes the way someone does it, before they do it. 得 comes after the action and judges it: 走得很慢.
+The three words 的, 地 and 得 all sound like de. 的 stands before a thing, 地 before an action, 得 after an action.
+> 地: how he does it|他慢慢 地 走。|He walks along slowly.
+> 得: what you think of it|他走得很慢。|He walks slowly.
+> 的: before a thing|他是一个很慢的人。|He is a slow person.
+
+# 既 既然|既又|-
+既 … 又 puts two qualities side by side: both are true at once. 既然 … 就 is a different thing: since that is how it is, this is what we do.
+> Both at once|这个房间既大又便宜。|This room is both big and cheap.
+> Since it is so|既然你来了，就吃饭吧。|Since you are here, eat with us.
+
+# 即使 就算|即使|-
+Even if that happened, it would change nothing. 就算 is what people say, 即使 what they write. 也 in the second half belongs to it.
+如果 is the ordinary "if": there the result changes.
+> If: it changes something|如果下雨，我就不去。|If it rains, I won’t go.
+> Even if: it changes nothing|就算下雨，我也去。|Even if it rains, I’ll go.
+
+# 却 其实 反正 到底|却|-
+却: "yet", against what you would expect; it stands right before the action. 其实: "actually", the truth behind it. 反正: "anyway", it makes no difference. 到底 in a question: "tell me at last".
+> 却|他很累，却睡不着。|He is tired, yet he can’t sleep.
+> 其实|其实我不喜欢咖啡。|Actually I don’t like coffee.
+> 反正|反正我不去。|I am not going anyway.
+> 到底|你到底去不去？|So are you going or not?
+
+# 而是|不是而是|-
+不是 … 而是 corrects: not the first, but the second. 不是 … 就是 leaves it open: it must be one of the two.
+> Correcting|他不是老师，而是医生。|He is not a teacher but a doctor.
+> One of the two|他不是老师，就是医生。|He is either a teacher or a doctor.
+
+# 通过 按照 关于 随着|通过|-
+All four stand before their thing, and that part usually opens the sentence. 通过: by way of. 按照: the way it is laid down. 关于: on the subject of. 随着: while something else changes along with it. You read them more often than you hear them.
+> 通过|通过朋友，我找到了工作。|I found a job through a friend.
+> 按照|按照医生说的吃药。|Take the medicine as the doctor told you.
+> 关于|这是一本关于历史的书。|This is a book about history.
+
+# 终于 果然 居然 毕竟|终于|-
+The facts stay the same, the little word adds what you feel. 终于: at last, after a long wait. 果然: just as I thought. 居然: I would never have thought it. 毕竟: after all, you have to keep that in mind.
+> Just the fact|他来了。|He came.
+> 终于|他终于来了。|He came at last.
+> 果然|他果然来了。|He did come, just as I thought.
+> 居然|他居然来了。|He actually came, imagine that!
+
+# 不管 无论 不论|不管|-
+Whatever it is, the result stays the same. After 不管 comes a question word (谁, 什么, 多) or a choice (去不去), never a plain fact. 都 or 也 has to follow. 无论 and 不论 are the more formal words.
+> Question word|不管谁来，我都不去。|No matter who comes, I am not going.
+> Choice|不管下不下雨，我都去。|I’ll go whether it rains or not.
+
+# 与其 宁可 不如|与其|-
+Two things to choose from. 与其 names the one you drop, 不如 the one you prefer. With 宁可 you accept something unpleasant, 也不 names what would be worse still.
+> Better do that|与其在家等，不如去找他。|Rather than wait at home, let’s go and look for him.
+> Rather put up with it|我宁可走路，也不坐他的车。|I would rather walk than ride in his car.
+
+# 吧|-|(let’s, or: I suppose)
+吧 at the end makes a sentence softer. After something to do it is a suggestion, "let’s" or "why don’t you". After a guess it means "I suppose, right?". Without 吧 the first sounds like an order, the second like a fact.
+> An order|走！|Go!
+> A suggestion|我们走吧。|Let’s go.
+> A fact|你是老师。|You are a teacher.
+> A guess|你是老师吧？|You are a teacher, aren’t you?
+
+# 吗|-|(turns a sentence into a yes-or-no question)
+Take any sentence, put 吗 at the end, and it is a question. The words stay in the same order, nothing else changes. Don’t use it when there is already a question word such as 什么, 谁 or 哪里.
+> A statement|你喜欢猫。|You like cats.
+> A question|你喜欢猫吗？|Do you like cats?
+> With a question word, no 吗|你喜欢什么？|What do you like?
+
+# 呢|-|(and you? what about …?)
+After a single word 呢 throws the same question back: "and you?", "and what about him?". If something is missing it asks where it is. At the end of a question with 什么 or 谁 it only sounds friendlier, as if you were wondering.
+> The same question back|我很好，你呢？|I am fine, and you?
+> Where is it?|我的手机呢？|Where is my phone?
+> Wondering|他在做什么呢？|What is he doing, I wonder?
+
+# 啊 呀|-|(adds feeling: surprise, warmth, urging)
+啊 changes nothing about the meaning. It lets you hear a feeling: admiration, surprise, a friendly nudge. 呀 is the same word after sounds such as a, i and o.
+> Matter-of-fact|很漂亮。|It is pretty.
+> With feeling|好漂亮啊！|Oh, how pretty!
+> A nudge|快来呀！|Come on, hurry!
+
+# 嘛|-|(as you know, that is obvious)
+With 嘛 at the end you say: this is plain, you know that yourself. Among friends it sounds relaxed, to a boss it can sound pushy. It is not a question; that would be 吗.
+> A fact|他是孩子。|He is a child.
+> It is obvious|他是孩子嘛。|Well, he is a child, after all.
+
+# 啦|-|(it is different now, said with feeling)
+啦 is 了 and 啊 said in one go. It means the same as 了 at the end of a sentence (something is different now), but sounds cheerful or excited. For talk and messages, not for formal texts.
+> Neutral|我走了。|I am leaving now.
+> Lively|我走啦！|I’m off, bye!
+
+# 们|-|(more than one person: we, they)
+们 is only for people, and only when no number is there. 我们 we, 你们 you all, 他们 they, 孩子们 the children. Things have no plural at all: 书 is one book or many.
+> One|他来了。|He came.
+> Several|他们来了。|They came.
+> With a number, no 们|三个孩子来了。|Three children came.
+
+# 第|-|(makes three into third)
+Put 第 before a number and "three" becomes "third". The counting word still follows: 第三个.
+> How many|三个人。|Three people.
+> Which one|第三个人。|The third person.
+
+# 还是 或者|-|-
+Both are "or". 还是 is for questions: which of the two? 或者 is for statements: one or the other, both are fine.
+> Question|你喝茶还是喝咖啡？|Do you drink tea or coffee?
+> Statement|我想喝茶或者咖啡。|I would like tea or coffee.
+
+# 很|-|very; often just links a person and a quality
+A quality needs something in front of it, and that is usually 很. It is then hardly "very", it just holds the sentence together. Don’t use 是 for this. Without 很 it sounds like a comparison: he is the tall one.
+> The usual way|他很高。|He is tall.
+> Really very|他非常高。|He is very tall.
+> ✗ With 是|他是高。|(he is tall, word for word)
+
+# 太|-|too (much); so
+太 … 了 usually goes together. With something bad it is "too": too expensive. With something good it is delight: great! After 不, 太 means "not very".
+> Too much|太贵了！|That’s too expensive!
+> Delight|太好了！|Great!
+> Not very|我不太饿。|I am not very hungry.
+
+# 从来|-|always (with a “not”: never)
+从来 looks at your whole life up to now. It nearly always goes with a "not": 从来不 for a habit you don’t have, 从来没 … 过 for something that has never happened.
+> Not a habit|我从来不喝酒。|I never drink alcohol.
+> Never happened|我从来没喝过酒。|I have never drunk alcohol.
+
+# 一边|-|one side; (twice: two things at the same time)
+Put 一边 before each of two things that one person does at the same time.
+> One after the other|他吃饭，看电视。|He eats and watches TV.
+> At the same time|他一边吃饭，一边看电视。|He watches TV while he eats.
+
+# 两 二|-|-
+Both are two. 两 is for how many: before a counting word. 二 is for counting, for numbers such as 十二, and for "second": 第二.
+> How many|我有两个孩子。|I have two children.
+> Which one|今天是二月二号。|Today is the second of February.

@@ -1,9 +1,9 @@
 /* ---------- Chinese text and look-ups ---------- */
 /* Text with spaces between words → tappable words. en is the English; expressions with one go into the journal. */
 /* Words stay whole at the end of a line, also in a text without spaces. words8() makes the letters smaller where a tile is too narrow. */
-/* Streets that are no entries but are read as one. */
+/* A number keeps the character after it, 5 月. Streets that are no entries but are read as one. */
 const ONE8=/(\u548c\u5e73\u8def|\u4e2d\u5c71\u8def)/;
-function whole8(t){if(/[<&]/.test(t))return t;const H=t.match(/\p{Script=Han}+/gu)||[],all=H.join('');if(all.length<2)return t;const W=all.length<5?H:SPLIT.has(all)?SPLIT.get(all).split(' '):H.flatMap(k=>DICT[k]&&k.length<5?[k]:k.split(ONE8).filter(Boolean).flatMap(x=>ONE8.test(x)?[x]:segs(x)));let out='',at=0;for(const w of W){if(w.length<2||w.length>4||!HAN.test(w))continue;const i=t.indexOf(w,at);if(i<0)continue;out+=t.slice(at,i)+`<span class="nb8">${w}</span>`;at=i+w.length}return out+t.slice(at)}
+function whole8(t){if(/[<&]/.test(t))return t;if(/\d[\u4e00-\u9fff]/.test(t)&&t.length>4)return t.split(/(\d+[\u4e00-\u9fff])/).map(x=>/^\d+[\u4e00-\u9fff]$/.test(x)?`<span class="nb8">${x}</span>`:whole8(x)).join('');const H=t.match(/\p{Script=Han}+/gu)||[],all=H.join('');if(all.length<2)return t;const W=all.length<5?H:SPLIT.has(all)?SPLIT.get(all).split(' '):H.flatMap(k=>DICT[k]&&k.length<5?[k]:k.split(ONE8).filter(Boolean).flatMap(x=>ONE8.test(x)?[x]:segs(x)));let out='',at=0;for(const w of W){if(w.length<2||w.length>4||!HAN.test(w))continue;const i=t.indexOf(w,at);if(i<0)continue;out+=t.slice(at,i)+`<span class="nb8">${w}</span>`;at=i+w.length}return out+t.slice(at)}
 function zh(s,en){metEx(s,en);return `<span class="zh" lang="zh-CN"${en?` data-tr="${esc(en)}"`:''}>`+glue8(s.split(' ').map((w,i,S)=>{if(!DICT[w]){if(HAN.test(w))console.warn('no entry: '+w);return (/^[a-z]/i.test(w)&&/[a-z]$/i.test(S[i-1]||'')?' ':'')+esc(w)}met(w);return `<span class="z ${isNew(w)?'new':''}" data-w="${esc(w)}"${w.length>4?' style="white-space:normal"':''}>${w.length>4?whole8(w):esc(w)}</span>`}),s.split(' '))+'</span>'}
 /* A number of several words, 十 五, is one at the end of a line too. */
 const NUM8=/^[\u4e00\u4e8c\u4e24\u4e09\u56db\u4e94\u516d\u4e03\u516b\u4e5d\u5341\u767e\u5343\u4e07\u96f6]$/,glue8=(H,W)=>{let o='';for(let i=0;i<H.length;){let n=i;while(n<H.length&&NUM8.test(W[n]))n++;if(n-i>1&&n-i<6){o+=`<span class="nb8">${H.slice(i,n).join('')}</span>`;i=n}else o+=H[i++]}return o};
@@ -61,11 +61,11 @@ function cardHTML(k,up){if(CNOTE[k])return noteCard(k,up);if(RDI[k])return radPo
  return `<div class="ctop">${up?`<button class="cback" data-act="back" lang="zh-CN">‹ ${esc(cardName(up))}</button>`:''}<span class="tag">${lv?`HSK ${lv>=7?'7–9':lv} · `:''}${e.kind=='word'?memory(k):e.kind=='char'?'Character':e.kind=='part'?'Character part':e.kind}</span></div>
  <div class="ph ${n>4?'long':''}"><b lang="zh-CN">${esc(plainK)}</b>${pic?`<span class="cpic">${pic}</span>`:''}${e.py?`<button class="ic" data-act="say" data-w="${esc(plainK)}" aria-label="Listen">${I.spk}</button>`:''}</div>
  <div class="mean">${e.py?`<div class="py">${pyHTML(e.py)}</div>`:''}${n>1&&n<5?said8(plainK,e.py):''}<div class="m1">${esc(e.en)}</div>${same?`<div class="m2">${same[1].map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`:''}${other.map(([py,L])=>`<div class="m2"><span class="py">${pyHTML(py)}</span> ${L.map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`).join('')}</div>
- ${tell9?`<p class="ab9">${mixed(tell9)}</p>`:''}
+ ${tell9?`<p class="ab9">${mixed(tell9)}</p>`:''}${GRAMW[k]?gram8(GRAMW[k]):''}
  ${made?`<div class="cs">${made}</div>`:''}
  ${talkPart(plainK)}
  ${kin.length?`<h4>Characters with it</h4><div class="cs">${kin.map(c=>rowOf(c,entry(c).py.split('/')[0],lead(entry(c).en.replace(/, /g,'; ')))).join('')}</div>`:''}
- ${s?`<h4>In a sentence</h4><div class="say"><p>${qz(s[0])}</p><button class="en" data-en="${esc(s[1])}">EN</button></div>`:''}
+ ${s&&!GRAMW[k]?`<h4>In a sentence</h4><div class="say"><p>${qz(s[0])}</p><button class="en" data-en="${esc(s[1])}">EN</button></div>`:''}
  ${about?`<h4>About it</h4>${clue(about)}`:''}
  ${u.length?`<h4>Used in</h4><div class="cs">${u.map(x=>rowOf(x,entry(x).py,lead(entry(x).en))).join('')}</div>`:''}
  <div class="cfoot">${e.kind=='word'?`<button class="btn ghost" data-act="again">Practise</button><button class="btn ghost" data-act="known">I know this</button>`:''}</div><button class="cx" data-act="shut" aria-label="Close">${I.x}</button>`}

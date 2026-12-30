@@ -1124,7 +1124,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version aaa98e1</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version f62b0b2</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;localStorage.removeItem(ALT);save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
@@ -5491,7 +5491,7 @@ ARTS.tray9=(c,W,H,o={})=>{const L=o.L||[];c.fillStyle='#f3e3cf';c.fillRect(0,0,W
  if(o.cloth){const d=o.cloth;c.save();c.beginPath();c.rect(0,0,W,y+h*d+14);c.clip();rr(c,x-8,y-10,w+16,h+18,16,'#4f86c6');c.fillStyle='rgba(255,255,255,.35)';for(let i=0;i<8;i++)for(let j=0;j<6;j++){c.beginPath();c.arc(x+14+i*w/7.6,y+8+j*h/5.4,5,0,7);c.fill()}c.restore()}};
 ARCADE.gone={zh:'什么 不见 了 ？',en:'What is missing?',pic:'🧺',async play(){let n=0;const P=calm9(TRAY9,9),of=5;for(const [i,w] of P.slice(0,of).entries()){const more=shuffle(P.filter(x=>x!=w)),L=shuffle([w,...more.slice(0,2+i)]);art('tray9',null,{L});await know9(w);ANS=null;await tell(talk('ye','好好 看 ！','Look closely!'),'Next');
   for(let d=0;d<=5;d++){art('tray9',null,{L,cloth:d/5});await wait(45)}await wait(350);const M=shuffle(L);for(let d=5;d>=0;d--){art('tray9',null,{L:M,cloth:d/5,gone:w});await wait(45)}
-  const inn=L.filter(x=>x!=w),off=more.filter(x=>!L.includes(x)),O=[...inn.slice(0,2),...off.slice(0,1)];for(const x of inn.slice(2))if(O.length<3)O.push(x);ANS=w;const a=await ask(talk('ye','什么 不见 了 ？','What is missing?'),tiles(shuffle([w,...O]),han),{cls:'pics words low'});if(a==w){n++;yes9(w)}else off9b(w);await mark(a==w,w)}return {n,of}}};
+  const inn=L.filter(x=>x!=w),off=more.filter(x=>!L.includes(x)),O=[...inn.slice(0,2),...off.slice(0,1)];for(const x of inn.slice(2))if(O.length<3)O.push(x);ANS=w;const a=await ask(talk('ye','什么 不见 了 ？','What is missing?'),tiles(shuffle([w,...O]),han),{cls:'pics words low',idk:0});if(a==w){n++;yes9(w)}else off9b(w);await mark(a==w,w)}return {n,of}}};
 
 /* A thing is named, and it goes to the kitchen, into the wardrobe or into the toy box. */
 const TIDY9={k:['厨房','the kitchen'],w:['衣柜','the wardrobe'],b:['箱子','the box']},tidyOf=w=>B9W.food.includes(w)||w=='杯子'?'k':B9W.clothes.includes(w)||w=='鞋'?'w':'b';

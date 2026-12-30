@@ -69,7 +69,7 @@ async function radDay(F){const L=(F.r||[]).map(k=>RDI[k]).filter(Boolean),top=i=
  const miss=new Set(),W=[...shuffle(L).map((r,i)=>[r,formsOf(r).length>1?'form':'mean']),...shuffle(L).map(r=>[r,seenIn(r).length?'find':'mean'])];while(W.length){const [r,k]=W.shift(),{right,show}=await radAsk(r,fiveRow(1),miss,0,k);save();
   if(right){$('body').innerHTML=fiveRow(1)+show;await dwell(radSays)}else{miss.add(r.k);W.splice(Math.min(2,W.length),0,[r,k]);await tell(fiveRow(1)+show)}}F.rd=1}finally{$('scene').classList.remove('noart')}}
 /* In the revision: those that are due, one to four words. */
-const radDue=()=>RDATA.filter(r=>G.rd[r.k]&&isDue(G.rd[r.k])).sort((a,b)=>G.rd[a.k].due-G.rd[b.k].due);
+const radDue=()=>RDATA.filter(r=>G.rd[r.k]&&(!G.rd[r.k].lv||isDue(G.rd[r.k]))).sort((a,b)=>G.rd[a.k].due-G.rd[b.k].due);
 const radMix=(W,D=radDue().slice(0,Math.max(2,Math.ceil(W.length/4))).map(r=>r.k))=>{const out=[...W];D.forEach((k,i)=>out.splice(Math.min(out.length,3+i*5),0,k));return out};
 
 /* ---------- in the encyclopedia ---------- */

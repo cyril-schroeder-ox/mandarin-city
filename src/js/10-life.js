@@ -42,8 +42,9 @@ const picture=(w,c='pic')=>PIC[w]||PICP[w]?`<span class="${c}">${PIC[w]||PICP[w]
 const usedRows=w=>{const u=usesOf(w).filter(entry).slice(0,2);return u.length?`<div class="cs">${u.map(x=>rowOf(x,entry(x).py,lead(entry(x).en,1))).join('')}</div>`:''};
 const card=w=>PHK[w]?phrCard(w):`<div class="reveal">${picture(w)}<b>${zh(w)}</b><div class="py">${pyHTML(DICT[w][0])} <button class="ic" data-act="say" data-w="${esc(w)}" aria-label="Listen">${I.spk}</button></div><p>${esc(DICT[w][1])}</p></div>${usedRows(w)}`;
 async function intro(w){met(w);G.sk[w].in=1;G.fresh=(G.fresh||0)+1;if(calm()&&!G.mute)speak(w);await tell(card(w))}
-async function drill(ws,test){const q=[...ws],bad=new Set();while(q.length){const w=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,w);if(unmet(w)){await intro(w);again();continue}
-  byEar=null;const ok=await test(w),ear=byEar?.w==w;byEar=null;if(ok){if(ear){heardRight(w);if(!bad.has(w))need('mood',2);await writtenNow(w)}else if(!bad.has(w)){used(w);need('mood',2)}}else{bad.add(w);miss(w);again()}save();hud()}return ws.length-bad.size}
+/* A word that was not known comes again until it is, three times at most. */
+async function drill(ws,test){const q=[...ws],bad=new Set(),off={};while(q.length){const w=q.shift(),again=()=>q.splice(Math.min(2,q.length),0,w);if(unmet(w)){await intro(w);again();continue}
+  byEar=null;const ok=await test(w),ear=byEar?.w==w;byEar=null;if(ok){if(ear){heardRight(w);if(!bad.has(w))need('mood',2);await writtenNow(w)}else if(!bad.has(w)){used(w);need('mood',2)}}else{bad.add(w);miss(w);off[w]=(off[w]||0)+1;if(off[w]<4)again()}save();hud()}return ws.length-bad.size}
 /* Marks the chosen answer; a wrong one shows what the word was. */
 /* What a right answer leaves to take in: the pinyin below the sentence and the sentence said aloud. It lasts as long as those two need, and hardly at all
    where there is neither. A tap anywhere (not on a word, EN or a speaker), Space, Enter or the right arrow goes on at once. */

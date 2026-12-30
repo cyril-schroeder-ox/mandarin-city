@@ -13,7 +13,7 @@ const dots9=v=>`<span class="hot9" role="img" aria-label="${STRONG[v]}">${'●'.
 const crudeInfo=p=>`<p class="st9">${dots9(p.v)} ${STRONG[p.v]}</p><div class="mild9"><small>Say this instead</small><p>${qz(p.mi)}<span class="nb9">${allBtn([p.mi])}${enBtn(p.me)}</span></p></div>`;
 /* The boss is listening: the harmless way to say it. */
 async function crudeAsk(k,top,missed){const p=PHK[k],other=shuffle(CRUDE.filter(x=>x!=p&&x.v>1&&taught(x.w))).slice(0,1).map(x=>x.w);$('scene').classList.add('noart');try{ANS='mild';
- const a=await ask(top+`<div class="say tr9"><p>${qz(p.a)}</p><span class="nb9">${allBtn(lines9(p.a))}${enBtn(p.ae)}</span></div><p class="boss9">${qz('老板 在 听 。 你 怎么 说 ？','Your boss is listening. What do you say?')}</p>`,shuffle([[zt(plain(p.mi)),'mild','tile'],...[k,...other].map(w=>[zt(w),w,'tile'])]),{cls:'opts zhs mid one9',cold:1}),right=a=='mild';if(!missed.has(k)||!right)graded(k,right);speak(bare(p.mi));
+ const a=await ask(top+`<div class="say tr9"><p>${qz(p.a)}</p><span class="nb9">${allBtn(lines9(p.a))}${enBtn(p.ae)}</span></div><p class="boss9">${qz('老板 在 听 。 你 怎么 说 ？','Your boss is listening. What do you say?')}</p>`,shuffle([[zt(plain(p.mi)),'mild','tile'],...[k,...other].map(w=>[zt(w),w,'tile'])]),{cls:'opts zhs mid one9',cold:1,idk:1}),right=a=='mild';if(!missed.has(k)||!right)graded(k,right);speak(bare(p.mi));
  return {right,show:phrCard(k)}}finally{$('scene').classList.remove('noart')}}
 /* The page in the encyclopedia, from harmless to very rude. */
 const crudeShelf=()=>crudeOn()?`<h3>${qz('粗话')} <span>Crude words</span></h3><div class="sets">${nCard('data-crude','🤬','粗话','What people really say',CRUDE.filter(p=>G.sk[p.w]?.in).length,CRUDE.length)}</div>`:'';

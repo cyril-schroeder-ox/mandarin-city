@@ -57,9 +57,9 @@ async function radAsk(r,top,missed,flash,kind){const M=again8(missed),was=missed
  else if(k=='guess'){const L=guessOf(r),N=L.filter(e=>!metC(e));c=any(N.length?N:L);x=r.x.find(e=>e.c==c)||r.gx.find(e=>e.c==c);q=lit9(c,null,'xl8');O=by([r,...wrongR(r,y=>!inC(y,c))],y=>esc(y.en))}
  else{q=formBox(f,1);O=by([r,...wrongR(r)],y=>esc(y.en))}
  /* missed before: the same question, its answers in another order */if(was)({q,O,cls,f,c,x}=was),O=shuffle(O),was.Y.forEach((v,y)=>Y.set(y,v));else M[r.k]={lv,k,q,O,cls,f,c,x,Y};
- ANS=r;const a=await ask(`${top}${radTag()}<div class="rq9">${q}</div><div class="line sm rl9">${qz(...RQ[k])}</div>`,O,{cls,cold:1}),right=done(a==r);
- if(c){radSays=c;const e=entry(c),fx=x?.f||(r.f.find(h=>h[1]=='v'&&h[3])||r.f[0])[0];return {right,show:`${radTag()}<div class="reveal rad9 rs9">${lit9(c,x,'xl8')}<div class="py">${pyHTML(e.py.split('/')[0])} ${spk9(c)}</div><p>${esc(short9(c))}</p></div><div class="cs">${radRow(r,fx)}${right?'':radRow(a,Y.get(a))}</div>`}}
- saySyl(r);return {right,show:`${radTag()}${formRow(r)}<div class="reveal rad9"><p class="rm9">${esc(r.en)}</p><div class="py">${pyHTML(r.py)} ${radSpk(r)}</div></div>${right?'':`<div class="cs">${radRow(a)}</div>`}`}}
+ ANS=r;const a=await ask(`${top}${radTag()}<div class="rq9">${q}</div><div class="line sm rl9">${qz(...RQ[k])}</div>`,O,{cls,cold:1,idk:1}),right=done(a==r);
+ if(c){radSays=c;const e=entry(c),fx=x?.f||(r.f.find(h=>h[1]=='v'&&h[3])||r.f[0])[0];return {right,show:`${radTag()}<div class="reveal rad9 rs9">${lit9(c,x,'xl8')}<div class="py">${pyHTML(e.py.split('/')[0])} ${spk9(c)}</div><p>${esc(short9(c))}</p></div><div class="cs">${radRow(r,fx)}${right||a===NOPE?'':radRow(a,Y.get(a))}</div>`}}
+ saySyl(r);return {right,show:`${radTag()}${formRow(r)}<div class="reveal rad9"><p class="rm9">${esc(r.en)}</p><div class="py">${pyHTML(r.py)} ${radSpk(r)}</div></div>${right||a===NOPE?'':`<div class="cs">${radRow(a)}</div>`}`}}
 
 /* ---------- in the day ---------- */
 /* New ones of a day: the first time enough to choose between. */

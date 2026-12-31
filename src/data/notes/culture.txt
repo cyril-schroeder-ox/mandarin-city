@@ -358,6 +358,19 @@
 广东人说广东话，北京人一句也听不懂！|When people from 广东 speak theirs, someone from 北京 understands not a word!
 可是写出来差不多，所以电视上都有字幕。|Written down it is much the same, which is why TV has 字幕 (subtitles).
 ? 北京人都听得懂广东话。|People from Beijing all understand Cantonese.|n
+# accents|语言|听口音|Accents|👂|travel|口音,普通话
+每个地方的人说普通话都有一点口音，这不是错误。|People everywhere speak 普通话 with a bit of a 口音 (accent). It is no mistake.
+在北京，人们常常加一个“儿”：今天是今儿，玩是玩儿。|In Beijing people often add 儿: 今天 becomes 今儿, 玩 becomes 玩儿.
+在台湾和很多南方的地方，“是”听起来像“四”。|In Taiwan and much of the south zh, ch and sh sound like z, c and s, so 是 (shì) sounds like 四 (sì).
+在西南，很多人分不清“牛奶”的“牛”和“流水”的“流”。|In the southwest many people do not tell n from l, so 牛 (niú) and 流 (liú) sound the same.
+在福建，有的人把“飞机”说成“灰机”，把“发”说成“花”。|In the south of Fujian some people say h for f: 飞机 (fēijī) becomes huījī, and 发 (fā) becomes huā.
+? 在台湾，“是”听起来可能像“四”。|In Taiwan 是 may sound like 四.|y
+# samewords|语言|一样的字，不一样的东西|Same word, different thing|🥯|travel|馒头,土豆
+在北方，馒头里面没有东西。在上海，馒头里面可以有肉。|In the north a 馒头 has nothing inside. In Shanghai a 馒头 can be filled with meat.
+在大陆，土豆是一种蔬菜。在台湾，很多人说的土豆是花生。|On the mainland 土豆 is the potato. Many people in Taiwan call peanuts 土豆.
+在大陆，爱人是丈夫或者妻子。在台湾，爱人是情人。|On the mainland 爱人 is a husband or wife. In Taiwan it is a lover.
+在东北，地瓜是红薯。|In the Northeast 地瓜 is the sweet potato, 红薯.
+? 上海的馒头里面一定没有肉。|A 馒头 in Shanghai never has meat in it.|n
 # chengyu|语言|四个字的故事|Four characters, one story|📜|student|成语
 成语一般有四个字，后面有一个老故事。|A 成语 usually has four characters and an old story behind it.
 “画蛇添足”是给蛇画脚，意思是多做了没用的事。|画蛇添足, drawing feet on a snake, means spoiling something by adding too much.

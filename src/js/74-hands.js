@@ -6,7 +6,7 @@
 const tidyEn=s=>s.replace(/\bread [^\s:]+: |:\)|[☺→]/g,'').replace(/°C/g,'degrees Celsius').replace(/’/g,"'").replace(/[\u3400-\u9fff]+/g,'').replace(/\blit\.|\bfig\./g,'').replace(/\bsb\b/g,'somebody').replace(/\bsth\b/g,'something').replace(/["“”]/g,'').replace(/\s+/g,' ').replace(/\s([,.;!?])/g,'$1').replace(/^[\s,;:.]+|[\s,;:]+$/g,'');
 /* The first two senses; what stands in brackets stays only where it is all there is, or where several words would otherwise be asked in the same way. */
 const sense9=(d,all)=>{const a=(all?d.replace(/ ?\(([^()]*)\)/g,(m,x)=>', '+x.replace(/;/g,',')):d.replace(/\([^()]*\)/g,'')).split('; ').map(tidyEn).filter(s=>/[a-z]/i.test(s)).slice(0,2);if(a[1]&&a.join().length>60)a.splice(a[0].length>60&&a[1].length<a[0].length?0:1,1);return a.length?a.join(', '):tidyEn(d.replace(/[()]/g,''))};
-let TWICE9=null;const enSay9=w=>{const d=DICT[w]?.[1]||'',s=sense9(d);if(!TWICE9){TWICE9=new Map();for(const k in DICT){const x=sense9(DICT[k][1]);TWICE9.set(x,(TWICE9.get(x)||0)+1)}}return TWICE9.get(s)>1&&d.includes('(')?sense9(d,true):s};
+let TWICE9=null;const enSay9=w=>{const d=DICT[w]?.[1]||'',s=sense9(d);if(!TWICE9){TWICE9=new Map();for(const k in DICT){const x=sense9(DICT[k][1]);TWICE9.set(x,(TWICE9.get(x)||0)+1)}}const t=TWICE9.get(s)>1&&d.includes('(')?sense9(d,true):s,a=area8(w);return a?t.replace(/[?!]$/,'')+a:t};
 const aloud9=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s*…/g,'').replace(/^[\s,?!]+/,'');   // what the voice gets
 const vague9=w=>!/[a-z]/i.test((DICT[w]?.[1]||'').replace(/\([^()]*\)/g,''));   // only explained, nothing to translate
 const ASK9={how:'How would you say:',what:'What does',as:'mean, as in:',mean:'mean?'},ZHQ={how:'用 中文 怎么 说 ？',what:'是 什么 意思 ？',as:'是 什么 意思 ？ 比如 ：'};

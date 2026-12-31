@@ -9,7 +9,7 @@ const unmet8=w=>DICT[w]&&!readable(w),GRP9=4;
 /* A sentence with the word in it, where the card has no picture and no sentence of its own. */
 const example9=w=>{const e=ENTRY[w];return e&&!PHK[w]&&!picOf(w)&&e[3]?.split(' ').includes(w)?lineEn(e[3],e[4]):''};
 function newWords(n=G.rset.nw){const a=ORDER.indexOf(G.stage),far=s=>{const d=a-ORDER.indexOf(s.st);return d<0?20-d:d},no=s=>+s.k.replace(/\D/g,'')||0,left=ok=>shuffle(PEDIA.sets.filter(ok)).sort((x,y)=>far(x)-far(y)||(isCommon(x)?no(x)-no(y):0)).flatMap(s=>s.items.map(e=>e[0]).filter(unmet8).slice(0,2)),
- C=left(s=>s.sh==COMMON),T=left(s=>!isCommon(s)),mix=[];for(let i=0;i<Math.max(C.length,T.length);i++)mix.push(...[C[i],T[i]].filter(Boolean));
+ C=left(s=>s.sh==COMMON),T=left(s=>!isCommon(s)||s.sh==REGS8),mix=[];for(let i=0;i<Math.max(C.length,T.length);i++)mix.push(...[C[i],T[i]].filter(Boolean));
  const /* a stage ends before its last words are known: they follow here */own=[...shuffle(stageWords()),...ORDER.slice(0,Math.max(0,a)).reverse().flatMap(k=>shuffle(Object.values(STAGES[k].words||{}).flat()))].filter(unmet8),first=[...focusNew().slice(0,Math.ceil(n/4)),...phrNew().filter(unmet8).slice(0,1),...own.slice(0,1)];return [...new Set([...first,...mix,...own,...left(s=>s.sh==SAYS9)])].slice(0,n)}
 /* Short games only. Listening and sentences take turns with the ones that are due. */
 const SHORT9='pairs odd spot domino tones search chain dish radio slang type build'.split(' ');

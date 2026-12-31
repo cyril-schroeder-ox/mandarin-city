@@ -63,7 +63,7 @@ function cardHTML(k,up){if(CNOTE[k])return noteCard(k,up);if(RDI[k])return radPo
  <div class="mean">${e.py?`<div class="py">${pyHTML(e.py)}</div>`:''}${n>1&&n<5?said8(plainK,e.py):''}<div class="m1">${esc(e.en)}</div>${same?`<div class="m2">${same[1].map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`:''}${other.map(([py,L])=>`<div class="m2"><span class="py">${pyHTML(py)}</span> ${L.map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`).join('')}</div>
  ${tell9?`<p class="ab9">${mixed(tell9)}</p>`:''}${GRAMW[k]?gram8(GRAMW[k]):''}
  ${made?`<div class="cs">${made}</div>`:''}
- ${talkPart(plainK)}
+ ${talkPart(plainK)}${regPart(plainK)}
  ${kin.length?`<h4>Characters with it</h4><div class="cs">${kin.map(c=>rowOf(c,entry(c).py.split('/')[0],lead(entry(c).en.replace(/, /g,'; ')))).join('')}</div>`:''}
  ${s&&!GRAMW[k]?`<h4>In a sentence</h4><div class="say"><p>${qz(s[0])}</p><button class="en" data-en="${esc(s[1])}">EN</button></div>`:''}
  ${about?`<h4>About it</h4>${clue(about)}`:''}

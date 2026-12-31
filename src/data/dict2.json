@@ -283,6 +283,10 @@
 "xià zhōu",
 "next week"
 ],
+"下地": [
+"xià dì",
+"to go to work in the fields"
+],
 "下山": [
 "xià shān",
 "to go down a hill; to set"
@@ -454,6 +458,10 @@
 "不服老": [
 "bù fú lǎo",
 "to refuse to feel old"
+],
+"不清": [
+"bù qīng",
+"unclear"
 ],
 "不清楚": [
 "bù qīng chu",
@@ -711,6 +719,10 @@
 "chuàn",
 "string; skewer"
 ],
+"串门": [
+"chuàn mén",
+"to drop in on the neighbours"
+],
 "丹顶鹤": [
 "dān dǐng hè",
 "red-crowned crane"
@@ -774,6 +786,10 @@
 "乌龙茶": [
 "wū lóng chá",
 "oolong tea"
+],
+"乐": [
+"lè",
+"happy; cheerful; to laugh"
 ],
 "乐乐": [
 "Lè le",
@@ -1022,6 +1038,10 @@
 "仅仅": [
 "jǐn jǐn",
 "barely; only; merely"
+],
+"今儿": [
+"jīn r",
+"today"
 ],
 "今后": [
 "jīn hòu",
@@ -1273,7 +1293,7 @@
 ],
 "便当": [
 "biàn dāng",
-"convenient; handy; easy"
+"boxed meal"
 ],
 "俄式": [
 "é shì",
@@ -1330,6 +1350,10 @@
 "修车铺": [
 "xiū chē pù",
 "repair shop for bikes or cars"
+],
+"俺": [
+"ǎn",
+"I, me"
 ],
 "倍": [
 "bèi",
@@ -1573,7 +1597,7 @@
 ],
 "公车": [
 "gōng chē",
-"bus; car belonging to an organization and used by its members"
+"bus"
 ],
 "六月": [
 "liù yuè",
@@ -1759,6 +1783,14 @@
 "bīng gùn",
 "popsicle; ice lolly"
 ],
+"冰棍儿": [
+"bīng gùn r",
+"ice lolly"
+],
+"冰棒": [
+"bīng bàng",
+"ice lolly"
+],
 "冰糖葫芦": [
 "bīng táng hú lu",
 "candied hawthorn stick"
@@ -1771,6 +1803,10 @@
 "bīng xuě dà shì jiè",
 "the Ice and Snow World"
 ],
+"冲凉": [
+"chōng liáng",
+"to take a shower"
+],
 "冲动": [
 "chōng dòng",
 "to have an urge; to be impetuous; impulse"
@@ -1778,6 +1814,10 @@
 "冲浪": [
 "chōng làng",
 "to surf; surfing"
+],
+"冷气": [
+"lěng qì",
+"air conditioning"
 ],
 "冷水": [
 "lěng shuǐ",
@@ -1875,6 +1915,10 @@
 "fèng huáng",
 "phoenix"
 ],
+"凤梨": [
+"fèng lí",
+"pineapple"
+],
 "凤爪": [
 "fèng zhǎo",
 "chicken feet"
@@ -1951,6 +1995,10 @@
 "huá chuán",
 "to row a boat; rowing boat; rowing"
 ],
+"列印": [
+"liè yìn",
+"to print"
+],
 "刚": [
 "gāng",
 "just now; only just"
@@ -1966,6 +2014,10 @@
 "创可贴": [
 "chuāng kě tiē",
 "plaster"
+],
+"初": [
+"chū",
+"at first; beginning; first"
 ],
 "初中": [
 "chū zhōng",
@@ -2095,6 +2147,10 @@
 "shèng xià",
 "to remain; to be left over"
 ],
+"剪刀石头布": [
+"jiǎn dāo shí tou bù",
+"rock, paper, scissors"
+],
 "剪头发": [
 "jiǎn tóu fa",
 "haircut"
@@ -2171,6 +2227,10 @@
 "bāo zài wǒ shēn shang",
 "leave it to me"
 ],
+"包菜": [
+"bāo cài",
+"cabbage"
+],
 "北京大学": [
 "Běi jīng Dà xué",
 "Peking University"
@@ -2202,6 +2262,10 @@
 "十万": [
 "shí wàn",
 "hundred thousand"
+],
+"十三": [
+"shí sān",
+"thirteen; 13"
 ],
 "十九": [
 "shí jiǔ",
@@ -2302,6 +2366,10 @@
 "单身狗": [
 "dān shēn gǒu",
 "single person (joking)"
+],
+"单车": [
+"dān chē",
+"bicycle"
 ],
 "卖出": [
 "mài chū",
@@ -2482,6 +2550,10 @@
 "县": [
 "xiàn",
 "county"
+],
+"县城": [
+"xiàn chéng",
+"county seat; county town"
 ],
 "参赛": [
 "cān sài",
@@ -3023,6 +3095,10 @@
 "Hū hé hào tè",
 "Hohhot"
 ],
+"咋": [
+"zǎ",
+"how; why (casual)"
+],
 "咋了": [
 "zǎ le",
 "What's up? What's wrong?"
@@ -3122,6 +3198,10 @@
 "唔该": [
 "m gōi",
 "please; thanks (Cantonese: m4 goi1)"
+],
+"唠嗑": [
+"lào kē",
+"to chat"
 ],
 "售完": [
 "shòu wán",
@@ -3335,9 +3415,17 @@
 "yuán qiú",
 "ball; sphere; globe"
 ],
+"圆白菜": [
+"yuán bái cài",
+"cabbage"
+],
 "圈": [
 "quān",
 "circle; ring; loop"
+],
+"土特产": [
+"tǔ tè chǎn",
+"local specialty"
 ],
 "土耳其": [
 "Tǔ ěr qí",
@@ -3390,6 +3478,10 @@
 "地球仪": [
 "dì qiú yí",
 "globe"
+],
+"地瓜": [
+"dì guā",
+"sweet potato"
 ],
 "均": [
 "jūn",
@@ -3463,6 +3555,10 @@
 "táng shí",
 "to eat in; dine-in service"
 ],
+"塑胶袋": [
+"sù jiāo dài",
+"plastic bag"
+],
 "塔": [
 "tǎ",
 "pagoda, tower"
@@ -3494,6 +3590,10 @@
 "墨西哥人": [
 "Mò xī gē rén",
 "Mexican (person)"
+],
+"墩布": [
+"dūn bù",
+"mop"
 ],
 "壳": [
 "ké",
@@ -3594,6 +3694,10 @@
 "多样": [
 "duō yàng",
 "diverse; diversity; manifold"
+],
+"夜宵": [
+"yè xiāo",
+"late-night snack"
 ],
 "夜市": [
 "yè shì",
@@ -4075,9 +4179,25 @@
 "jiāng hái shi lǎo de là",
 "there's no substitute for experience"
 ],
+"姥姥": [
+"lǎo lao",
+"mother's mother"
+],
+"姥爷": [
+"lǎo ye",
+"mother's father"
+],
+"娃": [
+"wá",
+"child"
+],
 "婚": [
 "hūn",
 "to marry; marriage; wedding"
+],
+"婶婶": [
+"shěn shen",
+"wife of father's younger brother; aunt"
 ],
 "嫉妒": [
 "jí dù",
@@ -4210,6 +4330,10 @@
 "宫保鸡丁": [
 "gōng bǎo jī dīng",
 "Kung Pao chicken"
+],
+"宵夜": [
+"xiāo yè",
+"late-night snack"
 ],
 "家乡": [
 "jiā xiāng",
@@ -4807,6 +4931,10 @@
 "gān xǐ diàn",
 "dry cleaner's"
 ],
+"干活": [
+"gàn huó",
+"to work; to be employed"
+],
 "干活儿": [
 "gàn huó r",
 "to work; to be employed"
@@ -5243,6 +5371,10 @@
 "kǒng lóng",
 "dinosaur"
 ],
+"情人": [
+"qíng rén",
+"lover; sweetheart"
+],
 "情人眼里出西施": [
 "qíng rén yǎn li chū Xī Shī",
 "beauty is in the eye of the beholder"
@@ -5583,6 +5715,10 @@
 "jì shù",
 "technology; technique; skill"
 ],
+"抄手": [
+"chāo shǒu",
+"wonton"
+],
 "把手": [
 "bǎ shǒu",
 "to shake hands"
@@ -5821,7 +5957,7 @@
 ],
 "捷运": [
 "jié yùn",
-"mass rapid transit; subway"
+"metro"
 ],
 "掉下": [
 "diào xià",
@@ -6243,6 +6379,10 @@
 "rì chū",
 "sunrise"
 ],
+"日头": [
+"rì tou",
+"the sun"
+],
 "日月潭": [
 "Rì yuè Tán",
 "Sun Moon Lake"
@@ -6371,6 +6511,10 @@
 "xiǎn bai",
 "to show off"
 ],
+"晌午": [
+"shǎng wǔ",
+"noon"
+],
 "晒太阳": [
 "shài tài yáng",
 "to be in the sun; to put something in the sun"
@@ -6378,6 +6522,10 @@
 "晒黑": [
 "shài hēi",
 "to sunbathe; to tan; to get sunburnt"
+],
+"晓得": [
+"xiǎo de",
+"to know"
 ],
 "晚会": [
 "wǎn huì",
@@ -7467,6 +7615,10 @@
 "pào cài",
 "pickled cabbage"
 ],
+"泡面": [
+"pào miàn",
+"instant noodles"
+],
 "注册": [
 "zhù cè",
 "to register; to enroll"
@@ -7490,6 +7642,10 @@
 "泳衣": [
 "yǒng yī",
 "swimsuit"
+],
+"洋芋": [
+"yáng yù",
+"potato"
 ],
 "洗头": [
 "xǐ tóu",
@@ -7899,6 +8055,10 @@
 "chǎo cài",
 "to stir-fry; to do the cooking; stir-fried dish"
 ],
+"炒蛋": [
+"chǎo dàn",
+"scrambled eggs"
+],
 "炒面": [
 "chǎo miàn",
 "fried noodles"
@@ -7910,6 +8070,10 @@
 "炒鱿鱼": [
 "chǎo yóu yú",
 "to give somebody the sack"
+],
+"炒鸡蛋": [
+"chǎo jī dàn",
+"scrambled eggs"
 ],
 "炖": [
 "dùn",
@@ -8266,6 +8430,10 @@
 "王家": [
 "wáng jiā",
 "princely"
+],
+"玩儿": [
+"wán r",
+"to play; to have fun; to hang out"
 ],
 "玫瑰花": [
 "méi guī huā",
@@ -8645,7 +8813,7 @@
 ],
 "盒饭": [
 "hé fàn",
-"meal in a partitioned box"
+"boxed meal"
 ],
 "盖": [
 "gài",
@@ -8831,6 +8999,10 @@
 "zháo liáng",
 "to catch a cold"
 ],
+"着呢": [
+"zhe ne",
+"comes at the end of the sentence to indicate a strong degree; quite; rather"
+],
 "睡一觉": [
 "shuì yí jiào",
 "to have a sleep"
@@ -8858,6 +9030,10 @@
 "石像": [
 "shí xiàng",
 "stone statue"
+],
+"石头剪子布": [
+"shí tou jiǎn zi bù",
+"rock, paper, scissors"
 ],
 "石林": [
 "Shí lín",
@@ -9247,6 +9423,10 @@
 "guǎn lǐ",
 "to supervise; to manage; to administer"
 ],
+"箱": [
+"xiāng",
+"box; trunk; chest"
+],
 "米": [
 "mǐ",
 "metre; uncooked rice"
@@ -9370,6 +9550,10 @@
 "红楼梦": [
 "Hóng lóu mèng",
 "Dream of the Red Chamber"
+],
+"红油": [
+"hóng yóu",
+"chili oil"
 ],
 "红烧肉": [
 "hóng shāo ròu",
@@ -9565,7 +9749,11 @@
 ],
 "网络": [
 "wǎng luò",
-"network; Internet"
+"the internet, network"
+],
+"网路": [
+"wǎng lù",
+"the internet, network"
 ],
 "网页": [
 "wǎng yè",
@@ -9746,6 +9934,10 @@
 "肉骨茶": [
 "ròu gǔ chá",
 "pork rib soup with herbs"
+],
+"肠": [
+"cháng",
+"sausage; intestine"
 ],
 "肠粉": [
 "cháng fěn",
@@ -9947,6 +10139,10 @@
 "zhī ma jiàng",
 "sesame paste"
 ],
+"芫荽": [
+"yán sui",
+"coriander"
+],
 "花店": [
 "huā diàn",
 "flower shop"
@@ -9990,6 +10186,10 @@
 "苏州": [
 "Sū zhōu",
 "Suzhou"
+],
+"苞米": [
+"bāo mǐ",
+"corn"
 ],
 "苦": [
 "kǔ",
@@ -10114,6 +10314,10 @@
 "菜板": [
 "cài bǎn",
 "chopping board"
+],
+"菜花": [
+"cài huā",
+"cauliflower"
 ],
 "菠菜": [
 "bō cài",
@@ -10247,6 +10451,10 @@
 "dàn huáng",
 "egg yolk"
 ],
+"蛮": [
+"mán",
+"very, quite"
+],
 "蜗牛": [
 "wō niú",
 "snail"
@@ -10363,10 +10571,6 @@
 "xī běi",
 "northwest; Northwest China"
 ],
-"西南": [
-"xī nán",
-"southwest"
-],
 "西方": [
 "xī fāng",
 "the West; the Occident; Western countries"
@@ -10477,7 +10681,7 @@
 ],
 "计程车": [
 "jì chéng chē",
-"taxi; cab"
+"taxi"
 ],
 "计算器": [
 "jì suàn qì",
@@ -10695,6 +10899,10 @@
 "diào chá",
 "to investigate; survey"
 ],
+"调羹": [
+"tiáo gēng",
+"spoon"
+],
 "谈话": [
 "tán huà",
 "to talk; to have a conversation; talk"
@@ -10843,6 +11051,10 @@
 "gǎn",
 "to rush; to catch (a train)"
 ],
+"赶场": [
+"gǎn cháng",
+"to go to the country market"
+],
 "赶快": [
 "gǎn kuài",
 "quickly; at once"
@@ -10854,6 +11066,10 @@
 "赶紧": [
 "gǎn jǐn",
 "hurriedly; without delay"
+],
+"赶集": [
+"gǎn jí",
+"to go to the country market"
 ],
 "起到": [
 "qǐ dào",
@@ -11042,6 +11258,10 @@
 "辆": [
 "liàng",
 "(counts cars and bikes)"
+],
+"辈分": [
+"bèi fèn",
+"generation within a family"
 ],
 "输入": [
 "shū rù",
@@ -11263,6 +11483,10 @@
 "sù yùn",
 "express delivery"
 ],
+"逢": [
+"féng",
+"to meet by chance; to come across; to come along"
+],
 "逾期": [
 "yú qī",
 "after the deadline"
@@ -11366,6 +11590,10 @@
 "酒馆": [
 "jiǔ guǎn",
 "tavern"
+],
+"酥": [
+"sū",
+"flaky pastry; crunchy; limp"
 ],
 "酥油茶": [
 "sū yóu chá",
@@ -11751,6 +11979,14 @@
 "nán tí",
 "difficult problem"
 ],
+"集": [
+"jí",
+"country market; to gather; episode"
+],
+"集市": [
+"jí shì",
+"market; bazaar; fair"
+],
 "雨天": [
 "yǔ tiān",
 "rainy day; rainy weather"
@@ -11802,6 +12038,10 @@
 "青椒": [
 "qīng jiāo",
 "green pepper"
+],
+"青瓜": [
+"qīng guā",
+"cucumber"
 ],
 "青霉素": [
 "qīng méi sù",
@@ -12122,6 +12362,10 @@
 "高温": [
 "gāo wēn",
 "high temperature"
+],
+"鱼头": [
+"yú tóu",
+"fish head"
 ],
 "鱼片": [
 "yú piàn",

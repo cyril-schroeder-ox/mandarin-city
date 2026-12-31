@@ -3,7 +3,7 @@
    as they stand in the street. Nothing here is needed to grow up: rounds take no time in the game and words met only here
    are marked p. Data: src/pedia.py. An entry is [word, picture, English, clue or sentence, its English, city]. */
 const PICP={},ENTRY={};for(const s of PEDIA.sets)for(const e of s.items){if(e[1])PICP[e[0]]??=e[1];ENTRY[e[0]]??=e}
-const COMMON='常用 词',SAYS9='日常 说法',isCommon=s=>s.sh==COMMON||s.sh==SAYS9,SHELVES=[...new Set(PEDIA.sets.map(s=>s.sh))];
+const COMMON='常用 词',SAYS9='日常 说法',REGS8='南方 北方',isCommon=s=>s.sh==COMMON||s.sh==SAYS9||s.sh==REGS8,SHELVES=[...new Set(PEDIA.sets.map(s=>s.sh))];
 const SHELF_EN={吃喝:'Food and drink',家:'Home',自然:'Nature',城市:'City',人:'People',中国:'China',世界:'World',[COMMON]:'Common words',[SAYS9]:'Everyday expressions'};
 const got=w=>(G.sk[w]?.ok||0)>0,gotN=s=>s.text?s.items.filter(i=>G.tx?.[i[0]]).length:s.items.filter(e=>got(e[0])).length;
 const TEXTS=PEDIA.texts.map(t=>({...t,text:1}));
@@ -24,7 +24,7 @@ const clue=e=>`<div class="say"><p>${qz(e[3])}</p>${enOf(e[3],e[4])}</div>`;
 const pcard=e=>`<div class="reveal">${e[1]?`<span class="pic">${e[1]}</span>`:''}<b>${qz(e[0])}</b><div class="py">${pyHTML(DICT[e[0]][0])} <button class="ic" data-act="say" data-w="${esc(e[0])}" aria-label="Listen">${I.spk}</button></div><p>${esc(e[2])}</p></div>${clue(e)}`;
 
 /* ---------- a round ---------- */
-const others=(e,pool,key=x=>x[0])=>{const P=pool.filter(x=>x!=e&&!e[3].split(' ').includes(x[0])),k=P.filter(x=>readable(x[0])),o=three(e,k.length>5?k:P,key);return shuffle([e,...o])};
+const others=(e,pool,key=x=>x[0])=>{const P=pool.filter(x=>x!=e&&!twins8(x[0],e[0])&&!e[3].split(' ').includes(x[0])),k=P.filter(x=>readable(x[0])),o=three(e,k.length>5?k:P,key);return shuffle([e,...o])};
 async function askWords(top,e,pool,key){ANS=e;const a=await ask(top,others(e,pool,key).map(x=>[han(x[0])+gloss(x[0]),x,'tile']),{cls:'pics words low'});return mark(a==e,e[0],pcard(e))}
 const askClue=(e,pool)=>askWords(clue(e),e,pool),askPic=(e,pool)=>askWords(`<div class="line"><span class="pic">${e[1]}</span></div>`,e,pool.filter(x=>x[1]),x=>x[1]);
 const askGap=(e,pool)=>{const Z=e[3].split(' '),i=Z.indexOf(e[0]),a=Z.slice(0,i).join(' '),b=Z.slice(i+1).join(' ');return i<0?askSound(e):askWords(`<div class="say"><p>${a&&qz(a)}<span class="blank"></span>${b&&qz(b)}</p>${enOf(e[3],e[4])}</div>`,e,pool)};
@@ -60,10 +60,10 @@ const shelf=(h,en,L)=>`<h3>${qz(h)} <span>${en}</span></h3><div class="sets">${L
 function bookList(){const q=$('pq').value.trim().toLowerCase(),flat=s=>s.normalize('NFD').replace(/[\u0300-\u036f\s]/g,'').toLowerCase();for(const b of $('pt').children)b.setAttribute('aria-pressed',b.dataset.p==pTab);
  if(q){const L=Object.values(ENTRY).filter(e=>e[0].includes(q)||flat(DICT[e[0]][0]).startsWith(flat(q))||(' '+e[2].toLowerCase()).includes(' '+q)).slice(0,60);$('pl').innerHTML=L.length?`<div class="ents">${L.map(entCard).join('')}</div>`:'<p class="mute">Nothing here</p>';return}
  if(pTab=='map'){$('pl').innerHTML=mapSVG();const b=$('pl').firstChild;b.scrollLeft=b.scrollWidth*.42;b.scrollTop=b.scrollHeight*.2;return}
- $('pl').innerHTML=pTab=='topic'?noteShelves()+SHELVES.filter(h=>h!=COMMON).map(h=>shelf(h,SHELF_EN[h],PEDIA.sets.filter(s=>s.sh==h))).join('')+shelf('路上 的 字','Signs and texts',TEXTS)+shelf(COMMON,SHELF_EN[COMMON],PEDIA.sets.filter(s=>s.sh==COMMON))
+ $('pl').innerHTML=pTab=='topic'?noteShelves()+SHELVES.filter(h=>h!=COMMON&&h!=REGS8).map(h=>shelf(h,SHELF_EN[h],PEDIA.sets.filter(s=>s.sh==h))).join('')+shelf('路上 的 字','Signs and texts',TEXTS)+shelf(COMMON,SHELF_EN[COMMON],PEDIA.sets.filter(s=>s.sh==COMMON))
   :[...ORDER].sort((a,b)=>(b==G.stage)-(a==G.stage)).map(k=>[k,ageSets(k)]).filter(x=>x[1].length).map(([k,L])=>shelf(STAGES[k].name[0],STAGES[k].name[1],L)).join('')}
 const entCard=e=>`<button class="ent ${got(e[0])?'got':''}" data-e="${esc(e[0])}">${e[1]?`<span>${e[1]}</span>`:''}<b lang="zh-CN">${esc(e[0])}</b></button>`;
-function setPage(s){const n=gotN(s);page(`<h2>${s.pic} ${qz(s.zh)}</h2><p class="mute">${esc(s.en)}</p><div class="prog"><b>${n}</b> of ${s.items.length}<i><u style="width:${n/s.items.length*100}%"></u></i></div><button class="btn red wide" data-play="${s.k}">Play</button>${s.k[0]=='@'&&TOUR[s.k.slice(1)]?`<button class="btn wide trip11" data-trip="${s.k.slice(1)}">${ride(TOUR[s.k.slice(1)])} ${zt(plain('去 旅行'))}${visits(s.k.slice(1))?' ✓':''}</button>`:''}
+function setPage(s){if(s.sh==REGS8)return regPage();const n=gotN(s);page(`<h2>${s.pic} ${qz(s.zh)}</h2><p class="mute">${esc(s.en)}</p><div class="prog"><b>${n}</b> of ${s.items.length}<i><u style="width:${n/s.items.length*100}%"></u></i></div><button class="btn red wide" data-play="${s.k}">Play</button>${s.k[0]=='@'&&TOUR[s.k.slice(1)]?`<button class="btn wide trip11" data-trip="${s.k.slice(1)}">${ride(TOUR[s.k.slice(1)])} ${zt(plain('去 旅行'))}${visits(s.k.slice(1))?' ✓':''}</button>`:''}
  ${s.text?`<div class="signs">${s.items.map(i=>`<div class="${G.tx?.[i[0]]?'got':''}"><p>${qz(i[0])}</p><button class="en" data-en="${esc(i[1])}">EN</button></div>`).join('')}</div>`:`<div class="ents">${s.items.map(entCard).join('')}</div>`}`,bookHome)}
 function openBook(){sheet('','tall');inBook=true;bookHome()}
 $('sheet').addEventListener('click',e=>{if(!inBook)return;const t=q=>e.target.closest(q);if(t('.back')){sheetUp&&sheetUp();return}if(t('[data-review]')){const s=review();closeAll();pedRound(s);return}

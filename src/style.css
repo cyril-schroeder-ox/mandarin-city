@@ -335,3 +335,9 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .rev8 .cue{margin:0 0 22px}.rev8 .cue .mj{white-space:nowrap;font-size:min(12vh,24vw,96px,calc((min(100vw,560px) - 72px)/var(--n)));min-width:min(66vw,300px);min-height:min(23vh,220px)}.rev8 .cue .mj.long{white-space:nowrap;min-height:min(19vh,190px);font-size:min(7vh,14vw,54px,calc((min(100vw,560px) - 100px)/var(--n)))}
 .rev8 .cue .mj.two8{white-space:normal;max-width:calc(var(--n)*1em + 40px)}.rs9 .xl8{margin-bottom:12px}
 .noart #body:has(.fc9,.ime9,.ear9)>.hand{margin-right:58px}
+/* Two words for one thing (85-regions.js). */
+.reg8{display:grid;gap:10px;text-align:center}.rt8{margin:0;font-size:19px;font-weight:600}.two8r{display:grid;grid-template-columns:1fr 1fr;gap:8px}.rg8{border:1.5px solid var(--line);border-radius:14px;padding:10px 4px;display:grid;gap:4px;justify-items:center;align-content:start}.rg8 b{font:700 clamp(22px,8vw,34px)/1.3 var(--zf);white-space:nowrap}.rg8 .py{font-size:15px}
+.area8{font-style:normal;font-weight:600;font-size:15px;line-height:1.2;color:var(--new);display:grid}.area8 small{font-weight:400;color:inherit;font-size:12.5px}.area8.all{color:inherit}
+.rq8{text-align:center;margin:6px 0 10px;font-size:19px}
+.rgs8{display:grid;gap:8px;margin-top:14px}.rgr8{display:grid;grid-template-columns:34px 1fr 1fr;gap:6px;align-items:center;text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;background:none;color:inherit;font:inherit;cursor:pointer}.rgr8.got{border-color:#3f9d63}.rgr8 i{font-style:normal;font-size:24px}.rgr8 span{display:grid;min-width:0}.rgr8 b{font-size:clamp(17px,5.6vw,22px);font-weight:600;white-space:nowrap}.rgr8 small{opacity:.7}
+.loc12 small{display:flex;align-items:center;gap:4px}

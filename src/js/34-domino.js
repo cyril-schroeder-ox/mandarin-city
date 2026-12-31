@@ -15,7 +15,7 @@ ARCADE.domino={zh:'多米诺',en:'Dominoes',pic:'🎲',async play(){const LEN=[8
   /* Stones that never fit keep the hand at four to the end. */
   const spare=rest.slice(0,3).map((w,i)=>[w,rest[(i+1)%rest.length]]).filter(s=>s[1]&&s[0]!=s[1]),hand=[];const draw=()=>{while(hand.length<4&&(deck.length||spare.length))hand.push(deck.length?deck.shift():spare.shift())};draw();
   while(train.length<=len){at++;of++;const w=train.at(-1)[1],right=hand.find(s=>s[0]==w);art('domino',null,{train:train.slice(),en});ANS=right;
-   const s=await ask(hudline(qz('多米诺'),`${at}/${LEN[0]+LEN[1]}`)+stone(train.at(-1)[0],w,en,'end'),shuffle(hand).map(x=>[stone(x[0],x[1],en),x,'tile']),{cls:'doms'}),ok=s==right;seen.push(w);if(ok){n++;usedP(w)}else missP(w);await mark(ok,'',duo(w,s[0]));
+   const s=await ask(hudline(qz('多米诺'),`${at}/${LEN[0]+LEN[1]}`)+stone(train.at(-1)[0],w,en,'end')+(at>1?'':how8('Tap the stone that begins with this word.')),shuffle(hand).map(x=>[stone(x[0],x[1],en),x,'tile']),{cls:'doms'}),ok=s==right;seen.push(w);if(ok){n++;usedP(w)}else missP(w);await mark(ok,'',duo(w,s[0]));
    hand.splice(hand.indexOf(right),1);train.push(right);draw()}
   art('domino',null,{train,en});await dwell('')}
  return {n,of,html:wordList(seen).replace(/class="z new"/g,'class="z"')}}};

@@ -20,7 +20,7 @@ async function fiveDay(){const F=five();if(!F.s)F.s=1;
     const L=shuffle(W);while(L.length){const w=L.shift(),{right,show}=await tileAsk(w,false,fiveRow(1),miss);save();if(right){$('body').innerHTML=fiveRow(1)+show;await dwell(w)}else{miss.add(w);L.push(w);await tell(fiveRow(1)+show)}}}await radDay(F);F.s=2;save()});if(F.s<2)return}
  if(F.s==2){const k=F.k=F.k||fiveGame(),n=G.best?.[k]?.n||0;await playGame(k);if((G.best?.[k]?.n||0)==n)return;F.s=3;save()}
  if(F.s==3)return scene('today',async()=>{art('dayat',stage().look,'|'+skyHour());const W=newSince();recapped(W);F.s=4;save();ANS=null;
-   await tell(`<div class="reveal hello10"><b>${qz('今天 完成 了 ！','Done for today!')}</b><p class="fire10">🔥 ${streak()}-day streak</p>${F.of?`<p>${F.first} of ${F.of} right the first time</p>`:''}<p><b class="n9">${knownN()}</b> words known${W.length?`, ${W.length} of them new`:''}</p></div>${F.co&&G.co[F.co]?`<p class="can8c">✓ You can now ${esc(you8(COK[F.co].can))}</p>`:''}${weekRow()}${chips(W.slice(-9))}`,'Next');await tale()}).then(revDot)}
+   await tell(`<div class="reveal hello10"><b>${qz('今天 完成 了 ！','Done for today!')}</b><p class="fire10">🔥 ${streak()}-day streak</p>${F.of?`<p>${F.first} of ${F.of} right the first time</p>`:''}<p>You’ve seen <b class="n9">${knownN()}</b> words${W.length?`, ${W.length} of them new`:''}</p></div>${F.co&&G.co[F.co]?`<p class="can8c">✓ You can now ${esc(you8(COK[F.co].can))}</p>`:''}${weekRow()}${chips(W.slice(-9))}`,'Next');await tale()}).then(revDot)}
 
 /* ---------- recap ----------
    After a dozen new words (rc marks those already shown), between two scenes: the words, how many are known in all, and a very quick recall of some. */
@@ -30,7 +30,7 @@ if(!G.rc){recapped(newSince());G.rc=1}
 const recapDue=()=>!window.noSuggest&&!$('scene').classList.contains('on')&&!$('sheet').classList.contains('on')&&newSince().length>=RECAP;
 const chips=W=>W.length?`<div class="chips9">${W.map(w=>`<div>${qz(w)}<span class="py">${pyHTML(DICT[w][0])}</span></div>`).join('')}</div>`:'';
 const recap=()=>scene('today',async()=>{const W=newSince().slice(0,20);recapped(W);save();$('scene').classList.add('noart');ANS=0;
- const later=await ask(`<div class="reveal hello10 rec9"><b>${W.length} new words</b><p>You know <b class="n9">${knownN()}</b> words now</p></div>${chips(W)}`,[['Not now',1,'tile']],{bar:'<button class="btn red wide" data-next>Quick recall</button>',cls:'alt9',menu:1});if(later)return;
+ const later=await ask(`<div class="reveal hello10 rec9"><b>${W.length} new words</b><p>You’ve seen <b class="n9">${knownN()}</b> words</p></div>${chips(W)}`,[['Not now',1,'tile']],{bar:'<button class="btn red wide" data-next>Quick recall</button>',cls:'alt9',menu:1});if(later)return;
  const L=shuffle(W).slice(0,6),miss=new Set();let n=0;for(const [i,w] of L.entries()){const top=`<div class="score"><span></span><span>${i+1}/${L.length}</span></div>`,{right,show}=await tileAsk(w,false,top,miss);save();if(right){n++;$('body').innerHTML=top+show;await dwell(w)}else await tell(top+show)}
  toast(`${n} of ${L.length} right`)});
 

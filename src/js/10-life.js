@@ -92,8 +92,30 @@ const wordTest=(w,pool)=>!PIC[w]?wordToPinyin(w):G.sk[w]?.ok>0&&Math.random()<.6
 
 /* A picture to tap: hit(x,y,W,H) gives the name of what is there, or nothing. */
 let artHit=null;
-function askArt(top,hit){ask(top,[]);return new Promise((res,rej)=>{const end=f=>v=>{artHit=null;f(v)};askRes={pick(){},next(){},leave:()=>end(rej)(LEFT)};artHit={hit,res:k=>{askRes=null;closeWord();end(res)(k)}}})}
-ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRect(),k=artHit.hit(e.clientX-r.left,e.clientY-r.top,r.width,r.height);if(k!=null)artHit.res(k)/* 0 is a place too */});
+/* o.end: a last touch after all the work is done. It has a button to go on without it, and the cross ends the game as finished. */
+function askArt(top,hit,o={}){document.querySelector('.taps9')?.remove();ask(top,[],o.end?{bar:`<button class="btn red wide" data-next>${o.end}</button>`}:{});return new Promise((res,rej)=>{const end=f=>v=>{artHit=null;f(v)};askRes={pick(){},next(){if(o.end)end(res)(null)},leave:()=>{if(o.end){quit9=true;end(res)(null)}else end(rej)(LEFT)}};artHit={hit,res:k=>{askRes=null;closeWord();end(res)(k)}};handIn(tapPts)})}
+/* Whoever does nothing for a while, counted from the last tap or the end of the voice, sees a hand make the kind of move that is meant. It visits several places,
+   so that it does not say which one is right; where only one is left, it points to that. pts gives the places on the screen; line: it draws, instead of tapping. */
+/* seconds, seconds more for each character on the page, at most */
+const HAND9={wait:8,each:.5,most:30};let handT=0,handAt=0;addEventListener('pointerdown',()=>{handAt=performance.now();document.querySelector('.hand9')?.remove()},true);
+function handIn(pts,line){clearInterval(handT);document.querySelector('.hand9')?.remove();const me=askRes,n=($('body').textContent.match(HANS)||[]).join('').length,ms=window.hand9s??Math.min(HAND9.most,HAND9.wait+n*HAND9.each)*1000;handAt=performance.now();
+ handT=setInterval(()=>{if(askRes!==me){clearInterval(handT);document.querySelector('.hand9')?.remove();return}if($('pop').classList.contains('on')||document.hidden||talking9()){handAt=Math.max(handAt,performance.now());return}if(performance.now()-handAt<ms)return;const P=pts();if(!P.length)return;handAt=performance.now()+P.length*(line?500:1100);showHand(P,line)},250)}
+function tapPts(){const r=ac.getBoundingClientRect(),L=artHit?tapSpots():[];return (L.length>4?shuffle(L).slice(0,4):L).map(([x,y])=>[x+r.left,y+r.top]).sort((a,b)=>b[1]-a[1])}
+function showHand(P,line){document.querySelector('.hand9')?.remove();const h=document.createElement('div');h.className='hand9';h.textContent='👆';$('scene').append(h);const K=[],at=([x,y],s)=>`translate(${x-22}px,${y-4}px) scale(${s})`,n=P.length;P.forEach((p,i)=>{if(line)K.push({transform:at(p,.9),opacity:1,offset:.08+i/n*.84});else for(const [d,s] of [[.45,1.1],[.6,.82],[.75,1.1]])K.push({transform:at(p,s),opacity:1,offset:(i+d)/n})});
+ h.animate([{transform:at(P[0],1.1),opacity:0,offset:0},...K,{transform:at(P[n-1],1.1),opacity:0,offset:1}],{duration:n*(line?500:1100),easing:'ease-in-out'}).onfinish=()=>h.remove()}
+/* A task that was left with the cross is not asked for again on the same day; what it is about can still be opened. */
+function putOff9(k){if(!G.todo?.includes(k)||G.req?.k!=k)return;G.todo=G.todo.filter(x=>x!=k);G.req=null;hud();setTimeout(plan,500*PACE)}
+/* Pictures are tapped, not dragged: whoever drags has chosen where the finger went down. A tap beside everything shows what can be tapped. */
+let artGo=null;const artXY=(x,y)=>{const r=ac.getBoundingClientRect();return [x-r.left,y-r.top,r.width,r.height]},artPick=(x,y)=>{const k=artHit.hit(...artXY(x,y));if(k!=null)artHit.res(k)/* 0 is a place too */;else showTaps()};
+ac.addEventListener('pointerdown',e=>{artGo=artHit?{x:e.clientX,y:e.clientY,h:artHit,far:false}:null;if(artHit)try{ac.setPointerCapture(e.pointerId)}catch(_){}});
+ac.addEventListener('pointermove',e=>{if(artGo&&Math.hypot(e.clientX-artGo.x,e.clientY-artGo.y)>24)artGo.far=true});
+/* a touch the phone takes back, for a swipe from the edge, is no answer */ac.addEventListener('pointercancel',()=>{artGo=null});ac.addEventListener('pointerup',()=>{const g=artGo;if(g?.far&&g.h==artHit&&curArt?.[0]!='shadow9'){artGo={gone:true};artPick(g.x,g.y)}});
+ac.addEventListener('click',e=>{const g=artGo;artGo=null;if(artHit&&!g?.gone)artPick(e.clientX,e.clientY)});
+/* Every place that answers a tap, found by trying: a ring in the middle of each. */
+function tapSpots(){const [,,W,H]=artXY(0,0),st=10,nx=Math.ceil(W/st),ny=Math.ceil(H/st),K=Array.from({length:nx*ny},(_,i)=>{const k=artHit.hit((i%nx+.5)*st,((i/nx|0)+.5)*st,W,H);return k==null?null:k}),done=new Set(),out=[];
+ for(let i=0;i<K.length;i++){if(K[i]==null||done.has(i))continue;const L=[i];done.add(i);for(let j=0;j<L.length;j++){const c=L[j],x=c%nx;for(const d of [c-nx,c+nx,x?c-1:-1,x<nx-1?c+1:-1])if(d>=0&&d<K.length&&K[d]===K[i]&&!done.has(d)){done.add(d);L.push(d)}}
+  if(L.length<4)continue;const mx=L.reduce((s,c)=>s+c%nx,0)/L.length,my=L.reduce((s,c)=>s+(c/nx|0),0)/L.length,b=L.reduce((a,c)=>Math.hypot(c%nx-mx,(c/nx|0)-my)<Math.hypot(a%nx-mx,(a/nx|0)-my)?c:a);out.push([(b%nx+.5)*st,((b/nx|0)+.5)*st])}return out}
+function showTaps(){document.querySelector('.taps9')?.remove();const L=tapSpots();if(!L.length)return;const r=ac.getBoundingClientRect(),d=document.createElement('div');d.className='taps9';d.style.cssText=`left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px`;d.innerHTML=L.map(([x,y])=>`<i style="left:${x}px;top:${y}px"></i>`).join('')+`<b>${L.length>1?'Tap one of the rings':'Tap the ring'}</b>`;$('scene').append(d);setTimeout(()=>d.remove(),1800)}
 const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
 
 /* ---------- days in the calm stages ---------- */

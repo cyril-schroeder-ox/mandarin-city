@@ -66,7 +66,8 @@ function touch(o){const r=G.req;if(callsMe(o))return babyGo(r.k);if(r&&r.w==o.w)
   return babyGo(r.k)}
  if(r&&r.kind!='show')r.bad=(r.bad||0)+1;
  sheet(card(o.w)+(o.go?`<button class="btn red wide" id="ogo">${han({meal:'吃饭',bath:'洗澡',book:'看 书',blocks:'玩 积木',toys:'看 动物',sky:'看 外边',dress:'穿 衣服',sleep:'睡觉'}[o.go]||CALM9[o.go][3])}</button>`:''));if(o.go)$('ogo').onclick=()=>{closeSheet();babyGo(o.go)}}
-function babyGo(k){if(CALM9[k])return calmPlay(k);return ({meal,bath,toys,sky:window1,dress:dressing,book:storybook,blocks:async()=>{const n=G.d;await mahjong();done('blocks')},积木:()=>babyGo('blocks'),table:()=>babyGo('blocks'),sleep:()=>scene('bed',async()=>{art('night');await sleep()}),party:birthday})[k]()}
+function babyGo(k){leftEarly=false;const p=babyGo9(k);p?.then?.(()=>{if(leftEarly)putOff9(k)});return p}
+function babyGo9(k){if(CALM9[k])return calmPlay(k);return ({meal,bath,toys,sky:window1,dress:dressing,book:storybook,blocks:async()=>{const n=G.d;await mahjong();done('blocks')},积木:()=>babyGo9('blocks'),table:()=>babyGo9('blocks'),sleep:()=>scene('bed',async()=>{art('night');await sleep()}),party:birthday})[k]()}
 
 /* Meal: someone names a food, or shows one. */
 const foodSay=w=>`宝宝 ， ${w=='水'||w=='牛奶'?'喝':'吃'} ${w} ！`;

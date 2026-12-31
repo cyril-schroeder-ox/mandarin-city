@@ -357,3 +357,7 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .sf8 .z8c{font:600 27px/1.45 var(--zf);text-align:center;margin:0}.sf8 .e8c{font-size:20px;text-align:center}.sf8 .py{text-align:center;margin-top:6px}.pat9s i{font-style:normal;color:var(--mute);display:block;margin-top:4px}
 .noart #body:has(.co8h,.co9q){padding-top:16px}.score.co8h{padding-right:52px;min-height:36px;align-items:center}.co8h+.say{margin-top:14px}.noart #body:has(.co9q)>.say:first-child{padding-right:56px}
 .sf8 .ic{display:block;margin:8px auto 0}
+
+.taps9{position:fixed;z-index:2;pointer-events:none;animation:taps9 1.8s ease both}.taps9 i{position:absolute;width:38px;height:38px;margin:-19px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 3px #c8281f}.taps9 b{position:absolute;left:50%;bottom:-28px;transform:translateX(-50%);background:#c8281f;color:#fff;border-radius:16px;padding:6px 14px;font-size:15px;white-space:nowrap}
+@keyframes taps9{0%{opacity:0}12%,75%{opacity:1}100%{opacity:0}}
+.hand9{position:fixed;left:0;top:0;z-index:3;width:44px;font-size:40px;line-height:44px;text-align:center;pointer-events:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.5));transform-origin:50% 0}

@@ -41,7 +41,7 @@ function art(place,who,extra){curArt=[place,who,extra];paintArt()}
 let curArt=null;
 /* A sentence with a known English gets a button for it, unless it is a choice or has one already. */
 const enBtn=e=>`<button class="en" data-en="${esc(e)}">EN</button>`;
-function addEN(root){for(const s of root.querySelectorAll('.zh[data-tr]')){if(!/[。！？]\s*$/.test(s.textContent)||s.closest('button,.row,.tile,.say,.goal9,.msgs,h1,h2,h3,summary')||s.parentElement.querySelector(':scope>.en,:scope>.hint')||s.closest('.board1,.slip')?.parentElement.querySelector('.en'))continue;s.insertAdjacentHTML('afterend',enBtn(s.dataset.tr))}hearAll9(root)}
+function addEN(root){for(const s of root.querySelectorAll('.zh[data-tr]')){if(!/[。！？]\s*$/.test(s.textContent)||s.closest('button,.row,.tile,.say,.goal9,.msgs,h1,summary')||s.parentElement.querySelector(':scope>.en,:scope>.hint')||s.closest('.board1,.slip')?.parentElement.querySelector('.en'))continue;s.insertAdjacentHTML('afterend',enBtn(s.dataset.tr))}hearAll9(root)}
 /* The picture gives way when a screen would not fit: nobody should have to scroll to reach the button. It stays small for the rest of the scene,
    except when the picture itself is what to tap. */
 let artH=0;

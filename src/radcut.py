@@ -12,6 +12,7 @@ from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.recordingPen import DecomposingRecordingPen
 BASE=934   # the baseline, in thousandths from the top, where the browser and PIL put it
 PARTS={tuple(l.split(':')[0].split()):[int(x) for x in l.split(':')[1].split()] for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'data/radparts.txt'),encoding='utf8') if l[0]!='#'}   # looked through by eye; what is not there is matched
+LATE={l.split(':')[0] for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'data/radparts.txt'),encoding='utf8').read().split('# set by hand')[1].split('\n')[1:]}
 from shapely.geometry import box
 from shapely.ops import unary_union
 AL=''.join(chr(i) for i in range(33,127) if chr(i) not in '\\<"\'`$&~|');N=len(AL)-1
@@ -80,20 +81,22 @@ class Cut:
         s.shp[c]=out;return out
     def cut(s,c,f):
         """Returns the region and the boxes of both parts in percent, and how much of the ink lies in a piece both parts share."""
-        ids=s.strokes(c,f)
-        if not ids or c not in s.G: return None
-        g=s.G[c];n=len(g['strokes']);rest=[i for i in range(n) if i not in ids]
-        if not rest: return None
+        known=(c,f) in PARTS;ids=known or s.strokes(c,f)
+        if not ids or not known and c not in s.G: return None
+        g=s.G.get(c)
+        if not known and len(g['strokes'])<=len(ids): return None
         T=s.shapes(c);K=np.any(T,axis=0)
-        if c not in s.laid: s.laid[c]=s.lay(g,K)
-        L=s.laid[c];kd=[];red=[]
-        for i,l in enumerate(L):
-            d=np.r_[0,np.cumsum(np.hypot(*np.diff(l,axis=0).T))];t=np.arange(0,d[-1]+1,2);kd.append(np.c_[np.interp(t,d,l[:,0]),np.interp(t,d,l[:,1])]);red+=[i in ids]*len(t)
-        tr=cKDTree(np.concatenate(kd));red=np.array(red);many=np.sum(T,axis=0);R=np.zeros_like(K);s.doubt=[]
-        for m in T:
-            u=m&(many==1);u=u if u.sum()>.2*m.sum() else m;ys,xs=np.where(u);v=red[tr.query(np.c_[xs,ys])[1]].mean()   # how much of the outline lies nearest to strokes of the radical
-            s.doubt.append(round(float(v),2));R|=m if v>.5 else False
-        if (c,f) in PARTS: s.doubt=[float(i in PARTS[c,f]) for i in range(len(T))];R=np.any([m for m,v in zip(T,s.doubt) if v>.5],axis=0)
+        if not known and c not in s.laid: s.laid[c]=s.lay(g,K)
+        R=np.zeros_like(K);s.doubt=[]
+        if not known:
+            L=s.laid[c];kd=[];red=[]
+            for i,l in enumerate(L):
+                d=np.r_[0,np.cumsum(np.hypot(*np.diff(l,axis=0).T))];t=np.arange(0,d[-1]+1,2);kd.append(np.c_[np.interp(t,d,l[:,0]),np.interp(t,d,l[:,1])]);red+=[i in ids]*len(t)
+            tr=cKDTree(np.concatenate(kd));red=np.array(red);many=np.sum(T,axis=0)
+            for m in T:
+                u=m&(many==1);u=u if u.sum()>.2*m.sum() else m;ys,xs=np.where(u);v=red[tr.query(np.c_[xs,ys])[1]].mean()   # how much of the outline lies nearest to strokes of the radical
+                s.doubt.append(round(float(v),2));R|=m if v>.5 else False
+        else: s.doubt=[float(i in PARTS[c,f]) for i in range(len(T))];R=np.any([m for m,v in zip(T,s.doubt) if v>.5],axis=0)
         shared=(R&np.any([m for m,v in zip(T,s.doubt) if v<=.5] or [np.zeros_like(K)],axis=0)).sum()
         O=K&~R
         if not R.any() or not O.any(): return None

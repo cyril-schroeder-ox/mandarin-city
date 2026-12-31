@@ -38,6 +38,8 @@ def place(c,f,deep=3):
             return 'o' if i==0 and t[0]!='⿻' else 'm'
     return ''
 LIKE={'⺼':'月','⺶':'羊','⺷':'羊','訁':'讠','⻗':'雨','⻌':'辶','西':'覀'}
+# Every form needs a character to be seen in: radical: {form: characters}
+SHOW={64:{'龵':'看'},93:{'⺧':'告靠'},18:{'⺈':'角争色负'},78:{'歺':'餐'},58:{'彑':'缘','彐':'录'},123:{'⺶':'着差羞','⺷':'美羡'},49:{'已':'已'},43:{'兀':'元'},16:{'𠘨':'凤凰'},5:{'⺄':'飞气'},4:{'乀':'八人'},157:{'足':'促捉'},96:{'玉':'宝国'},122:{'⺳':'罕'}}
 out=[];lost=[]
 for l in open(os.path.join(HERE,'data/radicals.txt'),encoding='utf8'):
     if l[0]=='#' or not l.strip(): continue
@@ -52,6 +54,7 @@ for l in open(os.path.join(HERE,'data/radicals.txt'),encoding='utf8'):
         r=D[c]['radical'];t=tree(D[c]['decomposition'])
         f=next((x for x in cand if x==r),None) or next((x for x in cand if holds(t,x)),None)
         if n==96 and f=='王' and place(c,f)!='l': f='王'
+        f=f or next((b for x,b in LIKE.items() if b in cand and (x==r or holds(t,x))),None)
         if not f: lost.append((n,m,c,r,D[c]['decomposition']));continue
         p=place(c,f);pos[p]+=1;e=D[c].get('etymology',{})
         by.setdefault(f,[]).append([c,p,1 if e.get('semantic') in cand or e.get('semantic')==LIKE.get(f) else 0])
@@ -71,13 +74,17 @@ for x in out:
     for a,b in LIKE.items():
         if a in x['by']: x['by'][b]=x['by'].get(b,[])+x['by'].pop(a) if b!='羊' or b in x['by'] else x['by'].pop(a)
     if x['n']==157: x['by']['𧾷']=[c for c in x['by']['足'] if c[1]=='l'];x['by']['足']=[c for c in x['by']['足'] if c[1]!='l']
+    # examples set by hand, by the shape that is printed; some stand under another radical and only show the form
+    for f,cs in SHOW.get(x['n'],{}).items():
+        for g in list(x['by']): x['by'][g]=[e for e in x['by'][g] if e[0] not in cs or g==f]
+        old={e[0]:e for e in x['by'].get(f,[])};x['by'][f]=[old.get(c,[c,place(c,f) or dict(x['forms']).get(f,'')[:1],0]) for c in cs if c in D]+[e for e in x['by'].get(f,[]) if e[0] not in cs]
     # the dictionary writes 牛 where 牜 is printed: a form named for one place takes what stands there
     for f,p in x['forms']:
         if p and not x['by'].get(f) and x['by'].get(x['m']): x['by'][f]=[c for c in x['by'][x['m']] if c[1]==p[0]];x['by'][x['m']]=[c for c in x['by'][x['m']] if c[1]!=p[0]]
     x['by']={k:v for k,v in x['by'].items() if v}
 STROKE=[1,2,3,4,5,6,8]   # hardly any meaning: only after the useful ones
 order=sorted(out,key=lambda x:(-(x['count']/6 if x['n'] in STROKE else x['count']),x['n']))
-TR='糹訁釒飠襾靑'
+TR='糹訁釒飠襾靑⺻尣'
 CUT=radcut.Cut(os.path.dirname(mm),D,tree)
 ALSO={'月':['⺼'],'羊':['⺶','⺷'],'讠':['訁'],'雨':['⻗'],'辶':['⻌'],'覀':['西'],'牜':['牛'],'𧾷':['足'],'王':['王','玉'],'⺮':['竹'],'艹':['艸'],'⺗':['小','心'],'⺧':['牛'],'龵':['手']}
 CACHE='/tmp/radcut.json';CUTS={tuple(k.split()):v for k,v in (json.load(open(CACHE)) if os.path.exists(CACHE) else {}).items()}
@@ -172,6 +179,8 @@ for x,g in zip(order,game):
         own.setdefault(str(x['n']),{}).setdefault(f,[]).append(c+r[0])
 json.dump({n:{f:' '.join(L) for f,L in F.items()} for n,F in own.items()},open(os.path.join(HERE,'data/radown.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 print('own radical',sum(len(L) for F in own.values() for L in F.values()),'not found',len(none),' '.join(none))
+print('lost',[(m,c) for _,m,c,_,_ in lost])
+print('forms without an example',' '.join(x['m']+f[0] for x in game for f in x['f'] if f[1]!='t' and not f[3]))
 print(len(game),'radicals,',len(used),'characters; without examples:',''.join(x['m'] for x in game if not any(f[3] for f in x['f'])))
 print([(g['m'],g['nm']) for g in game if g['nm']])
 print(''.join(g['m'] for g in game))

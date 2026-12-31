@@ -4,8 +4,8 @@
 1|一|||yī|one||A single stroke. Dictionaries file simple characters under it; it carries no meaning there.|
 2|丨|||gǔn|vertical stroke|竖|Only a stroke, no meaning of its own.|
 3|丶|||zhǔ|dot|点|Only a stroke, no meaning of its own.|
-4|丿||乀 ⺄|piě|slanting stroke|撇|Only a stroke, no meaning of its own.|
-5|乙||乚:r 乛:t|yǐ|second; bent stroke|折||
+4|丿||乀|piě|slanting stroke|撇|Only a stroke, no meaning of its own.|
+5|乙||乚:r 乛:t ⺄:o|yǐ|second; bent stroke|折||
 6|亅|||jué|hook|竖钩|Only a stroke, no meaning of its own.|
 7|二|||èr|two|||
 8|亠|||tóu|lid|点横头||
@@ -16,7 +16,7 @@
 13|冂|||jiōng|open border|同字框||
 14|冖|||mì|cover|秃宝盖|Without the dot; with it, 宀, it is a roof.|
 15|冫|||bīng|ice|两点水|Two drops are ice, three (氵) are water.|冻凉凝冰
-16|几|||jī|small table|几字头|As a word it means "how many".|
+16|几||𠘨:o|jī|small table|几字头|As a word it means "how many".|
 17|凵|||kǎn|open box|凶字框||
 18|刀||刂:r ⺈:t|dāo|knife|刂 立刀旁; 刀 刀字底||割剪刺削剑切
 19|力|||lì|strength|力字旁||
@@ -123,7 +123,7 @@
 120|糸||纟:l 糹:l|sī|silk; thread|纟 绞丝旁; 糸 系字底||线绳纱织绣绸绒缝纺
 121|缶|||fǒu|jar|缶字旁||缸罐
 122|网||罒:t ⺳:t|wǎng|net|罒 四字头||
-123|羊||⺶:t ⺷:t|yáng|sheep|羊字头||羔群
+123|羊||⺶:o ⺷:t|yáng|sheep|羊字头||羔群
 124|羽|||yǔ|feather|羽字旁||翅翼翔
 125|老||耂:t|lǎo|old|耂 老字头||
 126|而|||ér|and; beard|||
@@ -173,7 +173,7 @@
 170|阜||阝:l|fù|hill|阝 左耳旁|On the left, 阝 is a hill; on the right it is a town, radical 163.|陡陵
 171|隶|||lì|to catch; servant|||
 172|隹|||zhuī|short-tailed bird|隹字旁||雀雁
-173|雨||⻗:t|yǔ|rain|雨字头||霜雹雾雷霞露
+173|雨|||yǔ|rain|雨字头||霜雹雾雷霞露
 174|青|靑||qīng|blue-green|||
 175|非|||fēi|not|||
 176|面|靣||miàn|face|||
@@ -182,7 +182,7 @@
 179|韭|||jiǔ|chives|||
 180|音|||yīn|sound|||
 181|页|頁||yè|head; page|页字旁|In characters it is a head; as a word, a page.|额颈颊
-182|风|風|𠘨|fēng|wind|风字旁||飘飙
+182|风|風||fēng|wind|风字旁||飘飙
 183|飞|飛||fēi|to fly|||
 184|食||饣:l 飠:l|shí|food; to eat|饣 食字旁||饼馒饥饺饱馅
 185|首|||shǒu|head|||

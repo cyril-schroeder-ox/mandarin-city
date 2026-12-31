@@ -1142,7 +1142,7 @@ ARTS.flat=(c,W,H)=>{const n=G.t>18.5*60||G.t<6*60;c.fillStyle=n?'#3b4163':'#f0d9
 const drawFlat=()=>art('flat');
 
 /* Words, pinyin and English in columns; where these would not fit side by side, the English goes below. */
-const long8=ws=>{const m=f=>Math.max(0,...ws.map(f));return m(w=>w.length>4?w.length*21:w.length*21.5)+m(w=>DICT[w][0].length*9.2)+m(w=>Math.max(...DICT[w][1].split(/[\s-]+/).map(x=>x.length))*8)+28>Math.min(innerWidth,500)-26};
+const long8=ws=>{const m=f=>Math.max(0,...ws.map(f));return m(w=>w.length>4?w.length*21:w.length*21.5)+m(w=>DICT[w][0].length*9.2)+m(w=>Math.max(...DICT[w][1].split(/[\s-]+/).map(x=>x.length))*8.6)+44>Math.min(innerWidth,500)-26};
 const wordList=ws=>`<div class="wl${long8(ws)?' fl8':''}">${ws.map(w=>`<div><span>${zh(w)}</span><span class="py">${pyHTML(DICT[w][0])}</span><i>${esc(DICT[w][1])}</i></div>`).join('')}</div>`;
 
 /* ---------- days ---------- */
@@ -1186,7 +1186,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version c47d0d2</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 90f46c6</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;localStorage.removeItem(ALT);save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 

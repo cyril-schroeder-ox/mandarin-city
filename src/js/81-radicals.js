@@ -5,25 +5,33 @@
    characters stand under it, f [form, main/variant/traditional, place, examples], g characters whose meaning it gives away, written like examples, b what it is put together
    with, a the characters under it, i characters it can be seen in. An example is a character, the place of the radical in it (a capital when the radical
    carries the meaning). After the examples of a form: how far it lies from the middle, a character to take its picture from, and the box of the rest of
-   that character. z: the outline of the radical in each example (radcut.py). G.rd: due dates by key. */
-const RDATA=__RADS__,RDI={},RDF={},NRMAX=10;for(const r of RDATA){r.k='部'+r.n;RDI[r.k]=r;for(const f of r.f)(RDF[f[0]]=RDF[f[0]]||[]).push(r);r.Z={};for(const s of r.z.split(' '))if(s){const c=[...s][0];r.Z[c]=s.slice(c.length)}const cut=(t,f)=>t.split(' ').filter(Boolean).map(s=>{const [c,p]=[...s];return {c,p:p.toLowerCase(),m:p!='-'&&p!=p.toLowerCase(),z:r.Z[c],f}});r.x=r.f.flatMap(f=>cut(f[3],f[0]));r.gx=cut(r.g,'')}
+   that character. z: the outline of the radical in each example (radcut.py), o: by form, the same for all other characters with a card. G.rd: due dates by key. */
+const RDATA=__RADS__,RDI={},RDF={},NRMAX=10;for(const r of RDATA){r.k='部'+r.n;RDI[r.k]=r;for(const f of r.f)(RDF[f[0]]=RDF[f[0]]||[]).push(r);r.Z={};for(const s of r.z.split(' '))if(s){const c=[...s][0];r.Z[c]=s.slice(c.length)}r.O={};for(const f in r.o)for(const s of r.o[f].split(' ')){const c=[...s][0];r.O[c]=f;r.Z[c]=r.Z[c]||s.slice(c.length)}const cut=(t,f)=>t.split(' ').filter(Boolean).map(s=>{const [c,p]=[...s];return {c,p:p.toLowerCase(),m:p!='-'&&p!=p.toLowerCase(),z:r.Z[c],f}});r.x=r.f.flatMap(f=>cut(f[3],f[0]));r.gx=cut(r.g,'')}
 RDF['\u2ebc']=[RDI.部130];G.rd=G.rd||{};
 const RDK=k=>{const r=RDI[k]||RDF[k]?.[0];return r?{k,py:r.py,en:r.en,kind:RDI[k]?'Radical':'part'}:null},radOf=c=>RDATA.find(r=>r.a.includes(c));
 /* The radical a character stands under, when q is the part of it. */
 const radOwn=(c,q)=>{const r=radOf(c);return r&&r.m!=c&&r.f.some(f=>f[0]==q)?r:null};
 const radTag=()=>`<div class="rtag9"><span class="zh zc" lang="zh-CN" data-chr="部首" role="button">部首</span> Radical</div>`;
-const radRow=(r,q=r.m)=>`<div class="cr" data-chr="${r.k}" role="button" tabindex="0"><b lang="zh-CN">${q}</b><span><small class="rt9"><span lang="zh-CN">部首</span> Radical</small> <i>${esc(r.en)}</i></span>${I.go}</div>`;
+/* Where it hardly looks like itself. */
+const HERE8={'\u51ac':'the two strokes at the bottom','\u624d':'hard to see today','\u6700':'hard to see today','\u7535':'the box with a longer middle stroke','\u7531':'the box with a longer middle stroke','\u7532':'the box with a longer middle stroke','\u7533':'the box with a longer middle stroke','\u738b':'without its dot','\u4e9a':'the line at the top and the one at the bottom','\u4e66':'the stroke with a bend','\u4e60':'the stroke with a bend','\u5de8':'the lines at the top, left and bottom','\u5e76':'the two lines and the stroke through them','\u5ddd':'with straight strokes','\u5df2':'almost the same shape','\u5df4':'almost the same shape','\u6bcd':'almost the same shape','\u91c7':'almost the same shape','\u897f':'almost the same shape','\u7529':'with a longer middle stroke'};
+const radRow=(r,q=r.m,c='')=>`<div class="cr" data-chr="${r.k}" role="button" tabindex="0"><b lang="zh-CN">${q}</b><span><small class="rt9"><span lang="zh-CN">部首</span> Radical</small> <i>${esc(r.en)}${HERE8[c]?`; here ${HERE8[c]}`:''}</i></span>${I.go}</div>`;
 /* On the card of a character: the radical it is, and the one it stands under when none of its parts named it. */
-const radRows=(c,made)=>{const me=RDATA.find(r=>r.f.some(f=>f[0]==c&&f[1]!='t')&&r.m==c),r=radOf(c);return (me?radRow(me,c):'')+(r&&r!=me&&!made.includes(`data-chr="${r.k}"`)?radRow(r,(r.x.find(x=>x.c==c)||{f:r.m}).f):'')};
+const radRows=(c,made)=>{const me=RDATA.find(r=>r.f.some(f=>f[0]==c&&f[1]!='t')&&r.m==c),r=radOf(c);return (me?radRow(me,c):'')+(r&&r!=me&&!made.includes(`data-chr="${r.k}"`)?radRow(r,(r.x.find(x=>x.c==c)||{f:r.O[c]||r.m}).f,c):'')};
+/* The large character of a card: plain, with a button that colours its radical. */
+const own8=c=>{const r=radOf(c);return r&&r.m!=c&&r.Z[c]||''};
+const ownBtn=c=>own8(c)?`<button class="ic r8" data-act="rad" aria-pressed="false" aria-label="Show the radical" lang="zh-CN">部首</button>`:'';
+function ownTurn(b){const on=b.getAttribute('aria-pressed')!='true',g=b.closest('.ph').querySelector('b');b.setAttribute('aria-pressed',on);g.classList.toggle('cut8',on);g.style.cssText=on?cut8(own8(g.textContent),1):''}
 /* A form, in the place where it stands. */
 const CORN8=[...Array(94)].map((_,i)=>String.fromCharCode(33+i)).filter(c=>!'\\<"\'`$&~|'.includes(c)).join('');
-const cut8=z=>`--z:url(data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${CORN8.length-1} ${CORN8.length-1}" preserveAspectRatio="none"><path fill="${G.rset.cb?'#d98200':'#c8281f'}" fill-rule="evenodd" d="${z.split('~').map(t=>'M'+t.replace(/../g,q=>CORN8.indexOf(q[0])+' '+CORN8.indexOf(q[1])+' ')+'Z').join('')}"/></svg>`).replace(/[()']/g,q=>'%'+q.charCodeAt(0).toString(16))})`;
+/* Strokes hang a little below the box; the picture is that much taller. */
+/* A brighter red on the dark background. */
+const dark8=()=>(document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':''))=='dark',cut8=(z,bg)=>`--z:url(data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${CORN8.length-1} ${(CORN8.length-1)*1.06}" preserveAspectRatio="none"><path fill="${G.rset.cb?'#d98200':bg&&dark8()?'#ff5b4d':'#c8281f'}" fill-rule="evenodd" d="${z.split('~').map(t=>'M'+t.replace(/../g,q=>CORN8.indexOf(q[0])+' '+(CORN8.indexOf(q[1])*(CORN8.indexOf(q[1])==CORN8.length-1?1.06:1))+' ')+'Z').join('')}"/></svg>`).replace(/[()']/g,q=>'%'+q.charCodeAt(0).toString(16))})`;
 /* The form as it is printed in a character with it; a dashed box is where the rest of that character stands. */
 const formBox=(f,big,at=f[1]!='m')=>{const z=at&&f[6]&&RDF[f[0]].map(r=>r.Z[f[6]]).find(Boolean),b=f[7];return `<span class="rf9 ${big?'big':''} ${f[1]=='t'?'old':''}" role="img" aria-label="${f[0]}">${z?`<b class="part8" lang="zh-CN" style="${cut8(z)}">${f[6]}<i style="left:${b[0]}%;top:${b[1]}%;width:${b[2]-b[0]}%;height:${b[3]-b[1]}%"></i></b>`:`<b lang="zh-CN" style="transform:translate(${-f[4]}%,${-f[5]}%)">${f[0]}</b>`}</span>`};
 const PLACE9={left:'on the left',right:'on the right',top:'on top',bottom:'at the bottom',around:'around the rest',middle:'in the middle'};
 const formRow=r=>{const L=r.f.flatMap(f=>f[1]=='t'?[[f,0,'traditional']]:f[1]=='m'?[...(f[6]&&!DICT[r.m]&&r.f.length<2?[]:[[f,0,'on its own']]),...(f[6]?[[f,1,PLACE9[f[2]]||'']]:[])]:[[f,1,PLACE9[f[2]]||'']]);return `<div class="rfs9 ${L.length>3?'many8':''}">${L.map(([f,at,t])=>`<div>${formBox(f,0,at)}${t?`<small>${t}</small>`:''}</div>`).join('')}</div>`};
 /* A character with its radical in red. */
-const lit9=(c,x,cls='')=>`<b class="zh zc lit8 ${x?.z?'cut8':''} ${cls}" lang="zh-CN" data-chr="${c}" role="button"${x?.z?` style="${cut8(x.z)}"`:''}>${c}</b>`;
+const lit9=(c,x,cls='')=>`<b class="zh zc lit8 ${x?.z?'cut8':''} ${cls}" lang="zh-CN" data-chr="${c}" role="button"${x?.z?` style="${cut8(x.z,1)}"`:''}>${c}</b>`;
 const inC=(r,c)=>r.i.includes(c),metC=c=>knowsC(c),
  /* where the first meaning of the word is not the one that fits beside a radical */SHORT9R={钟:'clock',拍:'to pat',照:'to shine',只:'only',着:'to touch',把:'to hold','\u677e':'pine tree',点:'dot',烟:'smoke',码:'yard',条:'strip',根:'root'},short9=c=>{const e=entry(c);if(SHORT9R[c])return SHORT9R[c];return e?lead(e.en.replace(/, /g,'; '),1):''};
 /* Characters to show for it: met ones first, those it gives a meaning to, all of its forms in turn. */

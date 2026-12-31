@@ -81,8 +81,9 @@ TR='糹訁釒飠襾靑'
 CUT=radcut.Cut(os.path.dirname(mm),D,tree)
 ALSO={'月':['⺼'],'羊':['⺶','⺷'],'讠':['訁'],'雨':['⻗'],'辶':['⻌'],'覀':['西'],'牜':['牛'],'𧾷':['足'],'王':['王','玉'],'⺮':['竹'],'艹':['艸'],'⺗':['小','心'],'⺧':['牛'],'龵':['手']}
 CACHE='/tmp/radcut.json';CUTS={tuple(k.split()):v for k,v in (json.load(open(CACHE)) if os.path.exists(CACHE) else {}).items()}
-def region(c,f):
+def region(c,f,late=0):
     "The part f of c: its region, both boxes, how much ink the parts share."
+    if c+' '+f in radcut.LATE and not late: return None
     if (c,f) not in CUTS: CUTS[c,f]=next((q[:4] for q in (CUT.cut(c,g) for g in [f]+ALSO.get(f,[])) if q),None)
     return CUTS[c,f]
 def side(a):
@@ -158,6 +159,19 @@ for x,g in zip(order,game):
     g['i']=''.join(sorted(c for c in used if c in D and any(holds(tree(D[c]['decomposition']),f) for f in fs)))
 open(os.path.join(HERE,'data/radicals.json'),'w',encoding='utf8').write('[\n'+',\n'.join(json.dumps(g,ensure_ascii=False,separators=(',',':')) for g in game)+'\n]\n')
 if len(sys.argv)>3: json.dump(res,open(sys.argv[3],'w',encoding='utf8'),ensure_ascii=False,indent=1)
+# every other character with a card: its own radical, for the card of the character. data/radown.json: radical number, form, characters with their outline
+CH={c for n in ('dict.json','cards.json') for c in J(os.path.join(HERE,'data',n))['c']}|set(J(os.path.join(HERE,'data/chars2.json')));own={};none=[]
+ORD=lambda f,x:[f]+[g for g,_ in x['forms'] if g!=f]+[x['m']]
+for x,g in zip(order,game):
+    has={q[0] for q in g['z'].split()};fo={e[0]:f for f,L in x['by'].items() for e in L}
+    for c in x['all']:
+        if c not in CH or c in ('最',x['m']) or c in has: continue   # 最: nothing of 冂 to be seen
+        f=next((f for (d,f) in radcut.PARTS if d==c and f in [x['m']]+[k for k,_ in x['forms']]),None) or fo.get(c)
+        r=region(c,f,1) if f else None
+        if not r: none.append(c+x['m']);continue
+        own.setdefault(str(x['n']),{}).setdefault(f,[]).append(c+r[0])
+json.dump({n:{f:' '.join(L) for f,L in F.items()} for n,F in own.items()},open(os.path.join(HERE,'data/radown.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+print('own radical',sum(len(L) for F in own.values() for L in F.values()),'not found',len(none),' '.join(none))
 print(len(game),'radicals,',len(used),'characters; without examples:',''.join(x['m'] for x in game if not any(f[3] for f in x['f'])))
 print([(g['m'],g['nm']) for g in game if g['nm']])
 print(''.join(g['m'] for g in game))

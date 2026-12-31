@@ -6,7 +6,7 @@ let src=rd('index.src.html').replace(/^@@include (\S+)\n/gm,(m,p)=>rd(p));
 /* Every run of Chinese in the code, split at spaces: strings, templates and object keys alike. Comments do not count. */
 const js=fs.readdirSync(path.join(SRC,'js')).sort().map(f=>rd('js/'+f)).join('\n').replace(/\/\*[\s\S]*?\*\//g,'').replace(/^const BASE_KNOWN=.*$/m,'');
 const words=new Set((js.match(/\p{Script=Han}[\p{Script=Han} ]*/gu)||[]).flatMap(r=>r.split(' ')).filter(Boolean));
-const GM={...JSON.parse(rd('data/games.json')),join:rd('data/build.txt').trim().split('\n').map(l=>l.split('|'))},RAD=JSON.parse(rd('data/radicals.json')),GC=new Set([...GM.sim.replace(/ /g,''),...GM.rid.join('')]);for(const w of [...GM.words.split(' '),...GM.join.map(j=>j[0])])words.add(w);   // characters and words the games ask for
+const GM={...JSON.parse(rd('data/games.json')),join:rd('data/build.txt').trim().split('\n').map(l=>l.split('|'))},RAD=((o=JSON.parse(rd('data/radown.json')))=>JSON.parse(rd('data/radicals.json')).map(r=>o[r.n]?{...r,o:o[r.n]}:r))(),GC=new Set([...GM.sim.replace(/ /g,''),...GM.rid.join('')]);for(const w of [...GM.words.split(' '),...GM.join.map(j=>j[0])])words.add(w);   // characters and words the games ask for
 for(const c in JSON.parse(rd('data/strokes.json')))words.add(c);   // characters to trace
 const DRAWN=new Set(['面馆福','面馆超市药店地铁站','号楼','公交站','和平街','禁止停车','请不要走草地']); // painted on walls, never tappable
 /* Words the reader's dictionary lacks, or whose first meaning there is not the one used here. */

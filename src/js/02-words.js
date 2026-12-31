@@ -44,7 +44,7 @@ const lead=(t,n=2)=>t.replace(/\s*\([^()]*\)/g,'').split(/; ?/).filter(Boolean).
 const toneless=s=>s.normalize('NFD').replace(/[\u0300-\u036f\s]/g,'').toLowerCase();
 function charIn(c,w,py){const e=entry(c),i=[...w].indexOf(c),y=py.split(/\s+/)[i]||'';if(!e)return null;if(/[\u4e00\u4e0d]/.test(c))return e;/* its own tone; the change belongs to the word */if(y&&toneless(y)!='r'&&y.toLowerCase()!=e.py){const o=(XC.f[c]||[]).find(f=>f[0]&&f[0].toLowerCase()==y.toLowerCase());if(o)return {py:o[0],en:o[1].map(x=>x[0]).join('; ')};if(toneless(y)==toneless(e.py))return {py:y.toLowerCase(),en:e.en}}return e};
 function segs(k){const cs=[...k],out=[];for(let i=0;i<cs.length;){let L=Math.min(4,cs.length-i);for(;L>1;L--){const x=cs.slice(i,i+L).join('');if(x!=k&&(DICT[x]||XC.p[x]))break}out.push(cs.slice(i,i+L).join(''));i+=L}return out}
-const rowOf=(k,py,en)=>`<div class="cr" data-chr="${esc(k)}" role="button" tabindex="0"><b lang="zh-CN">${esc(k.replace(/ /g,''))}</b><span>${py?`<span class="py">${pyHTML(py)}</span> `:''}<i>${esc(en)}</i></span>${I.go}</div>`;
+const rowOf=(k,py,en)=>`<div class="cr${[...k.replace(/ /g,'')].length>3?' wd8':''}" data-chr="${esc(k)}" role="button" tabindex="0"><b lang="zh-CN">${esc(k.replace(/ /g,''))}</b><span>${py?`<span class="py">${pyHTML(py)}</span> `:''}<i>${esc(en)}</i></span>${I.go}</div>`;
 /* Characters with a certain part, those met in words first. */
 const kinOf=q=>{const has=Object.keys(XC.b).filter(c=>c!=q&&XC.b[c].split(' ').some(x=>x.split('=')[0]==q)),n=c=>Object.keys(G.sk).some(w=>w.includes(c))?0:DICT[c]||CHARS[c]?1:2;return has.map((c,i)=>[n(c)*1e4+i,c]).sort((a,b)=>a[0]-b[0]).slice(0,6).map(x=>x[1])};
 /* A sentence with the word in it: from the player's own journal, else from the game, else from the encyclopedia. */
@@ -59,7 +59,7 @@ function cardHTML(k,up){if(CNOTE[k])return noteCard(k,up);if(RDI[k])return radPo
  if(n==1)made+=radRows(plainK,made);
  const kin=e.kind=='part'||n==1&&RDF[k]?kinOf(k):[],u=usesOf(k,[up]).filter(entry),s=e.kind=='Expression'||e.kind=='part'?null:sentOf(k),about=ENTRY[k]?.[3]&&s?.[0]!=ENTRY[k][3]?ENTRY[k]:null,tell9=PEDIA.about[plainK];
  return `<div class="ctop">${up?`<button class="cback" data-act="back" lang="zh-CN">‹ ${esc(cardName(up))}</button>`:''}<span class="tag">${lv?`HSK ${lv>=7?'7–9':lv} · `:''}${e.kind=='word'?memory(k):e.kind=='char'?'Character':e.kind=='part'?'Character part':e.kind}</span></div>
- <div class="ph ${n>4?'long':''}"><b lang="zh-CN">${esc(plainK)}</b>${pic?`<span class="cpic">${pic}</span>`:''}${e.py?`<button class="ic" data-act="say" data-w="${esc(plainK)}" aria-label="Listen">${I.spk}</button>`:''}</div>
+ <div class="ph ${n>4?'long':''}"><b ${n==1&&own8(plainK)?'class="lit8" ':''}lang="zh-CN">${esc(plainK)}</b>${pic?`<span class="cpic">${pic}</span>`:''}${e.py?`<button class="ic" data-act="say" data-w="${esc(plainK)}" aria-label="Listen">${I.spk}</button>`:''}${n==1?ownBtn(plainK):''}</div>
  <div class="mean">${e.py?`<div class="py">${pyHTML(e.py)}</div>`:''}${n>1&&n<5?said8(plainK,e.py):''}<div class="m1">${esc(e.en)}</div>${same?`<div class="m2">${same[1].map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`:''}${other.map(([py,L])=>`<div class="m2"><span class="py">${pyHTML(py)}</span> ${L.map(x=>esc(x[0])+(x[1]?` <small>${esc(x[1])}</small>`:'')).join('; ')}</div>`).join('')}</div>
  ${tell9?`<p class="ab9">${mixed(tell9)}</p>`:''}${GRAMW[k]?gram8(GRAMW[k]):''}
  ${made?`<div class="cs">${made}</div>`:''}
@@ -84,7 +84,7 @@ document.addEventListener('click',e=>{const pop=e.target.closest('#pop'),c=e.tar
  if(e.target.id=='shade'){e.stopPropagation();if(performance.now()-shown>350)closeWord();return}
  if(c){e.stopPropagation();e.preventDefault();if(pop)peek(c.dataset.chr);else{closeWord();peek(c.dataset.chr)}return}
  if(z){e.stopPropagation();e.preventDefault();if(pop)peek(z.dataset.w);else openWord(z.dataset.w);return}
- const a=e.target.closest('[data-act]')?.dataset.act;if(a=='say'){speak(e.target.closest('[data-act]').dataset.w);return}
+ const a=e.target.closest('[data-act]')?.dataset.act;if(a=='rad'){ownTurn(e.target.closest('[data-act]'));return}if(a=='say'){speak(e.target.closest('[data-act]').dataset.w);return}
  if(pop&&a){if(a=='back')cardUp();else if(a=='shut')closeWord();else if(DICT[onCard]){const s=G.sk[onCard]=G.sk[onCard]||{n:1,ok:0,lk:0,f:Date.now(),p:1};if(a=='known')setLv(s,5);else{setLv(s,0);s.due=Date.now()}save();const t=trail;drawCard(onCard);trail=t;const b=$('pop').querySelector(`[data-act="${a}"]`);b.classList.add('on')}return}
  if(!pop)closeWord()},true);
 /* Sideways goes one card back; pulling down from the top closes it, the card following the finger. */

@@ -109,7 +109,7 @@ function putOff9(k){if(!G.todo?.includes(k)||G.req?.k!=k)return;G.todo=G.todo.fi
 let artGo=null;const artXY=(x,y)=>{const r=ac.getBoundingClientRect();return [x-r.left,y-r.top,r.width,r.height]},artPick=(x,y)=>{const k=artHit.hit(...artXY(x,y));if(k!=null)artHit.res(k)/* 0 is a place too */;else showTaps()};
 ac.addEventListener('pointerdown',e=>{artGo=artHit?{x:e.clientX,y:e.clientY,h:artHit,far:false}:null;if(artHit)try{ac.setPointerCapture(e.pointerId)}catch(_){}});
 ac.addEventListener('pointermove',e=>{if(artGo&&Math.hypot(e.clientX-artGo.x,e.clientY-artGo.y)>24)artGo.far=true});
-for(const n of ['pointerup','pointercancel'])ac.addEventListener(n,()=>{const g=artGo;if(g?.far&&g.h==artHit&&curArt?.[0]!='shadow9'){artGo={gone:true};artPick(g.x,g.y)}});
+/* a touch the phone takes back, for a swipe from the edge, is no answer */ac.addEventListener('pointercancel',()=>{artGo=null});ac.addEventListener('pointerup',()=>{const g=artGo;if(g?.far&&g.h==artHit&&curArt?.[0]!='shadow9'){artGo={gone:true};artPick(g.x,g.y)}});
 ac.addEventListener('click',e=>{const g=artGo;artGo=null;if(artHit&&!g?.gone)artPick(e.clientX,e.clientY)});
 /* Every place that answers a tap, found by trying: a ring in the middle of each. */
 function tapSpots(){const [,,W,H]=artXY(0,0),st=10,nx=Math.ceil(W/st),ny=Math.ceil(H/st),K=Array.from({length:nx*ny},(_,i)=>{const k=artHit.hit((i%nx+.5)*st,((i/nx|0)+.5)*st,W,H);return k==null?null:k}),done=new Set(),out=[];

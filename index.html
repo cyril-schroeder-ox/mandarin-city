@@ -1192,7 +1192,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version dadd55b</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 1dc9e24</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;localStorage.removeItem(ALT);save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
@@ -1379,7 +1379,7 @@ function putOff9(k){if(!G.todo?.includes(k)||G.req?.k!=k)return;G.todo=G.todo.fi
 let artGo=null;const artXY=(x,y)=>{const r=ac.getBoundingClientRect();return [x-r.left,y-r.top,r.width,r.height]},artPick=(x,y)=>{const k=artHit.hit(...artXY(x,y));if(k!=null)artHit.res(k)/* 0 is a place too */;else showTaps()};
 ac.addEventListener('pointerdown',e=>{artGo=artHit?{x:e.clientX,y:e.clientY,h:artHit,far:false}:null;if(artHit)try{ac.setPointerCapture(e.pointerId)}catch(_){}});
 ac.addEventListener('pointermove',e=>{if(artGo&&Math.hypot(e.clientX-artGo.x,e.clientY-artGo.y)>24)artGo.far=true});
-for(const n of ['pointerup','pointercancel'])ac.addEventListener(n,()=>{const g=artGo;if(g?.far&&g.h==artHit&&curArt?.[0]!='shadow9'){artGo={gone:true};artPick(g.x,g.y)}});
+/* a touch the phone takes back, for a swipe from the edge, is no answer */ac.addEventListener('pointercancel',()=>{artGo=null});ac.addEventListener('pointerup',()=>{const g=artGo;if(g?.far&&g.h==artHit&&curArt?.[0]!='shadow9'){artGo={gone:true};artPick(g.x,g.y)}});
 ac.addEventListener('click',e=>{const g=artGo;artGo=null;if(artHit&&!g?.gone)artPick(e.clientX,e.clientY)});
 /* Every place that answers a tap, found by trying: a ring in the middle of each. */
 function tapSpots(){const [,,W,H]=artXY(0,0),st=10,nx=Math.ceil(W/st),ny=Math.ceil(H/st),K=Array.from({length:nx*ny},(_,i)=>{const k=artHit.hit((i%nx+.5)*st,((i/nx|0)+.5)*st,W,H);return k==null?null:k}),done=new Set(),out=[];

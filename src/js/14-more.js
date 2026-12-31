@@ -5,7 +5,12 @@ const toys=()=>scene('toys',async()=>{const w0=any(['papa','ye']),A=STAGES.baby.
   return wordTest(w,A.includes(w)?A:V)});need('mood',6);spend(9);done('toys')});
 /* Getting dressed: what is on hangs on the line. */
 let worn=[];
-ARTS.line=(c,W,H)=>{ARTS.wall(c,W,H);c.strokeStyle='#8a7a60';c.lineWidth=2;c.beginPath();c.moveTo(0,H*.3);c.quadraticCurveTo(W/2,H*.4,W,H*.3);c.stroke();c.font='38px sans-serif';c.textAlign='center';c.textBaseline='top';worn.slice(-6).forEach((w,i)=>c.fillText(PIC[w],W*(i+.5)/6,H*.33));c.save();c.translate(W*.5,H-8);c.scale(2,2);person(c,0,0,LOOKS.baby,{dir:1});c.restore()};
+/* A picture hung up by its upper edge: wherever a font or a drawing puts it, the empty rows above it are cut off. */
+const HUNG=new Map();function hang9(c,e,x,y,s){let q=HUNG.get(e);if(!q){const n=120,k=document.createElement('canvas');k.width=k.height=n;const g=k.getContext('2d',{willReadFrequently:true});g.font='80px sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText(e,n/2,n/2);const D=g.getImageData(0,0,n,n).data;let t=0,b=n-1;const row=r=>{for(let i=0;i<n;i++)if(D[(r*n+i)*4+3]>60)return true;return false};while(t<n-1&&!row(t))t++;while(b>t&&!row(b))b--;q={k,t,h:b-t+1,n};HUNG.set(e,q)}const f=s/80;c.drawImage(q.k,0,q.t,q.n,q.h,x-q.n*f/2,y,q.n*f,q.h*f)}
+ARTS.line=(c,W,H)=>{c.fillStyle='#f3e3c3';c.fillRect(0,0,W,H);c.fillStyle='#ead4ae';for(let x=0;x<W;x+=48)c.fillRect(x,0,24,H);c.fillStyle='#b98552';c.fillRect(0,H-20,W,20);
+ /* the pieces stay clear of the close button, each hangs from the line by its upper edge */const w9=W-66,y0=clamp(H*.13,14,40),d=clamp(H*.06,6,16),z=Math.min(w9/5.4,H*.36,58),at=x=>{const t=x/W;return y0+2*d*t*(1-t)};c.strokeStyle='#8a7a60';c.lineWidth=2;c.beginPath();c.moveTo(0,y0);c.quadraticCurveTo(W/2,y0+d,W,y0);c.stroke();
+ const L=worn.slice(-5),pw=Math.max(3,z*.08),ph9=z*.24;L.forEach((w,i)=>{const x=6+w9*(i+.5)/5;hang9(c,PIC[w],x,at(x)-1,z);for(const e of w=='帽子'?[0]:[-1,1]){const X=x+e*z*.15;rr(c,X-pw/2,at(X)-ph9*.55,pw,ph9,1.5,'#d9a066');c.fillStyle='#8a5d31';c.fillRect(X-pw/2,at(X)-1,pw,1.5)}});
+ const k=clamp((H-y0-d-z-16)/36,.9,2);c.save();c.translate(W*.5,H-8);c.scale(k,k);person(c,0,0,LOOKS.baby,{dir:1});c.restore()};
 const wearSay=w=>`宝宝 ， ${w=='帽子'||w=='手套'?'戴':'穿'} ${w} ！`;
 const dressing=()=>scene('line',async()=>{worn=[];art('line');const P=STAGES.baby.words.clothes;await drill(pickWords(P,5),async w=>{const v=w=='帽子'||w=='手套'?'戴':'穿',z=wearSay(w),r=G.sk[w]?.ok>0&&Math.random()<.4?await picToWord(w,P):await wordToPic(w,P,['mama',z,`Baby, put on the ${meaning(w)}!`]);if(r){if(!byEar)used(v);worn.push(w);paintArt()}return r});need('mood',5);spend(8);done('dress')});
 /* Looking out of the window: day on the left, night on the right. Touch what is named. */
@@ -44,7 +49,7 @@ const STEP={
  旅游:[['买 票','🎫','buy a ticket'],['带 衣服','👕','pack clothes'],['坐 飞机','✈️','take the plane'],['拍照','📸','take pictures']]};
 const LINK=['先','再','然后','最后'];
 async function steps(k){const S=STEP[k],lk=S.length<4?['先','再','最后']:LINK,more=shuffle(Object.values(STEP).flat().filter(x=>!S.some(s=>s[1]==x[1]))).filter((x,i,a)=>a.findIndex(y=>y[1]==x[1])==i).slice(0,6-S.length),pool=shuffle([...S,...more]),z=S.map((s,i)=>`${lk[i]} ${s[0]}`).join(' ， ')+' 。',e=S.map((s,i)=>`${['First','then','after that','finally'][i==S.length-1?3:i]} ${s[2]}`).join(', ')+'.';
- let n=0,bad=0;while(n<S.length){ANS=S[n];const a=await ask(`<div class="lines">${zh(z,e)}</div><div class="did">${S.map((s,i)=>`<span>${i<n?s[1]:''}</span>`).join('')}</div>`,tiles(pool,s=>`<span class="pt">${s[1]}</span>`),{cls:'pics by3'});if(a==S[n]){n++;await mark(true,k)}else{bad++;await mark(false,k,`<div class="line sm">${zh(`${lk[n]} ${S[n][0]}`)}</div><p class="hint">${esc(S[n][2])}</p>`)}}
+ let n=0,bad=0;while(n<S.length){ANS=S[n];const a=await ask(`<div class="lines">${zh(z,e)}</div>${n?'':how8('Tap the pictures in this order.')}<div class="did">${S.map((s,i)=>`<span>${i<n?s[1]:''}</span>`).join('')}</div>`,tiles(pool,s=>`<span class="pt">${s[1]}</span>`),{cls:'pics by3'});if(a==S[n]){n++;await mark(true,k)}else{bad++;await mark(false,k,`<div class="line sm">${zh(`${lk[n]} ${S[n][0]}`)}</div><p class="hint">${esc(S[n][2])}</p>`)}}
  if(!bad)used(z);G.hob=G.hob||{};G.hob[k]=(G.hob[k]||0)+1;return !bad}
 const stars=k=>`<span class="pr stars">${'★'.repeat(Math.min(5,G.hob?.[k]||0))}</span>`;
 

@@ -6,7 +6,7 @@ function journalList(){quiet=true;const q=jQ.trim().toLowerCase(),flatPy=s=>s.no
   :Object.entries(G.ex).filter(([s,x])=>hit(s.replace(/ /g,''),x.en)).sort(late).map(([s,x])=>()=>`<div class="jx"><div data-chr="${esc(s)}" role="button">${zh(s)}<i>${esc(x.en)}</i></div>${short(s)?pips(s):''}</div>`);quiet=false;
  /* A long life has thousands of words: a hundred at a time, the next ones as the end comes into view. */
  const L=$('jl');L.innerHTML=h.length?'':'<p class="mute">Nothing here</p>';moreJ?.disconnect();let n=0;const more=()=>{quiet=true;L.insertAdjacentHTML('beforeend',h.slice(n,n+=100).map(f=>f()).join(''));quiet=false;moreJ.disconnect();if(n<h.length)moreJ.observe(L.lastElementChild)};moreJ=new IntersectionObserver(E=>{if(E.some(e=>e.isIntersecting))more()},{rootMargin:'900px'});more();for(const b of $('jt').children)b.setAttribute('aria-pressed',b.dataset.j==jTab)}
-$('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN()<o.n),pv=OPEN.filter(o=>skillN()>=o.n).at(-1)?.n||0,nW=Object.keys(G.sk).filter(w=>DICT[w]).length,due=dueRev().length+radDue().length;jQ='';
+$('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN()<o.n),pv=OPEN.filter(o=>skillN()>=o.n).at(-1)?.n||0,nW=Object.keys(G.sk).filter(w=>DICT[w]).length,due=dueRev().length+radDue().length+senDue().length;jQ='';
  sheet(`<h2>Journal</h2><button id="jlook" aria-label="Change your look"><canvas></canvas></button>${weekRow(true)}${lifeLine()}<div class="prog"><b>${calm()?prog().n:skillN()}</b> ${calm()?`of ${prog().all} words read without help`:'read without help'}${nx?`<i><u style="width:${(skillN()-pv)/(nx.n-pv)*100}%"></u></i><span class="mute">Something new opens at ${nx.n}</span>`:''}</div>
  <div class="rows">${recallable().length<4?'':`<div class="row"><div>${qz('每天 复习','daily revision')}<span class="pr">${due?`${due} due`:fiveDone()?'✓':''}</span></div><button class="go" id="jrev" aria-label="Go">${I.go}</button></div>`}
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
@@ -26,7 +26,7 @@ const bare=s=>{const p=s.replace(/[^\p{Script=Han}]/gu,'');if(s.includes(' '))SP
 const parts=k=>G.ex[k]?k.split(' ').filter(w=>DICT[w]):[k];
 const pyOf=ws=>pyRow(ws);
 function ranked(){const rank=k=>{const s=item(k),f=G.focus?.length&&DICT[k]&&focusOn(k);return (isDue(s)?0:f&&s.due-Date.now()<IVL[s.lv||0]/2?100:1e15+(s.due||0))-(f?900:0)+(s.lk?0:1e3)+(s.p?2e3:0)+Math.random()*500},all=recallable().sort((a,b)=>rank(a)-rank(b));return all}   // due first, looked-up ones ahead
-function deal(){const D=dayCards(HAND),more=ranked().filter(k=>!D.includes(k)),L=[...D,...more.slice(0,HAND-D.length)];let x=0;const few=L.filter(k=>!G.ex[k]||++x<4);return shuffle([...few,...more.filter(k=>!G.ex[k]&&!L.includes(k)).slice(0,L.length-few.length)])}
+function deal(){const D=dayCards(HAND,0,1),more=ranked().filter(k=>!D.includes(k)),L=[...D,...more.slice(0,HAND-D.length)];let x=0;const few=L.filter(k=>!G.ex[k]||++x<4);return shuffle([...few,...more.filter(k=>!G.ex[k]&&!L.includes(k)).slice(0,L.length-few.length)])}
 const face8=k=>face(RDI[k]?.m||k,'sm');
 /* Words of the same length as w, those sharing a character first; from the early stages while in them. */
 const syl=x=>DICT[x][0].split(' ').length;

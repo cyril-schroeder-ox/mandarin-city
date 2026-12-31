@@ -97,14 +97,14 @@ ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRe
 const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
 
 /* ---------- days in the calm stages ---------- */
-function plan(){if(!calm()||G.req||!G.seenIntro)return;if(recapDue()){if(paused)return void setTimeout(plan,1500);recap().then(plan);return}G.req=stage().next();hud();save();sayReq()}
+function plan(){if(!calm()||G.req||!G.seenIntro)return;if(recapDue()){if(paused)return void setTimeout(plan,1500);recap().then(plan);return}if(coFirst()){if(paused)return void setTimeout(plan,1500);playCan(coNext().k).then(plan);return}G.req=stage().next();hud();save();sayReq()}
 function done(k){if(G.stage=='baby'){const b=G.bg9=G.bg9||{};b[k]=(b[k]||0)+1}if(G.todo)G.todo=G.todo.filter(x=>x!=k);if(G.req&&(G.req.k==k||!k)){if(!G.req.bad)used(G.req.zh);G.req=null}hud();setTimeout(plan,500*PACE)}
 async function sleep(){const ws=[...new Set(G.newd)].filter(w=>DICT[w]&&!G.sk[w]?.rc&&(G.sk[w].in||stageWords().includes(w))),p=prog();G.t=21.5*60;await tell(`<h2>${zh('晚安','good night')}</h2><div class="prog"><b>${p.n}</b> of ${p.all} words read without help<i><u style="width:${p.part*100}%"></u></i></div>${ws.length?`<h3>New today</h3>${wordList(ws)}`:''}`,'Sleep');
  G.newd=[];G.fresh=0;G.d++;G.energy=100;G.food=clamp(G.food,45,100);G.t=480;G.todo=null;G.req=null;save();setTimeout(()=>festTime().then(twTime).then(plan),500)}
 
 /* ---------- growing up ---------- */
 async function grow(k){const S=STAGES[k];G.age.push({k:G.stage,d:G.d-G.since+1});G.since=G.d;Object.assign(G,{stage:k,tasks:[],wish:null,ill:null,wx:'晴',req:null,todo:null,fresh:0,newd:[],energy:100,food:70,mood:80,x:S.at[0],y:S.at[1]});if(S.start)S.start();enterStage();save();
- $('scene').classList.remove('close-up');art('grow');await tell(`<div class="reveal"><b>${zh('长大 了 ！','You have grown up!')}</b></div>${lifeLine()}<div class="line sm">${zh(...S.hello)}</div>`,'Go');setTimeout(()=>twTime().then(()=>{plan();if(!calm())tick()}),400)}
+ $('scene').classList.remove('close-up');art('grow');await tell(`<div class="reveal"><b>${zh('长大 了 ！','You have grown up!')}</b></div>${lifeLine()}${canSay()}<div class="line sm">${zh(...S.hello)}</div>`,'Go');setTimeout(()=>twTime().then(()=>{plan();if(!calm())tick()}),400)}
 function enterStage(){useMap(stage().map());bake();path=[];arrive=null;const q=iso(G.x,G.y,30);cam.x=q[0];cam.y=q[1];cam.free=0;cam.z=clamp(Math.min(VW,560)/340,1.1,1.7)*(MAP.zoom||1);hudKey='';$('bph').hidden=$('bbag').hidden=calm();$('money').innerHTML='';$('task').hidden=true;hud()}
 ARTS.grow=(c,W,H)=>{ARTS.out(c,W,H);c.fillStyle='#d9cdb8';c.fillRect(0,H-34,W,34);const n=ORDER.indexOf(G.stage);[n-1,n,n+1].forEach((q,i)=>{const S=STAGES[ORDER[q]];if(!S)return;c.save();c.globalAlpha=[.75,1,.22][i];c.translate(W*(i+.8)/3.400,H-16);const s=i==1?2.200:1.700;c.scale(s,s);person(c,0,0,LOOKS[S.look],{dir:1});c.restore()})};
 ARTS.wall=(c,W,H,x)=>{c.fillStyle='#f0dfc0';c.fillRect(0,0,W,H);c.fillStyle='rgba(200,150,90,.18)';for(let i=0;i*28<W;i+=2)c.fillRect(i*28,0,28,H);c.fillStyle='#b98552';c.fillRect(0,H-22,W,22);rr(c,18,20,74,60,4,'#fff');c.fillStyle='#9ed3df';c.fillRect(24,26,29,48);c.fillRect(57,26,29,48);if(x){c.font='54px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(x,W-62,H-54)}};

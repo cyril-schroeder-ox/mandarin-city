@@ -1,0 +1,515 @@
+What each day teaches to say, in this order, the most needed first. Everybody starts at the top, whatever the stage; what is known goes quickly.
+# key|what one can do afterwards: "I can …"|the goal in Chinese|the pattern|pattern of patterns.txt that goes deeper into it afterwards, or -
+: how it works, in plain words      w: the words of the day, those already known are skipped
+= the model sentence with the [pattern] marked|English      - a sentence to build|English|another right order
+@ where one is|who speaks|picture      < what they say|English      > what one answers, built from its words|what one wants to say|another right order
+
+# want|say what I want|我 想要 什么|我 想要 …|-
+: 想要 means "would like". The thing comes right after it, as in English. For "not", put 不 in front: 不想要.
+: To ask, the order stays the same: 什么 (what) stands where the thing would be. Or say the sentence and add 吗 at the end for a yes or no.
+w: 想要 什么 吗 水 米饭 牛奶 面包
+= 我[想要]水。|I would like some water.
+- 我想要米饭。|I would like some rice.
+- 我不想要牛奶。|I don't want milk.
+- 你想要什么？|What would you like?
+- 你想要水吗？|Would you like some water?
+- 妈妈想要面包。|Mum would like some bread.
+@ You are thirsty. Grandma is in the kitchen.|nai|🥛
+< 你想要什么？|What would you like?
+> 我想要水。|You would like some water.
+< 你想要牛奶吗？|Would you like some milk?
+> 我不想要牛奶。|You don't want milk.
+< 好，给你水。|All right, here is your water.
+
+# this|say and ask what something is|这 是 什么|这 / 那 + 是 …|-
+: 这 is "this", 那 is "that", 是 is "is". 是 never changes: I am, you are, it is are all 是.
+: "Not" is 不 in front: 不是. To ask, 什么 (what) or 谁 (who) stands where the answer would be.
+w: 这 那 是 谁 苹果 手机 的
+= 这[是]苹果。|This is an apple.
+- 这是什么？|What is this?
+- 那是谁？|Who is that?
+- 这不是水。|This is not water.
+- 那是我妈妈。|That is my mum.
+- 这是你的手机吗？|Is this your phone?
+@ Grandpa has found an old photo.|ye|🖼️
+< 你看，这是谁？|Look, who is this?
+> 这是我爸爸。|This is your dad.
+< 那是你妈妈吗？|Is that your mum?
+> 不是，那是奶奶。|No, that is Grandma.
+< 对！她那个时候很年轻。|Right! She was very young then.
+
+# have|say what I have and what is missing|有 没有|有 / 没有 …|不没
+: 有 means both "to have" and "there is". "Not" is always 没 with this word: 没有, never 不有.
+: To ask, add 吗 at the end: 你有水吗？ In a shop the same sentence asks whether they sell it.
+w: 有 没有 一个 钱 这儿 椅子
+= 我[有]一个苹果。|I have an apple.
+- 我没有钱。|I have no money.
+- 你有水吗？|Do you have water?
+- 我们没有面包。|We have no bread.
+- 这儿有椅子吗？|Is there a chair here?
+- 我有手机，没有钱。|I have a phone but no money.
+@ You are in the corner shop.|shopk|🏪
+< 你好！你想要什么？|Hello! What would you like?
+> 你有面包吗？|Ask whether they have bread.
+< 没有面包，有米饭。|No bread, but there is rice.
+> 有水吗？|Ask whether there is water.
+< 有！给你。|Yes! Here you are.
+
+# where|ask where something is|在 哪儿|东西 + 在 哪儿 ？|在
+: 在 says where something is. First the thing, then 在, then the place: 妈妈在厨房 is "Mum is in the kitchen". No 是 is needed.
+: 哪儿 (where) stands at the end, where the place would be. In southern China people say 哪里. 请问 in front makes it polite: "excuse me, may I ask".
+w: 在 哪儿 请问 厕所 那儿 桌子 上 谢谢
+= 厕所[在]哪儿？|Where is the toilet?
+- 请问，厕所在哪儿？|Excuse me, where is the toilet?
+- 厕所在那儿。|The toilet is over there.
+- 我的手机在哪儿？|Where is my phone?
+- 你的手机在桌子上。|Your phone is on the table.
+- 妈妈不在这儿。|Mum is not here.
+@ You are in a restaurant and need the toilet.|wait|🍜
+< 你好！|Hello!
+> 请问，厕所在哪儿？|Ask politely where the toilet is.
+< 在那儿，门在左边。|Over there, the door is on the left.
+> 谢谢！我的水在哪儿？|Say thanks and ask where your water is.
+< 对不起！在这儿。|Sorry! Here it is.
+
+# like|say what I like|我 喜欢 什么|喜欢 + 东西 / 喜欢 + 做 什么|-
+: 喜欢 is "to like". After it comes a thing or something one does: 喜欢吃 is "to like eating".
+: 很喜欢 is "to like very much". "Not" is 不喜欢.
+w: 喜欢 吃 喝 茶 咖啡 鱼 很
+= 我[喜欢]喝茶。|I like drinking tea.
+- 我不喜欢咖啡。|I don't like coffee.
+- 你喜欢吃什么？|What do you like to eat?
+- 我很喜欢吃鱼。|I like eating fish very much.
+- 你喜欢喝咖啡吗？|Do you like drinking coffee?
+- 爸爸喜欢喝咖啡。|Dad likes drinking coffee.
+@ A friend's grandma wants to cook something for you.|hua9|🍲
+< 你喜欢吃什么？|What do you like to eat?
+> 我喜欢吃鱼。|You like eating fish.
+< 太好了！你喜欢喝茶吗？|Great! Do you like drinking tea?
+> 我不喜欢茶，我想要水。|You don't like tea, you would like water.
+< 好的，没问题！|All right, no problem!
+
+# whose|say whose it is|这 是 谁 的|我 的 …|的
+: 的 links a person to a thing, like 's in English: 妈妈的手机 is "Mum's phone", 我的手机 is "my phone".
+: The thing may be left out: 这是我的 is "this is mine". With family 的 is usually dropped: 我妈妈.
+w: 包 衣服 鞋 她 他 这个
+= 这是我[的]包。|This is my bag.
+- 这是谁的鞋？|Whose shoes are these?
+- 那不是我的衣服。|Those are not my clothes.
+- 这是妈妈的包吗？|Is this Mum's bag?
+- 这个包是她的。|This bag is hers.
+- 他的鞋在哪儿？|Where are his shoes?
+@ A bag has been left at the front desk.|desk|👜
+< 这是谁的包？|Whose bag is this?
+> 这是我的包。|It is your bag.
+< 这个手机也是你的吗？|Is this phone yours too?
+> 不是，那是我妈妈的。|No, that is your mum's.
+< 好的，包给你。|All right, here is your bag.
+
+# feel|say how I feel|我 怎么 了|我 + 很 … / 我 … 了|-
+: With words like hungry, tired or cold there is no 是. Say 我很冷, "I am cold". 很 is always there and hardly means "very".
+: 了 at the end says that it is so now and was not before: 我饿了, "I have got hungry". "Not" is 不, without 很: 我不冷.
+w: 饿 渴 累 冷 热 高兴 了
+= 我[很]累。|I am tired.
+- 我饿了。|I am hungry now.
+- 你渴吗？|Are you thirsty?
+- 我不冷，我很热。|I am not cold, I am hot.
+- 妈妈很高兴。|Mum is happy.
+- 我不饿，我渴了。|I am not hungry, I am thirsty.
+@ Mum picks you up after a long day.|mama|🚗
+< 你累吗？|Are you tired?
+> 我很累。|You are tired.
+< 你想要面包吗？|Would you like some bread?
+> 我不饿，我渴了。|You are not hungry, you are thirsty.
+< 给你水。我们回家吧。|Here is some water. Let's go home.
+
+# give|ask politely for something|请 给 我 …|请 给 我 + 东西|-
+: 给 is "to give": first who gets it, then the thing. 请 (please) comes first in the sentence.
+: The answer to 谢谢 (thank you) is 不客气, "you're welcome".
+w: 请 给 杯子 勺子 筷子 不客气
+= 请[给]我一个杯子。|Please give me a cup.
+- 请给我筷子。|Please give me chopsticks.
+- 请给他一个勺子。|Please give him a spoon.
+- 你想要勺子吗？|Would you like a spoon?
+- 妈妈给我一个苹果。|Mum gives me an apple.
+- 请给我水，谢谢！|Please give me some water, thank you!
+@ The food is here, but something is missing.|wait|🍚
+< 你们好！还要什么？|Hello! What else do you need?
+> 请给我筷子。|Ask politely for chopsticks.
+< 好的，给你。|Certainly, here you are.
+> 谢谢！请给她一个勺子。|Thank them and ask for a spoon for her.
+< 不客气！|You're welcome!
+
+# may|ask whether something is all right|可以 吗|可以 + 做 什么 + 吗 ？|-
+: 可以 is "may, can, it's all right". It comes before what one wants to do, and 吗 at the end makes it a question.
+: Yes is simply 可以, no is 不可以. In a shop or restaurant this one sentence opens nearly every door.
+w: 可以 坐 看 进来 用
+= 我[可以]坐这儿吗？|May I sit here?
+- 我可以用厕所吗？|May I use the toilet?
+- 我可以看这个吗？|May I look at this?
+- 你可以进来。|You may come in.
+- 这儿不可以坐。|You can't sit here.
+- 我可以用你的手机吗？|May I use your phone?
+@ The café is full. One chair is free.|strg9|☕
+< 你好！|Hello!
+> 我可以坐这儿吗？|Ask whether you may sit here.
+< 可以，请坐。|Of course, have a seat.
+> 谢谢！我可以看这个吗？|Say thanks and ask whether you may look at this.
+< 可以，这是菜单。|Yes, it's the menu.
+
+# speak|say which languages I speak|我 会 说 …|会 说 + 语言|-
+: 会 is "can" for something one has learned, such as a language or swimming. It comes before 说 (to speak).
+: 一点 is "a little" and comes after 说: 会说一点中文. When you are lost, say 对不起，我听不懂.
+w: 会 说 中文 英语 一点 对不起 听不懂
+= 我[会]说英语。|I can speak English.
+- 我会说一点中文。|I can speak a little Chinese.
+- 你会说英语吗？|Can you speak English?
+- 对不起，我听不懂。|Sorry, I don't understand.
+- 我不会说英语。|I can't speak English.
+- 谁会说中文？|Who can speak Chinese?
+@ Someone in the street talks to you very fast.|pass|🏙️
+< 你好，火车站怎么走啊？|Hello, how do I get to the station?
+> 对不起，我听不懂。|Say sorry, you don't understand.
+< 你会说中文吗？|Can you speak Chinese?
+> 我会说一点中文。|You can speak a little Chinese.
+< 你说得很好！|You speak it very well!
+
+# name|introduce myself|我 叫 …|我 叫 + 名字|-
+: 叫 is "to be called". The name comes right after it. To ask, 什么名字 (what name) takes its place.
+: To someone older or a stranger, 您 is the polite word for "you". 很高兴认识你 is "pleased to meet you".
+w: 叫 名字 认识 朋友 小明
+= 我[叫]小明。|My name is Xiaoming.
+- 你叫什么名字？|What is your name?
+- 她叫什么？|What is she called?
+- 他是我的朋友。|He is my friend.
+- 很高兴认识你。|Pleased to meet you.
+- 我不认识他。|I don't know him.
+@ A new girl sits down beside you.|kid9|🎒
+< 你好！我叫小兰。你叫什么名字？|Hello! My name is Xiaolan. What's your name?
+> 我叫小明。很高兴认识你。|You are Xiaoming, pleased to meet her.
+< 那是你的朋友吗？|Is that your friend?
+> 我不认识他。|You don't know him.
+< 走，我们去认识他！|Come on, let's get to know him!
+
+# from|say where I come from|我 是 哪国人|国家 + 人|-
+: The people of a country are the country plus 人: 中国人, 英国人, 墨西哥人. With 是 in front: "I am British".
+: To ask, 哪国人 takes that place, "a person of which country". 住在 is "to live in".
+w: 哪国人 中国人 英国人 墨西哥人 住在 北京
+= 我[是]英国人。|I am British.
+- 你是哪国人？|Which country are you from?
+- 她是中国人吗？|Is she Chinese?
+- 我不是墨西哥人。|I am not Mexican.
+- 我住在北京。|I live in Beijing.
+- 你住在哪儿？|Where do you live?
+@ The driver is curious about you.|strg9|🚕
+< 你是哪国人？|Which country are you from?
+> 我是英国人。|You are British.
+< 你住在哪儿？|Where do you live?
+> 我住在北京。|You live in Beijing.
+< 欢迎你来中国！|Welcome to China!
+
+# count|say how many I want|两 杯 水|数字 + 量词 + 东西|量词
+: Between a number and a thing there is always a small word: 个 for most things, 杯 for a cup of something, 瓶 for a bottle, 碗 for a bowl. 两杯水 is "two glasses of water".
+: "Two" of something is 两, not 二. To ask how many, 几 takes the place of the number: 几个？
+w: 两 三 几 个 杯 瓶 碗 面条
+= 我想要两[杯]水。|I would like two glasses of water.
+- 请给我一碗米饭。|Please give me a bowl of rice.
+- 你想要几个？|How many would you like?
+- 我想要三个苹果。|I would like three apples.
+- 我们有两瓶牛奶。|We have two bottles of milk.
+- 请给我们两碗面条。|Please give us two bowls of noodles.
+@ You order for yourself and a friend.|wait|🍜
+< 你们想要什么？|What would you like?
+> 我们想要两碗面条。|You both would like noodles, two bowls.
+< 你们喝什么？|What will you drink?
+> 请给我们两杯茶。|Ask politely for two cups of tea.
+< 好的，请等一下。|All right, one moment please.
+
+# price|ask what it costs|多少 钱|东西 + 多少 钱 ？|-
+: 多少钱 is "how much money". It comes after the thing: 这个多少钱？ There is no "is" and no "does it cost".
+: Prices are said with 块, the everyday word for yuan. 太…了 is "too": 太贵了, "too expensive".
+w: 多少钱 块 太 贵 便宜 十 那个
+= 这个[多少钱]？|How much is this?
+- 一碗面条多少钱？|How much is a bowl of noodles?
+- 这个十块。|This one is ten yuan.
+- 太贵了！|Too expensive!
+- 可以便宜一点吗？|Can you make it a little cheaper?
+- 那个不贵。|That one is not expensive.
+@ You see a nice cup at the market.|shopk|🫖
+< 你好，看一看！|Hello, have a look!
+> 这个杯子多少钱？|Ask how much this cup is.
+< 八十块。|Eighty yuan.
+> 太贵了！可以便宜一点吗？|Too expensive! Ask for a slightly better price.
+< 好吧，六十块。|All right, sixty yuan.
+
+# plan|say what I want to do|我 想 做 什么|想 + 做 什么|-
+: 想 is "to want to" and is followed by what one does: 我想睡觉, "I want to sleep". For a thing it is 想要: 我想要水.
+: 去 is "to go". The place comes right after it, without "to": 去公园.
+w: 想 去 公园 睡觉 回家 买 做
+= 我[想]回家。|I want to go home.
+- 我想去公园。|I want to go to the park.
+- 你想做什么？|What do you want to do?
+- 我不想睡觉。|I don't want to sleep.
+- 你想去哪儿？|Where do you want to go?
+- 我想买一个手机。|I want to buy a phone.
+@ It's Saturday. Dad has time.|papa|⚽
+< 你今天想做什么？|What do you want to do today?
+> 我想去公园。|You want to go to the park.
+< 好啊！你想吃什么？|Sure! What do you want to eat?
+> 我想吃面条。|You want to eat noodles.
+< 行，咱们走吧！|OK, let's go!
+
+# clock|ask and tell the time|现在 几点|几点 / … 点|-
+: Hours are a number plus 点: 八点 is eight o'clock, 八点半 half past eight. "Two o'clock" is 两点.
+: To ask, 几 takes the place of the number: 现在几点？ The time comes before what happens: 我八点吃饭.
+w: 现在 几点 点 半 八 上课 起床 吃饭
+= 现在[几点]？|What time is it now?
+- 现在八点半。|It is half past eight.
+- 我们几点吃饭？|What time do we eat?
+- 我八点上课。|My lesson starts at eight.
+- 你几点起床？|What time do you get up?
+- 现在两点吗？|Is it two o'clock now?
+@ You wake up. Is it late?|mama|⏰
+< 快起床！|Get up, quick!
+> 现在几点？|Ask what time it is.
+< 七点半！你几点上课？|Half past seven! When does your lesson start?
+> 我八点上课。|It starts at eight.
+< 那快点儿吃饭！|Then eat up quickly!
+
+# when|say when something happens|什么 时候|谁 + 什么 时候 + 做 什么|-
+: Time never goes to the end of the sentence. It comes before the action, either after the person or at the very start: 我明天去, 明天我去. Both are right.
+: 什么时候 is "when" and stands in the same place. The verb does not change for past or future; the time word says it.
+w: 今天 明天 昨天 什么时候 来 晚上
+= 我[明天]去北京。|I am going to Beijing tomorrow.
+- 你什么时候来？|When are you coming?
+- 我今天晚上回家。|I am going home tonight.|今天晚上我回家。
+- 她昨天在这儿。|She was here yesterday.|昨天她在这儿。
+- 我们明天做什么？|What are we doing tomorrow?|明天我们做什么？
+- 我今天不想去。|I don't want to go today.|今天我不想去。
+@ Grandma is on the phone. She misses you.|nai|📞
+< 你什么时候来？|When are you coming?
+> 我明天来。|You are coming tomorrow.
+< 明天晚上你想吃什么？|What do you want to eat tomorrow evening?
+> 我明天晚上想吃鱼。|You want to eat fish tomorrow evening.
+< 好，奶奶给你做！|Good, Grandma will make it for you!
+
+# ride|say how I get somewhere|怎么 去|坐 + 车 + 去 + 地方|-
+: 坐 is "to sit" and also "to go by". First how, then where to: 坐地铁去学校, "go to school by underground".
+: 怎么 is "how" and comes before the verb: 怎么去？
+w: 怎么 地铁 出租车 公交车 学校 火车站
+= 我[坐]地铁去学校。|I go to school by underground.
+- 你怎么去学校？|How do you get to school?
+- 我们坐出租车去火车站。|We take a taxi to the station.
+- 我不想坐公交车。|I don't want to take the bus.
+- 我可以坐地铁去吗？|Can I go by underground?
+- 她坐公交车回家。|She goes home by bus.
+@ Your train leaves soon. You ask at the front desk.|desk|🏨
+< 您想去哪儿？|Where would you like to go?
+> 我想去火车站。|You want to go to the station.
+< 您想怎么去？|How would you like to get there?
+> 我想坐出租车去。|You want to go by taxi.
+< 好的，出租车在外面。|All right, there is a taxi outside.
+
+# route|ask the way and understand the answer|怎么 走|地方 + 怎么 走 ？|-
+: 怎么走 asks for the way: first the place, then "how to walk". The answer is mostly made of three pieces: 一直走 straight on, 往左拐 turn left, 往右拐 turn right.
+: 往 is "towards". 到 is "to reach": 到银行往左拐, "at the bank turn left".
+w: 怎么走 一直 走 往 左 右 拐 到 银行 医院 地铁站
+= 请问，银行[怎么走]？|Excuse me, how do I get to the bank?
+- 请一直走。|Go straight on, please.
+- 往左拐。|Turn left.
+- 到医院往右拐。|At the hospital turn right.
+- 请问，火车站怎么走？|Excuse me, how do I get to the station?
+- 我们往左拐吗？|Do we turn left?
+@ You are lost in the city.|pass|🗺️
+< 你好，要帮忙吗？|Hello, do you need help?
+> 请问，地铁站怎么走？|Ask politely the way to the underground station.
+< 一直走，到银行往左拐。|Straight on, and at the bank turn left.
+> 到银行往左拐，谢谢！|Repeat it: at the bank turn left. Say thanks.
+< 对！不客气！|Right! You're welcome!
+
+# order|order food the way I like it|点菜|来 … / 不要 …|-
+: When ordering, people simply say 来, "bring": 来一碗面条. 我要 works too. 不要 is "no, without": 不要辣的 is "nothing spicy".
+: At the end call 买单, "the bill". You pay at the table or by phone, and no tip is given.
+w: 要 辣 菜单 肉 菜 买单 服务员
+= 服务员，[来]一碗面条。|Waiter, a bowl of noodles, please.
+- 请给我菜单。|Please give me the menu.
+- 我不要辣的。|I don't want anything spicy.
+- 这个菜辣吗？|Is this dish spicy?
+- 我不吃肉。|I don't eat meat.
+- 服务员，买单！|Waiter, the bill please!
+@ You eat out on your own for the first time.|wait|🌶️
+< 您好，您想吃什么？|Hello, what would you like to eat?
+> 来一碗面条，不要肉。|A bowl of noodles, without meat.
+< 要辣的吗？|Spicy?
+> 我不要辣的，谢谢。|Nothing spicy, thank you.
+< 好的，马上来！|All right, coming right up!
+
+# with|suggest doing something together|我们 一起 去 吧|跟 + 人 + 一起 + 做 什么|跟
+: 跟 is "with". The person comes before the action: 我跟妈妈去, "I go with Mum". 一起 (together) follows right after.
+: 吧 at the end turns a sentence into a friendly suggestion: 我们走吧, "let's go".
+w: 跟 一起 吧 玩 电影 妹妹
+= 我[跟]朋友一起玩。|I play together with a friend.
+- 我们一起去吧。|Let's go together.
+- 你想跟我们一起吃饭吗？|Do you want to eat with us?
+- 你跟谁一起去？|Who are you going with?
+- 我们看电影吧。|Let's watch a film.
+- 我不想跟他玩。|I don't want to play with him.
+@ Your friend is bored.|friend|🎬
+< 我们今天做什么？|What are we doing today?
+> 我们一起看电影吧。|Suggest watching a film together.
+< 好啊！你跟谁一起来？|Great! Who are you coming with?
+> 我跟我妹妹一起来。|You are coming with your little sister.
+< 太好了，晚上见！|Lovely, see you tonight!
+
+# also|say that it is the same for me|我 也 …|也 / 都|也都
+: 也 is "also", 都 is "all, both". Both come right before the verb, never at the end: 我也去, "I'm going too".
+: 都 comes after the people it sums up: 我们都喜欢, "we all like it". 我也是 alone is "me too".
+w: 也 都 他们 老师 学生 忙
+= 我[也]喜欢茶。|I like tea too.
+- 我们都是学生。|We are all students.
+- 他也会说英语。|He can speak English too.
+- 你们都去吗？|Are you all going?
+- 我也不想去。|I don't want to go either.
+- 爸爸妈妈都很忙。|Mum and Dad are both busy.|妈妈爸爸都很忙。
+@ You talk to someone at a party.|mate|🎉
+< 我是老师，你呢？|I'm a teacher, and you?
+> 我也是老师。|You are a teacher too.
+< 你的朋友也是老师吗？|Are your friends teachers too?
+> 不是，他们都是学生。|No, they are all students.
+< 真的啊？太有意思了！|Really? How interesting!
+
+# done|say what I have done|我 吃 了|动词 + 了 / 没 + 动词|了
+: 了 right after the verb says that it is done: 我买了两本书, "I bought two books".
+: "Not done" is 没 in front, and 了 goes away: 我没吃, "I didn't eat". To ask, add 了吗 at the end: 你吃了吗？
+w: 了 没 本 书 作业 写
+= 我买[了]一本书。|I bought a book.
+- 你吃了吗？|Have you eaten?
+- 我没写作业。|I didn't do my homework.
+- 我昨天看了两本书。|I read two books yesterday.|昨天我看了两本书。
+- 他没来。|He didn't come.
+- 你买了什么？|What did you buy?
+@ Mum comes home and looks around.|mama|📚
+< 你写作业了吗？|Have you done your homework?
+> 我没写作业，我看了一本书。|You didn't, you read a book.
+< 你吃了吗？|Have you eaten?
+> 我吃了一碗面条。|You ate a bowl of noodles.
+< 行，那现在写作业吧。|OK, then do your homework now.
+
+# why|give a reason|因为 … 所以 …|因为 … ， 所以 …|因为
+: 为什么 is "why" and comes before the verb. The answer starts with 因为, "because".
+: In a longer sentence the reason comes first and 所以 (so) opens the second half. Chinese likes to say both; in English one is enough.
+w: 为什么 因为 所以 下雨 病 不能
+= [因为]下雨，[所以]我不去。|Because it's raining, I'm not going.
+- 你为什么不吃？|Why aren't you eating?
+- 因为我不饿。|Because I'm not hungry.
+- 他病了，所以没来。|He is ill, so he didn't come.
+- 你为什么不高兴？|Why are you unhappy?
+- 因为我病了，所以不能去。|Because I'm ill, I can't go.
+@ You call your teacher in the morning.|teacher|☎️
+< 你为什么没来上课？|Why didn't you come to class?
+> 因为我病了。|Because you are ill.
+< 你明天能来吗？|Can you come tomorrow?
+> 我明天也不能来。|You can't come tomorrow either.|明天我也不能来。
+< 没关系，好好休息。|Never mind, have a good rest.
+
+# ill|say where it hurts|我 不 舒服|哪儿 + 疼 / 不 舒服|-
+: What hurts comes first, then 疼 (to hurt): 我头疼, "my head hurts". Nothing goes in between.
+: 不舒服 is "not well". For how long comes at the end: 疼了两天, "it has hurt for two days".
+w: 舒服 疼 头 肚子 医生 药
+= 我头[疼]。|My head hurts.
+- 我不舒服。|I don't feel well.
+- 你哪儿疼？|Where does it hurt?
+- 我肚子很疼。|My belly hurts a lot.
+- 我想看医生。|I want to see a doctor.
+- 我昨天吃药了。|I took some medicine yesterday.|昨天我吃药了。
+@ You are at the doctor's.|doctor|🏥
+< 你哪儿不舒服？|What is the matter?
+> 我头疼，肚子也疼。|Your head hurts, and your belly too.
+< 你吃药了吗？|Have you taken any medicine?
+> 我没吃药。|You haven't taken any.
+< 没事，吃这个药，多喝水。|It's nothing serious. Take this medicine and drink a lot of water.
+
+# help|get help when something goes wrong|请 帮 帮 我|请 帮 我 + 做 什么|-
+: 帮 is "to help": 帮我 plus what should be done. 请帮我找手机, "please help me look for my phone".
+: 丢了 is "lost", 找不到 is "can't find". When it is urgent, shout 救命！ The police have the number 110, an ambulance 120.
+w: 帮 找 丢 护照 钱包 警察 打电话 里
+= 请[帮]我找手机。|Please help me look for my phone.
+- 我的钱包丢了。|My wallet is lost.
+- 请帮我打电话。|Please make a call for me.
+- 你可以帮我吗？|Can you help me?
+- 警察在哪儿？|Where are the police?
+- 她的护照也丢了。|Her passport is lost too.
+@ Your bag is gone. A policeman stands at the corner.|police|👮
+< 你好，怎么了？|Hello, what's the matter?
+> 我的包丢了，请帮我。|Your bag is lost, ask for help.
+< 包里有什么？|What was in the bag?
+> 包里有我的护照。|Your passport was in it.
+< 别着急，我帮你找。|Don't worry, I'll help you find it.
+
+# other|ask for a different one|有 大 一点 的 吗|… 一点 的|-
+: 太大了 is "too big". 大一点 is "a bit bigger", and with 的 it means "a bigger one": 有大一点的吗？
+: A colour works the same way: 红色的, "a red one". 可以试试吗 asks whether one may try it on.
+w: 大 小 红色 黑色 件 试试 好看
+= 有大[一点的]吗？|Do you have a bigger one?
+- 这件太小了。|This one is too small.
+- 我想要红色的。|I would like a red one.
+- 我可以试试吗？|May I try it on?
+- 有便宜一点的吗？|Is there a cheaper one?
+- 黑色的很好看。|The black one looks good.
+@ You need something new to wear.|shopk|👕
+< 这件怎么样？|How about this one?
+> 太小了，有大一点的吗？|Too small, ask for a bigger one.
+< 有，你喜欢红色的吗？|Yes. Do you like the red one?
+> 我喜欢黑色的，我可以试试吗？|You like the black one, ask to try it on.
+< 当然可以！|Of course!
+
+# meet|arrange to meet|几点 见|什么 时候 + 在 哪儿 + 见|-
+: First when, then where, then 见 (to meet): 我们八点在学校见, "we meet at eight at school". In English it is the other way round.
+: 给 plus a person comes before 打电话: 我给你打电话, "I'll call you".
+w: 见 门口 下午 有空 星期六
+= 我们八点在门口[见]。|We meet at eight at the door.
+- 你明天有空吗？|Are you free tomorrow?|明天你有空吗？
+- 我们在哪儿见？|Where do we meet?
+- 我下午给你打电话。|I'll call you in the afternoon.|下午我给你打电话。
+- 我星期六不去学校。|I don't go to school on Saturday.|星期六我不去学校。
+- 我们下午两点见吧。|Let's meet at two in the afternoon.|下午两点我们见吧。
+@ A classmate wants to go out at the weekend.|mate|📱
+< 你星期六有空吗？|Are you free on Saturday?
+> 我下午有空。|You are free in the afternoon.|下午我有空。
+< 好啊，我们几点见？|Great, what time do we meet?
+> 我们三点在学校门口见吧。|Suggest three o'clock at the school gate.
+< 行，不见不散！|OK, I'll wait for you there!
+
+# think|say what I think of it|你 觉得 怎么样|我 觉得 …|-
+: 觉得 is "to find, to think". What one thinks simply follows: 我觉得很好吃, "I think it's tasty".
+: "I don't think it is good" is 我觉得不好: the 不 goes with the opinion. 怎么样 asks "how is it?" and comes at the end.
+w: 觉得 怎么样 好吃 有意思 难 但是
+= 我[觉得]很好吃。|I think it's tasty.
+- 你觉得怎么样？|What do you think of it?
+- 我觉得中文很有意思。|I find Chinese interesting.
+- 中文难吗？|Is Chinese difficult?
+- 这个菜很贵，但是不好吃。|This dish is expensive, but not tasty.
+- 我觉得这个电影不好看。|I don't think this film is good.
+@ Your friend has cooked for the first time.|friend|🍛
+< 你觉得怎么样？|What do you think?
+> 我觉得很好吃，但是很辣。|It's tasty but spicy.
+< 哈哈！你觉得学中文难吗？|Haha! Do you find learning Chinese hard?
+> 我觉得很有意思。|You find it interesting.
+< 我也觉得！|So do I!
+
+# ago|talk about what I have been through|去 过 吗|动词 + 过|过
+: 过 after the verb says that one has done it at some time before: 我去过中国, "I have been to China". When exactly does not matter.
+: "Never" is 没 in front, and 过 stays: 我没吃过. To ask, add 吗.
+w: 过 上海 饺子 学 次 中国
+= 我去[过]上海。|I have been to Shanghai.
+- 你吃过饺子吗？|Have you ever eaten dumplings?
+- 我没去过中国。|I have never been to China.
+- 我学过一点中文。|I have learned a little Chinese.
+- 我去过两次。|I have been there twice.
+- 他们都没看过这本书。|None of them has read this book.
+@ You sit on a train next to a friendly lady.|aunt|🚄
+< 你去过上海吗？|Have you been to Shanghai?
+> 我去过一次，我很喜欢。|You have been there once and like it very much.
+< 你吃过那儿的饺子吗？|Have you had the dumplings there?
+> 没吃过，好吃吗？|You haven't. Ask whether they are tasty.
+< 好吃极了，你一定要吃！|Delicious, you must have some!

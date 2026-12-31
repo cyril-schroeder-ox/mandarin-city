@@ -343,7 +343,7 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .loc12 small{display:flex;align-items:center;gap:4px}
 #pop .ph .ic+.r8{margin-left:-4px}.r8{font:600 15px/1 var(--zf);white-space:nowrap}.r8[aria-pressed=true]{background:#c8281f;color:#fff}#pop .ph>.lit8{flex:none}
 /* four characters and more: the reading goes below, on a narrow phone it has no room beside them */
-@media(max-width:359px){.cr.wd8{grid-template-columns:minmax(0,1fr) 16px;row-gap:0}.cr.wd8>b,.cr.wd8>span{grid-column:1}.cr.wd8>svg{grid-area:1/2/3/3}}
+@media(max-width:380px){.cr.wd8{grid-template-columns:minmax(0,1fr) 16px;row-gap:0}.cr.wd8>b,.cr.wd8>span{grid-column:1}.cr.wd8>svg{grid-area:1/2/3/3}}
 /* flashcards: both sides alike */
 .later8{visibility:hidden}.blank8{color:transparent!important}.fc9.fl8{justify-content:flex-start;margin:0 0 14px}.fl8>div{width:100%}.two8p{display:grid;align-items:start}.two8p>div{grid-area:1/1}.fl8 .two8p p{font-size:22px;margin:6px 0 0}.rev8 #body:has(.fl8)>.rows:empty+.btn,.rev8 #body .say2 .tile{min-height:60px}.rev8 #body:has(.fl8)>.rows:not(:empty),.rev8 #body:has(.fl8)>.rows:empty+.btn{margin-bottom:0}.fl8 .rfs9{margin-top:12px}
 .rt8{position:relative}.rt8 .rtag9{position:absolute;top:-13px;left:50%;transform:translateX(-50%);margin:0;padding:3px 12px;font-size:14px;line-height:20px;white-space:nowrap;z-index:1}.rt8 .rf9{width:auto;height:auto;background:none;box-shadow:none;overflow:visible}.rt8 .rf9.big b{font-size:60px}.rev8 .rt8 .rf9.big b{font-size:min(12vh,24vw,96px)}.rt8 .lit8{--ink:#241d1a;font-size:1em}.rt8 .rf9.old{color:#6d645c}
@@ -351,3 +351,9 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 /* two words side by side: their readings get as small as the longest needs; four syllables may take two lines */
 .duo .py{font-size:clamp(9.500px,calc((min(100vw,560px) - 50px)/2/(var(--p,1)*.76)),22px)}.duo.l4 .py{font-size:18px}.duo.l4 .pw8{white-space:normal}
 .duo .mj{font-size:min(40px,calc((min(100vw,560px) - 78px)/2/(var(--n) + .5)))}.duo.l3 .mj{font-size:min(34px,calc((min(100vw,560px) - 78px)/2/(var(--n) + .4)))}.duo.l4 .mj{font-size:min(25px,calc((min(100vw,560px) - 78px)/2/(var(--n) + .4)))}
+
+.co9 small{color:var(--mute);font-size:16px}.co9 h2{margin:6px 0 4px;font-size:25px}.co9 b{color:#c8281f}.co9q .say19{margin-top:4px}.co9q+.ord9 #ordA{min-height:98px;margin:0 0 9px;padding-bottom:7px}.co9q+.ord9 button{font-size:21px;min-height:40px;padding:4px 11px}.co9s{font-size:20px;line-height:1.45}
+.can8c{text-align:center;font-weight:600;margin:0 0 12px}.cans9{margin:4px 0 12px;padding:0;list-style:none}.cans9 li{padding:4px 0}.cans9 li:before{content:"✓ ";color:#2f8f4e;font-weight:700}.next9c{background:var(--card);border-radius:16px;padding:14px;margin:0 0 16px}.next9c small{color:var(--mute)}.next9c b{display:block;font-size:20px;margin:2px 0 12px}
+.sf8 .z8c{font:600 27px/1.45 var(--zf);text-align:center;margin:0}.sf8 .e8c{font-size:20px;text-align:center}.sf8 .py{text-align:center;margin-top:6px}.pat9s i{font-style:normal;color:var(--mute);display:block;margin-top:4px}
+.noart #body:has(.co8h,.co9q){padding-top:16px}.score.co8h{padding-right:52px;min-height:36px;align-items:center}.co8h+.say{margin-top:14px}.noart #body:has(.co9q)>.say:first-child{padding-right:56px}
+.sf8 .ic{display:block;margin:8px auto 0}

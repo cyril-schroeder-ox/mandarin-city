@@ -39,7 +39,7 @@ const isNew=w=>HAN.test(w)&&(G.sk[w]?.ok||0)<3&&(G.sk[w]?.lv||0)<3&&!basic(w);
 /* ---------- spaced recall ----------
    Intervals are real time. A miss or a look-up brings an item back in ten minutes. */
 const MIN=6e4,DAY=1440*MIN,IVL=[10*MIN,DAY,3*DAY,7*DAY,16*DAY,35*DAY,90*DAY];
-const item=k=>G.ex[k]||G.sk[k];
+const item=k=>k[0]=='§'?G.sn?.[k]:G.ex[k]||G.sk[k];
 const setLv=(s,l)=>{s.lv=clamp(l,0,IVL.length-1);s.due=Date.now()+IVL[s.lv]};
 /* Intervals of a day and more end with the morning of their last day, not at the minute, so the cards of a day are there from its start
    and their number does not grow while nobody plays. */

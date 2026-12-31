@@ -262,6 +262,33 @@ for b in open(S+'data/notes/patterns.txt',encoding='utf-8').read().split('\n# ')
     assert len(p['s'])>7 and p['t'] in 'glpsm',h
     PAT.append(p)
 assert len({p['k'] for p in PAT})==len(PAT)
+# The course: what each day teaches to say (goal, words, sentences to build, a closing scene). m: the model [before, pattern, after … , English].
+COURSE=[]
+# Words of a pattern stand on their own here, so that a sentence is built from its real parts.
+CSPLIT={x.replace(' ',''):x for x in '一 碗|会 说|不 想|不 喜欢|喝 茶|不 在|不 要|头 疼|不 舒服|吃 药|吃 了 吗|我 去|一 次|几 个|不 可以|太 贵 了|便宜 一点|有 吗'.split('|')}
+def cseg(s):
+    z=' '+' '.join(CSPLIT.get(w,w) for w in seg(s).split())+' '
+    for a,b in [('有 意思','有意思'),('有 空','有空'),('住 在','住在'),('一 起来','一起 来'),('住 在','住在')]:z=z.replace(f' {a} ',f' {b} ')
+    for w in z.split():
+        if HAN.search(w):used.add(w)
+    return z.strip()
+for b in open(S+'data/notes/course.txt',encoding='utf-8').read().split('\n# ')[1:]:
+    L=b.strip().split('\n');h=L[0].split('|')
+    if h[0]=='key':continue
+    g=dict(k=h[0],can=h[1],zh=h[2],z=h[3],pat='' if h[4]=='-' else h[4],t=[],w=[],s=[],d=[])
+    for l in L[1:]:
+        k,r=l[0],l[2:].split('|')
+        if k==':':g['t'].append(l[2:])
+        elif k=='w':g['w']=l[3:].split()
+        elif k=='=':
+            z=cseg(r[0].replace('[','').replace(']',''));g['m']=re.findall(r'\[(.+?)\]',r[0]);g['s'].append([z,r[1],''])
+        elif k=='-':g['s'].append([cseg(r[0]),r[1],cseg(r[2]) if len(r)>2 else ''])
+        elif k=='@':g['at'],g['who'],g['pic']=r
+        elif k in '<>':g['d'].append([k,cseg(r[0]),r[1],*([cseg(r[2])] if len(r)>2 else [])])
+    for w in g['w']:used.add(w)
+    assert g['w'] and len(g['t'])==2 and len(g['s'])==6 and len(g['d'])==5 and g['m'],h
+    COURSE.append(g)
+assert not {g['pat'] for g in COURSE if g['pat']}-{p['k'] for p in PAT}
 # What a function word does: w words with this on their card, k the pattern it belongs to, t paragraphs, e examples [label, Chinese, English, 1 when nobody says it].
 GRAM=[]
 for b in open(S+'data/notes/grammar.txt',encoding='utf-8').read().split('\n# ')[1:]:
@@ -351,7 +378,7 @@ OPP=[l.split() for l in open(S+'data/common/pairs.txt',encoding='utf-8') if l.st
 for a,b in OPP:used|={a,b}
 D={w:look(w) for w in sorted(used)}
 for w in [w for w in D if not D[w]]:unk['!'+w]+=1
-json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,story=STORY,pat=PAT,gram=GRAM,long=LONG,own=OWN,trb=TRB,jobs=JOBS,phr=PHR,reg=REG,crude=CRUDE,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,story=STORY,pat=PAT,gram=GRAM,course=COURSE,long=LONG,own=OWN,trb=TRB,jobs=JOBS,phr=PHR,reg=REG,crude=CRUDE,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump({w:v for w,v in D.items() if v and (OLD.get(w)!=v or w not in GL and w not in RW)},open(S+'data/dict2.json','w'),ensure_ascii=False,indent=0)
 CH={c[0]:c for c in json.load(open(RD+'data/chars.json'))};old=json.load(open(S+'data/dict.json'))['c']
 json.dump({c:[CH[c][1].split('/')[0],CH[c][2]] for c in sorted({c for w in D if len(w)>1 for c in w}) if c in CH and c not in old},open(S+'data/chars2.json','w'),ensure_ascii=False,indent=0)

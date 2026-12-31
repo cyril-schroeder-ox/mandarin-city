@@ -10,7 +10,7 @@ const patT=z=>zt(plain(z).replace(/\+/g,' + ').replace(/\//g,' / '));
 const patHead=p=>`<div class="path9"><small>${PTYPE[p.t][1]}</small><b lang="zh-CN">${patT(p.z)}</b><p>${esc(p.n)}</p></div>`;
 const patExp=p=>gram8(GRAMP[p.k]),patCard=p=>patHead(p)+patExp(p);
 /* The next one to meet: what belongs to an earlier stage first, a chosen focus before everything else. */
-const patNext=()=>{const a=patStage();return PAT9.filter(p=>!patOn(p.k)&&ORDER.indexOf(p.st)<=a).map((p,i)=>[(focusOn(p)?0:100)+i,p]).sort((x,y)=>x[0]-y[0])[0]?.[1]};
+const patNext=()=>{const a=patStage();return PAT9.filter(p=>!patOn(p.k)&&ORDER.indexOf(p.st)<=a&&(!coWait(p.k)||focusOn(p))).map((p,i)=>[(focusOn(p)?0:100)+i,p]).sort((x,y)=>x[0]-y[0])[0]?.[1]};
 const patHas=()=>Object.keys(G.pt||{}).filter(k=>PATK[k]);
 /* Due, a focus already after half its time. */
 const patDueL=()=>{const now=Date.now();return patHas().filter(k=>{const s=G.pt[k],left=(s.due||0)-now;return left<=0||focusOn(PATK[k])&&left<IVL[s.lv||0]/2}).sort((a,b)=>focusOn(PATK[b])-focusOn(PATK[a])||(G.pt[a].due||0)-(G.pt[b].due||0))};

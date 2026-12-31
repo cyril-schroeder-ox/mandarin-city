@@ -19,7 +19,7 @@ ARTS.flat=(c,W,H)=>{const n=G.t>18.5*60||G.t<6*60;c.fillStyle=n?'#3b4163':'#f0d9
 const drawFlat=()=>art('flat');
 
 /* Words, pinyin and English in columns; where these would not fit side by side, the English goes below. */
-const long8=ws=>{const m=f=>Math.max(0,...ws.map(f));return m(w=>w.length>4?w.length*21:w.length*21.5)+m(w=>DICT[w][0].length*9.2)+m(w=>Math.max(...DICT[w][1].split(/[\s-]+/).map(x=>x.length))*8)+28>Math.min(innerWidth,500)-26};
+const long8=ws=>{const m=f=>Math.max(0,...ws.map(f));return m(w=>w.length>4?w.length*21:w.length*21.5)+m(w=>DICT[w][0].length*9.2)+m(w=>Math.max(...DICT[w][1].split(/[\s-]+/).map(x=>x.length))*8.6)+44>Math.min(innerWidth,500)-26};
 const wordList=ws=>`<div class="wl${long8(ws)?' fl8':''}">${ws.map(w=>`<div><span>${zh(w)}</span><span class="py">${pyHTML(DICT[w][0])}</span><i>${esc(DICT[w][1])}</i></div>`).join('')}</div>`;
 
 /* ---------- days ---------- */

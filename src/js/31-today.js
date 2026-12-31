@@ -68,12 +68,15 @@ async function revise(day,list,extra){const s=G.rset;if(list||!revOpen()){const 
  const spent=()=>R.ms+Date.now()-t0,over=()=>R.by=='min'&&spent()>=R.min*MIN,keep=()=>{const n=Date.now();R.ms+=Math.min(n-t0,2*MIN);t0=n;R.miss=[...miss];R.missed=[...missed];save()};
  /* In the extra round every card counts as missed before, so that a right answer does not push it further away. */
  const wrong8=new Set(R.x?R.all8||[]:[]),seen=()=>R.x?wrong8:miss;
- const top=()=>`<div class="prog rev10"><i role="img" aria-label="${R.done} of ${R.all} done"><u style="width:${R.by=='min'?clamp(spent()/(R.min*600),0,100):R.done/R.all*100}%"></u></i></div>`;
+ const min8=R.by=='min';
+ const top=()=>`<div class="prog rev10"><i role="img" aria-label="${min8?R.done+' done':`${R.done} of ${R.all} done`}"><u style="width:${min8?clamp(spent()/(R.min*600),0,100):R.done/R.all*100}%"></u></i><span aria-hidden="true">${R.done}${min8?'':` / ${R.all}`}</span></div>`;
+ /* The whole round goes without the picture and in one layout. Some questions put the picture back when they end, so it is taken away again at once. */
+ const flat=()=>$('scene').classList.add('noart','rev8'),stay=()=>{const b=$('body').querySelector('.rev10'),c=b?.nextElementSibling;$('body').style.setProperty('--cy',c&&!c.matches('.rtag9,.fc9')?clamp(c.offsetTop-b.offsetTop-b.offsetHeight-14,0,innerHeight*.22)+'px':'0px')};flat();
  try{while(!over()){if(!R.left.length){if(!R.next.length)break;R.b=R.next.shift();R.left=shuffle(R.b);R.bi++;R.how=howAsk(R.b);miss=new Set();keep()}
    while(R.left.length&&!over()){const k=R.left[0],h=R.how[k];if(!(RDI[k]||item(k))){R.left.shift();continue}
-    const {right,show}=RDI[k]?await radAsk(RDI[k],top(),seen(),h=='flash'):h=='flash'?await tileFlash(k,top(),seen()):h=='type'?await tileType(k,top(),seen()):h=='ear'?await tileHear(k,top(),seen()):await tileAsk(k,h=='en',top(),seen());R.left.shift();
+    const {right,show}=RDI[k]?await radAsk(RDI[k],top(),seen(),h=='flash'):h=='flash'?await tileFlash(k,top(),seen()):h=='type'?await tileType(k,top(),seen()):h=='ear'?await tileHear(k,top(),seen()):await tileAsk(k,h=='en',top(),seen());stay();flat();R.left.shift();
     if(!R.x&&(right||!missed.has(k))){if(G.rvk?.d!=dkey(0))G.rvk={d:dkey(0),k:[]};if(!G.rvk.k.includes(k))G.rvk.k.push(k)}if(right){R.done++;if(!missed.has(k))R.first++;keep();if(!show)continue;$('body').innerHTML=top()+show;await dwell(RDI[k]?radSays:k)}else{miss.add(k);missed.add(k);R.left.splice(Math.min(show?2:4,R.left.length),0,k);keep();if(show)await tell(top()+show)}}
-   if(over())break;if(R.next.length){ANS=undefined;await ask(`${top()}<div class="reveal hello10"><b>${R.bi} / ${R.bn}</b><p>${R.b.length-miss.size} of ${R.b.length} right the first time</p></div>${missList(miss)}`,[],{bar:'<button class="btn red wide" data-next>Next block</button>'})}}}finally{inRev=false;$('scene').classList.remove('noart')}
+   if(over())break;if(R.next.length){ANS=undefined;await ask(`${top()}<div class="reveal hello10"><b>${R.bi} / ${R.bn}</b><p>${R.b.length-miss.size} of ${R.b.length} right the first time</p></div>${missList(miss)}`,[],{bar:'<button class="btn red wide" data-next>Next block</button>'})}}}finally{inRev=false;$('scene').classList.remove('noart','rev8')}
  const {first,done}=R;delete G.rv;
  if(!R.x){if(s.by!='min'&&s.fl!=1)await patSome(top());need('mood',12);G.rev=dkey(0)}const due=left8().length,min=R.by=='min',more=due>=4?min?`${R.min} more minutes`:`Another ${Math.min(s.n||due,due)} cards`:'';
  /* The day has its revision now, whatever is done on top of it. */

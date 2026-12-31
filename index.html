@@ -310,7 +310,7 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .rf9{display:inline-grid;width:78px;height:78px;margin:auto;background:#fffaf0;color:#c8281f;color-scheme:light;border-radius:12px;box-shadow:inset 0 0 0 1px #e0d5bd;place-items:center;overflow:hidden}.rf9 b{font:500 58px/1 var(--zf);display:block;width:1em;height:1em;position:relative}.rf9 i{position:absolute;box-sizing:border-box;border:2px dashed #b9a985;border-radius:.1em}.rf9.old{color:#6d645c}.rf9.big{width:128px;height:128px}.rf9.big b{font-size:98px}.many8 .rf9{width:62px;height:62px}.many8 .rf9 b{font-size:46px}.many8 small{max-width:64px!important}
 .part8,.lit8.cut8{color:transparent!important;-webkit-background-clip:text!important;background-clip:text!important;background:var(--z) 0 0/100% 100% no-repeat}.lit8.cut8{background-color:var(--ink)}
 .rad9 .rm9{font-size:21px;font-weight:600}.rnm9{text-align:center;margin:0 0 10px;font-size:18px}.rnm9 .py{font-size:16px}.rnm9 .ic{display:inline-grid;vertical-align:middle;width:34px;height:34px}.rnm9 b{color:#c8281f}
-.lit8{display:inline-block!important;width:1em;height:1em;line-height:1;font-weight:500!important;padding:0!important;font-family:var(--zf)}
+.lit8{display:inline-block!important;width:1em;height:1em;line-height:1!important;font-weight:500!important;padding:0!important;font-family:var(--zf)}
 .reveal .xl8,.xl8{font-size:96px;margin:4px auto}.rq9{text-align:center;margin:4px 0 10px}.rl9{margin:0 0 14px}.glyph9 .tile{font-size:18px;text-align:center}.four9{grid-template-columns:repeat(4,minmax(0,1fr))}.four9 .tile{font-size:36px;min-height:76px;padding:4px}.kin .lit8{font-size:34px;display:block!important;margin:0 auto 4px}.rads9 .ent b{display:flex;flex-wrap:wrap;justify-content:center;gap:0 5px;font-size:23px;line-height:1.25}.rads9 .ent{display:grid;align-content:space-between;padding:7px 2px}.rads9 .ent small{display:block;font-size:12px;color:var(--mute)}
 .ctop .rtag9{margin:0 auto}.reveal.rad9{padding:2px 0 4px}.rad9 .rm9{margin:8px 0 0}.rad9 .py .ic{width:36px;height:36px}.rad9 .mute{font-size:16px;margin:2px 0}
 .sets10{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;align-items:center}.sets10 label{margin:0;line-height:1.25}.sets10 .step10{gap:6px;justify-content:start}.sets10 .step10 :is(button,input){height:42px;min-height:0}.sets10 .step10 button{width:42px}.sets10 .step10 input{width:52px;font-size:19px}.sets10 .step10 .all10{width:auto;padding:0 12px;margin:0}
@@ -339,6 +339,12 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 
 .gx8{display:grid;gap:12px;margin:4px 0 14px}.gx8>div{border-left:3px solid #f2b632;padding-left:11px}.gx8>.no{border-color:var(--line,#8886);opacity:.72}.gx8 small{display:block;font-size:14px;color:var(--mute)}.gx8 p{margin:1px 0;font:500 21px/1.45 var(--zf)}.gx8 mark{background:rgba(242,182,50,.35);color:inherit;border-radius:4px}.gx8 i{font-style:normal;font-size:16px;line-height:1.35;color:var(--mute)}.gx8 i{display:flex;align-items:center;gap:8px}.gx8 .ic{flex:none;width:34px;height:34px;position:relative}.gx8 .ic::after{content:'';position:absolute;inset:-6px}.gx8 .ic svg{width:17px;height:17px}
 .step10 button:disabled{opacity:.4}
+/* The daily revision: the bar beside the cross, the card large in the free space, the answers down by the thumb. Once answered, the card stays at its height (--cy). */
+.rev8 #body{display:flex;flex-direction:column;padding-top:25px!important}.rev8 #body>*{flex:none}.rev8 #body>.rev10{margin:0 56px 14px 0;min-height:20px}.rev10{display:flex;align-items:center;gap:10px}.rev10 i{flex:1;margin:0}.rev10 span{font-size:15px;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rev8 #body>.rev10+*{margin-top:var(--cy,0)}.rev8 #body:has(.rows button):not(:has(.ime9,.fc9))>.rev10+*{margin-top:auto}
+.rev8 #body:not(:has(.ime9))>.rows:not(:empty),.rev8 #body>.rows:empty+.btn,.rev8 #body>.tap8{margin-top:auto}
+.rev8 .cue{margin:0 0 22px}.rev8 .cue .mj{font-size:min(12vh,24vw,96px);min-width:min(66vw,300px);min-height:min(23vh,220px)}.rev8 .cue .mj.long{white-space:nowrap;min-height:min(19vh,190px);font-size:min(7vh,14vw,54px,calc((min(100vw,560px) - 100px)/var(--n)))}
+.rev8 .cue .mj.two8{white-space:normal;max-width:calc(var(--n)*1em + 40px)}.rs9 .xl8{margin-bottom:12px}
 </style></head><body>
 <div id="load"></div>
 <canvas id="ground" aria-hidden="true"></canvas><canvas id="world" aria-label="City street"></canvas><div id="dusk" hidden></div><canvas id="lamps" aria-hidden="true" hidden></canvas><canvas id="fx" aria-hidden="true" hidden></canvas>
@@ -1158,7 +1164,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 5c49cb2</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 08ecd21</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());$('jgo').addEventListener('click',()=>{closeAll();walkTo(stage().recall.at)});
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;localStorage.removeItem(ALT);save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
@@ -1212,7 +1218,8 @@ function englishAnswers(k){const x=G.ex[k],me=x?x.en:sense(k);if(x||/[?!.]$/.tes
 const ends8=k=>{const e=G.ex[k]?.en||DICT[k]?.[1].split('; ')[0]||'',m=/[?!]$/.exec(e.trim())?.[0]||{'？':'?','！':'!'}[k.trim().slice(-1)];return m||''},endZh=k=>({'?':'？','!':'！'}[ends8(k)]||'');
 /* The text of a card in one box, for the card is a grid. Words stay whole, and the mark stays with the last one. */
 const inCard8=(k,tiny)=>{const m=endZh(k)?`<i class="end8">${endZh(k)}</i>`:'',W=k.split(' ').map(bare).filter(Boolean);if(tiny||W.length<2&&!m)return `<span>${esc(bare(k))}${m}</span>`;return `<span>${W.map((w,i)=>`<span class="${w.length<5?'nb8':''}">${esc(w)}${i==W.length-1?m:''}</span>`).join('')}</span>`};
-const face=(k,c='')=>`<span class="mj ${bare(k).length>3?'long':''} ${c}" lang="zh-CN" ${/ok|no/.test(c)?`data-chr="${esc(k)}"`:''}>${inCard8(k,/sm/.test(c))}</span>`;
+/* --n: how many characters stand on a line. The sayings of eight and ten have two equal halves. */
+const face=(k,c='')=>`<span class="mj ${bare(k).length>3?'long':''} ${/^(.{8}|.{10})$/.test(bare(k))?'two8':''} ${c}" style="--n:${/^(.{8}|.{10})$/.test(bare(k))?bare(k).length/2:k.replace(/ /g,'').length}" lang="zh-CN" ${/ok|no/.test(c)?`data-chr="${esc(k)}"`:''}>${inCard8(k,/sm/.test(c))}</span>`;
 /* The question a card was asked with, kept as long as its list of missed cards: after a mistake it is the same one again, the answers in another order. */
 const MEMO8=new WeakMap(),again8=missed=>{let m=MEMO8.get(missed);if(!m)MEMO8.set(missed,m={});return m};
 /* One tile to read: asks, grades it unless it was missed before, and gives what to show. */
@@ -2671,12 +2678,15 @@ async function revise(day,list,extra){const s=G.rset;if(list||!revOpen()){const 
  const spent=()=>R.ms+Date.now()-t0,over=()=>R.by=='min'&&spent()>=R.min*MIN,keep=()=>{const n=Date.now();R.ms+=Math.min(n-t0,2*MIN);t0=n;R.miss=[...miss];R.missed=[...missed];save()};
  /* In the extra round every card counts as missed before, so that a right answer does not push it further away. */
  const wrong8=new Set(R.x?R.all8||[]:[]),seen=()=>R.x?wrong8:miss;
- const top=()=>`<div class="prog rev10"><i role="img" aria-label="${R.done} of ${R.all} done"><u style="width:${R.by=='min'?clamp(spent()/(R.min*600),0,100):R.done/R.all*100}%"></u></i></div>`;
+ const min8=R.by=='min';
+ const top=()=>`<div class="prog rev10"><i role="img" aria-label="${min8?R.done+' done':`${R.done} of ${R.all} done`}"><u style="width:${min8?clamp(spent()/(R.min*600),0,100):R.done/R.all*100}%"></u></i><span aria-hidden="true">${R.done}${min8?'':` / ${R.all}`}</span></div>`;
+ /* The whole round goes without the picture and in one layout. Some questions put the picture back when they end, so it is taken away again at once. */
+ const flat=()=>$('scene').classList.add('noart','rev8'),stay=()=>{const b=$('body').querySelector('.rev10'),c=b?.nextElementSibling;$('body').style.setProperty('--cy',c&&!c.matches('.rtag9,.fc9')?clamp(c.offsetTop-b.offsetTop-b.offsetHeight-14,0,innerHeight*.22)+'px':'0px')};flat();
  try{while(!over()){if(!R.left.length){if(!R.next.length)break;R.b=R.next.shift();R.left=shuffle(R.b);R.bi++;R.how=howAsk(R.b);miss=new Set();keep()}
    while(R.left.length&&!over()){const k=R.left[0],h=R.how[k];if(!(RDI[k]||item(k))){R.left.shift();continue}
-    const {right,show}=RDI[k]?await radAsk(RDI[k],top(),seen(),h=='flash'):h=='flash'?await tileFlash(k,top(),seen()):h=='type'?await tileType(k,top(),seen()):h=='ear'?await tileHear(k,top(),seen()):await tileAsk(k,h=='en',top(),seen());R.left.shift();
+    const {right,show}=RDI[k]?await radAsk(RDI[k],top(),seen(),h=='flash'):h=='flash'?await tileFlash(k,top(),seen()):h=='type'?await tileType(k,top(),seen()):h=='ear'?await tileHear(k,top(),seen()):await tileAsk(k,h=='en',top(),seen());stay();flat();R.left.shift();
     if(!R.x&&(right||!missed.has(k))){if(G.rvk?.d!=dkey(0))G.rvk={d:dkey(0),k:[]};if(!G.rvk.k.includes(k))G.rvk.k.push(k)}if(right){R.done++;if(!missed.has(k))R.first++;keep();if(!show)continue;$('body').innerHTML=top()+show;await dwell(RDI[k]?radSays:k)}else{miss.add(k);missed.add(k);R.left.splice(Math.min(show?2:4,R.left.length),0,k);keep();if(show)await tell(top()+show)}}
-   if(over())break;if(R.next.length){ANS=undefined;await ask(`${top()}<div class="reveal hello10"><b>${R.bi} / ${R.bn}</b><p>${R.b.length-miss.size} of ${R.b.length} right the first time</p></div>${missList(miss)}`,[],{bar:'<button class="btn red wide" data-next>Next block</button>'})}}}finally{inRev=false;$('scene').classList.remove('noart')}
+   if(over())break;if(R.next.length){ANS=undefined;await ask(`${top()}<div class="reveal hello10"><b>${R.bi} / ${R.bn}</b><p>${R.b.length-miss.size} of ${R.b.length} right the first time</p></div>${missList(miss)}`,[],{bar:'<button class="btn red wide" data-next>Next block</button>'})}}}finally{inRev=false;$('scene').classList.remove('noart','rev8')}
  const {first,done}=R;delete G.rv;
  if(!R.x){if(s.by!='min'&&s.fl!=1)await patSome(top());need('mood',12);G.rev=dkey(0)}const due=left8().length,min=R.by=='min',more=due>=4?min?`${R.min} more minutes`:`Another ${Math.min(s.n||due,due)} cards`:'';
  /* The day has its revision now, whatever is done on top of it. */

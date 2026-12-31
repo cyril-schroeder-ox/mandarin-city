@@ -92,8 +92,18 @@ const wordTest=(w,pool)=>!PIC[w]?wordToPinyin(w):G.sk[w]?.ok>0&&Math.random()<.6
 
 /* A picture to tap: hit(x,y,W,H) gives the name of what is there, or nothing. */
 let artHit=null;
-function askArt(top,hit){ask(top,[]);return new Promise((res,rej)=>{const end=f=>v=>{artHit=null;f(v)};askRes={pick(){},next(){},leave:()=>end(rej)(LEFT)};artHit={hit,res:k=>{askRes=null;closeWord();end(res)(k)}}})}
-ac.addEventListener('click',e=>{if(!artHit)return;const r=ac.getBoundingClientRect(),k=artHit.hit(e.clientX-r.left,e.clientY-r.top,r.width,r.height);if(k!=null)artHit.res(k)/* 0 is a place too */});
+function askArt(top,hit){document.querySelector('.taps9')?.remove();ask(top,[]);return new Promise((res,rej)=>{const end=f=>v=>{artHit=null;f(v)};askRes={pick(){},next(){},leave:()=>end(rej)(LEFT)};artHit={hit,res:k=>{askRes=null;closeWord();end(res)(k)}}})}
+/* Pictures are tapped, not dragged: whoever drags has chosen where the finger went down. A tap beside everything shows what can be tapped. */
+let artGo=null;const artXY=(x,y)=>{const r=ac.getBoundingClientRect();return [x-r.left,y-r.top,r.width,r.height]},artPick=(x,y)=>{const k=artHit.hit(...artXY(x,y));if(k!=null)artHit.res(k)/* 0 is a place too */;else showTaps()};
+ac.addEventListener('pointerdown',e=>{artGo=artHit?{x:e.clientX,y:e.clientY,h:artHit,far:false}:null});
+ac.addEventListener('pointermove',e=>{if(artGo&&Math.hypot(e.clientX-artGo.x,e.clientY-artGo.y)>24)artGo.far=true});
+for(const n of ['pointerup','pointercancel'])ac.addEventListener(n,()=>{const g=artGo;if(g?.far&&g.h==artHit&&curArt?.[0]!='shadow9'){artGo={gone:true};artPick(g.x,g.y)}});
+ac.addEventListener('click',e=>{const g=artGo;artGo=null;if(artHit&&!g?.gone)artPick(e.clientX,e.clientY)});
+/* Every place that answers a tap, found by trying: a ring in the middle of each. */
+function tapSpots(){const [,,W,H]=artXY(0,0),st=10,nx=Math.ceil(W/st),ny=Math.ceil(H/st),K=Array.from({length:nx*ny},(_,i)=>{const k=artHit.hit((i%nx+.5)*st,((i/nx|0)+.5)*st,W,H);return k==null?null:k}),done=new Set(),out=[];
+ for(let i=0;i<K.length;i++){if(K[i]==null||done.has(i))continue;const L=[i];done.add(i);for(let j=0;j<L.length;j++){const c=L[j],x=c%nx;for(const d of [c-nx,c+nx,x?c-1:-1,x<nx-1?c+1:-1])if(d>=0&&d<K.length&&K[d]===K[i]&&!done.has(d)){done.add(d);L.push(d)}}
+  if(L.length<4)continue;const mx=L.reduce((s,c)=>s+c%nx,0)/L.length,my=L.reduce((s,c)=>s+(c/nx|0),0)/L.length,b=L.reduce((a,c)=>Math.hypot(c%nx-mx,(c/nx|0)-my)<Math.hypot(a%nx-mx,(a/nx|0)-my)?c:a);out.push([(b%nx+.5)*st,((b/nx|0)+.5)*st])}return out}
+function showTaps(){document.querySelector('.taps9')?.remove();const L=tapSpots();if(!L.length)return;const r=ac.getBoundingClientRect(),d=document.createElement('div');d.className='taps9';d.style.cssText=`left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px`;d.innerHTML=L.map(([x,y])=>`<i style="left:${x}px;top:${y}px"></i>`).join('')+`<b>${L.length>1?'Tap one of the rings':'Tap the ring'}</b>`;$('scene').append(d);setTimeout(()=>d.remove(),1800)}
 const nearest=(pts,x,y,r)=>{let b=null,d=r;for(const p of pts){const e=Math.hypot(p[1]-x,p[2]-y);if(e<d){d=e;b=p[0]}}return b};
 
 /* ---------- days in the calm stages ---------- */

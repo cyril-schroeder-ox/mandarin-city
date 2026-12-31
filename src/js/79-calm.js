@@ -37,7 +37,7 @@ ac.addEventListener('pointermove',e=>{if(!sha9||curArt?.[0]!='shadow9'||!shaDrag
 /* Letting go after a drag is not an answer. */
 ac.addEventListener('click',e=>{const d=shaDrag;shaDrag=null;if(sha9&&d?.[2])e.stopImmediatePropagation()},true);
 ARCADE.shadows={zh:'影子',en:'Shadows on the wall',pic:'🔦',async play(){let n=0;const of=5,P=calm9(SHAW,16),pick=P.filter((w,i)=>!ROUND9.includes(w)||P.findIndex(x=>ROUND9.includes(x))==i).slice(0,8),ask9=pick.slice(0,of);sha9={L:shuffle(pick),open:new Set()};$('scene').classList.add('close-up');artH=0;ac.style.touchAction='none';
- try{art('shadow9');await know9('影子');for(const w of ask9){await know9(w);art('shadow9');const at=sha9.L.indexOf(w);ANS=at;sha9.bad=null;const top=linePic(any(['papa','ye']),`${w} 的 影子 在 哪里 ？`,`Where is the shadow of the ${meaning(w)}?`,w),i=await askArt(top(),(x,y,W,H)=>{const j=nearest(sha9.L.map((_,i)=>[i,...shaAt(i,W,H)]),x,y,Math.min(W,H)/5.5);return j!=null&&sha9.open.has(j)?null:j});
+ try{art('shadow9');await know9('影子');for(const w of ask9){await know9(w);art('shadow9');const at=sha9.L.indexOf(w);ANS=at;sha9.bad=null;const top=linePic(any(['papa','ye']),`${w} 的 影子 在 哪里 ？`,`Where is the shadow of the ${meaning(w)}?`,w),i=await askArt(top()+'<p class="mute">Drag the lamp to see the colours. Tap your answer.</p>',(x,y,W,H)=>{const j=nearest(sha9.L.map((_,i)=>[i,...shaAt(i,W,H)]),x,y,Math.min(W,H)/5.5);return j!=null&&sha9.open.has(j)?null:j});
    sha9.open.add(at);if(i==at){n++;yes9(w);art('shadow9');await writtenNow(w)}else{sha9.bad=i;off9b(w);art('shadow9');await tell(card(w))}}}finally{sha9=null;shaDrag=null;byEar=null;ac.style.touchAction='';$('scene').classList.remove('close-up');artH=0}return {n,of}}};
 
 /* Bedtime: in every round one more animal goes to sleep; then they are put to bed in the same order. What was said may be heard as often as one likes. */
@@ -48,7 +48,7 @@ ARCADE.bedtime={zh:'睡觉 了',en:'Bedtime',pic:'🌙',async play(){let n=0,of=
  for(const w of ['睡觉',...order])await know9(w);
  try{for(let v=2;v<=4;v++){const L=order.slice(0,v);bed9={L,done:[],now:-1};let bad=0,first=true;
   const sing9=async()=>{bed9.done=[];for(let i=0;i<v;i++){bed9.now=i;$('body').innerHTML=`<div class="line">${zh(say9(L[i]),en(L[i]))}</div>`;paintArt();const t=performance.now();if(!G.mute&&PACE>.2)await sayLine(say9(L[i]));const left=(G.mute?1300:750)*PACE-(performance.now()-t)+250*PACE;await wait(Math.max(60,left/PACE));if(quit9)break}bed9.now=-1;paintArt()};
-  while(bed9.done.length<v){if(first){first=false;await sing9()}const k=bed9.done.length;ANS=L[k];const a=await ask(big('谁 睡觉 了 ？','Who goes to sleep now?').replace('line','line sm'),[...A.map(w=>[picture(w,'pt'),w,'tile']),[I.spk,'again','tile']],{cls:'pics by3 beds9'});if(a=='again'){await sing9();continue}of++;
+  while(bed9.done.length<v){if(first){first=false;await sing9()}const k=bed9.done.length;ANS=L[k];const a=await ask(big('谁 睡觉 了 ？','Who went to sleep?').replace('line','line sm')+`<p class="mute">In the same order: ${k+1} of ${v}</p>`,[...A.map(w=>[picture(w,'pt'),w,'tile']),[I.spk,'again','tile']],{cls:'pics by3 beds9'});if(a=='again'){await sing9();continue}of++;
    if(a==L[k]){n++;note(1+(k*2)%7);bed9.done.push(a);yes9(a);paintArt()}else{bad++;note(1,true);off9b(L[k]);await tell(`<div class="line">${zh(say9(L[k]),en(L[k]))}</div>${picture(L[k])}`)}}
   ANS=null;await wait(500)}
   await tell(big('大家 都 睡觉 了 。 晚安 ！','Everyone is in bed. Good night!'))}finally{bed9=null}return {n,of}}};
@@ -58,9 +58,9 @@ const FOOD9=B9W.food.filter(w=>PIC[w]),eat9=w=>w=='水'||w=='牛奶'?'喝':'吃'
 ARCADE.feed={zh:'喂 小 动物',en:'Feeding the toys',pic:'🥣',async play(){let n=0;const of=9,A=calm9(B9W.animals.filter(w=>PIC[w]&&w!='鱼'),6),F=calm9(FOOD9,5);art('wall',null,'🧸');for(const w of ['想','也'])await know9(w);
  for(let t=0;t<3;t++){const Z=shuffle(A.slice(0,3+t)).slice(0,3),K=shuffle(F.slice(0,4)),want=t==1?[K[0],K[0],K[1]]:[K[0],K[1],K[2]],the=w=>'the '+meaning(w),does=w=>`${eat9(w)=='喝'?'drink':'eat'} ${meaning(w)}`;
   const z=(t==1?`${Z[0]} 想 ${eat9(K[0])} ${K[0]} ， ${Z[1]} 也 想 ${eat9(K[0])} ${K[0]} ， ${Z[2]} 想 ${eat9(K[1])} ${K[1]}`:Z.map((w,i)=>`${w} 想 ${eat9(want[i])} ${want[i]}`).join(' ， '))+' 。',e0=t==1?`${the(Z[0])} wants to ${does(K[0])}, ${the(Z[1])} wants to ${does(K[0])} too, ${the(Z[2])} wants to ${does(K[1])}.`:Z.map((w,i)=>`${the(w)} wants to ${does(want[i])}`).join(', ')+'.',e=e0[0].toUpperCase()+e0.slice(1);
-  for(const w of [...Z,...new Set(want)])await know9(w);art('wall',null,'🧸');const show=shuffle(Z),got={},goal=w=>want[Z.indexOf(w)];let on=null;
-  for(;;){const left=show.find(w=>got[w]!=goal(w));ANS=left?on==goal(left)?'a'+left:'f'+goal(left):'ok';const full=show.every(w=>got[w]),a=await ask(`<div class="lines">${zh(z,e)}</div>`,[...show.map(w=>[`<span class="pt">${PIC[w]}</span><span class="bowl9">${got[w]?PIC[got[w]]:'🥣'}</span>`,'a'+w,'tile']),...K.map(w=>[`<span class="pt ${on==w?'on9':''}">${PIC[w]}</span>`,'f'+w,'tile'])],{cls:'pics feed9',cold:1,bar:full?`<button class="btn red wide" data-next>OK</button>`:''});
-   if(a==null)break;if(a[0]=='f')on=a.slice(1);else if(on)got[a.slice(1)]=on}
+  for(const w of [...Z,...new Set(want)])await know9(w);art('wall',null,'🧸');const show=shuffle(Z),got={},goal=w=>want[Z.indexOf(w)];let on=null,who=null;
+  for(;;){const left=show.find(w=>got[w]!=goal(w));ANS=left?on==goal(left)?'a'+left:'f'+goal(left):'ok';const full=show.every(w=>got[w]),a=await ask(`<div class="lines">${zh(z,e)}</div>${t?'':'<p class="mute">Tap a food, then the animal that wants it.</p>'}`,[...show.map(w=>[`<span class="pt ${who==w?'on9':''}">${PIC[w]}</span><span class="bowl9">${got[w]?PIC[got[w]]:'🥣'}</span>`,'a'+w,'tile']),...K.map(w=>[`<span class="pt ${on==w?'on9':''}">${PIC[w]}</span>`,'f'+w,'tile'])],{cls:'pics feed9',cold:1,bar:full?`<button class="btn red wide" data-next>OK</button>`:''});
+   if(a==null)break;const x=a.slice(1);if(a[0]=='f'){if(who){got[who]=x;who=null}else on=x}else if(on)got[x]=on;else who=who==x?null:x}
   const ok=show.filter(w=>got[w]==goal(w)).length;n+=ok;if(ok==3){used(z);for(const w of [...Z,...new Set(want)])yes9(w);toast(zh('谢谢 ！'))}else{for(const w of show)if(got[w]!=goal(w))off9b(goal(w));await tell(`<div class="lines">${zh(z,e)}</div><div class="line">${show.map(w=>`${PIC[w]}${PIC[goal(w)]}`).join('　')}</div>`)}}
  return {n,of}}};
 
@@ -109,12 +109,13 @@ const RHYME9=[['小 老鼠 上 灯台','🐭',['老鼠','灯','油'],['小 老�
  ['一 只 青蛙','🐸',['青蛙','嘴','眼睛','腿'],['一 只 青蛙 一 张 嘴 。','One frog has one mouth.','🐸'],['两 只 眼睛 四 条 腿 。','Two eyes and four legs.','👀'],['扑通 一 声 跳 下 水 。','Splash, into the water it jumps.','💦']]];
 ARCADE.rhyme={zh:'儿歌',en:'Nursery rhymes',pic:'🎶',async play(){const D=G.rhy9=G.rhy9||{},R=shuffle(RHYME9).sort((a,b)=>(D[a[0]]||0)-(D[b[0]]||0))[0],L=R.slice(3),row=([z,e],on)=>`<div class="line sm${on?' now9':''}">${zh(z,e)}</div>`,top=`<h2>${zh(R[0])}</h2>`;let n=0;art('wall','nai',R[1]);for(const w of R[2])await know9(w);
  let gone=false;(async()=>{await wait(300);for(const [z] of L)if(gone||G.mute||!await sayLine(z))return})();ANS=null;await tell(top+`<div class="rhy9">${L.map(l=>row(l)).join('')}</div>`,'Next');gone=true;hush();
- const tilesL=shuffle(L);for(let i=0;i<L.length;i++){let ok=true;for(;;){ANS=L[i];const a=await ask(top+`<div class="rhy9">${L.slice(0,i).map(l=>row(l)).join('')||big('怎么 开始 ？','How does it begin?').replace('line','line sm')}</div>`,tilesL.map(l=>[`<span class="pt" style="${L.indexOf(l)<i?'opacity:.25':''}">${l[2]}</span>`,l,'tile']),{cls:'pics rhy4',cold:1});if(a==L[i])break;ok=false;note(1,true);await tell(row(L[i])+enBtn(L[i][1])+`<div class="line">${L[i][2]}</div>`)}
+ const tilesL=shuffle(L);for(let i=0;i<L.length;i++){let ok=true;for(;;){ANS=L[i];const a=await ask(top+`<div class="rhy9">${i?L.slice(0,i).map(l=>row(l)).join('')+'<p class="mute">Which line comes next?</p>':big('怎么 开始 ？','How does it begin?').replace('line','line sm')}</div>`,tilesL.map(l=>[`<span class="pt" style="${L.indexOf(l)<i?'opacity:.25':''}">${l[2]}</span>`,l,'tile']),{cls:'pics rhy4',cold:1});if(a==L[i])break;if(L.indexOf(a)<i)continue;ok=false;note(1,true);await tell(row(L[i])+enBtn(L[i][1])+`<div class="line">${L[i][2]}</div>`)}
   if(ok)n++;$('body').innerHTML=top+`<div class="rhy9">${L.slice(0,i+1).map((l,j)=>row(l,j==i)).join('')}</div>`;if(!G.mute&&PACE>.2)await sayLine(L[i][0]);else await wait(700)}
  D[R[0]]=(D[R[0]]||0)+1;for(const w of R[2])yes9(w);return {n,of:L.length}}};
 
-/* Stacking cubes: which colour goes where is said, the hand does the rest. A cube lies where it was let go, a little straightened;
-   once the weight above any cube is past its edge, the tower comes down. The wrong tower or the wrong cube makes it shake. */
+/* Stacking cubes: which colour goes where is said, and tapped. With one tower a tap on a cube is enough; with two, the tower is tapped as well, in either
+   order. A colour that lies on top of a tower is never among the loose cubes too, so there is only one way to read the sentence. A cube lies nearly
+   straight, after a mistake far less so; once the weight above any cube is past its edge, the tower comes down. */
 const CUBE9={红色:['#e2574c','#f08a80','#b53c33'],蓝色:['#4f86c6','#86b0e0','#375f94'],黄色:['#f2b632','#ffd676','#bd8717'],绿色:['#6fae3a','#a0d472','#4c7d25']},MAX9=6;
 let cub9=null;
 const cubS=(W,H)=>Math.min(W/6.6,(H-30)/(MAX9+2.6),58),cubGeo=(W,H)=>{const s=cubS(W,H),n=cub9.T.length;return {s,floor:H-s*1.5-20,x:i=>n<2?W*.44:W*(i?.66:.25)}},trayX=(i,W)=>W*(i+.5)/cub9.tray.length;
@@ -126,33 +127,32 @@ function cube9(c,x,y,s,w,r=0,bad){const [k,l,d]=CUBE9[w],e=s*.2;c.save();c.trans
 ARTS.stack9=(c,W,H)=>{c.fillStyle='#f6ead2';c.fillRect(0,0,W,H);c.fillStyle='rgba(200,150,90,.12)';for(let x=0;x<W;x+=40)c.fillRect(x,0,18,H);if(!cub9)return;cub9.W=W;cub9.H=H;const {s,floor,x}=cubGeo(W,H);c.fillStyle='#c99a63';c.fillRect(0,floor-s*.45,W,H);c.fillStyle='rgba(255,255,255,.14)';for(let y=floor-s*.45;y<H;y+=20)c.fillRect(0,y,W,2);c.fillStyle='#8fb8a0';c.beginPath();c.ellipse(W/2,H-s*.55,W*.49,s*.72,0,0,7);c.fill();
  cub9.T.forEach((t,i)=>{const X=leans(t),[at,d]=sway9(t),sh=(t.shake||0)*Math.sin(cub9.t*30)*.05,sw=Math.sin(cub9.t*2.4)*Math.max(0,Math.abs(d)-.2)*.16+sh;c.fillStyle='rgba(0,0,0,.16)';c.beginPath();c.ellipse(x(i)+s*.1,floor,s*.72,s*.16,0,0,7);c.fill();t.c.forEach((b,j)=>cube9(c,x(i)+(X[j]+sw*Math.max(0,j-at))*s,floor-j*s-(b.drop||0)*s,s,b.w))});
  for(const f of cub9.fall)cube9(c,f.x,f.y,s,f.w,f.r);
- cub9.tray.forEach((w,i)=>{if(w&&cub9.hold!==i)cube9(c,trayX(i,W),H-10,s,w,0,cub9.bad===i)});
- if(cub9.hold!=null){const w=cub9.tray[cub9.hold];if(cub9.hx!=null)cube9(c,cub9.hx,cub9.hy+s*.5,s*1.06,w);else{cube9(c,trayX(cub9.hold,W),H-20,s*1.06,w);c.strokeStyle='#1d1d1b';c.lineWidth=2;c.strokeRect(trayX(cub9.hold,W)-s*.58,H-22-s*1.06,s*1.16,s*1.12)}}};
-const cubTray=(x,y,W,H)=>{const {s,floor}=cubGeo(W,H);if(y<floor+s*.1)return null;return nearest(cub9.tray.map((w,i)=>w?[i,trayX(i,W),H-10-s/2]:null).filter(Boolean),x,y,s*1.3)};
-/* Where a cube is let go: over which tower, and how far beside its topmost cube. */
-const cubDrop=(x,y,W,H)=>{const {s,floor,x:tx}=cubGeo(W,H);if(y>floor+s*.35)return null;let b=0;cub9.T.forEach((t,i)=>{if(Math.abs(x-tx(i))<Math.abs(x-tx(b)))b=i});const X=leans(cub9.T[b]),d=(x-tx(b))/s-X[X.length-1];return Math.abs(d)>1.7?null:{t:b,dx:clamp(d*.6,-.7,.7)}};
-let cubDown=null;const cubOn=()=>cub9&&artHit&&curArt?.[0]=='stack9';
-ac.addEventListener('pointerdown',e=>{if(!cubOn())return;const r=ac.getBoundingClientRect(),i=cubTray(e.clientX-r.left,e.clientY-r.top,r.width,r.height);cubDown={x:e.clientX,y:e.clientY,on:i!=null};if(i!=null){cub9.hold=i;cub9.bad=null;cub9.hx=null}try{ac.setPointerCapture(e.pointerId)}catch(_){}});
-ac.addEventListener('pointermove',e=>{if(!cubOn()||!cubDown?.on||cub9.hold==null)return;if(cub9.hx==null&&Math.hypot(e.clientX-cubDown.x,e.clientY-cubDown.y)<8)return;const r=ac.getBoundingClientRect();cub9.hx=e.clientX-r.left;cub9.hy=e.clientY-r.top-(e.pointerType=='touch'?18:0)});
-ac.addEventListener('pointercancel',()=>{if(cub9){cubDown=null;cub9.hold=null;cub9.hx=null}});
-const cubHit=(x,y,W,H)=>{const h=cub9.hold;if(h==null)return null;const d=cubDrop(x,y,W,H);if(cub9.hx!=null){cub9.hx=null;if(!d){cub9.hold=null;return null}}return d&&{c:h,...d}};
+ cub9.tray.forEach((w,i)=>{if(!w)return;const up=cub9.hold===i;cube9(c,trayX(i,W),H-(up?20:10),s,w,0,cub9.bad===i);if(up){c.strokeStyle='#fff';c.lineWidth=3.5;c.strokeRect(trayX(i,W)-s*.6,H-22-s*1.06,s*1.2,s*1.14)}});
+ /* two towers: a place on top of each while a cube is up, a frame round the one tapped first */
+ if(cub9.T.length>1)cub9.T.forEach((t,i)=>{const X=x(i)+leans(t).at(-1)*s,Y=floor-t.c.length*s;if(cub9.hold!=null){c.setLineDash([6,5]);c.strokeStyle='#8a5d31';c.lineWidth=2.5;c.strokeRect(X-s*.46,Y-s*1.2,s*.92,s*.92);c.setLineDash([])}else if(cub9.aim===i){c.strokeStyle='#fff';c.lineWidth=3.5;c.strokeRect(X-s*.56,Y-s*.06,s*1.12,s*1.12)}})};
+/* What is tapped: a loose cube 'c2', or with two towers one of them, 't1'. */
+const cubHit=(x,y,W,H)=>{const {s,floor,x:tx}=cubGeo(W,H);if(y>floor+s*.2){const i=nearest(cub9.tray.map((w,i)=>w?[i,trayX(i,W),H-10-s/2]:null).filter(Boolean),x,y,s*1.3);return i==null?null:'c'+i}
+ if(cub9.T.length<2)return null;const i=Math.abs(x-tx(0))<Math.abs(x-tx(1))?0:1;return Math.abs(x-tx(i))<s*1.7&&y>floor-(cub9.T[i].c.length+1.6)*s?'t'+i:null};
 /* Down it comes: everything above the weak place falls to that side. */
 async function tumble9(i,all){const t=cub9.T[i],{s,floor,x}=cubGeo(cub9.W,cub9.H),X=leans(t),[at,d]=all?[0,all]:sway9(t);cub9.fall=t.c.slice(at+1).map((b,k)=>({w:b.w,x:x(i)+X[at+1+k]*s,y:floor-(at+1+k)*s,r:0,vx:(d>0?1:-1)*(30+k*26),vy:-20-k*8,vr:(d>0?1:-1)*(1.5+k*.7),floor:floor+s*.4+rnd(9)}));t.c=t.c.slice(0,at+1);note(1,true);for(let k=0;k<3;k++)setTimeout(()=>note(1+k,true),160*k+200);await wait(1200);cub9.fall=[]}
 ARCADE.stack={zh:'搭 积木',en:'Stacking cubes',pic:'🧱',async play(){let n=0,of=0;const K=shuffle(Object.keys(CUBE9)),lay=(t,w,dx=0)=>cub9.T[t].c.push({w,dx,drop:.35});
- cub9={T:[{c:[]}],tray:[],fall:[],t:0};$('scene').classList.add('close-up','live9');artH=0;ac.style.touchAction='none';
+ cub9={T:[{c:[]}],tray:[],fall:[],t:0};$('scene').classList.add('close-up','live9');artH=0;
  const stop=live9(dt=>{if(!cub9)return;cub9.t+=dt;for(const t of cub9.T){t.shake=Math.max(0,(t.shake||0)-dt*1.4);for(const b of t.c)if(b.drop)b.drop=Math.max(0,b.drop-dt*2.4)}for(const f of cub9.fall){f.vy+=620*dt;f.x+=f.vx*dt;f.y=Math.min(f.floor,f.y+f.vy*dt);if(f.y<f.floor)f.r+=f.vr*dt;else{f.vx*=.9;f.vy=0}}if(curArt?.[0]=='stack9')paintArt()});
  /* One cube, until it lies where it belongs. */
- const topOf=i=>cub9.T[i].c.at(-1).w,put=async(w,t,z,e)=>{await know9(w);await know9('上面');const at=()=>cub9.tray.indexOf(w),top=linePic('mama',z,e,w);let bad=0;of++;for(;;){cub9.hold=null;cub9.hx=null;ANS={c:at(),t,dx:0};art('stack9');const a=await askArt(top(),cubHit);cub9.hold=null;cub9.hx=null;
-   if(topOf(a.t)!=topOf(t)||cub9.tray[a.c]!=w){cub9.T[a.t].shake=1;if(cub9.tray[a.c]!=w)cub9.bad=a.c;note(1,true);if(++bad==1)off9b(w);/* a second mistake brings the tower down */if(bad==2&&cub9.T[a.t].c.length>2){ANS=null;await tumble9(a.t,rnd(2)?1:-1);cub9.bad=null;await tell(card(w)+`<div class="line sm">${zh(z,e)}</div>`);return false}await wait(350);if(bad>1){cub9.bad=null;await tell(card(w)+`<div class="line sm">${zh(z,e)}</div>`)}continue}
-   t=a.t;cub9.bad=null;cub9.tray[a.c]=null;const T=cub9.T[t],i=T.c.length;lay(t,w,a.dx);note(1+i%7);ANS=null;if(!bad){n++;yes9(w)}await wait(420);if(Math.abs(sway9(T)[1])>.5||Math.abs(a.dx)>.5){if(!bad)n--;$('body').innerHTML=talk('mama','哎呀 ， 倒 了 ！','Oh dear, it fell over!');sayAs('mama','哎呀 ， 倒 了 ！');await tumble9(t);return false}return true}};
+ const topOf=i=>cub9.T[i].c.at(-1).w,loose=(w,n)=>{const no=cub9.T.map((_,i)=>topOf(i));cub9.tray=shuffle([w,...shuffle(K.filter(k=>k!=w&&!no.includes(k))).slice(0,n-1)])};
+ const put=async(w,t,z,e)=>{await know9(w);await know9('上面');const top=linePic('mama',z,e,w),two=cub9.T.length>1;let bad=0;of++;for(;;){cub9.hold=null;cub9.aim=two?null:0;
+   while(cub9.hold==null||cub9.aim==null){ANS=cub9.hold==null?'c'+cub9.tray.indexOf(w):'t'+t;art('stack9');const a=await askArt(top(),cubHit);cub9.bad=null;if(a[0]=='c')cub9.hold=+a[1];else cub9.aim=+a[1]}
+   const c=cub9.hold,to=cub9.aim;cub9.hold=cub9.aim=null;
+   if(to!=t||cub9.tray[c]!=w){cub9.T[to].shake=1;if(cub9.tray[c]!=w)cub9.bad=c;note(1,true);if(++bad==1)off9b(w);/* a second mistake brings the tower down */if(bad==2&&cub9.T[to].c.length>2){ANS=null;await tumble9(to,rnd(2)?1:-1);cub9.bad=null;await tell(card(w)+`<div class="line sm">${zh(z,e)}</div>`);return false}await wait(350);if(bad>1){cub9.bad=null;await tell(card(w)+`<div class="line sm">${zh(z,e)}</div>`)}continue}
+   cub9.tray[c]=null;const T=cub9.T[t],i=T.c.length;lay(t,w,bad?any([-.34,.34]):Math.random()*.24-.12);note(1+i%7);ANS=null;if(!bad){n++;yes9(w)}await wait(420);if(Math.abs(sway9(T)[1])>.5){$('body').innerHTML=talk('mama','哎呀 ， 倒 了 ！','Oh dear, it fell over!');sayAs('mama','哎呀 ， 倒 了 ！');await tumble9(t);return false}return true}};
  const on=(w,b)=>[`${w} 的 放 在 ${b} 的 上面 。`,`Put the ${meaning(w)} one on top of the ${meaning(b)} one.`];
- try{const [A,B,C]=K,D=K[3];art('stack9');for(const w of ['积木',A,B,'放','上面'])await know9(w);
-  /* one tower */lay(0,A);cub9.tray=shuffle([A,B]);await put(B,0,...on(B,A));if(cub9.T[0].c.length>1)await put(A,0,...on(A,B));
-  /* two towers, so that the second colour counts too */await know9(C);cub9.T=[{c:[]},{c:[]}];lay(0,A);lay(1,B);let bag=shuffle([A,B,C,C]);cub9.tray=bag;
-  for(let i=0;i<4;i++){const t=rnd(2),left=cub9.tray.filter(Boolean),other=left.filter(w=>w!=topOf(t)),pick=any(other.length?other:left);await put(pick,t,...on(pick,topOf(t)))}
-  /* as high as it will go */await know9(D);await know9('高');cub9.T=[{c:[]}];lay(0,any(K));bag=shuffle([...K,any(K)]);cub9.tray=bag;ANS=null;await tell(talk('mama','我们 搭 高 高 的 ！','Let’s build it really high!'),'Next');art('stack9');for(const w of shuffle(bag.slice())){const u=cub9.T[0].c.at(-1).w;await put(w,0,...(u==w?[`再 放 一 个 ${w} 的 。`,`Put another ${meaning(w)} one on it.`]:on(w,u)))}
+ try{const [A,B,C,D]=K;art('stack9');for(const w of ['积木',A,B,'放','上面'])await know9(w);
+  /* one tower */lay(0,A);loose(B,2);await put(B,0,...on(B,A));loose(A,2);await put(A,0,...on(A,B));
+  /* two towers, so that the second colour counts too */await know9(C);await know9(D);cub9.T=[{c:[]},{c:[]}];lay(0,A);lay(1,B);
+  for(let i=0;i<4;i++){const t=rnd(2),w=any(K.filter(k=>k!=topOf(0)&&k!=topOf(1)));loose(w,2);await put(w,t,...on(w,topOf(t)))}
+  /* as high as it will go */await know9('高');cub9.T=[{c:[]}];lay(0,any(K));cub9.tray=[];ANS=null;await tell(talk('mama','我们 搭 高 高 的 ！','Let’s build it really high!'),'Next');for(let i=0;i<5;i++){const u=topOf(0),w=any(K.filter(k=>k!=u));loose(w,3);await put(w,0,...on(w,u))}cub9.tray=[];art('stack9');
   /* and down again: the best part */const h=cub9.T[0].c.length;if(h>2){ANS=1;sayAs('mama',h>4?'好 高 啊 ！ 来 ， 推 一下 ！':'来 ， 推 一下 ！');const a=await askArt(talk('mama',h>4?'好 高 啊 ！ 来 ， 推 一下 ！':'来 ， 推 一下 ！',h>4?'So high! Come on, give it a push!':'Come on, give it a push!'),(x,y,W,H)=>{const {s,floor,x:tx}=cubGeo(W,H);return y<floor+s*.4&&Math.abs(x-tx(0))<s*2?x<tx(0)?1:-1:null});await tumble9(0,a)}
- }finally{stop();cub9=null;cubDown=null;byEar=null;ac.style.touchAction='';$('scene').classList.remove('close-up','live9');artH=0}return {n,of}}};
+ }finally{stop();cub9=null;byEar=null;$('scene').classList.remove('close-up','live9');artH=0}return {n,of}}};
 
 /* The baby's day: two of the older scenes, the meal and two of these, those played least before others. Each hangs on a thing in the home. */
 const CALM9={bubbles:['浴缸','来 玩 泡泡 ！',"Come and play with the bubbles!",'泡泡'],shadows:['灯','你 看 ， 墙 上 有 影子 ！','Look, there are shadows on the wall!','影子'],bedtime:['床','小 动物 要 睡觉 了 ！','Bedtime for the little animals!','小 动物 睡觉'],rhyme:['电视','我们 来 念 儿歌 吧 ！',"Let's say a nursery rhyme!",'儿歌'],feed:['厨房','小 动物 都 饿 了 ！','The little animals are all hungry!','喂 小 动物'],
@@ -167,5 +167,5 @@ const calmPlay=k=>scene(k,async()=>{await ARCADE[k].play();(G.fun=G.fun||{})[k]=
  for(const w of BUBW)say(`宝宝 ， 拍 ${w} ！`,`宝宝 ， ${w} 在 大 泡泡 里 ！`,`宝宝 ， ${w} 在 小 泡泡 里 ！`);for(const w of SHAW)SAID9.push(['B',`${w} 的 影子 在 哪里 ？`]);
  for(const w of pets){say(`${w} 睡觉 了 。`,`${w} 在 哪里 ？`);if(w!='鱼')for(const f of FOOD9)say(`${w} 想 ${eat9(f)} ${f}`,`${w} 也 想 ${eat9(f)} ${f}`)}
  for(const w of [...B9W.food.filter(w=>w!='水'),'杯子',...B9W.clothes,'鞋',...B9W.animals,...B9W.vehicles,'球','积木'])say(`${w} 放 在 哪里 ？`,`${w} 放 在 ${TIDY9[tidyOf(w)][0]} 里 。`);
- for(const a in CUBE9){say(`再 放 一 个 ${a} 的 。`);for(const b in CUBE9)if(a!=b)say(`${a} 的 放 在 ${b} 的 上面 。`)}
+ for(const a in CUBE9){for(const b in CUBE9)if(a!=b)say(`${a} 的 放 在 ${b} 的 上面 。`)}
  for(const z of ['好好 看 ！','什么 不见 了 ？'])SAID9.push(['B',z])}

@@ -354,7 +354,7 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .loc12 small{display:flex;align-items:center;gap:4px}
 #pop .ph .ic+.r8{margin-left:-4px}.r8{font:600 15px/1 var(--zf);white-space:nowrap}.r8[aria-pressed=true]{background:#c8281f;color:#fff}#pop .ph>.lit8{flex:none}
 /* four characters and more: the reading goes below, on a narrow phone it has no room beside them */
-@media(max-width:359px){.cr.wd8{grid-template-columns:minmax(0,1fr) 16px;row-gap:0}.cr.wd8>b,.cr.wd8>span{grid-column:1}.cr.wd8>svg{grid-area:1/2/3/3}}
+@media(max-width:380px){.cr.wd8{grid-template-columns:minmax(0,1fr) 16px;row-gap:0}.cr.wd8>b,.cr.wd8>span{grid-column:1}.cr.wd8>svg{grid-area:1/2/3/3}}
 /* flashcards: both sides alike */
 .later8{visibility:hidden}.blank8{color:transparent!important}.fc9.fl8{justify-content:flex-start;margin:0 0 14px}.fl8>div{width:100%}.two8p{display:grid;align-items:start}.two8p>div{grid-area:1/1}.fl8 .two8p p{font-size:22px;margin:6px 0 0}.rev8 #body:has(.fl8)>.rows:empty+.btn,.rev8 #body .say2 .tile{min-height:60px}.rev8 #body:has(.fl8)>.rows:not(:empty),.rev8 #body:has(.fl8)>.rows:empty+.btn{margin-bottom:0}.fl8 .rfs9{margin-top:12px}
 .rt8{position:relative}.rt8 .rtag9{position:absolute;top:-13px;left:50%;transform:translateX(-50%);margin:0;padding:3px 12px;font-size:14px;line-height:20px;white-space:nowrap;z-index:1}.rt8 .rf9{width:auto;height:auto;background:none;box-shadow:none;overflow:visible}.rt8 .rf9.big b{font-size:60px}.rev8 .rt8 .rf9.big b{font-size:min(12vh,24vw,96px)}.rt8 .lit8{--ink:#241d1a;font-size:1em}.rt8 .rf9.old{color:#6d645c}
@@ -1186,7 +1186,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 3041fc4</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version c47d0d2</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;localStorage.removeItem(ALT);save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 

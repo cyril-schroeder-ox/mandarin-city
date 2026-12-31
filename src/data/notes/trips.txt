@@ -878,3 +878,96 @@ Kopi O kosong：不加糖，不加奶|Kopi O kosong: no sugar, no milk
 = air kosong|"a-yer ko-song"|白开水|plain water|ms|Malay: "empty water". It has nothing to do with air.
 = tapau|"ta-pow"|打包|takeaway|yue|Cantonese 打包, used in every language of the city.
 % 马来西亚 令吉 清真寺 肉骨茶 拉茶 右手 华人
+
+# 乡下|a visit to relatives in a village|🌾|#7a8f2f|汽车
+@ 🚌|sign|到乡下|Arriving
+: 从县城到村里只有一条公交线。城里几分钟一班，这里一天只有四班。|Only one bus goes from the county town to the village. In the city there is one every few minutes, here just four a day.
+村口：七点、十点、两点、五点|Village entrance: 7:00, 10:00, 14:00, 17:00
+末班车以后没有车|No buses after the last one
+? 现在是下午三点。下一班车几点来？|It is three in the afternoon. When is the next bus?
++ 五点|at five
+- 两点|at two
+- 三点|at three
+@ 👋|chat|吃过了吗？|Have you eaten?
+: 在城里，邻居常常不认识。在村里，每个人都认识你，见了面不说“你好”，那样太客气。|In the city neighbours often don't know each other. In the village everybody knows you, and nobody says "ni hao" when they meet, that is too polite.
+早上：起来了？|In the morning: You're up?
+吃饭的时候：吃过了吗？|Around mealtimes: Have you eaten?
+路上：往哪儿去啊？|On the road: Where are you off to?
+? 早上在路上看见邻居，怎么说最好？|You meet a neighbour in the morning. What is best to say?
++ 起来了？|You're up?
+- 您好，先生！|Good day, sir!
+- 很高兴认识您！|Pleased to meet you!
+@ 👨‍👩‍👧‍👦|note|叫什么？|What to call them
+: 村里很多人是亲戚。叫什么要看辈分，不看年龄，所以有时候要叫一个小孩“叔叔”。|Many people in the village are related. What you call them depends on the generation, not on the age, so now and then you call a child "uncle".
+爸爸的弟弟：叔叔|father's younger brother: shushu
+叔叔的妻子：婶婶|his wife: shenshen
+妈妈的兄弟：舅舅|mother's brother: jiujiu
+? 你怎么叫妈妈的兄弟？|What do you call your mother's brother?
++ 舅舅|jiujiu
+- 叔叔|shushu
+- 婶婶|shenshen
+@ 🎁|note|带什么礼物？|What to bring
+: 去亲戚家以前先打电话，让他们准备。礼物不用太贵，可是很多地方要送双数：两瓶酒、两箱牛奶。|Call before you visit relatives, so that they can get ready. Presents need not be expensive, but in many places they come in even numbers: two bottles of liquor, two boxes of milk.
+两瓶酒|two bottles of liquor
+两箱牛奶|two boxes of milk
+给孩子：糖和水果|for the children: sweets and fruit
+? 送几瓶酒比较好？|How many bottles of liquor are better?
++ 两瓶|two
+- 一瓶|one
+- 三瓶|three
+@ 🐟|note|在亲戚家吃饭|Dinner with the relatives
+: 客人坐最好的位子，年轻人给大家倒酒，先给客人倒。上鱼的时候，鱼头对着最重要的客人。|The guest gets the best seat. Young people pour the drinks, for the guest first. When the fish is served, its head points to the most important guest.
+叔叔：你坐这儿，别客气！|Uncle: You sit here, make yourself at home!
+婶婶：多吃点儿，菜还多着呢！|Aunt: Have some more, there is plenty left!
+? 鱼头对着你，是什么意思？|The fish's head points to you. What does it mean?
++ 你是最重要的客人|you are the most important guest
+- 你要洗碗|you have to wash up
+- 你应该先走|you should leave first
+@ 🧺|sign|赶集|Market day
+: 城里的超市每天开门，乡下的集市几天才有一次。这里是农历逢四、逢九，也就是初四、初九、十四、十九。|Supermarkets in the city open every day, a country market comes only every few days. Here it is on the days with a four or a nine in the farmers' calendar: the 4th, 9th, 14th, 19th.
+大集：农历逢四、逢九|Market: every 4th and 9th of the lunar calendar
+早上六点到中午|from six in the morning till noon
+? 今天是农历十二。哪天有集市？|Today is the 12th of the lunar month. When is the next market?
++ 十四|on the 14th
+- 十三|on the 13th
+- 十五|on the 15th
+@ 🌭|menu|便宜多了|Much cheaper
+: 集市上的东西是农民自己种的，所以很便宜。在城里的景点，一根烤肠要十五块，这里只要三块。|The farmers grow what they sell, so it is cheap. At a sight in the city a grilled sausage costs 15 yuan, here only 3.
+烤肠三块一根|grilled sausage, 3 yuan each
+苹果五块一斤|apples, 5 yuan per jin
+土豆一斤一块五|potatoes, 1.5 yuan per jin
+? 买一斤苹果和一根烤肠，一共多少钱？|One jin of apples and a sausage, how much is that?
++ 八块|8 yuan
+- 十五块|15 yuan
+- 六块五|6.5 yuan
+@ 🐓|note|院子里|In the yard
+: 婶婶家有一个大院子，里面有鸡、有狗，还有菜。做饭以前，她去院子里拿几个鸡蛋。|Your aunt has a big yard with chickens, a dog and vegetables. Before she cooks, she fetches a few eggs from the yard.
+小心狗！|Beware of the dog!
+婶婶：蔬菜都是自己种的，没花钱。|Aunt: We grow all the vegetables ourselves, they cost nothing.
+? 鸡蛋从哪里来？|Where do the eggs come from?
++ 院子里|from the yard
+- 超市里|from the supermarket
+- 集市上|from the market
+@ 🌙|chat|早点睡|Early to bed
+: 村里的晚上很黑，很安静，能看见很多星星。农民睡得早，因为天一亮就要去地里干活。|Nights in the village are dark and quiet, and you see many stars. Farmers go to bed early, because they work in the fields as soon as it gets light.
+叔叔：早点睡吧，明天天一亮就起来。|Uncle: Go to bed early, we get up at first light.
+? 农民为什么睡得早？|Why do farmers go to bed early?
++ 早上要干活|they work in the morning
+- 晚上没有电|there is no power at night
+- 他们不喜欢星星|they don't like stars
+@ 🥚|chat|慢走啊！|Leaving
+: 你要走了，全家送你到村口。婶婶给你很多土特产，你说“不用不用”，她还是放进你的包里。|You are leaving, and the whole family walks you to the edge of the village. Your aunt gives you lots of local food. You say "no need", and she puts it into your bag all the same.
+婶婶：拿着！自己家的鸡蛋，城里买不到。|Aunt: Take them! Our own eggs, you can't get them in the city.
+叔叔：有空常来啊！|Uncle: Come again whenever you have time!
+? 婶婶给了你什么？|What did your aunt give you?
++ 鸡蛋|eggs
+- 钱|money
+- 两瓶酒|two bottles of liquor
+= 俺|ǎn|我|I, me|xc|Said in villages of the north, mostly by older people. 俺家 is "my family".
+= 娃|wá|孩子|child|xc|Heard from the northwest to Sichuan. City people know it from 娃娃, a doll.
+= 晌午|shǎng wǔ|中午|noon|xc|晌午饭 is lunch.
+= 日头|rì tou|太阳|the sun|xc|An old word that the cities have given up.
+= 串门|chuàn mén|去邻居家玩|to drop in on the neighbours|xc|No need to call before, the door stands open.
+= 下地|xià dì|去地里干活|to go to work in the fields|xc|In the city it mostly means to get out of bed.
+= 赶集|gǎn jí|去集市买东西|to go to the market|xc|In Sichuan 赶场, in Fujian and Guangxi 赶圩.
+% 农民 村 亲戚 院子 集市 土特产

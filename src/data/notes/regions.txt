@@ -1,0 +1,41 @@
+# Same thing, different word (85-regions.js). First the word of the north or the standard, then the other one, with the region that says it.
+# Regions: n north, s south, ne Northeast, sw Southwest, gd Guangdong, tw Taiwan, all everywhere.
+# Sources, read in December 2026: thepaper.cn 9322452 and 1428086 (vegetables, wonton, maize), Wikipedia "Comparison of national standards of Chinese" and
+# "Taiwanese Mandarin", CC-CEDICT (its marks "dialect" and "Tw"), Language Log 39065 (grandmothers), ctdsb.net and news.cn (markets).
+# picture|English|word|region|word|region|sentence with the first|English|sentence with the second|English|remark
+🍅|tomato|西红柿|n|番茄|s|北京的菜单上写着西红柿炒鸡蛋。|In Beijing the menu says scrambled eggs with tomato.|在广州，这个菜叫番茄炒蛋。|In Guangzhou this dish is called scrambled eggs with tomato.|番 means it came from abroad, 西 means from the west. Ketchup is 番茄酱 everywhere.
+🥔|potato|土豆|all|洋芋|sw|我想吃炒土豆。|I'd like fried potatoes.|在云南，路边有很多人卖烤洋芋。|In Yunnan many people sell baked potatoes by the road.|Said in the southwest and northwest. In Taiwan the potato is 马铃薯, and 土豆 can mean peanuts there.
+🍠|sweet potato|红薯|all|地瓜|ne|冬天，街上有人卖烤红薯。|In winter there are people selling baked sweet potatoes in the street.|东北人把红薯叫地瓜。|In the Northeast sweet potatoes are called digua.|There are over forty names for it. In Guangdong and Fujian it is 番薯, in Sichuan 红苕.
+🥬|cabbage|圆白菜|n|包菜|s|妈妈买了一个圆白菜。|Mum bought a cabbage.|湖南人喜欢用辣椒炒包菜。|People in Hunan like cabbage fried with chillies.|The Sichuan name is 莲花白.
+🥟|wonton|馄饨|n|抄手|sw|早上我吃了一碗馄饨。|In the morning I had a bowl of wonton.|到了成都，一定要吃红油抄手。|In Chengdu you have to eat wonton in chilli oil.|On a menu in Guangdong it is 云吞, in Fujian 扁食.
+🌽|corn|玉米|all|苞米|ne|我喜欢吃煮玉米。|I like boiled corn.|东北的爷爷在地里种苞米。|Grandpa in the Northeast grows corn in his fields.|In the southwest people say 苞谷.
+🥄|spoon|勺子|n|调羹|s|服务员，请给我一个勺子。|Waiter, a spoon please.|喝汤要用调羹。|You need a spoon for the soup.|调羹 is mostly the short china spoon for soup.
+🚲|bicycle|自行车|n|单车|gd|他每天骑自行车上班。|He cycles to work every day.|广东人常常说骑单车。|In Guangdong people often say danche for a bike.|Apps all over the country write 共享单车 for shared bikes. In Taiwan it is 脚踏车.
+👵|mother's mother|姥姥|n|外婆|s|北京的孩子说：“我要去姥姥家！”|A child in Beijing says: "I'm going to Grandma's!"|上海的孩子说：“我要去外婆家！”|A child in Shanghai says: "I'm going to Grandma's!"|In 2018 a schoolbook in Shanghai changed 外婆 into 姥姥. So many people complained that it was changed back.
+👴|mother's father|姥爷|n|外公|s|姥爷每天早上去公园。|Grandpa goes to the park every morning.|外公喜欢喝茶。|Grandpa likes drinking tea.|The father's parents are 爷爷 and 奶奶 in both.
+🚕|taxi|出租车|all|计程车|tw|我们坐出租车去机场。|We're taking a taxi to the airport.|在台北，我们坐计程车去饭店。|In Taipei we take a taxi to the hotel.|计程 means counting the distance. Hong Kong says 的士, and so do many people in the south.
+🚇|metro|地铁|all|捷运|tw|地铁站在哪里？|Where's the metro station?|坐捷运去夜市很方便。|It's easy to get to the night market by metro.|The same system of trains, only the name differs.
+🚌|bus|公交车|all|公车|tw|公交车来了，快一点！|The bus is coming, hurry up!|台北的公车很多。|There are many buses in Taipei.|On the mainland 公车 can also be a car that belongs to an office.
+❓|where?|哪儿|n|哪里|s|你去哪儿？|Where are you going?|请问，洗手间在哪里？|Excuse me, where is the bathroom?|The 儿 is said by Beijing and the north. Both are standard, and everybody understands both.
+📍|here|这儿|n|这里|s|我在这儿等你。|I'll wait for you here.|请坐在这里。|Please sit here.|In the same way 那儿 and 那里 for there.
+🤷|how?|怎么|all|咋|n|这个字怎么写？|How do you write this character?|你咋不说话？|How come you're not saying anything?|咋 is 怎么 in one syllable, only when speaking or texting.
+💬|what?|什么|all|啥|n|你想吃什么？|What would you like to eat?|你在干啥？|What are you doing?|People text it everywhere now, but never write it in a formal letter.
+🧹|mop|拖把|all|墩布|n|拖把在门后面。|The mop is behind the door.|北京的奶奶说：“把墩布给我！”|Grandma in Beijing says: "Give me the mop!"|You hear 墩布 in Beijing and around it, mostly from older people.
+🚿|to take a shower|洗澡|all|冲凉|gd|我先洗澡，再睡觉。|I'll take a shower first, then go to bed.|广东很热，有的人一天冲凉两次。|Guangdong is hot, and some people shower twice a day.|冲凉 means to rinse yourself cool, but the water can be warm.
+🍡|ice lolly|冰棍儿|n|冰棒|s|夏天，北京的孩子爱吃冰棍儿。|In summer children in Beijing love ice lollies.|天太热了，我买了一根冰棒。|It's too hot, I bought an ice lolly.|棍 and 棒 both mean stick.
+🍜|instant noodles|方便面|all|泡面|tw|火车上很多人吃方便面。|Many people eat instant noodles on the train.|晚上饿了，他吃了一碗泡面。|He got hungry at night and had instant noodles.|泡 means to soak. Young people on the mainland say it too.
+🍍|pineapple|菠萝|all|凤梨|tw|这个菠萝很甜。|This pineapple is very sweet.|从台湾回来，我带了凤梨酥。|I brought pineapple cakes back from Taiwan.|Shops on the mainland use 凤梨 for a sweeter kind that needs no salt water.
+🍱|boxed meal|盒饭|all|便当|tw|中午没时间，我们吃盒饭吧。|There's no time at noon, let's have a boxed meal.|台湾火车上的便当很有名。|The boxed meals on trains in Taiwan are famous.|便当 comes from the Japanese bento.
+🌿|coriander|香菜|all|芫荽|gd|我不吃香菜，请不要放。|I don't eat coriander, please leave it out.|广东人把香菜叫芫荽。|In Guangdong coriander is called yansui.|If you can't stand it, learn both names before you order.
+🥦|cauliflower|菜花|n|花菜|s|菜花多少钱一斤？|How much is the cauliflower per jin?|今天晚上吃花菜炒肉。|Tonight we're having cauliflower fried with meat.|Same two characters, the other way round.
+🥒|cucumber|黄瓜|all|青瓜|gd|我买两根黄瓜。|I'll take two cucumbers.|广州的菜单上写着青瓜。|On menus in Guangzhou it says qinggua.|黄 is yellow, 青 is green, which is what most cucumbers are.
+❄️|air conditioning|空调|all|冷气|tw|太热了，开空调吧。|It's too hot, turn on the air conditioning.|台北的捷运上，冷气很冷。|On the Taipei metro the air conditioning is very cold.|冷气 literally is cold air. An 空调 can heat too.
+🛍️|plastic bag|塑料袋|all|塑胶袋|tw|你要塑料袋吗？|Do you want a plastic bag?|在台湾买东西，塑胶袋要付钱。|In shops in Taiwan you pay for plastic bags.|Plastic is 塑料 on the mainland and 塑胶 in Taiwan.
+🖨️|to print|打印|all|列印|tw|请帮我打印这张表。|Please print this form for me.|台湾的便利店可以列印。|You can print at convenience stores in Taiwan.|The machine is a 打印机 here and a 印表机 there.
+📶|the internet, network|网络|all|网路|tw|这里的网络很慢。|The network here is slow.|她在网路上买了一本书。|She bought a book on the internet.|To go online is 上网 in both.
+🧺|to go to the country market|赶集|n|赶场|sw|星期天，奶奶去赶集。|On Sunday Grandma goes to the market.|四川的爷爷说：“明天赶场！”|Grandpa in Sichuan says: "Tomorrow is market day!"|In Fujian and Guangxi it is 赶圩.
+🗨️|to chat|聊天|all|唠嗑|ne|我们坐下来聊天吧。|Let's sit down and chat.|东北人喜欢坐在一起唠嗑。|People in the Northeast like sitting together and chatting.|In Sichuan a long chat is 摆龙门阵.
+💡|to know|知道|all|晓得|s|我不知道他在哪里。|I don't know where he is.|四川人说：“我晓得了！”|People in Sichuan say: "Got it!"|Said in Sichuan, Hunan and around Shanghai.
+👍|very, quite|很|all|蛮|s|这家店很好。|This shop is good.|湖南的朋友说：“这个菜蛮好吃！”|A friend from Hunan says: "This dish is really good!"|Mostly in central China and around Shanghai. In the Northeast it is 贼, which otherwise means thief.
+🌙|late-night snack|夜宵|n|宵夜|s|下班以后，我们去吃夜宵。|After work we go for a late-night snack.|广州人晚上十一点去吃宵夜。|People in Guangzhou go for a late-night snack at eleven.|Again the same two characters turned round.
+✊|rock, paper, scissors|石头剪子布|n|剪刀石头布|s|我们玩石头剪子布吧！|Let's play rock, paper, scissors!|谁洗碗？剪刀石头布！|Who's doing the dishes? Rock, paper, scissors!|The north says 剪子 for scissors, the south 剪刀. The order changes too.

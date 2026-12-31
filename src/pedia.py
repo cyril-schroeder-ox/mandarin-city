@@ -121,6 +121,19 @@ for l in open(S+'data/notes/phrases.txt',encoding='utf-8'):
     if not l or l[0]=='#':continue
     w,py,m,tip,a,ae,b,be,x,y=l.split('|');i=b.index(w);z=' '.join(t for t in (seg(b[:i]) if b[:i] else '',w,seg(b[i+len(w):]) if b[i+len(w):] else '') if t)
     used.add(w);SETS[-1]['items'].append([w,'',m,z,be]);PHR.append(dict(w=w,st=SETS[-1]['st'],tip=tip,a=seg(a),ae=ae,z=z,e=be,no=[x,y]))
+# ---------- one thing, two words: the pairs of the regions; the words no other set has make a set of their own ----------
+REG=[];_had={i[0] for x in SETS for i in x['items']};_ri=[]
+for l in open(S+'data/notes/regions.txt',encoding='utf-8'):
+    if '|' not in l or l[0]=='#':continue
+    pic,en,a,ra,b,rb,za,ea,zb,eb,tip=l.rstrip('\n').split('|');z=[]
+    for w,x,e in ((a,za,ea),(b,zb,eb)):
+        assert w in x or w in('冲凉',),l
+        if w not in OLD and w not in FIX:
+            k=look(w);FIX[w]=[k[0] if k else ' '.join(y[0] for y in pypinyin.pinyin(w)),en]
+        used.add(w);jieba.add_word(w,3000);i=x.index(w);y=' '.join(t for t in (seg(x[:i]) if i else '',w,seg(x[i+len(w):]) if x[i+len(w):] else '') if t);z.append(y)
+        if w not in _had:_ri.append([w,'',en,y,e])
+    REG.append(dict(pic=pic,en=en,w=[a,b],r=[ra,rb],z=z,e=[ea,eb],tip=tip))
+SETS.append(dict(k='reg',zh=seg('南方北方'),en='Same thing, different word',pic='🧭',sh='南方 北方',st='travel',items=_ri))
 # ---------- crude words: their entries stay out of the dictionary, the game adds them when the chapter is switched on ----------
 CX={'屎':['shǐ','shit'],'尿':['niào','urine'],'屁':['pì','fart'],'屌':['diǎo','crude word for the male part'],'逼':['bī','to force; crude word'],'槽':['cáo','trough'],'撒':['sā','to let go'],'滚':['gǔn','to roll'],'傻':['shǎ','stupid']};CRUDE=[];_c={c[0]:c for c in json.load(open(RD+'data/chars.json'))}
 for l in open(S+'data/notes/crude.txt',encoding='utf-8'):
@@ -196,7 +209,7 @@ for h,L in block('data/notes/trips.txt'):
     t=dict(k=h[0],en=h[1],pic=h[2],col=h[3],by=h[4],S=[],w=[],loc=[])
     for l in L:
         a,r=l[:2],l[2:]
-        if a=='= ':p=r.split('|');assert len(p)==6,l;t['loc'].append([p[0],p[1],seg(p[2]),p[3],p[4],p[5]]);continue
+        if a=='= ':p=r.split('|');assert len(p)==6,l;t['loc'].append([p[0],p[1],seg(p[2]),p[3],p[4],p[5]]);p[4]=='xc' and (used.add(p[0]),p[0] in OLD or FIX.setdefault(p[0],[p[1],p[3]]));continue
         if a=='@ ':p=r.split('|');t['S'].append(dict(pic=p[0],t=p[1],zh=seg(p[2]),en=p[3],say=[],L=[],q=[]))
         elif a==': ':t['S'][-1]['say'].append(zp(r))
         elif a in('? ','+ ','- '):t['S'][-1]['q'].append(zp(r))
@@ -338,7 +351,7 @@ OPP=[l.split() for l in open(S+'data/common/pairs.txt',encoding='utf-8') if l.st
 for a,b in OPP:used|={a,b}
 D={w:look(w) for w in sorted(used)}
 for w in [w for w in D if not D[w]]:unk['!'+w]+=1
-json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,story=STORY,pat=PAT,gram=GRAM,long=LONG,own=OWN,trb=TRB,jobs=JOBS,phr=PHR,crude=CRUDE,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(sets=SETS,texts=TEXTS,opp=OPP,notes=NOTES,talk=TALKS,chats=CHATS,signs=SIGNS,cases=CASES,day=DAY,trips=TRIPS,typed=TYPED,sent=SENT,story=STORY,pat=PAT,gram=GRAM,long=LONG,own=OWN,trb=TRB,jobs=JOBS,phr=PHR,reg=REG,crude=CRUDE,hand=HAND),open(S+'data/pedia.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump({w:v for w,v in D.items() if v and (OLD.get(w)!=v or w not in GL and w not in RW)},open(S+'data/dict2.json','w'),ensure_ascii=False,indent=0)
 CH={c[0]:c for c in json.load(open(RD+'data/chars.json'))};old=json.load(open(S+'data/dict.json'))['c']
 json.dump({c:[CH[c][1].split('/')[0],CH[c][2]] for c in sorted({c for w in D if len(w)>1 for c in w}) if c in CH and c not in old},open(S+'data/chars2.json','w'),ensure_ascii=False,indent=0)

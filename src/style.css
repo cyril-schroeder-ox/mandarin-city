@@ -342,3 +342,5 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .rgs8{display:grid;gap:8px;margin-top:14px}.rgr8{display:grid;grid-template-columns:34px 1fr 1fr;gap:6px;align-items:center;text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;background:none;color:inherit;font:inherit;cursor:pointer}.rgr8.got{border-color:#3f9d63}.rgr8 i{font-style:normal;font-size:24px}.rgr8 span{display:grid;min-width:0}.rgr8 b{font-size:clamp(17px,5.6vw,22px);font-weight:600;white-space:nowrap}.rgr8 small{opacity:.7}
 .loc12 small{display:flex;align-items:center;gap:4px}
 #pop .ph .ic+.r8{margin-left:-4px}.r8{font:600 15px/1 var(--zf);white-space:nowrap}.r8[aria-pressed=true]{background:#c8281f;color:#fff}#pop .ph>.lit8{flex:none}
+/* four characters and more: the reading goes below, on a narrow phone it has no room beside them */
+@media(max-width:359px){.cr.wd8{grid-template-columns:minmax(0,1fr) 16px;row-gap:0}.cr.wd8>b,.cr.wd8>span{grid-column:1}.cr.wd8>svg{grid-area:1/2/3/3}}

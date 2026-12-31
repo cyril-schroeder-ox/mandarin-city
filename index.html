@@ -353,6 +353,8 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .rgs8{display:grid;gap:8px;margin-top:14px}.rgr8{display:grid;grid-template-columns:34px 1fr 1fr;gap:6px;align-items:center;text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;background:none;color:inherit;font:inherit;cursor:pointer}.rgr8.got{border-color:#3f9d63}.rgr8 i{font-style:normal;font-size:24px}.rgr8 span{display:grid;min-width:0}.rgr8 b{font-size:clamp(17px,5.6vw,22px);font-weight:600;white-space:nowrap}.rgr8 small{opacity:.7}
 .loc12 small{display:flex;align-items:center;gap:4px}
 #pop .ph .ic+.r8{margin-left:-4px}.r8{font:600 15px/1 var(--zf);white-space:nowrap}.r8[aria-pressed=true]{background:#c8281f;color:#fff}#pop .ph>.lit8{flex:none}
+/* four characters and more: the reading goes below, on a narrow phone it has no room beside them */
+@media(max-width:359px){.cr.wd8{grid-template-columns:minmax(0,1fr) 16px;row-gap:0}.cr.wd8>b,.cr.wd8>span{grid-column:1}.cr.wd8>svg{grid-area:1/2/3/3}}
 </style></head><body>
 <div id="load"></div>
 <canvas id="ground" aria-hidden="true"></canvas><canvas id="world" aria-label="City street"></canvas><div id="dusk" hidden></div><canvas id="lamps" aria-hidden="true" hidden></canvas><canvas id="fx" aria-hidden="true" hidden></canvas>
@@ -571,7 +573,7 @@ const lead=(t,n=2)=>t.replace(/\s*\([^()]*\)/g,'').split(/; ?/).filter(Boolean).
 const toneless=s=>s.normalize('NFD').replace(/[\u0300-\u036f\s]/g,'').toLowerCase();
 function charIn(c,w,py){const e=entry(c),i=[...w].indexOf(c),y=py.split(/\s+/)[i]||'';if(!e)return null;if(/[\u4e00\u4e0d]/.test(c))return e;/* its own tone; the change belongs to the word */if(y&&toneless(y)!='r'&&y.toLowerCase()!=e.py){const o=(XC.f[c]||[]).find(f=>f[0]&&f[0].toLowerCase()==y.toLowerCase());if(o)return {py:o[0],en:o[1].map(x=>x[0]).join('; ')};if(toneless(y)==toneless(e.py))return {py:y.toLowerCase(),en:e.en}}return e};
 function segs(k){const cs=[...k],out=[];for(let i=0;i<cs.length;){let L=Math.min(4,cs.length-i);for(;L>1;L--){const x=cs.slice(i,i+L).join('');if(x!=k&&(DICT[x]||XC.p[x]))break}out.push(cs.slice(i,i+L).join(''));i+=L}return out}
-const rowOf=(k,py,en)=>`<div class="cr" data-chr="${esc(k)}" role="button" tabindex="0"><b lang="zh-CN">${esc(k.replace(/ /g,''))}</b><span>${py?`<span class="py">${pyHTML(py)}</span> `:''}<i>${esc(en)}</i></span>${I.go}</div>`;
+const rowOf=(k,py,en)=>`<div class="cr${[...k.replace(/ /g,'')].length>3?' wd8':''}" data-chr="${esc(k)}" role="button" tabindex="0"><b lang="zh-CN">${esc(k.replace(/ /g,''))}</b><span>${py?`<span class="py">${pyHTML(py)}</span> `:''}<i>${esc(en)}</i></span>${I.go}</div>`;
 /* Characters with a certain part, those met in words first. */
 const kinOf=q=>{const has=Object.keys(XC.b).filter(c=>c!=q&&XC.b[c].split(' ').some(x=>x.split('=')[0]==q)),n=c=>Object.keys(G.sk).some(w=>w.includes(c))?0:DICT[c]||CHARS[c]?1:2;return has.map((c,i)=>[n(c)*1e4+i,c]).sort((a,b)=>a[0]-b[0]).slice(0,6).map(x=>x[1])};
 /* A sentence with the word in it: from the player's own journal, else from the game, else from the encyclopedia. */
@@ -1171,7 +1173,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 121eebb</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 1467a5d</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;localStorage.removeItem(ALT);save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 

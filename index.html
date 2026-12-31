@@ -317,7 +317,7 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .score.rs8{margin:0 0 -22px}
 .rev10+.rtag9{margin-top:14px}
 
-.nb8,.z,.pw8{white-space:nowrap}.mj,.line{text-wrap:balance}.end8{font-style:normal;font-size:.8em;margin-left:-.1em}.tap8{position:sticky;bottom:6px;margin:10px auto 0;width:54px;height:54px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center}.tap8 svg{width:26px;height:26px}.form10 .more10{min-height:0;padding:4px;font-size:15px}.tones8{font-size:24px;display:flex;gap:18px;margin:8px 4px}.life [data-stage]{cursor:pointer}
+.nb8,.z,.pw8{white-space:nowrap}.mj,.line{text-wrap:balance}/* The full-width mark fills only the left half of its square; the empty half would push the text off centre. */.end8{font-style:normal;display:inline-block;width:.5em;white-space:nowrap}.tap8{position:sticky;bottom:6px;margin:10px auto 0;width:54px;height:54px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center}.tap8 svg{width:26px;height:26px}.form10 .more10{min-height:0;padding:4px;font-size:15px}.tones8{font-size:24px;display:flex;gap:18px;margin:8px 4px}.life [data-stage]{cursor:pointer}
 /* Colours that stay apart with any kind of colour blindness (Okabe and Ito), and signs beside right and wrong. */
 .cb8{--t1:light-dark(#b34700,#ff9e4a);--t2:light-dark(#00735a,#e8dc4c);--t3:light-dark(#0067a8,#6cc4ff);--t4:light-dark(#7a2a5c,#e7a3cc)}
 .cb8 .t1,.cb8 .py .t1{text-decoration:none}
@@ -343,7 +343,7 @@ body:is(.stickr,.stickl) #dock{bottom:calc(94px + var(--sb))}body.stickl #dock{r
 .rev8 #body{display:flex;flex-direction:column;padding-top:25px!important}.rev8 #body>*{flex:none}.rev8 #body>.rev10{margin:0 56px 14px 0;min-height:20px}.rev10{display:flex;align-items:center;gap:10px}.rev10 i{flex:1;margin:0}.rev10 span{font-size:15px;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
 .rev8 #body>.rev10+*{margin-top:var(--cy,0)}.rev8 #body:has(.rows button):not(:has(.ime9,.fc9))>.rev10+*{margin-top:auto}
 .rev8 #body:not(:has(.ime9))>.rows:not(:empty),.rev8 #body>.rows:empty+.btn,.rev8 #body>.tap8{margin-top:auto}
-.rev8 .cue{margin:0 0 22px}.rev8 .cue .mj{font-size:min(12vh,24vw,96px);min-width:min(66vw,300px);min-height:min(23vh,220px)}.rev8 .cue .mj.long{white-space:nowrap;min-height:min(19vh,190px);font-size:min(7vh,14vw,54px,calc((min(100vw,560px) - 100px)/var(--n)))}
+.rev8 .cue{margin:0 0 22px}.rev8 .cue .mj{white-space:nowrap;font-size:min(12vh,24vw,96px,calc((min(100vw,560px) - 72px)/var(--n)));min-width:min(66vw,300px);min-height:min(23vh,220px)}.rev8 .cue .mj.long{white-space:nowrap;min-height:min(19vh,190px);font-size:min(7vh,14vw,54px,calc((min(100vw,560px) - 100px)/var(--n)))}
 .rev8 .cue .mj.two8{white-space:normal;max-width:calc(var(--n)*1em + 40px)}.rs9 .xl8{margin-bottom:12px}
 .noart #body:has(.fc9,.ime9,.ear9)>.hand{margin-right:58px}
 </style></head><body>
@@ -1164,7 +1164,7 @@ $('bbk').addEventListener('click',()=>{const nx=calm()?null:OPEN.find(o=>skillN(
  <div class="row"><div>${qz('写 信','write a letter')}<span class="pr">${newNotes()||''}</span></div><button class="go" id="jnote" aria-label="Go">${I.go}</button></div>
  <div class="row voice9">${muteBtn()}${dial()}</div></div>
  <div class="tabs" id="jt"><button data-j="w">Words ${nW}</button><button data-j="x">Expressions ${Object.keys(G.ex).length}</button></div><input id="jq" type="search" placeholder="Search" aria-label="Search the journal" autocomplete="off"><div id="jl"></div>
- <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 7b0e9f4</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
+ <p class="foot"><button class="btn ghost" id="over">Start over</button> <span>Version 390dc2e</span></p>`,'tall');journalList();{const [c,W,H]=lookCtx($('jlook').firstChild);bust(c,W/2,H*.66,H/88,myLook())}
  $('jt').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){jTab=b.dataset.j;journalList()}});$('jq').addEventListener('input',e=>{jQ=e.target.value;journalList()});$('jrev')?.addEventListener('click',()=>{closeAll();dayStart(true)});$('jnote').addEventListener('click',()=>openNotes());
  $('over').addEventListener('click',e=>{if(e.target.dataset.sure){G=fresh();wrote9=localStorage.getItem(GKEY);behind9=false;localStorage.removeItem(ALT);save();location.reload()}else{e.target.dataset.sure=1;e.target.textContent='Erase this life?'}})});
 
@@ -1219,8 +1219,8 @@ function englishAnswers(k){const x=G.ex[k],me=x?x.en:sense(k);if(x||/[?!.]$/.tes
 const ends8=k=>{const e=G.ex[k]?.en||DICT[k]?.[1].split('; ')[0]||'',m=/[?!]$/.exec(e.trim())?.[0]||{'？':'?','！':'!'}[k.trim().slice(-1)];return m||''},endZh=k=>({'?':'？','!':'！'}[ends8(k)]||'');
 /* The text of a card in one box, for the card is a grid. Words stay whole, and the mark stays with the last one. */
 const inCard8=(k,tiny)=>{const m=endZh(k)?`<i class="end8">${endZh(k)}</i>`:'',W=k.split(' ').map(bare).filter(Boolean);if(tiny||W.length<2&&!m)return `<span>${esc(bare(k))}${m}</span>`;return `<span>${W.map((w,i)=>`<span class="${w.length<5?'nb8':''}">${esc(w)}${i==W.length-1?m:''}</span>`).join('')}</span>`};
-/* --n: how many characters stand on a line. The sayings of eight and ten have two equal halves. */
-const face=(k,c='')=>`<span class="mj ${bare(k).length>3?'long':''} ${/^(.{8}|.{10})$/.test(bare(k))?'two8':''} ${c}" style="--n:${/^(.{8}|.{10})$/.test(bare(k))?bare(k).length/2:k.replace(/ /g,'').length}" lang="zh-CN" ${/ok|no/.test(c)?`data-chr="${esc(k)}"`:''}>${inCard8(k,/sm/.test(c))}</span>`;
+/* --n: how many characters stand on a line, a mark counts half. The sayings of eight and ten have two equal halves. */
+const face=(k,c='')=>`<span class="mj ${bare(k).length>3?'long':''} ${/^(.{8}|.{10})$/.test(bare(k))?'two8':''} ${c}" style="--n:${/^(.{8}|.{10})$/.test(bare(k))?bare(k).length/2:bare(k).length+(endZh(k)?.5:0)}" lang="zh-CN" ${/ok|no/.test(c)?`data-chr="${esc(k)}"`:''}>${inCard8(k,/sm/.test(c))}</span>`;
 /* The question a card was asked with, kept as long as its list of missed cards: after a mistake it is the same one again, the answers in another order. */
 const MEMO8=new WeakMap(),again8=missed=>{let m=MEMO8.get(missed);if(!m)MEMO8.set(missed,m={});return m};
 /* One tile to read: asks, grades it unless it was missed before, and gives what to show. */
